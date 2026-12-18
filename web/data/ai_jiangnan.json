@@ -1,0 +1,3178 @@
+{
+ "exhibition": "印象江南",
+ "subtitle": "人工智能辅助创作(AIAC)油画展",
+ "count": 136,
+ "items": [
+  {
+   "id": "recGFn6YE3",
+   "name": "更深处的水乡",
+   "board": "纵横流派",
+   "caption": "这幅画深入描绘了水乡深处的静谧景致。以厚重油彩堆叠出白墙黛瓦的质感，葱郁绿意点缀其间，粼粼水波中光影跳跃。笔触随形而动，层叠的纹理既具印象派对光色的敏感，又融入东方水墨画的虚空感，营造出一种静谧与活力交织的氛围，仿佛能听见时光在水乡深处缓缓流淌。",
+   "style": [
+    "印象派",
+    "表现主义"
+   ],
+   "size": "60cm*60cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成+人工补笔",
+   "medium": "数字图像+高清肌理打印+手绘肌理覆盖",
+   "img": "img/jiangnan/recGFn6YE3.webp",
+   "hall_pos": "浙大总部园厅1",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": true,
+    "mountStatus": "待+手绘作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recGFn6YE3.webp"
+   }
+  },
+  {
+   "id": "recveGVJdK52RW",
+   "name": "金色高塔的沉思",
+   "board": "参悟经典",
+   "caption": "我的笔触追随着阳光，捕捉古老高塔在强烈光线下的智者姿态。金黄天空与浓郁蓝色屋檐形成鲜明对比，构建出既充满生机又带忧郁的场景，在视觉冲击中传递生命热情与岁月沉淀的深远慰藉及绵长期盼。",
+   "style": [
+    "印象派"
+   ],
+   "size": "120cm*60cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成+人工补笔",
+   "medium": "数字图像+高清肌理打印+手绘肌理覆盖",
+   "img": "img/jiangnan/recveGVJdK52RW.webp",
+   "hall_pos": "浙大总部园厅1",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": true,
+    "mountStatus": "待+手绘作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdK52RW.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.9
+  },
+  {
+   "id": "recveGVJdKohvt",
+   "name": "水上光之歌",
+   "board": "参悟经典",
+   "caption": "笔触是光线的舞者，让水面呈现出不断变幻的生命力。远山的沉静与近水的跃动构成独特叙事，亭台与垂柳在色彩激荡中被赋予炽热的渴望与深远的宁静。这是内心汹涌与外界平和的交织，捕捉时间停驻、情感流淌的瞬间，关乎古朴的怀旧与当下明快而生机勃勃的感知。",
+   "style": [
+    "后印象派"
+   ],
+   "size": "60cm*30cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清肌理打印",
+   "img": "img/jiangnan/recveGVJdKohvt.webp",
+   "hall_pos": "浙大总部园厅1",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": false,
+    "mountStatus": "待肌理作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKohvt.webp"
+   }
+  },
+  {
+   "id": "recveGVJdK68TJ",
+   "name": "午后街巷的光影",
+   "board": "参悟经典",
+   "caption": "这幅画描绘了一个寻常午后，阳光穿透树叶洒落巷弄的景象。古朴的屋檐和墙面在光线下呈现出丰富的肌理与色彩，形成跳跃的光斑和深沉的阴影。几位行人的身影点缀其间，为画面增添日常的叙事感。奔放的笔触捕捉光线的动态，让色彩与形体在画布上自由流淌，重构出关于时间、空间与个人感知的独特体验，是一场对光影与人间气息的冥想。",
+   "style": [
+    "表现主义"
+   ],
+   "size": "120cm*60cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成+人工补笔",
+   "medium": "数字图像+高清肌理打印+手绘肌理覆盖",
+   "img": "img/jiangnan/recveGVJdK68TJ.webp",
+   "hall_pos": "浙大总部园厅1",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": true,
+    "mountStatus": "待+手绘作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdK68TJ.webp"
+   }
+  },
+  {
+   "id": "recveGVJdKYvzs",
+   "name": "脉动的原野",
+   "board": "参悟经典",
+   "caption": "这幅画试图捕捉原野深处的呼吸与心跳。笔触密集而充满生命力，将光线、水流与草地编织在一起。明亮的黄色与深沉的绿色交错，形成既生机勃勃又带着隐约忧郁的氛围。远处的屋舍与小径是背景里的安稳，却无法掩盖画布上涌动的炽热情感。这是我将当下的感受用色彩真实描摹，带着怀旧与无尽的期盼。",
+   "style": [
+    "表现主义"
+   ],
+   "size": "120cm*60cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清肌理打印",
+   "img": "img/jiangnan/recveGVJdKYvzs.webp",
+   "hall_pos": "浙大总部园厅1",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": false,
+    "mountStatus": "待肌理作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKYvzs.webp"
+   }
+  },
+  {
+   "id": "recveGVJdKVg97",
+   "name": "临水幽居",
+   "board": "交融东西",
+   "caption": "这幅画记录的，是记忆里临水而建的居所，白墙黛瓦，在温润的光线里显出几分素雅。我着迷于水面与建筑间的对话，特别是垂柳轻轻触及水面的瞬间，那倒影与实景的交织，如梦亦真。我想捕捉的是一种静默的诗意，那份悠远而略带惆怅的氛围，并非刻意描绘某个地点，而是心底一抹沉淀的景象。",
+   "style": [
+    "写意水墨"
+   ],
+   "size": "60cm*30cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成+人工补笔",
+   "medium": "数字图像+高清肌理打印+手绘肌理覆盖",
+   "img": "img/jiangnan/recveGVJdKVg97.webp",
+   "hall_pos": "浙大总部园厅1",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": true,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKVg97.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.9
+  },
+  {
+   "id": "recveGVJdKxRai",
+   "name": "洄绿之居",
+   "board": "交融东西",
+   "caption": "此作以油彩为媒，融合中国水墨的写意笔触与意象。运用“墨分五色”的传统技法，勾勒出记忆中错落的白墙黛瓦，并使其沉浸于一片流动的翠绿之中。淡雅的色彩与墨韵共同营造出高远、深远又平远的视觉层次，通过笔触的流动与晕染，捕捉古老聚落特有的安宁与生命力，呈现出心境中的“洄绿”之所。",
+   "style": [
+    "融合水墨"
+   ],
+   "size": "60cm*30cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成+人工补笔",
+   "medium": "数字图像+高清肌理打印+手绘肌理覆盖",
+   "img": "img/jiangnan/recveGVJdKxRai.webp",
+   "hall_pos": "浙大总部园厅1",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": true,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKxRai.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.8
+  },
+  {
+   "id": "recveGVJdKdJkZ",
+   "name": "浮光碎影",
+   "board": "纵横流派",
+   "caption": "这幅画作始于对光线的观察，它在水面跳跃，又碎裂成斑斓的色块，落在古老的墙垣上。河畔居所的宁静节奏中，素雅的立面承载着跳动的鲜亮色彩——或许是倒影，或许是久远的回忆，又或许仅仅是春日纯粹的喜悦。刻意处理的厚重笔触，传达的不仅是所见之景，更是深藏其中平和与躁动并存的内在韵律，如同平静水面下涌动的生机。",
+   "style": [
+    "后印象派"
+   ],
+   "size": "100cm*50cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成+人工补笔",
+   "medium": "数字图像+高清肌理打印+手绘肌理覆盖",
+   "img": "img/jiangnan/recveGVJdKdJkZ.webp",
+   "hall_pos": "浙大总部园厅1",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": true,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKdJkZ.webp"
+   }
+  },
+  {
+   "id": "recveGVJdKkY4m",
+   "name": "光影的炽热回响",
+   "board": "创新范式",
+   "caption": "这幅画试图捕捉黄昏时刻超越日常景观的强烈悸动。炽烈的金橙红与深邃的蓝紫交织碰撞，厚重笔触堆叠出翻涌的云层和波光粼粼的水面。颜料作为情感符号，让光与影的冲突与融合激荡出原始生命力，是宇宙浩瀚与内心深切共鸣的倾泻，希望观者感受到不受拘束的能量流淌。",
+   "style": [
+    "后印象主义"
+   ],
+   "size": "120cm*60cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成+人工补笔",
+   "medium": "数字图像+高清肌理打印+手绘肌理覆盖",
+   "img": "img/jiangnan/recveGVJdKkY4m.webp",
+   "hall_pos": "浙大总部园厅1",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": true,
+    "mountStatus": "待+手绘作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKkY4m.webp"
+   }
+  },
+  {
+   "id": "recveGVJdK5G4G",
+   "name": "高处凝望",
+   "board": "纵横流派",
+   "caption": "这幅画从高处俯瞰一片民居聚落，将白墙黛瓦提炼成块面与线条的构成，展现平静而秩序井然的视觉节奏。画面以沉静的蓝色为主调，勾勒出屋顶的起伏与交叠，偶尔点缀的暖色为冷静增添一丝生机。这并非对具体地点的写实描绘，而是对一种普遍存在的、被时间打磨过的聚居形态的冥想与观察。",
+   "style": [
+    "结构归纳"
+   ],
+   "size": "60cm*60cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清肌理打印",
+   "img": "img/jiangnan/recveGVJdK5G4G.webp",
+   "hall_pos": "浙大总部园厅1",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": false,
+    "mountStatus": "待肌理作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdK5G4G.webp"
+   }
+  },
+  {
+   "id": "recvfpovAMEFgX",
+   "name": "光影的低语",
+   "board": "纵横流派",
+   "caption": "这幅作品以印象派手法捕捉记忆中水乡的独特韵味，通过跳动的笔触描绘光线与色彩的交织。水岸人家在柔和光线中若隐若现，白墙黛瓦与绿意、水波交织成流动的诗意，整体空灵悠远，带着平静与遥远，偶有的亮色是生活不经意的点缀，折射出淡淡引人遐思的情绪。",
+   "style": [
+    "融合水墨",
+    "写意性"
+   ],
+   "size": "200cm*50cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成+人工补笔",
+   "medium": "数字图像+高清肌理打印+手绘肌理覆盖",
+   "img": "img/jiangnan/recvfpovAMEFgX.webp",
+   "hall_pos": "浙大总部园厅1",
+   "proc": {
+    "flat": false,
+    "texture": false,
+    "handpaint": true,
+    "mountStatus": "",
+    "mount": null
+   }
+  },
+  {
+   "id": "recvgyLcIcTMPl",
+   "name": "静默的几何",
+   "board": "创新范式",
+   "caption": "",
+   "style": [
+    "立体主义"
+   ],
+   "size": "120CM*60CM",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成+人工补笔",
+   "medium": "数字图像+高清肌理打印+手绘肌理覆盖",
+   "img": "img/jiangnan/recvgyLcIcTMPl.webp",
+   "hall_pos": "浙大总部园厅1",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": true,
+    "mountStatus": "",
+    "mount": null
+   },
+   "style_src": "vlm",
+   "style_conf": 0.9
+  },
+  {
+   "id": "recvgyLcIcyxzX",
+   "name": "墙影叠构",
+   "board": "创新范式",
+   "caption": "",
+   "style": [
+    "立体主义"
+   ],
+   "size": "60CM*60CM",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成+人工补笔",
+   "medium": "数字图像+高清肌理打印+手绘肌理覆盖",
+   "img": "img/jiangnan/recvgyLcIcyxzX.webp",
+   "hall_pos": "浙大总部园厅1",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": true,
+    "mountStatus": "",
+    "mount": null
+   },
+   "style_src": "vlm",
+   "style_conf": 0.8
+  },
+  {
+   "id": "recvgyLcIcEm76",
+   "name": "水岸叠构",
+   "board": "创新范式",
+   "caption": "",
+   "style": [
+    "野兽派"
+   ],
+   "size": "120CM*60CM",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成+人工补笔",
+   "medium": "数字图像+高清肌理打印+手绘肌理覆盖",
+   "img": "img/jiangnan/recvgyLcIcEm76.webp",
+   "hall_pos": "浙大总部园厅1",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": true,
+    "mountStatus": "",
+    "mount": null
+   },
+   "style_src": "vlm",
+   "style_conf": 0.8
+  },
+  {
+   "id": "recHERF43k",
+   "name": "檐下清波",
+   "board": "纵横流派",
+   "caption": "画中光影交织，古老建筑群温润朴实，沉静倒映于水面，与浮动莲叶构筑流动画面。以带温度的笔触，让色彩在平静中跃动，将日常墙垣、屋檐与水波融合成无声诗篇，是对随时间沉淀的平和与怀旧的低语，令人心生闲适与期盼。",
+   "style": [
+    "印象派"
+   ],
+   "size": "120cm*60cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清肌理打印",
+   "img": "img/jiangnan/recHERF43k.webp",
+   "hall_pos": "浙大总部园厅2",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": false,
+    "mountStatus": "待肌理作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recHERF43k.webp"
+   }
+  },
+  {
+   "id": "recI6MI0Cp",
+   "name": "枕水人家的光影",
+   "board": "参悟经典",
+   "caption": "这幅油画以印象派的流动画笔，捕捉水岸边日常光景。垂柳依依，水面如镜，古朴屋宇倒影摇曳，交织时间与空间。莫奈式色彩明快铺陈，笔触间透露出对宁静背后深层意义的思考，是关于岁月流转、记忆深浅的无声对话，光影中蕴含生活真实与不易察觉的忧愁。",
+   "style": [
+    "印象派"
+   ],
+   "size": "100cm*50cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清肌理打印",
+   "img": "img/jiangnan/recI6MI0Cp.webp",
+   "hall_pos": "浙大总部园厅2",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": false,
+    "mountStatus": "待肌理作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recI6MI0Cp.webp"
+   }
+  },
+  {
+   "id": "recveGVJdKL7vN",
+   "name": "微澜",
+   "board": "创新范式",
+   "caption": "驻足于水岸，我见光线轻抚水面，将古旧的建筑映成粼粼波影。笔触并非只为描绘眼前的形，更想捕捉水波与石墙间流淌的时光气息。浮于水面的生命在光影里自成一境，不语却有自身节律。这层层叠叠的景象，是记忆的堆叠，也是此刻心绪的投映，在虚实之间留下一片静默的观看。",
+   "style": [
+    "融合水墨",
+    "印象派"
+   ],
+   "size": "80cm*40cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清肌理打印",
+   "img": "img/jiangnan/recveGVJdKL7vN.webp",
+   "hall_pos": "浙大总部园厅2",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": false,
+    "mountStatus": "待肌理作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKL7vN.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.75
+  },
+  {
+   "id": "recveGVJdKPn3U",
+   "name": "流年之拱",
+   "board": "交融东西",
+   "caption": "这幅作品描绘了古老水系上的一隅景象，拱桥横跨两岸，承载着时光的印记。着力于表现光线如何穿透桥洞，在幽暗中投下暖橙色的光斑，与天空和水面的冷蓝色调形成对比。画面的笔触松动而富有力量，刮刀痕迹赋予了石桥粗粝的质感，仿佛能触碰到岁月。平静的水面反射着光影，同时也被渲染成一块块宁静的留白。这不是对特定地点的再现，而是对某个瞬间——光与影交织、古老与宁静并存——的凝视。",
+   "style": [
+    "印象派"
+   ],
+   "size": "60cm*30cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清肌理打印",
+   "img": "img/jiangnan/recveGVJdKPn3U.webp",
+   "hall_pos": "浙大总部园厅2",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": false,
+    "mountStatus": "待肌理作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKPn3U.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.8
+  },
+  {
+   "id": "recveGVJdKBjzh",
+   "name": "冬日回响",
+   "board": "交融东西",
+   "caption": "画中是某个冬日清晨，万物在霜雪的覆盖下显得格外静谧。我被这份宁静所吸引，试图用画笔捕捉那份在水面与空气中回荡的微凉感。远处的房屋与枯树在柔和的光线中若隐若现，它们不再是具体的形体，而更像是记忆深处的剪影。色彩在这里是情感的载体，蓝色与灰白交织，勾勒出一种既空灵又略带惆怅的氛围，仿佛时间的脚步在这里变得缓慢而悠长，只留下心底的余音。",
+   "style": [
+    "印象派"
+   ],
+   "size": "100cm*50cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成+人工补笔",
+   "medium": "数字图像+高清肌理打印+手绘肌理覆盖",
+   "img": "img/jiangnan/recveGVJdKBjzh.webp",
+   "hall_pos": "浙大总部园厅2",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": true,
+    "mountStatus": "待+手绘作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKBjzh.webp"
+   }
+  },
+  {
+   "id": "recveGVJdKWmMX",
+   "name": "水光调色板",
+   "board": "纵横流派",
+   "caption": "此画以水岸为景，将色彩与光影作为核心表达。水面化作流动的调色板，捕捉并延展着岸上建筑的斑斓色彩，冷暖明暗在波光中形成对比与和谐。奔放的笔触与厚重的肌理交织，如同光线在水面跳跃的痕迹，营造出热烈而宁静的视觉体验，唤起水畔生活的诗意记忆与感官愉悦。",
+   "style": [
+    "印象派",
+    "表现主义"
+   ],
+   "size": "60cm*30cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清肌理打印",
+   "img": "img/jiangnan/recveGVJdKWmMX.webp",
+   "hall_pos": "浙大总部园厅2",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": false,
+    "mountStatus": "待肌理作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKWmMX.webp"
+   }
+  },
+  {
+   "id": "recveGVJdKS24w",
+   "name": "林间古意",
+   "board": "交融东西",
+   "caption": "我以厚重的油画笔触，融汇印象派对光色捕捉的灵动与伦勃朗式的深邃光影，描绘一座历经风霜的古老建筑立于层叠林木间的景象。周遭植物色彩斑斓，透露季节更迭与生命循环，是对历史的无声敬意，也是对时间沉淀下平和之美的凝视，带有怀旧哲思。",
+   "style": [
+    "印象派"
+   ],
+   "size": "120cm*60cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成+人工补笔",
+   "medium": "数字图像+高清肌理打印+手绘肌理覆盖",
+   "img": "img/jiangnan/recveGVJdKS24w.webp",
+   "hall_pos": "浙大总部园厅2",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": true,
+    "mountStatus": "待+手绘作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKS24w.webp"
+   }
+  },
+  {
+   "id": "recveGVJdKsvuS",
+   "name": "暮色与心潮",
+   "board": "参悟经典",
+   "caption": "日暮余晖倾泻，古朴湖景在奔放笔触下焕发异样生机。流动的色彩与光影交织，承载宁静古意，又似心绪暗潮涌动。它不仅描绘眼前景致，更像是一场对时间与情感的沉思，在看似平和的画面里，藏着对生命热烈的渴望和对未知的温柔期盼。",
+   "style": [
+    "印象派"
+   ],
+   "size": "120cm*60cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清肌理打印",
+   "img": "img/jiangnan/recveGVJdKsvuS.webp",
+   "hall_pos": "浙大总部园厅2",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": false,
+    "mountStatus": "待肌理作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKsvuS.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.95
+  },
+  {
+   "id": "recveGVJdKJxBQ",
+   "name": "水间清影",
+   "board": "交融东西",
+   "caption": "这幅作品聚焦于水面与光影的对话。近处的荷叶以丰富的绿色层次铺陈开来，每一笔都捕捉了光线在它们之上跳跃的瞬间。水面混合了天空的微紫和叶片的倒影，显得深邃而生动。远方的岸线和隐约的建筑，在明亮的天空下被柔化成淡影，几乎与背景融为一体。试图留住某个午后，湖光山色之间，那份转瞬即逝的清澈与悠远。",
+   "style": [
+    "印象派"
+   ],
+   "size": "60cm*107cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清肌理打印",
+   "img": "img/jiangnan/recveGVJdKJxBQ.webp",
+   "hall_pos": "浙大总部园厅2",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": false,
+    "mountStatus": "待肌理作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKJxBQ.webp"
+   }
+  },
+  {
+   "id": "recveGVJdKm8PM",
+   "name": "更深处的人家",
+   "board": "创新范式",
+   "caption": "我将目光投向画面深处，那里藏着被光影与笔触包裹的人家。古老的建筑在流动的光线中显露出日常的暖意，水道蜿蜒着串联起这份隐秘的生机，让观者在层层叠叠的细节里，触摸到时光沉淀下的呼吸感。",
+   "style": [
+    "印象派"
+   ],
+   "size": "60cm*30cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清肌理打印",
+   "img": "img/jiangnan/recveGVJdKm8PM.webp",
+   "hall_pos": "浙大总部园厅2",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": false,
+    "mountStatus": "待肌理作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKm8PM.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.8
+  },
+  {
+   "id": "recveGVJdKkMUr",
+   "name": "冷调的呼吸",
+   "board": "纵横流派",
+   "caption": "创作这幅画时，我被冷调的呼吸般的沉静意境吸引。画面以水巷和两岸房屋为主体，通过青灰与赭石的光影流转，构建秩序感与层次。笔触带节奏，简化细节却强调关键结构力量，古朴桥梁和散落人物作为点缀，凸显空旷寂寥，藏着历史低语与时间庄重流逝的东方审美观照。",
+   "style": [
+    "融合水墨"
+   ],
+   "size": "60cm*30cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清肌理打印",
+   "img": "img/jiangnan/recveGVJdKkMUr.webp",
+   "hall_pos": "浙大总部园厅2",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": false,
+    "mountStatus": "待肌理作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKkMUr.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.8
+  },
+  {
+   "id": "recveGVJdKXAVe",
+   "name": "浮光旧垣",
+   "board": "纵横流派",
+   "caption": "面对被时光打磨的老建筑，我以厚重笔触堆叠其骨骼，用跳跃色彩捕捉光线在砖瓦间的呼吸。光影不仅是物理明暗，更似无声讲述往昔故事，勾勒历史沉淀的结构感。岁月侵蚀的屋檐与窗棂在明暗交织中透露出平和而坚韧的生命力，邀请观者感受流淌其中的悠远与宁静，承载对生命循环与历史变迁的敬意。",
+   "style": [
+    "印象派",
+    "后印象派"
+   ],
+   "size": "120cm*60cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成+人工补笔",
+   "medium": "数字图像+高清肌理打印+手绘肌理覆盖",
+   "img": "img/jiangnan/recveGVJdKXAVe.webp",
+   "hall_pos": "浙大总部园厅2",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": true,
+    "mountStatus": "待+手绘作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKXAVe.webp"
+   }
+  },
+  {
+   "id": "recveGVJdKi3mm",
+   "name": "沉光流淌",
+   "board": "创新范式",
+   "caption": "这幅画源于我对光线在水岸建筑间游走的好奇。我用饱满的颜料堆叠出建筑的骨骼，再以刮刀轻划出天空的云卷云舒，在厚重与灵动间寻找平衡。暖橙与冷蓝对比、紫灰调沉静交织成关于时间和静谧的视觉诗，水面倒映天光云影并非单纯复制，而是将光影剧场感向下延伸，营造可沉浸其中的空间感。",
+   "style": [
+    "印象派"
+   ],
+   "size": "120cm*60cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成+人工补笔",
+   "medium": "数字图像+高清肌理打印+手绘肌理覆盖",
+   "img": "img/jiangnan/recveGVJdKi3mm.webp",
+   "hall_pos": "浙大总部园厅2",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": true,
+    "mountStatus": "待+手绘作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKi3mm.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.8
+  },
+  {
+   "id": "recveGVJdKWnTq",
+   "name": "青瓦白墙之间",
+   "board": "交融东西",
+   "caption": "这幅油画聚焦于白墙与青瓦交错的临水聚落。我着力表现光线在经年累月的墙垣上刻画出的斑驳与影迹，以及背景绿意与建筑间的微妙共生。画面以克制的笔触捕捉光影变幻中建筑的肌理与生命感，传达一种与水相依的安定感，以及平静悠长的气息，唤起对岁月流转与宁静居所的联想。",
+   "style": [
+    "融合水墨"
+   ],
+   "size": "100cm*50cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清肌理打印",
+   "img": "img/jiangnan/recveGVJdKWnTq.webp",
+   "hall_pos": "浙大总部园厅2",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": false,
+    "mountStatus": "待肌理作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKWnTq.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.8
+  },
+  {
+   "id": "recveGVJdKojDC",
+   "name": "盛夏的静默",
+   "board": "参悟经典",
+   "caption": "盛夏的午后，水面光影与层叠荷叶吸引了我。跃动的笔触不仅捕捉一池碧绿，更是阳光下万物生发的旺盛生命力，以及其中隐约流淌的热烈又安宁的心绪。色彩的交织记录着内心的激荡与平和，让画面的静谧与笔法的奔放形成独特共鸣，借此唤起观者心底对时光与自然既沉静又充满渴望的回响。",
+   "style": [
+    "后印象派"
+   ],
+   "size": "60cm*60cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成+人工补笔",
+   "medium": "数字图像+高清肌理打印+手绘肌理覆盖",
+   "img": "img/jiangnan/recveGVJdKojDC.webp",
+   "hall_pos": "浙大总部园厅2",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": true,
+    "mountStatus": "待+手绘作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKojDC.webp"
+   }
+  },
+  {
+   "id": "recveGVJdKAsl9",
+   "name": "池光漫语",
+   "board": "纵横流派",
+   "caption": "我追逐着午后穿透树梢的光，它们在荷叶与水波间嬉戏。古典笔意赋予画面以沉稳骨架，而印象的色彩则捕捉了光影的轻盈舞动。水面映照着亭台的古朴与天光的变幻，朵朵莲荷于其间静默绽放，仿佛低语着生命的生息与自然的法则。这份宁静，如同时间在此刻浅驻，让人感受着一份明快而悠远，又饱含生命力的平和之美。",
+   "style": [
+    "印象派"
+   ],
+   "size": "120cm*60cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成+人工补笔",
+   "medium": "数字图像+高清肌理打印+手绘肌理覆盖",
+   "img": "img/jiangnan/recveGVJdKAsl9.webp",
+   "hall_pos": "浙大总部园厅2",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": true,
+    "mountStatus": "待+手绘作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKAsl9.webp"
+   }
+  },
+  {
+   "id": "recveGVJdKxhHJ",
+   "name": "静波涵光",
+   "board": "创新范式",
+   "caption": "画面捕捉水边一隅宁静，晨曦或暮色中光线温柔洒落水面，映出远山黛色与古建筑深沉。近景荷叶层叠，白荷含苞待放或悄然盛开，笔触厚重而灵动，通过光影与色彩交织，在坚实与轻盈、历史与当下间寻找平衡，传达穿越时间的平和与生机。",
+   "style": [
+    "印象派"
+   ],
+   "size": "60cm*107cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清肌理打印",
+   "img": "img/jiangnan/recveGVJdKxhHJ.webp",
+   "hall_pos": "浙大总部园厅2",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": false,
+    "mountStatus": "待肌理作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKxhHJ.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.9
+  },
+  {
+   "id": "recveGVJdKSCSH",
+   "name": "微澜入暮",
+   "board": "纵横流派",
+   "caption": "这幅画作定格了日暮时分，水面之上光影变幻的微妙时刻。着重描绘了光线在水波间的流转与折射，远处山峦的沉静轮廓，以及近处亭廊的古朴结构。通过色彩、笔触与透视的精准运用，捕捉由自然光线带来的真实感和空间深度。画面中点缀的人影，为宁静注入不着痕迹的生活气息。晚风微凉、心绪平和的瞬间，予人淡淡的、延续的希望感。",
+   "style": [
+    "印象派"
+   ],
+   "size": "120cm*60cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清肌理打印",
+   "img": "img/jiangnan/recveGVJdKSCSH.webp",
+   "hall_pos": "浙大总部园厅2",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": false,
+    "mountStatus": "待肌理作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKSCSH.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.8
+  },
+  {
+   "id": "recveGVJdKNFsP",
+   "name": "覆雪旧桥的低语",
+   "board": "创新范式",
+   "caption": "冬日湖畔，覆雪旧桥在暖阳下泛着柔和光晕。厚重而灵动的光影交织，既有古典油画的沉稳，又不乏印象派对瞬间光色的敏锐捕捉。静默的桥体结构，似时间流逝与生命坚韧的低语，唤起平和悠远的怀旧情愫，传递冬日独有的暖意与生机。",
+   "style": [
+    "印象派",
+    "融合水墨"
+   ],
+   "size": "100cm*50cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成+人工补笔",
+   "medium": "数字图像+高清肌理打印+手绘肌理覆盖",
+   "img": "img/jiangnan/recveGVJdKNFsP.webp",
+   "hall_pos": "浙大总部园厅2",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": true,
+    "mountStatus": "待+手绘作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKNFsP.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.8
+  },
+  {
+   "id": "recveGVJdKV6yf",
+   "name": "泊于时光",
+   "board": "纵横流派",
+   "caption": "画面中的老船静泊水面，如同时光的见证者。着力捕捉光影在斑驳木板上的舞动及水波深处的宁静，那份沉稳与悠远是岁月沉淀的生命力。它承载无言故事，任凭岁月流逝依然坚韧平和，传递独特的温暖与怀旧。",
+   "style": [
+    "印象派"
+   ],
+   "size": "60cm*30cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成+人工补笔",
+   "medium": "数字图像+高清肌理打印+手绘肌理覆盖",
+   "img": "img/jiangnan/recveGVJdKV6yf.webp",
+   "hall_pos": "浙大总部园厅2",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": true,
+    "mountStatus": "待+手绘作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKV6yf.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.9
+  },
+  {
+   "id": "recveGVJdKWO42",
+   "name": "潮汐的呼吸",
+   "board": "交融东西",
+   "caption": "这幅作品以沉静的方式呈现滩涂上的渔网，它们在光影与水汽间仿佛有了呼吸。流动的青色与淡黄是湿润空气中扩散的生命感，捕捉自然界无声的韵律及网具在等待中蓄积的力量，连接劳作与自然的循环，散发含蓄而悠远的宁静。",
+   "style": [
+    "印象派"
+   ],
+   "size": "120cm*60cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成+人工补笔",
+   "medium": "数字图像+高清肌理打印+手绘肌理覆盖",
+   "img": "img/jiangnan/recveGVJdKWO42.webp",
+   "hall_pos": "浙大总部园厅2",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": true,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKWO42.webp"
+   }
+  },
+  {
+   "id": "recveGVJdKWzc6",
+   "name": "停泊的光景",
+   "board": "纵横流派",
+   "caption": "港湾渔船暂歇的光景，灰白天光下，船只卸下辛劳泊靠水面。厚重颜料刻画船体斑驳质感与出海痕迹，青绿色水面映照船身色彩与桅杆剪影，笔触流动如港口呼吸韵律，静默中酝酿下一段航程的生命力。",
+   "style": [
+    "印象派"
+   ],
+   "size": "120cm*60cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清肌理打印",
+   "img": "img/jiangnan/recveGVJdKWzc6.webp",
+   "hall_pos": "浙大总部园厅2",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": false,
+    "mountStatus": "待肌理作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKWzc6.webp"
+   }
+  },
+  {
+   "id": "recveGVJdKveTl",
+   "name": "水岸沉光",
+   "board": "纵横流派",
+   "caption": "我用厚重笔触塑造水岸两侧的建筑，它们在光影交织中显得沉静而有力量。光线在古旧墙面上舞蹈，又融入泛着微光的河面形成层次丰富的倒影。颜料质感与光线互动，让这片宁静水域既古老又充满生机，仿佛时间的河流在此缓缓流淌，承载着温暖而悠远的记忆。",
+   "style": [
+    "印象派"
+   ],
+   "size": "60cm*30cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清肌理打印",
+   "img": "img/jiangnan/recveGVJdKveTl.webp",
+   "hall_pos": "浙大总部园厅2",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": false,
+    "mountStatus": "待肌理作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKveTl.webp"
+   }
+  },
+  {
+   "id": "recveGVJdKJHub",
+   "name": "泊岸微澜",
+   "board": "创新范式",
+   "caption": "这幅油画以饱满的笔触描绘了被时光浸润的水乡景象。蜿蜒河道牵引视线，多重拱桥与沿岸建筑在晨昏微光中层叠展开。光影对比使斑驳墙体和木桥纹理栩栩如生，远景朦胧增添中国山水画般的空灵。沉郁色彩、水面倒影与停靠的乌篷船，营造出古老而充满生机的诗意氛围。",
+   "style": [
+    "厚涂写实"
+   ],
+   "size": "60cm*60cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成+人工补笔",
+   "medium": "数字图像+高清肌理打印+手绘肌理覆盖",
+   "img": "img/jiangnan/recveGVJdKJHub.webp",
+   "hall_pos": "浙大总部园厅2",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": true,
+    "mountStatus": "待+手绘作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKJHub.webp"
+   }
+  },
+  {
+   "id": "recveGVJdKTHHi",
+   "name": "远黛与浅碧",
+   "board": "创新范式",
+   "caption": "我用偏冷的蓝绿色调勾勒湖面与层叠的山峦，上方留一片淡黄的天空形成微妙平衡。岛屿、长桥与远处楼阁的轮廓化作水光的颤动和山影的沉静，捕捉的不仅是风景，更是由光与色构建的、可供人驻足停留的无言氛围，邀请观者体验属于自己的宁静。",
+   "style": [
+    "后印象主义"
+   ],
+   "size": "80cm*44cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成+人工补笔",
+   "medium": "数字图像+高清肌理打印+手绘肌理覆盖",
+   "img": "img/jiangnan/recveGVJdKTHHi.webp",
+   "hall_pos": "浙大总部园厅2",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": true,
+    "mountStatus": "待+手绘作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKTHHi.webp"
+   }
+  },
+  {
+   "id": "recveRxBawE099",
+   "name": "绿堤远塔",
+   "board": "纵横流派",
+   "caption": "深绿的堤岸与近岸树木在水边铺展，视线随层叠的树林延伸至远方，朦胧山峦上的尖塔静静矗立，柔和光线中，自然与建筑的静默对话凝成一幅沉稳而悠远的风景。",
+   "style": [
+    "巴比松"
+   ],
+   "size": "120cm*60cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成+人工补笔",
+   "medium": "数字图像+高清肌理打印+手绘肌理覆盖",
+   "img": "img/jiangnan/recveRxBawE099.webp",
+   "hall_pos": "浙大总部园厅2",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": true,
+    "mountStatus": "已有成品",
+    "mount": null
+   }
+  },
+  {
+   "id": "recveGVJdKpVN9",
+   "name": "檐下光阴",
+   "board": "创新范式",
+   "caption": "创作此画时，我尝试捕捉古老建筑在晨昏交替间的独特气息。柔和的侧光穿透薄雾，在斑驳的白墙上留下清晰又绵长的阴影，这光影游戏不仅界定了形体，也赋予了画面一份深邃的静谧。我运用赭石、墨黑与暖黄色调和灰白，着力表现瓦面的沉重与墙体的素净，以概括的笔触强调块面感，寻求一种古典的平衡与秩序。这不仅仅是建筑的描绘，更是我对流逝时光中安逸与韧性的观照。",
+   "style": [
+    "古典写实主义"
+   ],
+   "size": "100cm*50cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清肌理打印",
+   "img": "img/jiangnan/recveGVJdKpVN9.webp",
+   "hall_pos": "浙大总部园厅3",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": false,
+    "mountStatus": "待肌理作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKpVN9.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.7
+  },
+  {
+   "id": "recveGVJdKq7JT",
+   "name": "寂色",
+   "board": "交融东西",
+   "caption": "这幅油画以寂色为基调，捕捉了江南水乡光影交织的静谧瞬间。古老石桥横跨河面，白墙青瓦在沉稳色调中呈现微妙层次，稀疏人影点缀其间，未打破整体空寂。画家以概括笔触凝固光线与水面、建筑的呼应，是对时间流逝和历史底蕴的内观，沉静而悠长。",
+   "style": [
+    "印象派"
+   ],
+   "size": "100cm*50cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清肌理打印",
+   "img": "img/jiangnan/recveGVJdKq7JT.webp",
+   "hall_pos": "浙大总部园厅3",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": false,
+    "mountStatus": "待肌理作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKq7JT.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.8
+  },
+  {
+   "id": "recveGVJdK17hm",
+   "name": "黛瓦寂",
+   "board": "交融东西",
+   "caption": "这幅油画以沉静笔触描绘水岸景象，黛瓦屋檐与素墙依水而立，古老石桥如弓跨越其间。专注青灰与赭石的微妙过渡，以富有节奏的笔触经营光影，使画面自带低语氛围。零星人物点缀桥面与岸边，与环境融为一体，不喧不闹。整体呈现内在的秩序感和悠远的宁静，仿佛时光在水面上的回响，引人静思。",
+   "style": [
+    "融合水墨"
+   ],
+   "size": "80cm*40cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清肌理打印",
+   "img": "img/jiangnan/recveGVJdK17hm.webp",
+   "hall_pos": "浙大总部园厅3",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": false,
+    "mountStatus": "待肌理作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdK17hm.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.85
+  },
+  {
+   "id": "recveGVJdKONXJ",
+   "name": "泊舟处",
+   "board": "交融东西",
+   "caption": "这幅画着意捕捉一处水巷的沉静。两岸建筑错落延伸，灰白墙体与深色屋檐在光影中形成秩序。一道古朴石桥连接两岸，桥上与岸边隐约可见几个人影，他们只是融入环境的点缀。用青灰与赭石调和出稳定色调，通过笔触的节奏感勾勒空间经年累月的气息。光线在此低语，时间的流逝沉淀为内在力量，让画面兼具怀旧与庄重。",
+   "style": [
+    "融合水墨"
+   ],
+   "size": "120cm*60cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清肌理打印",
+   "img": "img/jiangnan/recveGVJdKONXJ.webp",
+   "hall_pos": "浙大总部园厅3",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": false,
+    "mountStatus": "待肌理作品寄到再装画框",
+    "mount": null
+   },
+   "style_src": "vlm",
+   "style_conf": 0.9
+  },
+  {
+   "id": "recveGVJdK2Tpq",
+   "name": "沉凝",
+   "board": "交融东西",
+   "caption": "我试图捕捉光阴凝固的静谧。古老建筑群依水而建，石桥横卧，连接两岸日常。以沉稳青灰与赭石营造统一而有层次的色调，笔触在混沌与清晰间平衡。行者是时间洪流中被定格的印记，画面整体韵律与呼吸让水域低语与历史厚重感相融，留下深远思考空间。",
+   "style": [
+    "印象派"
+   ],
+   "size": "120cm*60cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清肌理打印",
+   "img": "img/jiangnan/recveGVJdK2Tpq.webp",
+   "hall_pos": "浙大总部园厅3",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": false,
+    "mountStatus": "待肌理作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdK2Tpq.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.6
+  },
+  {
+   "id": "recveGVJdKGtAT",
+   "name": "檐影斜度",
+   "board": "交融东西",
+   "caption": "这幅画记录了一个寻常午后，阳光穿过老街深邃的檐角，在白墙上投下斑驳的光影。我用厚重的颜料捕捉砖瓦与木结构的质感，以及光线如何雕塑这些古老的形体。行人在街巷间缓慢移动，身影被有意虚化，与坚实的建筑形成对比。我感兴趣的并非具体地点，而是这种介于历史与当下、清晰与模糊之间的状态，如同记忆在光线中逐渐显影又悄然隐去。希望观者能体验到一种被时间静止的感知，而非仅仅是视觉上的再现。",
+   "style": [
+    "融合水墨"
+   ],
+   "size": "100cm*50cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成+人工补笔",
+   "medium": "数字图像+高清肌理打印+手绘肌理覆盖",
+   "img": "img/jiangnan/recveGVJdKGtAT.webp",
+   "hall_pos": "浙大总部园厅3",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": true,
+    "mountStatus": "待+手绘作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKGtAT.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.8
+  },
+  {
+   "id": "recveGVJdKAHxa",
+   "name": "掩映的门扉",
+   "board": "创新范式",
+   "caption": "我聚焦于门扉在光影中的微妙变化，以塞尚式的体块感勾勒其轮廓，借由晨光或暮色的斑驳光斑与深长阴影，营造伦勃朗笔下的戏剧氛围。这不仅是对门扉本身的描绘，更是对时光流转中隐秘故事的温柔探寻，愿这份宁静与悠远，通过画面质感传递温暖的岁月气息。",
+   "style": [
+    "印象派"
+   ],
+   "size": "100cm*50cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清肌理打印",
+   "img": "img/jiangnan/recveGVJdKAHxa.webp",
+   "hall_pos": "浙大总部园厅3",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": false,
+    "mountStatus": "待肌理作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKAHxa.webp"
+   }
+  },
+  {
+   "id": "recveGVJdKmOli",
+   "name": "泊岸之光",
+   "board": "纵横流派",
+   "caption": "这幅油画捕捉了水乡一隅的静谧。清晨或傍晚，光线以其独特的语言在古朴的建筑上留下印记，笔触细腻地刻画了白墙灰瓦的质感与水面微光。画面色调从清冷渐过渡到温润，如同季节更迭与光影流转。在精确的透视中注入空间的呼吸感和日常温度，愿观者在光影的柔和对比中感受内敛的生动与静好。",
+   "style": [
+    "古典写实主义"
+   ],
+   "size": "60cm*30cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清肌理打印",
+   "img": "img/jiangnan/recveGVJdKmOli.webp",
+   "hall_pos": "浙大总部园厅3",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": false,
+    "mountStatus": "待肌理作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKmOli.webp"
+   }
+  },
+  {
+   "id": "recveGVJdKGyKl",
+   "name": "烟水里的注视",
+   "board": "交融东西",
+   "caption": "水边街巷的光线独特而富有诗意，白墙黛瓦与水中倒影在印象派色彩处理下融合成流动景象。画作并非精确描摹地点，而是提炼被时光冲刷的痕迹在光影中呈现的深邃与庄重，以静谧的凝视引发关于存在与消逝的无言思考。",
+   "style": [
+    "印象派"
+   ],
+   "size": "100cm*50cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清肌理打印",
+   "img": "img/jiangnan/recveGVJdKGyKl.webp",
+   "hall_pos": "浙大总部园厅3",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": false,
+    "mountStatus": "待肌理作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKGyKl.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.9
+  },
+  {
+   "id": "recveGVJdKn8h3",
+   "name": "水岸初明",
+   "board": "纵横流派",
+   "caption": "这幅油画描绘了一处水岸清晨的景象。着意捕捉黎明时分光线由淡漠冷调逐渐渗透出暖意的过程，笔触细致铺陈于层叠的白墙与黛瓦，将柔和光影准确投射至镜面般的水面。注重空间深度再现，使建筑群进退层次清晰可辨，颜色保留环境原始灰调与泥土质感，不经意间流露出生活气息，是对日常光景的沉静凝视，关于建筑、水与时间在特定瞬间的定格。",
+   "style": [
+    "印象派"
+   ],
+   "size": "120cm*60cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清肌理打印",
+   "img": "img/jiangnan/recveGVJdKn8h3.webp",
+   "hall_pos": "浙大总部园厅3",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": false,
+    "mountStatus": "待肌理作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKn8h3.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.7
+  },
+  {
+   "id": "recveGVJdKdJOx",
+   "name": "光阴泊岸",
+   "board": "纵横流派",
+   "caption": "这幅画凝固了某个寻常午后的宁静。光线柔和勾勒出建筑的质朴轮廓与水面的平静呼吸，捕捉砖石、木结构与光影交织的“温度”，呈现岁月冲刷沉淀的真实纹理。色彩从清冷渐过渡至午后暖意，还原自然光下物象的真实面貌，留住古老生活方式中随水波荡漾、缓慢流逝的从容与深沉。",
+   "style": [
+    "印象派",
+    "古典写实主义"
+   ],
+   "size": "60cm*30cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清肌理打印",
+   "img": "img/jiangnan/recveGVJdKdJOx.webp",
+   "hall_pos": "浙大总部园厅3",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": false,
+    "mountStatus": "待肌理作品寄到再装画框",
+    "mount": null
+   }
+  },
+  {
+   "id": "recveGVJdKpPKM",
+   "name": "旧岸微光",
+   "board": "纵横流派",
+   "caption": "我用油画的厚重笔触，重现临水老屋在光线下的神态。微弱光线穿透水汽，落在斑驳白墙和深色瓦片上，留下深浅不一的痕迹。墙面由光生影的细微变化，水面对周遭景物的轻柔映衬，都是关于时间与静默的观察，试图在画布上留住沉淀下来的日常。",
+   "style": [
+    "表现主义"
+   ],
+   "size": "80cm*40cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清肌理打印",
+   "img": "img/jiangnan/recveGVJdKpPKM.webp",
+   "hall_pos": "浙大总部园厅3",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": false,
+    "mountStatus": "待肌理作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKpPKM.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.7
+  },
+  {
+   "id": "recveGVJdK5bxP",
+   "name": "河面初醒",
+   "board": "纵横流派",
+   "caption": "薄雾未散的清晨，阳光穿透水汽，金色光芒铺洒河面。木船划过水波，承载忙碌身影；远处桥影朦胧，岸边树木依稀，一切在缓慢苏醒。近处水底鱼群追逐涟漪，生动与宁静相得益彰，勾勒出日常劳作里自然流淌的生命力。",
+   "style": [
+    "印象派"
+   ],
+   "size": "60cm*107cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成+人工补笔",
+   "medium": "数字图像+高清肌理打印+手绘肌理覆盖",
+   "img": "img/jiangnan/recveGVJdK5bxP.webp",
+   "hall_pos": "浙大总部园厅3",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": true,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdK5bxP.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.8
+  },
+  {
+   "id": "recveGVJdKYYKB",
+   "name": "临水流淌的边界",
+   "board": "纵横流派",
+   "caption": "我专注于捕捉水与岸的边界处光影的流动感。青瓦白墙的建筑在阳光下呈现冷暖层次，水面则将天光与建筑色彩揉碎成晃动的光斑，笔触堆叠出砖瓦的肌理与水波的动感。模糊的人影是时间的注脚，让这片临水的边界既静谧又暗含生活的韵律。",
+   "style": [
+    "印象派"
+   ],
+   "size": "100cm*50cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清肌理打印",
+   "img": "img/jiangnan/recveGVJdKYYKB.webp",
+   "hall_pos": "浙大总部园厅3",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": false,
+    "mountStatus": "待肌理作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKYYKB.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.7
+  },
+  {
+   "id": "recvgyLcIcSxwp",
+   "name": "斜晖筑影",
+   "board": "创新范式",
+   "caption": "",
+   "style": [
+    "印象派"
+   ],
+   "size": "60CM*60CM",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成+人工补笔",
+   "medium": "数字图像+高清肌理打印+手绘肌理覆盖",
+   "img": "img/jiangnan/recvgyLcIcSxwp.webp",
+   "hall_pos": "浙大总部园厅3",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": true,
+    "mountStatus": "",
+    "mount": null
+   },
+   "style_src": "vlm",
+   "style_conf": 0.8
+  },
+  {
+   "id": "recveGVJdKTq0Y",
+   "name": "晓渡",
+   "board": "纵横流派",
+   "caption": "画面凝住了某个清晨，一道石拱桥横跨波光。松动的笔触捕捉古朴静谧，刮刀勾勒桥身呈现岁月温润质感。蓝紫色调阴影与橙黄阳光在水面交织，形成冷暖对话，是关于时间和光线的低语，记录沉淀之美，予人平静而富有张力的瞬间感受。",
+   "style": [
+    "印象派"
+   ],
+   "size": "60cm*60cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清肌理打印",
+   "img": "img/jiangnan/recveGVJdKTq0Y.webp",
+   "hall_pos": "浙大总部园厅4",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": false,
+    "mountStatus": "待肌理作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKTq0Y.webp"
+   }
+  },
+  {
+   "id": "recveGVJdKs5rG",
+   "name": "波光里的建筑",
+   "board": "纵横流派",
+   "caption": "我被水畔建筑在光影中呈现的动态之美所触动，水面不再只是倒影的载体，而是光影与色彩的舞台。通过奔放的笔触与饱和的色彩，我让建筑的轮廓在冷暖交织的波光里呼吸，刻意强化的明度对比打破了现实的边界，旨在让观者沉浸于这场由色彩与光影共同谱写的视觉交响，感受建筑在波光中既沉静又充满生命力的瞬间。",
+   "style": [
+    "印象派",
+    "表现主义"
+   ],
+   "size": "60cm*60cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成+人工补笔",
+   "medium": "数字图像+高清肌理打印+手绘肌理覆盖",
+   "img": "img/jiangnan/recveGVJdKs5rG.webp",
+   "hall_pos": "浙大总部园厅4",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": true,
+    "mountStatus": "待+手绘作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKs5rG.webp"
+   }
+  },
+  {
+   "id": "recveGVJdK0c5N",
+   "name": "方寸光景",
+   "board": "纵横流派",
+   "caption": "这幅画是对此地建筑群落的一种概括性描绘。我以块面结构和富有表现力的笔触，重构了这些古老形体，那些日常中的墙垣、门洞和屋檐，在光影交错中呈现出几何构成般的秩序。画面由灰白、墨黑、赭石与多种红黄调和而成，保持了一种古典的灰度，营造出沉稳而又和谐的氛围。我常被这里的平衡与秩序感吸引，那种平和而安逸的气息，仿佛岁月流淌，却又沉淀着一份内在的韧性与微光中的希望。",
+   "style": [
+    "几何抽象"
+   ],
+   "size": "60cm*30cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成+人工补笔",
+   "medium": "数字图像+高清肌理打印+手绘肌理覆盖",
+   "img": "img/jiangnan/recveGVJdK0c5N.webp",
+   "hall_pos": "浙大总部园厅4",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": true,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdK0c5N.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.8
+  },
+  {
+   "id": "recveGVJdK2EZ4",
+   "name": "叠影",
+   "board": "纵横流派",
+   "caption": "这幅画试图捕捉记忆中那些朴素而坚韧的结构。我用块面和线条重构了光影下的建筑形态，灰白与墨黑勾勒出墙体和屋檐的边界，而赭石、暗红与暖黄则成为时间的印记，在沉静中透出一丝生机。笔触间，我追求一种古典的秩序感，让色彩在看似简单的几何构成中相互依存，如同岁月沉淀后的平和与安逸。它是一种无言的诗意，关于日常的韧性与希望。",
+   "style": [
+    "几何抽象"
+   ],
+   "size": "80cm*40cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成+人工补笔",
+   "medium": "数字图像+高清肌理打印+手绘肌理覆盖",
+   "img": "img/jiangnan/recveGVJdK2EZ4.webp",
+   "hall_pos": "浙大总部园厅4",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": true,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdK2EZ4.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.85
+  },
+  {
+   "id": "recveGVJdKdvsN",
+   "name": "檐下",
+   "board": "交融东西",
+   "caption": "我对寻常巷陌的建筑形态总有一种着迷。在这幅画中，我尝试用概括而富有表现力的笔触，重构那些历经岁月洗礼的房屋和空间。古典的灰度是画面的主旋律，其中点缀着赭石、暗红与暖黄，色彩彼此呼应，形成一种和谐而沉静的对话。光影被简化为块面，它们在画布上交织出几何般的秩序与平衡。这不仅是对一处景致的描绘，更是对时光沉淀下，生命中那些平和、温暖与坚韧的感受。",
+   "style": [
+    "融合水墨"
+   ],
+   "size": "100cm*50cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清肌理打印",
+   "img": "img/jiangnan/recveGVJdKdvsN.webp",
+   "hall_pos": "浙大总部园厅4",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": false,
+    "mountStatus": "待肌理作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKdvsN.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.8
+  },
+  {
+   "id": "recveGVJdKgE1w",
+   "name": "静默的呼吸",
+   "board": "纵横流派",
+   "caption": "这幅作品通过光线在砖瓦间形成的块面秩序，以灰白、赭石与墨黑的概括笔触交织出微妙平衡。零星暗红和暖黄如记忆残片点缀其间，为坚实结构注入旧日温度，旨在捕捉经年累月沉淀的平静与韧性，如同时间留下的无声印记，平和而充满希望。",
+   "style": [
+    "立体主义"
+   ],
+   "size": "120cm*60cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清肌理打印",
+   "img": "img/jiangnan/recveGVJdKgE1w.webp",
+   "hall_pos": "浙大总部园厅4",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": false,
+    "mountStatus": "待肌理作品寄到再装画框",
+    "mount": null
+   }
+  },
+  {
+   "id": "recveGVJdKhch5",
+   "name": "静水回廊",
+   "board": "创新范式",
+   "caption": "在这幅画中，我以概括的笔触捕捉平静且有序的存在。画面中块面状的结构，无论是坚实的墙体，还是水中的倒影，都在冷静的灰调与偶尔跳脱的暖色中取得平衡。借由这些几何构成的“居所”与“水面”，唤起内在的安宁，如同无声的对话，关乎时间流逝中的坚韧，以及平淡日常里蕴含的诗意与希望。",
+   "style": [
+    "融合水墨"
+   ],
+   "size": "120cm*60cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成+人工补笔",
+   "medium": "数字图像+高清肌理打印+手绘肌理覆盖",
+   "img": "img/jiangnan/recveGVJdKhch5.webp",
+   "hall_pos": "浙大总部园厅4",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": true,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKhch5.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.8
+  },
+  {
+   "id": "recveGVJdK2lgY",
+   "name": "寂静之流",
+   "board": "纵横流派",
+   "caption": "画面中，白墙黛瓦的房屋沿水而建，树影婆娑。我用厚重的笔触堆叠出光影与形体，尤其关注水面波动的倒影，它们模糊了实景与虚像的边界。这份景色本身便带着一种入画的静谧，日常的场景在光线与色彩的交织中，呈现出一种沉淀下来的美感。它更像是一个无声的邀请，让人停驻片刻，感受那份独有的平和与呼吸，以及时间在这方天地间，缓缓流淌的节奏。",
+   "style": [
+    "印象派",
+    "后印象派"
+   ],
+   "size": "40cm*80cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清肌理打印",
+   "img": "img/jiangnan/recveGVJdK2lgY.webp",
+   "hall_pos": "浙大总部园厅4",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": false,
+    "mountStatus": "待肌理作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdK2lgY.webp"
+   }
+  },
+  {
+   "id": "recveGVJdKoUGW",
+   "name": "巷深光影",
+   "board": "纵横流派",
+   "caption": "这幅画捕捉了古老巷弄中的一个瞬间，光线以戏剧性的方式切割并塑造着景物。运用厚重的油彩肌理构建建筑质感，用刮刀雕塑出天空中云朵的蓬松与流动。冷蓝、暖橙与紫灰的色调交织，营造出既深邃又宁静的氛围。在西方大师的光影技法与东方写意留白之间找到平衡，引观者进入充满诗意的视觉空间，感受时间沉淀后的静默。",
+   "style": [
+    "表现主义"
+   ],
+   "size": "40cm*80cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清肌理打印",
+   "img": "img/jiangnan/recveGVJdKoUGW.webp",
+   "hall_pos": "浙大总部园厅4",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": false,
+    "mountStatus": "待肌理作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKoUGW.webp"
+   }
+  },
+  {
+   "id": "recveGVJdK6Qo7",
+   "name": "云水谣",
+   "board": "纵横流派",
+   "caption": "在画布上，我构建了一个介于现实与梦境之间的世界。远处的云雾与近处的水波交织，营造出空濛而悠远的氛围。那些朴素的房屋被光与色温柔包裹，如同在低吟一首古老的歌谣。笔触的交叠与色彩的融合，表现流动的诗意和时间的静止，这或许是心之所向，也可能是记忆深处那份模糊而又令人回味无穷的宁静。",
+   "style": [
+    "融合水墨"
+   ],
+   "size": "50cm*87cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清肌理打印",
+   "img": "img/jiangnan/recveGVJdK6Qo7.webp",
+   "hall_pos": "浙大总部园厅4",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": false,
+    "mountStatus": "待肌理作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdK6Qo7.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.7
+  },
+  {
+   "id": "recveGVJdKcmgk",
+   "name": "霜晨墨影",
+   "board": "交融东西",
+   "caption": "这幅画作试图捕捉清晨时分水巷的幽静片刻，旧檐与墙面在霜露中泛着微光。以油画为媒追求水墨意韵，墨色在浓淡干湿间自由流淌，形成如梦似幻的层次。建筑轮廓被简化为意象，用刮刀与干笔的肌理结合墨韵的渗透晕染，描绘光影与雾气的朦胧交织。它并非描绘具体地点，而是一段凝固的时光，邀请观者走进独有的清寂与留白，感受巷陌深处流动的情绪。",
+   "style": [
+    "融合水墨"
+   ],
+   "size": "80cm*40cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成+人工补笔",
+   "medium": "数字图像+高清肌理打印+手绘肌理覆盖",
+   "img": "img/jiangnan/recveGVJdKcmgk.webp",
+   "hall_pos": "浙大总部园厅4",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": true,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKcmgk.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.9
+  },
+  {
+   "id": "recveGVJdKa6Pl",
+   "name": "浮光",
+   "board": "纵横流派",
+   "caption": "在这一片水面，我着意捕捉阳光在其中舞动的瞬息。那柠檬黄的厚涂，与钴蓝、钛白的点彩交织，让光线几乎凝固在画面上，形成一种既炽热又宁静的浮动。近岸的紫灰阴影，是光线退场的温柔呼应，映衬着远方小屋的剪影。笔触细碎却坚定，如同水波的低语，凝结了某个午后的明亮与安然。这并非对景物的描摹，而是对光色振动的记录，以及彼时心境的投影。",
+   "style": [
+    "后印象派"
+   ],
+   "size": "100cm*50cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清肌理打印",
+   "img": "img/jiangnan/recveGVJdKa6Pl.webp",
+   "hall_pos": "浙大总部园厅4",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": false,
+    "mountStatus": "待肌理作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKa6Pl.webp"
+   }
+  },
+  {
+   "id": "recveGVJdKXK5m",
+   "name": "形之序",
+   "board": "纵横流派",
+   "caption": "这幅画着眼于将一座临水聚落的日常景象，提炼为视觉上的基本构成。我选择一个高空视角，让屋瓦、拱桥与河道不再是具象的描摹，而是转变为坚实的几何体块。笔触短促厚重，层层叠叠，勾勒出瓦片和水面的具体肌理，意在展现其内在的秩序与结构之美。画面主色调沉静，青灰与墨绿交织，而偶有亮起的暖色灯笼，则如节奏点般点缀其间，为这份凝练的几何结构注入了人间烟火的温度与生机。",
+   "style": [
+    "后印象派"
+   ],
+   "size": "80cm*40cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清肌理打印",
+   "img": "img/jiangnan/recveGVJdKXK5m.webp",
+   "hall_pos": "浙大总部园厅4",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": false,
+    "mountStatus": "待肌理作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKXK5m.webp"
+   }
+  },
+  {
+   "id": "recvgsVaasl36h",
+   "name": "檐下",
+   "board": "创新范式",
+   "caption": "",
+   "style": [
+    "融合水墨"
+   ],
+   "size": "835cm*310cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recvgsVaasl36h.webp",
+   "hall_pos": "浙大总部园厅4",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "",
+    "mount": null
+   },
+   "style_src": "vlm",
+   "style_conf": 0.7
+  },
+  {
+   "id": "recvgyL8YottZy",
+   "name": "层叠意象",
+   "board": "创新范式",
+   "caption": "",
+   "style": [
+    "融合水墨"
+   ],
+   "size": "60CM*60CM",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成+人工补笔",
+   "medium": "数字图像+高清肌理打印+手绘肌理覆盖",
+   "img": "img/jiangnan/recvgyL8YottZy.webp",
+   "hall_pos": "浙大总部园厅4",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": true,
+    "mountStatus": "",
+    "mount": null
+   },
+   "style_src": "vlm",
+   "style_conf": 0.8
+  },
+  {
+   "id": "recvgyLcIcbWAT",
+   "name": "泊岸清影",
+   "board": "创新范式",
+   "caption": "",
+   "style": [
+    "融合水墨",
+    "几何抽象"
+   ],
+   "size": "120CM*60CM",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成+人工补笔",
+   "medium": "数字图像+高清肌理打印+手绘肌理覆盖",
+   "img": "img/jiangnan/recvgyLcIcbWAT.webp",
+   "hall_pos": "浙大总部园厅4",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": true,
+    "mountStatus": "",
+    "mount": null
+   },
+   "style_src": "vlm",
+   "style_conf": 0.85
+  },
+  {
+   "id": "recvgyLcIctXih",
+   "name": "江南的檐下墙面",
+   "board": "创新范式",
+   "caption": "",
+   "style": [
+    "立体主义"
+   ],
+   "size": "120CM*60CM",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成+人工补笔",
+   "medium": "数字图像+高清肌理打印+手绘肌理覆盖",
+   "img": "img/jiangnan/recvgyLcIctXih.webp",
+   "hall_pos": "浙大总部园厅4",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": true,
+    "mountStatus": "",
+    "mount": null
+   },
+   "style_src": "vlm",
+   "style_conf": 0.85
+  },
+  {
+   "id": "recvgyLcIci4oo",
+   "name": "光影筑章",
+   "board": "创新范式",
+   "caption": "",
+   "style": [
+    "立体主义"
+   ],
+   "size": "120CM*60CM",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成+人工补笔",
+   "medium": "数字图像+高清肌理打印+手绘肌理覆盖",
+   "img": "img/jiangnan/recvgyLcIci4oo.webp",
+   "hall_pos": "浙大总部园厅4",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": true,
+    "mountStatus": "",
+    "mount": null
+   },
+   "style_src": "vlm",
+   "style_conf": 0.85
+  },
+  {
+   "id": "recv5LEbTr",
+   "name": "午后浮光",
+   "board": "参悟经典",
+   "caption": "这幅画捕捉了水岸边一个寻常午后的光景。厚重的笔触将流淌的光与影凝固在画布上，水面承载着周遭景物的斑斓倒影，睡莲点缀其间，仿佛是时间留下的印记。我尝试以一种克制的诗意，让色彩与结构在波光中自由呼吸，营造出既熟悉又带有距离感的静默叙事。这种静默，如同记忆深处的一声低语，轻轻回荡。",
+   "style": [
+    "印象派"
+   ],
+   "size": "80cm*40cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recv5LEbTr.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "待肌理作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recv5LEbTr.webp"
+   }
+  },
+  {
+   "id": "reccrj9Q7V",
+   "name": "白墙映水",
+   "board": "纵横流派",
+   "caption": "这幅画用印象派的笔法，记录了水边居所的光景。日头洒落，老屋的白墙与青瓦在光影中显得温润古朴，它们的形迹，随同盛开的睡莲，一起映入微漾的水面。色彩交织间，既描绘出宁静中蕴含的蓬勃生机，也流露出岁月沉淀下的平和与安稳，更是记忆深处一段时光、一种心绪的凝结，在水光摇曳中缓缓浮现。",
+   "style": [
+    "印象派"
+   ],
+   "size": "60cm*60cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/reccrj9Q7V.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/reccrj9Q7V.webp"
+   }
+  },
+  {
+   "id": "recveGVJdKqq7n",
+   "name": "拱影留白",
+   "board": "交融东西",
+   "caption": "画面中，饱和的蓝紫与明亮的橙黄形成鲜明对比，试图捕捉某个时刻的光线氛围。我用松动的笔触和刮刀痕迹，赋予建筑和水面以生动肌理，尤其在描绘拱桥时，希望传达出石材的厚重感。构图上，留白处理并非空缺，而是为视觉留出呼吸的空间，引导目光缓缓流动。这幅画记录的并非具体的景致，而是光线与色彩在我心中留下的，一份沉静而充满暖意的印象。",
+   "style": [
+    "野兽派",
+    "表现主义"
+   ],
+   "size": "60cm*30cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recveGVJdKqq7n.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKqq7n.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.8
+  },
+  {
+   "id": "recveGVJdKRQ5S",
+   "name": "天水暮金",
+   "board": "创新范式",
+   "caption": "天际与水面交汇的瞬息，暖橙与冷蓝的云层交织，时间仿佛凝结。厚重颜料堆叠出天空层次，刮刀痕迹赋予暮云动势。水面映照碎金余晖，桥上人影如诗句散落，在虚实间勾勒深远意境。笔触自由与留白，是东方写意的含蓄，承载对流光的静默凝视，低语无言的过渡。",
+   "style": [
+    "印象派"
+   ],
+   "size": "120cm*60cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清肌理打印",
+   "img": "img/jiangnan/recveGVJdKRQ5S.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": false,
+    "mountStatus": "待肌理作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKRQ5S.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.9
+  },
+  {
+   "id": "recveGVJdKvRyS",
+   "name": "巷影几何",
+   "board": "纵横流派",
+   "caption": "这幅作品以几何化的笔触，捕捉被光影雕刻的古老巷道。画面基调由灰白、赭石与墨黑构成，暗红与暖黄如点亮记忆的微光，在克制中寻求和谐。它承载深沉的静默，关于时间流淌的印记，以及寻常角落中那份平和与坚韧的希望。",
+   "style": [
+    "立体主义"
+   ],
+   "size": "40cm*40cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recveGVJdKvRyS.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKvRyS.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.85
+  },
+  {
+   "id": "recveGVJdK1eDZ",
+   "name": "斜光照壁",
+   "board": "创新范式",
+   "caption": "画面凝固了晨光或暮色中，一束柔和的暖光斜洒在古朴的墙体上。光线穿透稀薄的空气，在白墙上拉出清晰而富有张力的阴影，将建筑的体块感和几何秩序勾勒得淋漓尽致。画家以概括的笔触，将灰白、赭红、墨黑与暖黄协调统一，营造出一种超乎日常的宁静与温暖，如同岁月留下的平和回响。这其中蕴含着一份无需言语的韧性与希望。",
+   "style": [
+    "融合水墨"
+   ],
+   "size": "80cm*40cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recveGVJdK1eDZ.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdK1eDZ.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.8
+  },
+  {
+   "id": "recveGVJdKO3Gg",
+   "name": "巷尽之光",
+   "board": "参悟经典",
+   "caption": "这条巷子吸引我的，是那从尽头泄泻而来的光。它不是平铺直叙的明亮，而是裹挟着岁月尘埃与内心低语的，一种颤动着的光。笔触层层叠叠，像是风拂过墙垣的痕迹，又像是记忆被时间反复摩挲。那些古老的砖瓦，在午后或是清晨的斜阳里，仿佛也拥有了呼吸和情绪。它们承载着静谧的日常，却又在色彩与光影的激荡中，透出一种不为人知的，或许是期盼，或许是不安的生命力。",
+   "style": [
+    "表现主义"
+   ],
+   "size": "60cm*107cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清肌理打印",
+   "img": "img/jiangnan/recveGVJdKO3Gg.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": false,
+    "mountStatus": "待肌理作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKO3Gg.webp"
+   }
+  },
+  {
+   "id": "recveGVJdKC0hv",
+   "name": "深巷流光",
+   "board": "参悟经典",
+   "caption": "被画面中光影的细微变化所吸引，我将目光投向了这条古老街巷的深处。它在午后光线中呈现出一种独特的色温流转，从天光带来的清冷却渐渐被石墙与路面反射的暖意包裹。我运用了丰富的笔触，力求捕捉那种转瞬即逝的明暗交织，让每一块青砖、每一片瓦砾，都能呼吸出它沉淀的岁月感，而非仅仅停留在具象的描绘。",
+   "style": [
+    "印象派"
+   ],
+   "size": "60cm*60cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recveGVJdKC0hv.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKC0hv.webp"
+   }
+  },
+  {
+   "id": "recveGVJdKL1YP",
+   "name": "檐下涌动",
+   "board": "参悟经典",
+   "caption": "这幅画捕捉了一种沉淀的情绪，古老的屋檐下涌动着超越寻常的生命力。流动的光线成为心境的投射，关于往昔的温存与对未知的炽热期盼，将寻常巷陌定格成一段充满活力的记忆，展现时间赋予寻常物件的独特魅力。",
+   "style": [
+    "印象派"
+   ],
+   "size": "100cm*50cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清肌理打印",
+   "img": "img/jiangnan/recveGVJdKL1YP.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": false,
+    "mountStatus": "待肌理作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKL1YP.webp"
+   }
+  },
+  {
+   "id": "recveGVJdKufZi",
+   "name": "水镜浮屋",
+   "board": "纵横流派",
+   "caption": "这幅画捕捉了水岸边一个寻常午后的光影。矗立的房屋轮廓在柔和光线下朦胧又真实，屋顶瓦片于阳光下呈现斑驳色彩，与下方粼粼水面形成自然对话。水中倒影非精确镜像，而是光线与色彩的自由舞蹈，在流动中破碎、重组，赋予画面生机与变幻。试图记录的是光影交织、时光缓慢流淌的宁静感受，非某个具体地方，而是特定时刻的氛围。",
+   "style": [
+    "印象派"
+   ],
+   "size": "50cm*90cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recveGVJdKufZi.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKufZi.webp"
+   }
+  },
+  {
+   "id": "recveGVJdKCXx1",
+   "name": "桥弧涌绿",
+   "board": "参悟经典",
+   "caption": "厚重的笔触堆叠出流动的光影，桥身如一弯弧，在激荡的绿意与水波中带来几分安稳。画面中跳跃的色彩，仿佛是内在的炽热渴望与追问，在宁静的表象下涌动不息。它不是对某一处景致的描摹，而是在喧嚣世界中寻得一处凝视，是记忆深处一瞬的激荡回响，既有古朴的沉淀，又散发着生机勃勃的期盼。",
+   "style": [
+    "表现主义"
+   ],
+   "size": "50cm*90cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清肌理打印",
+   "img": "img/jiangnan/recveGVJdKCXx1.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": false,
+    "mountStatus": "待肌理作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKCXx1.webp"
+   }
+  },
+  {
+   "id": "recveGVJdKdFbw",
+   "name": "巷里斑光",
+   "board": "参悟经典",
+   "caption": "我尝试用强烈的色彩和奔放的笔触，捕捉一条旧巷里的光影游戏。午后的阳光穿透树叶，斑驳地洒在石板路上和白墙上，构成一幅充满生机的画面。这里既有古朴的宁静，又暗含着某种炽热的生命力与对往昔的追问，仿佛时间的呼吸被凝固在画布上，在明快与怀旧之间找到平衡。",
+   "style": [
+    "印象派"
+   ],
+   "size": "50cm*90cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recveGVJdKdFbw.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKdFbw.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.85
+  },
+  {
+   "id": "recveGVJdKNCZO",
+   "name": "青石晨光",
+   "board": "纵横流派",
+   "caption": "某个微凉的清晨，光线温柔勾勒出斑驳墙面与湿润青石板路。我用画笔捕捉光影交织的瞬间及时间在老建筑上留下的质感，凝固一段静谧时光的记忆，沉淀出生活气息与淡蓝色天空中隐约浮现的希望。",
+   "style": [
+    "印象派"
+   ],
+   "size": "60cm*107cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recveGVJdKNCZO.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKNCZO.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.7
+  },
+  {
+   "id": "recveGVJdKGvO1",
+   "name": "晨穿檐影",
+   "board": "纵横流派",
+   "caption": "这幅油画以古典写实手法，描绘了清晨古老街巷中光线穿透屋檐的景象，斑驳墙面与青石板路上的影子交织，空气中的微凉与远处行人和门前光亮透露出的日常暖意形成对比，注重建筑肌理和空间深度的再现，传递出沉淀在砖瓦间的真实生活气息与时间痕迹。",
+   "style": [
+    "印象派"
+   ],
+   "size": "50cm*50cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清肌理打印",
+   "img": "img/jiangnan/recveGVJdKGvO1.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": false,
+    "mountStatus": "待肌理作品寄到再装画框",
+    "mount": null
+   },
+   "style_src": "vlm",
+   "style_conf": 0.8
+  },
+  {
+   "id": "recveGVJdKuLrs",
+   "name": "白墙日影",
+   "board": "纵横流派",
+   "caption": "笔触间，将一个古老街巷的宁静角落定格。清晨或傍晚的日光，沿着斑驳的白墙缓缓滑落，在石板路上投下深浅不一的影。空气似乎带着微凉，浸润着一份寻常的祥和。画中无声的光影与质朴的肌理，共同讲述着一个关于时间流逝与日常存在的篇章，让观者得以在此片刻，感受浮生里的真实与安稳。",
+   "style": [
+    "融合水墨"
+   ],
+   "size": "40cm*40cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recveGVJdKuLrs.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKuLrs.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.7
+  },
+  {
+   "id": "recveGVJdK4QWx",
+   "name": "水光低语",
+   "board": "纵横流派",
+   "caption": "水面上的光影触动我心，这幅画捕捉光线与水波的对话，以及沿岸建筑的古朴质感。运用冷静与温暖的色彩，细腻笔触描绘真实感，水中反光模糊实景与虚像界限，让时间在宁静中变得柔软悠长，是光与水无声交织的诗意瞬间。",
+   "style": [
+    "印象派"
+   ],
+   "size": "50cm*50cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recveGVJdK4QWx.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdK4QWx.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.8
+  },
+  {
+   "id": "recveGVJdKRKkg",
+   "name": "瓦檐落光",
+   "board": "纵横流派",
+   "caption": "这幅画作聚焦于瓦檐间洒落的微光，捕捉光线穿过高大屋檐在青苔石板路上形成的斑驳阴影，以白墙与黛瓦在光影中流转的色彩变化，展现古老建筑的静默呼吸与时间的轻柔流淌。",
+   "style": [
+    "融合水墨"
+   ],
+   "size": "40cm*72cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recveGVJdKRKkg.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKRKkg.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.8
+  },
+  {
+   "id": "recveGVJdKTZwa",
+   "name": "砖瓦呼吸",
+   "board": "纵横流派",
+   "caption": "光线唤醒沉静的砖瓦与木结构，让斑驳的质感和深远的透视在画布上呼吸，留住那份微凉与祥和。",
+   "style": [
+    "印象派"
+   ],
+   "size": "50cm*100cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recveGVJdKTZwa.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKTZwa.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.8
+  },
+  {
+   "id": "recveGVJdKIMrv",
+   "name": "墙角时光",
+   "board": "纵横流派",
+   "caption": "这幅油画聚焦于墙角一隅，斑驳的墙面与古朴的砖石在光影中形成静默的对话。艺术家以细腻笔触捕捉材质的肌理与岁月的痕迹，没有喧嚣，只有时光沉淀下的宁静与日常的温润气息，引人感受生活本来的样子。",
+   "style": [
+    "融合水墨"
+   ],
+   "size": "50cm*100cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recveGVJdKIMrv.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": null
+   },
+   "style_src": "vlm",
+   "style_conf": 0.7
+  },
+  {
+   "id": "recveGVJdKygmT",
+   "name": "傍水天光",
+   "board": "纵横流派",
+   "caption": "这幅油画描绘了一处傍水而居的街巷。清新的天光洒落，浸润着白墙与石板路，让画面从微冷的色调逐渐透出暖意。细腻的笔触表现建筑的肌理、水面的微波及光线在不同材质上的反射，严谨的透视营造空间延伸感，明暗柔和过渡使每一个客观物象都承载着画作自身的温度，观者能感受到身临其境的静谧。",
+   "style": [
+    "印象派"
+   ],
+   "size": "40cm*40cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recveGVJdKygmT.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKygmT.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.8
+  },
+  {
+   "id": "recveGVJdKn4Om",
+   "name": "檐角慢时",
+   "board": "纵横流派",
+   "caption": "这幅画捕捉了寻常巷陌间一隅宁静。清晨或傍晚，光线穿过檐角，在斑驳的墙面和湿润的石板路上投下温柔的阴影。画家注重笔触与质感，让砖瓦、木门与地面的肌理跃然纸上。几个人影隐现，为这静谧的场景增添了一丝生活气息，仿佛时间在这里放慢了脚步，让人感受到一份真实而微凉的安详，并在光影尽头，隐约看到一份向前延伸的希望。",
+   "style": [
+    "印象派"
+   ],
+   "size": "60cm*30cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recveGVJdKn4Om.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKn4Om.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.8
+  },
+  {
+   "id": "recveGVJdKMJ12",
+   "name": "旧途沉光",
+   "board": "纵横流派",
+   "caption": "这幅画以厚重笔触堆叠出古旧通途的纹理与重量，光线在砖瓦与墙垣间留下克制的痕迹，模糊了精确的边界。透视处理融入主观感受，让空间在理性之外更添一份静默的时间印记，它不是对某一处的精准记录，而是关于被遗忘路径中沉淀的普遍记忆与内在真实。",
+   "style": [
+    "印象派"
+   ],
+   "size": "50cm*87cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recveGVJdKMJ12.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKMJ12.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.8
+  },
+  {
+   "id": "recveGVJdKeinz",
+   "name": "黛瓦斜阳",
+   "board": "交融东西",
+   "caption": "画面以古典写实手法捕捉寻常街巷在特定光线下的静谧，低斜日光抚过白墙黛瓦的居所，在石板路上投下随时间缓慢变幻的悠长影子。斑驳墙面、深色屋檐与磨平石径讲述过往岁月，营造宁静安稳的空间，仿佛能听见时光轻柔流淌的声音。",
+   "style": [
+    "印象派"
+   ],
+   "size": "100cm*50cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recveGVJdKeinz.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": null
+   },
+   "style_src": "vlm",
+   "style_conf": 0.85
+  },
+  {
+   "id": "recveGVJdKYM1k",
+   "name": "巷深树影",
+   "board": "纵横流派",
+   "caption": "这幅画作以古典写实手法细致描绘了古老街巷的深邃与静谧，斑驳的墙面、层叠的屋瓦及参差的石板路在精准光影中展现丰富肌理与历史沉淀，巷中行人剪影与树影婆娑为清冷景致平添鲜活气息，仿佛有微光在宁静中悄然流淌。",
+   "style": [
+    "印象派"
+   ],
+   "size": "80cm*40cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recveGVJdKYM1k.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKYM1k.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.75
+  },
+  {
+   "id": "recveGVJdKrWfP",
+   "name": "廊间穿光",
+   "board": "纵横流派",
+   "caption": "古巷穿廊间，阳光洒落青石路，光影交错于斑驳墙体。捕捉时光流淌的静谧，于日常风景中感知平淡里的希望。",
+   "style": [
+    "印象派"
+   ],
+   "size": "120cm*60cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recveGVJdKrWfP.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKrWfP.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.85
+  },
+  {
+   "id": "recveGVJdKzgF5",
+   "name": "桥洞静水",
+   "board": "纵横流派",
+   "caption": "这幅画捕捉水乡寻常一隅在特定光线下的静谧。清晨或傍晚时分，光线在白墙上留下柔和痕迹，在水面投下深邃倒影。水波不兴，建筑轮廓和桥洞弧线清晰可见，仿佛时间凝滞。克制的色调和细腻笔触，让观者感受沉淀的、不被言语打扰的氛围。每一个转角、每一级石阶，都在无声讲述这片水域的记忆与日常。",
+   "style": [
+    "融合水墨"
+   ],
+   "size": "100cm*50cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recveGVJdKzgF5.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKzgF5.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.7
+  },
+  {
+   "id": "recveGVJdK16Ki",
+   "name": "日暮临水",
+   "board": "创新范式",
+   "caption": "这幅作品捕捉日暮时分水岸老屋被温柔光线包裹的瞬间，笔触厚重感与光影灵动交织，坚实建筑与柔和倒影形成对话，于光线流转和斑驳墙瓦间展现宁静悠远的生命力。",
+   "style": [
+    "融合水墨"
+   ],
+   "size": "120cm*60cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recveGVJdK16Ki.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdK16Ki.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.8
+  },
+  {
+   "id": "recveGVJdKT2My",
+   "name": "墙垣明暗",
+   "board": "创新范式",
+   "caption": "画面以厚重油彩呈现古旧巷陌，午后阳光在斑驳墙面上勾勒明暗交错的层次，光影与建筑结构形成对话，墙垣承载着平和与坚韧，讲述着时光的悠远故事。",
+   "style": [
+    "融合水墨"
+   ],
+   "size": "50cm*87cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清肌理打印",
+   "img": "img/jiangnan/recveGVJdKT2My.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": false,
+    "mountStatus": "待肌理作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKT2My.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.85
+  },
+  {
+   "id": "recveGVJdK7l3G",
+   "name": "日穿巷陌",
+   "board": "纵横流派",
+   "caption": "这幅画捕捉了寻常巷陌里被光阴雕刻的景象。用油画的质感还原白墙黛瓦与日光下斑驳的树影，光线安静穿梭于建筑间，在暖冷对照中描摹出建筑轮廓和古朴肌理，凝结着平和，没有喧嚣，只有岁月静默流淌的痕迹，留下日常生活中安稳而有力的气息。",
+   "style": [
+    "印象派"
+   ],
+   "size": "60cm*120cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recveGVJdK7l3G.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdK7l3G.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.8
+  },
+  {
+   "id": "recveGVJdKlm4Z",
+   "name": "依水错落",
+   "board": "纵横流派",
+   "caption": "这幅油画描绘了水岸边房屋依水错落、水面平静的景色，以灰绿与土褐调和捕捉特定时刻的光线质感及水面与建筑的微妙对话，将古典构图秩序与流动光影氛围融合，旨在让观者感受沉淀于平凡景物中的安宁及色彩层叠下的深度。",
+   "style": [
+    "融合水墨"
+   ],
+   "size": "120cm*60cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recveGVJdKlm4Z.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKlm4Z.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.9
+  },
+  {
+   "id": "recveGVJdKZq8j",
+   "name": "光泊水畔",
+   "board": "创新范式",
+   "caption": "这幅油画捕捉光线在水畔建筑间温柔停泊的瞬间，以厚重笔触和丰富肌理呈现老旧墙面与石板路的时光痕迹及光照下的色彩变幻，光影构成明确而流动的结构，引导视线在沉静水面与古朴屋檐间游走，关乎日常易被忽略的美，是岁月沉淀的平和与悠远。",
+   "style": [
+    "印象派"
+   ],
+   "size": "100cm*50cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recveGVJdKZq8j.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKZq8j.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.8
+  },
+  {
+   "id": "recveGVJdKRr3N",
+   "name": "粉墙蓝天",
+   "board": "交融东西",
+   "caption": "我着意于时间沉淀的街巷风貌，以柔和暖色调铺陈粉白墙面与灰蓝天空的过渡，捕捉光线轻抚建筑的静谧。细腻笔触刻画旧砖瓦的斑驳纹理与木结构的深邃暗影，还原自然本真。平稳构图引导视线深入，犹如漫步其中，聆听古老建筑在光影中无声的絮语，体会日常与诗意。",
+   "style": [
+    "融合水墨"
+   ],
+   "size": "80cm*40cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recveGVJdKRr3N.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKRr3N.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.8
+  },
+  {
+   "id": "recveGVJdKr8GH",
+   "name": "晨暖石阶",
+   "board": "纵横流派",
+   "caption": "这幅画捕捉了清晨或傍晚巷道的光线变幻。画面起初带着晨曦的微凉，随着光线深入，暖意逐渐铺洒在石板与斑驳的白墙上。以写实笔触细致描绘古老建筑的肌理和自然光影的微妙互动，错落有致的屋檐与被岁月浸润的砖石在明暗柔和对比中，流露出静谧而有生命力的温度。这是日常中一隅沉静的光景，邀请观者放慢脚步，感受光线烘托出的平和与真实。",
+   "style": [
+    "印象派"
+   ],
+   "size": "80cm*40cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recveGVJdKr8GH.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKr8GH.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.85
+  },
+  {
+   "id": "recveGVJdKba72",
+   "name": "水隅清宁",
+   "board": "纵横流派",
+   "caption": "这幅油画以古典写实手法捕捉水岸一角的静谧，精确再现建筑与水面的空间关系及自然光线在灰瓦白墙上的流转。清冷色调铺陈中渐融暖意，细腻笔触勾勒砖木质感，柔和明暗过渡呈现沉静而富有层次的瞬间，望观者从日常光影中感受与水相伴的安宁。",
+   "style": [
+    "印象派"
+   ],
+   "size": "100cm*50cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清肌理打印",
+   "img": "img/jiangnan/recveGVJdKba72.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": false,
+    "mountStatus": "待肌理作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKba72.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.8
+  },
+  {
+   "id": "recveGVJdKZQS3",
+   "name": "水乡层光",
+   "board": "纵横流派",
+   "caption": "这幅画作源于我对水乡景致中光影交错的深切观察。在那些朴素的白墙与深色屋檐之间，日光与水波的反射共同构筑了一个充满层次的世界。我试图用厚重的笔触捕捉砖瓦的质感，用明暗的对比描绘光线如何温柔地落在旧时的居所上。它不只是一处风景，更是某种被时间浸润、沉淀下来的存在，一种在日常中显露的宁静与况味。每一处光影，都仿佛低语着岁月的痕迹。",
+   "style": [
+    "融合水墨"
+   ],
+   "size": "50cm*50cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recveGVJdKZQS3.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKZQS3.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.8
+  },
+  {
+   "id": "recveGVJdKbkxr",
+   "name": "水畔素居",
+   "board": "纵横流派",
+   "caption": "这幅画作捕捉水畔人家日常的宁静，着重刻画光影在素墙黛瓦间的流转及岁月沉淀的质感，笔触细腻呈现真实的冷暖对比和明暗层次，平静水面映照着建筑素朴，仿佛时间放缓，留给人安稳与祥和，是关于永恒静默的私语。",
+   "style": [
+    "古典写实主义"
+   ],
+   "size": "80cm*40cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recveGVJdKbkxr.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKbkxr.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.85
+  },
+  {
+   "id": "recveGVJdKu1tJ",
+   "name": "石缝时光",
+   "board": "纵横流派",
+   "caption": "这幅画是关于那些被遗忘的角落，石缝间藏着岁月的碎片，每一道裂痕都刻着时光的低语。我专注于捕捉肌理的真实，它如何在粗糙表面显现出往事的质感，又如何赋予平凡景象以沉静的力量。每一笔都关乎光影的微妙变化和记忆的层次，力求呈现出那些沉淀在时光里的故事与温度。",
+   "style": [
+    "印象派"
+   ],
+   "size": "120cm*60cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recveGVJdKu1tJ.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKu1tJ.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.8
+  },
+  {
+   "id": "recveGVJdKTKMw",
+   "name": "雨后旧岸",
+   "board": "交融东西",
+   "caption": "画作描绘了一片水岸的旧日景象，晨昏或雨后，光线带着柔软的滤镜。着重刻画饱经风霜的屋檐和水面光影，在厚重笔触间呈现沉实的生命力。水中倒影与实体建筑的界线被有意模糊，仿佛时间在水面上被稀释，是关于水边伫立的旧时光及其独特节奏与气息的静默叙述。",
+   "style": [
+    "印象派"
+   ],
+   "size": "120cm*60cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recveGVJdKTKMw.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKTKMw.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.85
+  },
+  {
+   "id": "recveGVJdKJKjK",
+   "name": "叠檐光径",
+   "board": "交融东西",
+   "caption": "画面描绘了一条古老小径，在层叠的屋檐之下，光影错落有致。用色彩与光线重塑沉静的空间感，让观者仿佛能感受到巷道深处的微风，以及阳光下那份宁静的日常。笔触捕捉着白墙的质感和瓦片的厚重，将自然的温度与时间留下的痕迹融入其中。这是关于凝视一个被光照亮、又被岁月打磨过的瞬间，旨在呈现一种朴素而富有生命力的美感。",
+   "style": [
+    "印象派"
+   ],
+   "size": "60cm*107cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recveGVJdKJKjK.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKJKjK.webp"
+   }
+  },
+  {
+   "id": "recveGVJdKhFTj",
+   "name": "乌篷春汛",
+   "board": "纵横流派",
+   "caption": "这幅油画捕捉了水乡初春的静谧。暖阳之下，枝头探出点点新绿与粉白，乌篷船静泊或缓行于桥下，水面映出屋檐轮廓和摇曳倒影。笔触厚重而松弛，将湿润空气与河水流淌感融入画面，让人仿佛能听到春风拂过水面的细语，以及古老街巷里若有若无的生机。",
+   "style": [
+    "印象派"
+   ],
+   "size": "80cm*40cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recveGVJdKhFTj.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKhFTj.webp"
+   }
+  },
+  {
+   "id": "recveGVJdKaYSr",
+   "name": "临水低语",
+   "board": "交融东西",
+   "caption": "这幅画捕捉了水边凝视的感受。岁月冲刷的白墙深瓦依水而建，在轻柔光线中显现沉静轮廓，光景里既有当下画面，又带着悠远记忆感。偶尔跳跃的几抹色彩是点缀其间的呼吸，让空灵不失生动，仿佛能听到微风拂过水面的低语，引人停驻遐想。",
+   "style": [
+    "融合水墨"
+   ],
+   "size": "120cm*60cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recveGVJdKaYSr.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKaYSr.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.8
+  },
+  {
+   "id": "recveGVJdKWJzr",
+   "name": "雾巷飞鸟",
+   "board": "交融东西",
+   "caption": "油彩承载水墨意境，白墙黑瓦在晨雾中隐现，水巷间铺展天地与屋脊的悠然倒影，模糊而充满诗意。远山空濛，飞鸟掠过，大片留白处留予想象。笔触写意，色彩淡雅，呈现似与不似间的朦胧，望观者从静谧中感受悠远空灵的气韵，如同一场不落言诠的对话。",
+   "style": [
+    "融合水墨"
+   ],
+   "size": "100cm*50cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recveGVJdKWJzr.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKWJzr.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.8
+  },
+  {
+   "id": "recveGVJdKLvBD",
+   "name": "荷影深处",
+   "board": "纵横流派",
+   "caption": "这幅画作捕捉了水畔一刻的静谧，层叠的荷叶在光影交织中起舞。通过笔触呈现植物的厚重质感与光线的瞬息万变，构建出画面深邃的结构感。远方的林线与隐约的亭阁为地平线增添安定的力量，引人将目光投向更远处。这不仅是对自然律动的观察，也是对光影在水面悄然对话的描绘，暗示着生命与时光在这一片深邃的绿意中，安静而缓慢地流淌。",
+   "style": [
+    "印象派"
+   ],
+   "size": "50cm*50cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recveGVJdKLvBD.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKLvBD.webp"
+   }
+  },
+  {
+   "id": "recveGVJdK53Hq",
+   "name": "柳桥流影",
+   "board": "创新范式",
+   "caption": "光线在水面与石桥上交织，勾勒桥的坚实结构，在波光粼粼的水面投下流动的倒影，岸边垂柳摇曳，光影与形体的对话低语岁月流逝与生命循环，唤起平和深远的怀旧情绪。",
+   "style": [
+    "印象派"
+   ],
+   "size": "100cm*50cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recveGVJdK53Hq.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdK53Hq.webp"
+   }
+  },
+  {
+   "id": "recveGVJdKKQNh",
+   "name": "高阁栖光",
+   "board": "纵横流派",
+   "caption": "此画描绘了阳光下高阁与周遭景物的和谐。清晨或傍晚的光线，轻柔地栖息在建筑的层叠飞檐之上，也洒落于葱郁的林间。我用明快而充满力量的色彩，构建出画面的骨架，同时以厚重的笔触赋予其生命力。它不是对景色的简单复制，而是对光影、结构与空间关系的再组织，希望唤起观者心中那份温暖而平和的感动。",
+   "style": [
+    "印象派"
+   ],
+   "size": "120cm*60cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recveGVJdKKQNh.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKKQNh.webp"
+   }
+  },
+  {
+   "id": "recveGVJdKdlsh",
+   "name": "波上时痕",
+   "board": "纵横流派",
+   "caption": "这幅画是关于水面与光影的对话。我用厚重的笔触，捕捉那些在波光中起舞的色彩，它们既有印象派的瞬息变幻，又带着几分古典的沉静。构图时，远岸的模糊与近处的岩石形成一种无言的结构感，仿佛时间在水波上留下痕迹，又在坚石旁静静流淌。我希望它能唤起一种宁静的思绪，关于自然的恒常，生命的悄然流转，以及那些被光温柔抚过的坚韧。",
+   "style": [
+    "印象派"
+   ],
+   "size": "40cm*40cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recveGVJdKdlsh.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKdlsh.webp"
+   }
+  },
+  {
+   "id": "recveGVJdKPXS1",
+   "name": "朱舟停泊",
+   "board": "纵横流派",
+   "caption": "这幅油画捕捉了两艘红色船只静泊水面的瞬间。我以细腻笔触描摹船体的质感与水面褶皱的光影流转，色调从远景的清冷渐过渡至船身朱红的暖意，凝固住时光在此停顿的宁静与安然。",
+   "style": [
+    "印象派"
+   ],
+   "size": "100cm*50cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recveGVJdKPXS1.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKPXS1.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.85
+  },
+  {
+   "id": "recveGVJdK2Z8P",
+   "name": "孤舟候渡",
+   "board": "交融东西",
+   "caption": "这是对一段临水而居的旧日时光的凝视。画面中古老的屋宇依河而立，沉静地倒映在微波不兴的水面。着力描绘了空气中自清冷转为温润的光线变化，以及建筑的厚重质感和水面的细腻纹理。一叶小舟停泊其间，像是在静默中等待，又或是承载着过往的痕迹。它不是某个具体的地理写照，更多是关于那些深藏于心的记忆片段，关于一种被岁月温柔打磨的沉静与安宁。",
+   "style": [
+    "融合水墨"
+   ],
+   "size": "50cm*50cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recveGVJdK2Z8P.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdK2Z8P.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.8
+  },
+  {
+   "id": "recveGVJdKpygD",
+   "name": "河畔早春",
+   "board": "交融东西",
+   "caption": "这幅画作描绘的是河畔初春的景象。河流环绕的土地在冬末春初展现出独特生命力，光线穿透尚未完全繁茂的树林，斑驳洒在刚泛绿的草地上。不同笔触捕捉新生嫩芽与河水波光的对照及远处林木的虚实感，静默的线条和水中倒影诉说着季节更迭中的宁静与生机。",
+   "style": [
+    "印象派"
+   ],
+   "size": "80cm*40cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recveGVJdKpygD.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKpygD.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.8
+  },
+  {
+   "id": "recveGVJdKzwLC",
+   "name": "风过芦荡",
+   "board": "纵横流派",
+   "caption": "画布上的堤坡被晨雾或暮霭笼罩，几茎芦苇和丛丛绿植在薄湿空气中轻柔摇曳，显露出风不可见的形状。光影弥散模糊远近界限，笔触消融营造流动而宁静的气韵。这并非具象描摹，而是风经过时留下的诗意痕迹，光与雾交织的瞬间感受，邀请观者驻足体会片刻的无声律动。",
+   "style": [
+    "印象派",
+    "表现主义"
+   ],
+   "size": "80cm*40cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recveGVJdKzwLC.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKzwLC.webp"
+   }
+  },
+  {
+   "id": "recveGVJdKxP95",
+   "name": "雾岸低吟",
+   "board": "纵横流派",
+   "caption": "画面聚焦堤岸一隅，雾霭中草木影影绰绰，以模糊而富有动感的笔触勾勒其风中摇曳之姿。这并非对具体风景的写实记录，而是试图捕捉那些在晨雾或暮霭笼罩下，静默生长的草木所承载的未尽之意——如同风中低吟的絮语，轻柔却坚韧，留住自然界中细微而持续的生命律动。",
+   "style": [
+    "融合水墨"
+   ],
+   "size": "100cm*50cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成+人工补笔",
+   "medium": "数字图像+高清肌理打印+手绘肌理覆盖",
+   "img": "img/jiangnan/recveGVJdKxP95.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": true,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKxP95.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.8
+  },
+  {
+   "id": "recveGVJdKdjAT",
+   "name": "晨雾碎金",
+   "board": "交融东西",
+   "caption": "清晨的薄雾笼罩水面，光线穿透薄雾在水面散落金色碎斑，光斑随水波缓缓流淌。近岸芦苇剪影与远景空濛形成对比，画面在蓝灰、米白与暖橙间流转，营造沉静而流动的晨曦体验。",
+   "style": [
+    "印象派"
+   ],
+   "size": "120cm*60cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recveGVJdKdjAT.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKdjAT.webp"
+   }
+  },
+  {
+   "id": "recveGVJdKVJQM",
+   "name": "海湾晴午",
+   "board": "参悟经典",
+   "caption": "这幅画描绘了某个晴朗午后，海湾边小镇的宁静日常。阳光赋予了画面温暖的调子，洒在错落的房屋和波光粼粼的水面。那些停靠在岸边的船只，似乎在讲述着一天劳作后的休憩。我被这片水域特有的光线所吸引，它让一切都变得柔和而富有生命力。笔触带着对这般景致的亲近感，想留住这份海风中的悠然。",
+   "style": [
+    "印象派"
+   ],
+   "size": "60cm*30cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recveGVJdKVJQM.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKVJQM.webp"
+   }
+  },
+  {
+   "id": "recveGVJdKoMSs",
+   "name": "渔港晨光",
+   "board": "交融东西",
+   "caption": "清晨渔港，光线初洒，水面映照远山与近岸屋檐，宁静而富有生机。以写意笔触描绘船只与日常，在油画媒介中注入东方水墨意趣，让具象形体间流淌抽象韵律。这是对靠海而居、与水共生人们的观察与感受，是平凡日子里被低语的光影。",
+   "style": [
+    "融合水墨",
+    "印象派"
+   ],
+   "size": "120cm*60cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recveGVJdKoMSs.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKoMSs.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.8
+  },
+  {
+   "id": "recveGVJdKpVtJ",
+   "name": "荷烟晓色",
+   "board": "纵横流派",
+   "caption": "画面以松散笔触和晕染捕捉湖面清晨瞬息，远方霭气与天光交融，荷叶、含苞荷花在柔和冷暖色块中朦胧浮现，水汽缭绕间光影流动，水鸟剪影若隐若现，营造水天一色的诗意幻境，交织宁静温柔的情绪与感受。",
+   "style": [
+    "印象派",
+    "表现主义"
+   ],
+   "size": "80cm*40cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recveGVJdKpVtJ.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKpVtJ.webp"
+   }
+  },
+  {
+   "id": "recveGVJdKkPkp",
+   "name": "湿阶波光",
+   "board": "纵横流派",
+   "caption": "清晨或薄暮时分，微光穿透云层，温柔洒落于古旧白墙、墨绿瓦片与湿润石阶，赋予其独特质感与生命。河道粼粼波光重构建筑倒影，让画面在静谧中流动。傍水屋舍在此微润时光里更显真实祥和，时间仿佛放缓脚步，这份微凉而充满希望的宁静，便是我在画布上捕捉的瞬间。",
+   "style": [
+    "古典写实主义"
+   ],
+   "size": "100cm*50cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清肌理打印",
+   "img": "img/jiangnan/recveGVJdKkPkp.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": false,
+    "mountStatus": "待肌理作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKkPkp.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.6
+  },
+  {
+   "id": "recveGVJdKqxRZ",
+   "name": "午后水镜",
+   "board": "纵横流派",
+   "caption": "阳光充沛的午后，水面光影跳动，白墙黛瓦的建筑安静伫立，水中倒影轻柔拥抱，着意捕捉水波细节与墙面上岁月痕迹，记录光线、建筑与水共同营造的宁静氛围，延续那份触动人心的感受。",
+   "style": [
+    "印象派"
+   ],
+   "size": "120cm*60cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recveGVJdKqxRZ.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKqxRZ.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.8
+  },
+  {
+   "id": "recveGVJdKEu2i",
+   "name": "柳拂水居",
+   "board": "纵横流派",
+   "caption": "这幅画捕捉了水与居所相互缠绕的宁静瞬间。丰茂的垂柳轻拂水面，倒影与光线在波动的河水中交织，依岸而立的传统屋宇窗户仿佛低语着过往的故事，岸边停靠的小船暗示着与水流同步的生活节奏，整个场景弥漫着时间缓缓流淌的感受，引人驻足沉思。",
+   "style": [
+    "融合水墨"
+   ],
+   "size": "120cm*60cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recveGVJdKEu2i.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKEu2i.webp"
+   },
+   "style_src": "vlm",
+   "style_conf": 0.7
+  },
+  {
+   "id": "recveGVJdKfUeN",
+   "name": "夜风麦浪",
+   "board": "纵横流派",
+   "caption": "夜色中的田野与天空相互呼应，厚重的颜料堆叠出麦浪的起伏和夜云的涡旋，如一场无声的对话。我试图捕捉光线温和弥漫时万物展现的深沉层次，传达平静中蕴藏巨大能量的矛盾感，以及自然的循环与生机，和我们与大地的深层连接。这是关于夜、风与生命无尽流动的观察。",
+   "style": [
+    "表现主义"
+   ],
+   "size": "80cm*40cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清肌理打印",
+   "img": "img/jiangnan/recveGVJdKfUeN.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": false,
+    "mountStatus": "待肌理作品寄到再装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKfUeN.webp"
+   }
+  },
+  {
+   "id": "recveGVJdKxxV5",
+   "name": "俯瞰水郭",
+   "board": "纵横流派",
+   "caption": "这幅画以俯瞰视角呈现水边聚落，将建筑群、桥梁与河道概括为基本几何形体，以结构化方式营造内在秩序感。S形水系与拱桥弧线引导视线形成深远透视，通过冷暖色彩微妙并置及有序笔触，赋予瓦片与水波坚实而富于肌理的质感。沉静的青灰与墨绿主调中，暖色灯笼点缀注入人间气息，近景笔触短促厚重，远景通过色彩推移与笔触松动虚化，营造既坚固又空灵的空间感，在坚实结构中流淌出诗意律动，传达超越时间的魅力。",
+   "style": [
+    "装饰写实"
+   ],
+   "size": "80cm*40cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清肌理打印",
+   "img": "img/jiangnan/recveGVJdKxxV5.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": true,
+    "handpaint": false,
+    "mountStatus": "待肌理作品寄到再装画框",
+    "mount": null
+   }
+  },
+  {
+   "id": "recveGVJdKXp6W",
+   "name": "亭台鲤影",
+   "board": "交融东西",
+   "caption": "园林光影微妙互动，古朴亭台于青翠树冠下将身影投映静谧水面，木结构与瓦片屋顶的倒影与荷叶相伴，红金锦鲤游弋其中，为宁静空间增添温暖与律动，构成自然与建筑共存的静谧之境。",
+   "style": [
+    "学院派"
+   ],
+   "size": "50cm*90cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成",
+   "medium": "数字图像+高清打印/uv7色打印",
+   "img": "img/jiangnan/recveGVJdKXp6W.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": false,
+    "mountStatus": "可开始装画框",
+    "mount": "img/jiangnan/mount/recveGVJdKXp6W.webp"
+   }
+  },
+  {
+   "id": "recvgaPG1H0dns",
+   "name": "柳桥人家",
+   "board": "纵横流派",
+   "caption": "这幅水乡图以厚重生动的笔触，描绘了柳树、石桥、木舟与沿河民居构成的宁静日常。人物或泛舟或漫步，在绿荫与水道间，展现出一种缓慢而古典的生活韵律，藏着寻常岁月中值得珍视的和谐与平静。",
+   "style": [
+    "学院派",
+    "现实主义"
+   ],
+   "size": "100cm*53cm",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成+人工补笔",
+   "medium": "数字图像+高清肌理打印+手绘肌理覆盖",
+   "img": "img/jiangnan/recvgaPG1H0dns.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": false,
+    "texture": false,
+    "handpaint": true,
+    "mountStatus": "",
+    "mount": null
+   }
+  },
+  {
+   "id": "recvgyLcIc2yil",
+   "name": "白墙叠彩",
+   "board": "创新范式",
+   "caption": "",
+   "style": [
+    "融合水墨"
+   ],
+   "size": "120CM*60CM",
+   "method": "创作者结构化意图输入+自研模型生成+创作团队基于自研Artist1.0系统联合编辑合成+人工补笔",
+   "medium": "数字图像+高清肌理打印+手绘肌理覆盖",
+   "img": "img/jiangnan/recvgyLcIc2yil.webp",
+   "hall_pos": "",
+   "proc": {
+    "flat": true,
+    "texture": false,
+    "handpaint": true,
+    "mountStatus": "",
+    "mount": null
+   },
+   "style_src": "vlm",
+   "style_conf": 0.8
+  }
+ ],
+ "meta": {
+  "id": "jiangnan",
+  "title": "印象江南",
+  "subtitle": "人工智能辅助创作(AIAC)油画展",
+  "dates": "2026.5.9 – 8.8",
+  "venue": "杭州 · 浙江大学总部园",
+  "status": "展出中",
+  "thesis": "以 Artist 1.0 为笔,围绕江南水乡、古镇空间、自然景观与文化意象,呈现 AI 从学习经典、穿越流派、交融东西,到走向新范式的人机共创过程。",
+  "curators": "学术指导 潘云鹤 · 总策划 孙凌云 · 策展 邹宁、邓晃煌 · 团队 邱懿武、陈京昌、李泽健、柯苗苗、丁诗莹、赵路平",
+  "cover": "img/jiangnan/recHERF43k.webp",
+  "halls": [
+   {
+    "key": "参悟经典",
+    "label": "第一厅 · 参悟经典",
+    "desc": "任何创新都从理解经典开始。AI 在创作者引导下理解、提取并转化经典背后的绘画语言(构图、色彩、笔触、空间、光影、气韵),并把风格迁移到西湖、江南水乡等新题材。",
+    "frame": "f-gilt",
+    "engine": {
+     "name": "风格迁移",
+     "desc": "提取梵高、莫奈等大师的笔触、色彩与光影语言,迁移到西湖与江南水乡的新题材。"
+    },
+    "bridge": "任何创新都始于理解。第一站,看 AI 如何向大师学习——",
+    "doorCo": {
+     "subj": "像莫奈那样捕捉江南水面睡莲的光与色,外光流动",
+     "style": "印象派油画"
+    }
+   },
+   {
+    "key": "纵横流派",
+    "label": "第二厅 · 纵横流派",
+    "desc": "AI 学习多种绘画流派与风格语言——江南可以明亮诗性,也可厚重朦胧现代。它帮创作者快速穿越风格系统、比较筛选;真正做出选择的,仍是人。",
+    "frame": "f-wood",
+    "engine": {
+     "name": "风格穿越",
+     "desc": "同一处江南,在印象派、表现主义、立体主义等多种流派语言间快速切换,供创作者比较与筛选。"
+    },
+    "bridge": "学会了大师的语言,下一步是穿越整个流派系统——",
+    "doorCo": {
+     "subj": "同一座江南古镇,用印象派明亮而诗性的语言重画一遍",
+     "style": "印象派油画"
+    },
+    "group": "style"
+   },
+   {
+    "key": "交融东西",
+    "label": "第三厅 · 交融东西",
+    "desc": "以油画语言表达中国水乡的水墨感觉——东方的意境、气韵与留白,与西方的光影、色层、肌理互相转译。",
+    "frame": "f-scroll",
+    "engine": {
+     "name": "东西转译",
+     "desc": "以西方油画的光影、色层与肌理,转译中国水墨的意境、气韵与留白——东方审美在油画里再进入。"
+    },
+    "bridge": "穿过西方的流派,回望东方——油画能否说出水墨的话?",
+    "doorCo": {
+     "subj": "用油画语言表达水墨的留白与气韵,白墙黛瓦隐入晨雾",
+     "style": "写意水墨意趣"
+    }
+   },
+   {
+    "key": "创新范式",
+    "label": "第四厅 · 创新范式",
+    "desc": "人机协作中浮现出过去难以归类的新风格、新结构、新画面关系。AI 提供更大的可能性空间,是否成立、是否有艺术意味,仍由人的判断力与创造力决定。",
+    "frame": "f-white",
+    "engine": {
+     "name": "新范式生成",
+     "desc": "多图层重绘、视角变换、构图重组——浮现出过去难以归类的新风格、新结构、新画面关系。"
+    },
+    "bridge": "学经典、穿流派、融东西之后,会长出什么从未有过的东西?",
+    "doorCo": {
+     "subj": "一座被解构成几何色块的江南水乡,半抽象的新语言",
+     "style": "表现主义"
+    }
+   }
+  ],
+  "zones": [
+   {
+    "hall": "参悟经典",
+    "title": "可控编辑 · 投影",
+    "text": "第一厅的投影展示 AI 在可控编辑上的能力:多图层辅助、局部重绘、精细化调整——让创作者更快比较不同构图/色彩/细节方案,把精力放回审美判断与创作意图本身。"
+   },
+   {
+    "hall": "交融东西",
+    "title": "计算机美术史 · 展柜",
+    "text": "从早期数学图形、算法图像,到潘云鹤院士上世纪七八十年代的计算机美术研究,再到今天的 AIAC——人工智能与艺术,是中国学者数十年科研、艺术与学科交叉中长出来的一条清晰脉络。"
+   }
+  ],
+  "scene": {
+   "title": "展览现场 · 影集",
+   "intro": "《印象江南》在杭州·浙江大学总部园落地的真实现场——展墙、画框、灯光与到场的人。线上看的是人机共创的画,这里是它们真正挂上墙、被人看见的样子。",
+   "photos": [
+    {
+     "img": "img/jiangnan/scene/scene-01.webp"
+    },
+    {
+     "img": "img/jiangnan/scene/scene-02.webp"
+    },
+    {
+     "img": "img/jiangnan/scene/scene-03.webp"
+    },
+    {
+     "img": "img/jiangnan/scene/scene-04.webp"
+    },
+    {
+     "img": "img/jiangnan/scene/scene-05.webp"
+    },
+    {
+     "img": "img/jiangnan/scene/scene-06.webp"
+    },
+    {
+     "img": "img/jiangnan/scene/scene-07.webp"
+    },
+    {
+     "img": "img/jiangnan/scene/scene-08.webp"
+    },
+    {
+     "img": "img/jiangnan/scene/scene-09.webp"
+    },
+    {
+     "img": "img/jiangnan/scene/scene-10.webp"
+    },
+    {
+     "img": "img/jiangnan/scene/scene-11.webp"
+    },
+    {
+     "img": "img/jiangnan/scene/scene-12.webp"
+    }
+   ]
+  },
+  "credit": {
+   "team_label": "印象江南 · Artist 创作团队",
+   "team": "邱懿武、陈京昌、李泽健、柯苗苗、丁诗莹、赵路平",
+   "model": "Artist 1.0",
+   "year": "2026",
+   "line": "Artist 创作团队 × Artist 1.0",
+   "note": "每件作品由创作团队立意与审美主导,联合浙大 IDI 自研 Artist 1.0 共同创作,部分经真人手绘补笔。"
+  }
+ }
+}

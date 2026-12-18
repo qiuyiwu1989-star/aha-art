@@ -1,0 +1,9 @@
+# Merge with the existing compose.yaml; only aha-catalog is recreated.
+services:
+  aha-catalog:
+    image: ${AHA_CATALOG_IMAGE:?Set the approved catalog image}
+    command: [uvicorn, release_app:app, --host, 0.0.0.0, --port, '8094']
+    environment:
+      AHA_DATA_DIR: /data/pub/p/aha/data
+    volumes:
+      - ${AHA_DATA_HOST_DIR:?Set the absolute data directory}:/data/pub/p/aha/data:ro

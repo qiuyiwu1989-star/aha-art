@@ -1,0 +1,3575 @@
+{
+"meta": {
+"note": "by_node=富节点精确(白嫖style.流派);by_canonical=组兜底;canon_zh=标准码中文",
+"built_by": "_build_style_works2.py"
+},
+"canon_zh": {
+"medieval": "中世纪艺术",
+"renaissance": "文艺复兴",
+"mannerism": "风格主义",
+"baroque": "巴洛克",
+"rococo": "洛可可",
+"classicism": "古典主义",
+"neoclassicism": "新古典主义",
+"academicism": "学院派",
+"romanticism": "浪漫主义",
+"realism": "现实主义",
+"pre_raphaelite": "拉斐尔前派",
+"impressionism": "印象派",
+"neo_impressionism": "新印象派",
+"post_impressionism": "后印象派",
+"symbolism": "象征主义",
+"art_nouveau": "新艺术运动",
+"fauvism": "野兽派",
+"expressionism": "表现主义",
+"cubism": "立体主义",
+"futurism": "未来主义",
+"dada": "达达主义",
+"surrealism": "超现实主义",
+"abstract_art": "抽象艺术",
+"abstract_expressionism": "抽象表现主义",
+"pop_art": "波普艺术",
+"art_deco": "装饰艺术",
+"ecole_de_paris": "巴黎画派",
+"naive_art": "素朴艺术",
+"ukiyo_e": "浮世绘",
+"orientalism": "东方主义",
+"contemporary": "现当代艺术",
+"other": "其它/未分类"
+},
+"count": {
+"ukiyo_e": 444,
+"renaissance": 736,
+"impressionism": 1226,
+"neoclassicism": 784,
+"post_impressionism": 175,
+"expressionism": 70,
+"contemporary": 105,
+"realism": 98,
+"baroque": 6,
+"romanticism": 43,
+"neo_impressionism": 13,
+"mannerism": 55,
+"art_nouveau": 9,
+"medieval": 1,
+"abstract_expressionism": 5,
+"fauvism": 14,
+"other": 21,
+"orientalism": 2,
+"rococo": 10,
+"academicism": 3,
+"naive_art": 3,
+"cubism": 3
+},
+"count_node": {
+"STYLE.east.A15": 308,
+"STYLE.west.013": 139,
+"STYLE.west.029": 928,
+"STYLE.west.009": 46,
+"STYLE.west.032": 69,
+"STYLE.west.022": 293,
+"STYLE.west.008": 130,
+"STYLE.west.026": 32,
+"STYLE.west.010": 8,
+"STYLE.west.030": 2,
+"STYLE.west.012": 11,
+"STYLE.west.014": 9,
+"STYLE.west.033": 1,
+"STYLE.west.A02": 6,
+"STYLE.west.031": 4,
+"STYLE.west.037": 10,
+"STYLE.east.092": 8,
+"STYLE.west.036": 9,
+"STYLE.east.094": 1,
+"STYLE.west.A04": 2,
+"STYLE.west.035": 1,
+"STYLE.west.040": 2
+},
+"by_node": {
+"STYLE.east.A15": [
+{
+"slug": "2441",
+"title": "No Kakinomoto Hitomaro",
+"artist": "葛饰北斋的浮世绘",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/no-kakinomoto-hitomaro.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/no-kakinomoto-hitomaro.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2395",
+"title": "The Suspension Bridge Between Hida and Etchu",
+"artist": "葛饰北斋的浮世绘",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-suspension-bridge-between-hida-and-etchu.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-suspension-bridge-between-hida-and-etchu.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2574",
+"title": "Woman selling decorative bowls",
+"artist": "歌川国芳的浮世绘",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/woman-selling-decorative-bowls.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/woman-selling-decorative-bowls.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2800",
+"title": "Seki: Shiratama of the Sano-Matsuya",
+"artist": "溪斋英泉 Keisai Eisen",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/seki-shiratama-of-the-sano-matsuya.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/seki-shiratama-of-the-sano-matsuya.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2546",
+"title": "Two Calligraphers",
+"artist": "Shibata Zeshin",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/two-calligraphers.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/two-calligraphers.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2831",
+"title": "Beauty at toilet",
+"artist": "Kitagawa Utamaro",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/beauty-at-toilet.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/beauty-at-toilet.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2275",
+"title": "富岳三十六景：东海道品川御殿山不二",
+"artist": "葛饰北斋的浮世绘",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-fuji-from-gotenyama-at-shinagawa-on-the-tokaido.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-fuji-from-gotenyama-at-shinagawa-on-the-tokaido.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2279",
+"title": "富岳三十六景：信州诹访湖",
+"artist": "葛饰北斋的浮世绘",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/lake-suwa-in-the-shinano-province.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/lake-suwa-in-the-shinano-province.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2696",
+"title": "The road connecting Edo (Tokyo) and Kyoto",
+"artist": "歌川广重的浮世绘",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-road-connecting-edo-tokyo-and-kyoto-3.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-road-connecting-edo-tokyo-and-kyoto-3.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2259",
+"title": "富岳三十六景：神奈川冲浪里",
+"artist": "葛饰北斋的浮世绘",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-great-wave-off-kanagawa.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-great-wave-off-kanagawa.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2422",
+"title": "Fuji Blue",
+"artist": "葛饰北斋的浮世绘",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/fuji-blue.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/fuji-blue.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2807",
+"title": "Basket of eggplants from an untitled series of Three Lucky Dreams",
+"artist": "Toyota Hokkei",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/basket-of-eggplants-from-an-untitled-series-of-three-lucky-dreams.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/basket-of-eggplants-from-an-untitled-series-of-three-lucky-dreams.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2628",
+"title": "Sculptor Jingoro surrounded by statues",
+"artist": "歌川国芳的浮世绘",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/sculptor-jingoro-surrounded-by-statues.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/sculptor-jingoro-surrounded-by-statues.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2269",
+"title": "富岳三十六景：深川万年桥下",
+"artist": "葛饰北斋的浮世绘",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/fuji-seen-through-the-mannen-bridge-at-fukagawa.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/fuji-seen-through-the-mannen-bridge-at-fukagawa.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2444",
+"title": "View of Fuji from a Boat at Ushibori",
+"artist": "葛饰北斋的浮世绘",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/view-of-fuji-from-a-boat-at-ushibori.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/view-of-fuji-from-a-boat-at-ushibori.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2273",
+"title": "富岳三十六景：江户日本桥",
+"artist": "葛饰北斋的浮世绘",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/nihonbashi-bridge-in-edo.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/nihonbashi-bridge-in-edo.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2569",
+"title": "Women",
+"artist": "歌川国芳的浮世绘",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/women-6.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/women-6.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2667",
+"title": "Kaida Yadaemon Tomonobu",
+"artist": "歌川国芳的浮世绘",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/kaida-yadaemon-tomonobu.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/kaida-yadaemon-tomonobu.jpg?imageMogr2/thumbnail/1280x"
+}
+],
+"STYLE.west.013": [
+{
+"slug": "3367",
+"title": "Bath of men",
+"artist": "阿尔布雷特·丢勒",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/bath-of-men.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/bath-of-men.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "3333",
+"title": "Wing of a Blue Roller",
+"artist": "阿尔布雷特·丢勒",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/wing-of-a-blue-roller.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/wing-of-a-blue-roller.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "3276",
+"title": "Peter II Duke of Bourbon presented by St. Peter, left hand wing of a triptych",
+"artist": "Jean Hey",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/peter-ii-duke-of-bourbon-presented-by-st-peter-left-hand-wing-of-a-triptych.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/peter-ii-duke-of-bourbon-presented-by-st-peter-left-hand-wing-of-a-triptych.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2890",
+"title": "圣母玛利亚和圣婴与乔里斯-范德佩尔教士在一起",
+"artist": "扬·凡·艾克",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/madonna-and-child-with-canon-joris-van-der-paele.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/madonna-and-child-with-canon-joris-van-der-paele.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "3313",
+"title": "St. Anthony",
+"artist": "Lucas Cranach the Elder",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/st-anthony-3.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/st-anthony-3.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2983",
+"title": "丢勒自画像",
+"artist": "阿尔布雷特·丢勒",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/self-portrait-at-the-age-of-twenty-eight.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/self-portrait-at-the-age-of-twenty-eight.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2881",
+"title": "丢勒的犀牛",
+"artist": "阿尔布雷特·丢勒",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/rhinoceros.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/rhinoceros.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "3373",
+"title": "Coat of arms with open man behind",
+"artist": "阿尔布雷特·丢勒",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/coat-of-arms-with-open-man-behind.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/coat-of-arms-with-open-man-behind.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4797",
+"title": "Madonna and Child, St Catherine, and the Blessed Stefano Maconi",
+"artist": "Ambrogio Bergognone",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/madonna-and-child-st-catherine-and-the-blessed-stefano-maconi.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/madonna-and-child-st-catherine-and-the-blessed-stefano-maconi.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "3424",
+"title": "Calvary Triptych",
+"artist": "Hugo van der Goes",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/calvary-triptych.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/calvary-triptych.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "3490",
+"title": "Triptych: The Two Thieves with the Empty Cross, The Entombment, The Resurrection",
+"artist": "Robert Campin",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/triptych-the-two-thieves-with-the-empty-cross-the-entombment-the-resurrection.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/triptych-the-two-thieves-with-the-empty-cross-the-entombment-the-resurrection.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2901",
+"title": "一个年轻的威尼斯女人的画像",
+"artist": "阿尔布雷特·丢勒",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/portrait-of-a-venetian.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/portrait-of-a-venetian.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "3487",
+"title": "Saint Columba Altarpiece",
+"artist": "Rogier van der Weyden",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/saint-columba-altarpiece.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/saint-columba-altarpiece.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2889",
+"title": "尼德兰箴言",
+"artist": "老彼得·勃鲁盖尔 Pieter Bruegel the Elder",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/netherlandish-proverbs.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/netherlandish-proverbs.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "3732",
+"title": "Madonna del Parto",
+"artist": "Piero della Francesca",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/madonna-del-parto.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/madonna-del-parto.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2876",
+"title": "Coat of Arms of the House of Dürer",
+"artist": "阿尔布雷特·丢勒",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/coat-of-arms-of-the-house-of-drer.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/coat-of-arms-of-the-house-of-drer.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "3087",
+"title": "Martirio di S. Bartolomeo",
+"artist": "Giovanni da Milano",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/martirio-di-s-bartolomeo.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/martirio-di-s-bartolomeo.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4018",
+"title": "St Augustine",
+"artist": "提香",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/st-augustine-3.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/st-augustine-3.jpg?imageMogr2/thumbnail/1280x"
+}
+],
+"STYLE.west.029": [
+{
+"slug": "7368",
+"title": "The Curtain",
+"artist": "埃德加·德加 Edgar Degas",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-curtain.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-curtain.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "6297",
+"title": "Beach scene",
+"artist": "欧仁·布丹 Eugene Boudin",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/beach-scene-12.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/beach-scene-12.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "6009",
+"title": "Lady with a Parasol",
+"artist": "Tom Roberts",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/lady-with-a-parasol.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/lady-with-a-parasol.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "8172",
+"title": "Vetheuil, Paysage",
+"artist": "Claude Monet",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/vetheuil-paysage.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/vetheuil-paysage.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "6440",
+"title": "Study for \"Bar at the Folies-Bergere\"",
+"artist": "爱德华·马奈 Edouard Manet",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/study-for-bar-at-the-folies-bergere.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/study-for-bar-at-the-folies-bergere.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7926",
+"title": "Poplars, Autumn, Pink Effect",
+"artist": "Claude Monet",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/poplars-autumn-pink-effect.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/poplars-autumn-pink-effect.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "5636",
+"title": "River Epte, Giverny",
+"artist": "Guy Rose",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/river-epte-giverny.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/river-epte-giverny.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "5172",
+"title": "The Japanese Bridge (The Bridge in Monet's Garden)",
+"artist": "Claude Monet",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-japanese-bridge-the-bridge-in-monets-garden.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-japanese-bridge-the-bridge-in-monets-garden.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7199",
+"title": "Young Girl in a Straw Hat",
+"artist": "Pierre Auguste Renoir",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/young-girl-in-a-straw-hat.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/young-girl-in-a-straw-hat.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7714",
+"title": "Water Lilies",
+"artist": "Claude Monet",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/water-lilies-62.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/water-lilies-62.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "8209",
+"title": "Afternoon Sun, Playa de Valencia - 华金·索罗拉作品,无水印",
+"artist": "Joaquin Sorolla",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/afternoon-sun-playa-de-valencia.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/afternoon-sun-playa-de-valencia.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "6573",
+"title": "Old Homestead Connecticut",
+"artist": "威拉德·梅特卡夫 Willard Metcalf",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/old-homestead-connecticut.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/old-homestead-connecticut.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "5045",
+"title": "布吉瓦尔之舞 Dance at Bougival",
+"artist": "Pierre Auguste Renoir",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/dance-at-bougival.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/dance-at-bougival.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7936",
+"title": "Three Trees, Autumn Effect",
+"artist": "Claude Monet",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/three-trees-autumn-effect.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/three-trees-autumn-effect.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7713",
+"title": "Water Lilies",
+"artist": "Claude Monet",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/water-lilies-65.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/water-lilies-65.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7683",
+"title": "Port en Bessin, a Cliff 保罗·西涅克 Paul Signac高清作品,无水印大图",
+"artist": "保罗·西涅克 Paul Signac",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/port-en-bessin-a-cliff.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/port-en-bessin-a-cliff.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "5142",
+"title": "Springtime, San Gabriel Valley",
+"artist": "Benjamin Brown",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/springtime-san-gabriel-valley.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/springtime-san-gabriel-valley.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7695",
+"title": "Water Lily Pond and Bridge",
+"artist": "Claude Monet",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/water-lily-pond-and-bridge.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/water-lily-pond-and-bridge.jpg?imageMogr2/thumbnail/1280x"
+}
+],
+"STYLE.west.009": [
+{
+"slug": "4534",
+"title": "Madonna and Child with Saints",
+"artist": "Luca Signorelli",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/madonna-and-child-with-saints-3.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/madonna-and-child-with-saints-3.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "3440",
+"title": "St. John Altarpiece",
+"artist": "Hans Memling",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/st-john-altarpiece-2.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/st-john-altarpiece-2.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2883",
+"title": "抱银鼠的女子 Lady with an Ermine",
+"artist": "达·芬奇 Leonardo da Vinci",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-lady-with-an-ermine-cecilia-gallerani.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-lady-with-an-ermine-cecilia-gallerani.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4698",
+"title": "Views of a Foetus in the Womb.jpg",
+"artist": "达·芬奇 Leonardo da Vinci",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/views-of-a-foetus-in-the-womb-jpg.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/views-of-a-foetus-in-the-womb-jpg.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "3877",
+"title": "Holy Family with Santa Isabel and San Juanito",
+"artist": "Giulio Clovio",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/holy-family-with-santa-isabel-and-san-juanito.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/holy-family-with-santa-isabel-and-san-juanito.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2954",
+"title": "雅典学院",
+"artist": "拉斐尔 Raphael",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-school-of-athens-raphael.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-school-of-athens-raphael.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "3215",
+"title": "Virgin and Child",
+"artist": "Jan van Hemessen",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/virgin-and-child-48.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/virgin-and-child-48.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4649",
+"title": "The Triumph of Galatea",
+"artist": "拉斐尔 Raphael",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-triumph-of-galatea.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-triumph-of-galatea.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4637",
+"title": "St. John the Baptist in the Desert",
+"artist": "拉斐尔 Raphael",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/st-john-the-baptist-in-the-desert.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/st-john-the-baptist-in-the-desert.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4430",
+"title": "St. Christopher with the Infant Christ and St. Peter",
+"artist": "Cima da Conegliano",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/st-christopher-with-the-infant-christ-and-st-peter.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/st-christopher-with-the-infant-christ-and-st-peter.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4697",
+"title": "Anatomical studies of a male shoulder",
+"artist": "达·芬奇 Leonardo da Vinci",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/anatomical-studies-of-a-male-shoulder.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/anatomical-studies-of-a-male-shoulder.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4339",
+"title": "Sistine Chapel Ceiling: Creation of Adam",
+"artist": "米开朗基罗",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/sistine-chapel-ceiling-creation-of-adam.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/sistine-chapel-ceiling-creation-of-adam.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4696",
+"title": "Female Head",
+"artist": "达·芬奇 Leonardo da Vinci",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/female-head.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/female-head.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4634",
+"title": "The Transfiguration",
+"artist": "拉斐尔 Raphael",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-transfiguration.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-transfiguration.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4665",
+"title": "Philosophy, from the 'Stanza della Segnatura'",
+"artist": "拉斐尔 Raphael",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/philosophy-from-the-stanza-della-segnatura.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/philosophy-from-the-stanza-della-segnatura.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4683",
+"title": "The Deposition",
+"artist": "拉斐尔 Raphael",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-deposition.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-deposition.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2905",
+"title": "圣母的婚礼 The Marriage of the Virgin",
+"artist": "拉斐尔 Raphael",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-marriage-of-the-virgin.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-marriage-of-the-virgin.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2949",
+"title": "最后的晚餐",
+"artist": "达·芬奇 Leonardo da Vinci",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-last-supper.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-last-supper.jpg?imageMogr2/thumbnail/1280x"
+}
+],
+"STYLE.west.032": [
+{
+"slug": "9038",
+"title": "Wheatfield with Sheaves",
+"artist": "文森特·梵高（Vincent van Gogh）",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/wheatfield-with-sheaves.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/wheatfield-with-sheaves.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "9037",
+"title": "Wheat Field with Cornflowers",
+"artist": "文森特·梵高（Vincent van Gogh）",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/wheat-field-with-cornflowers.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/wheat-field-with-cornflowers.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "8998",
+"title": "花瓶里的三朵向日葵",
+"artist": "文森特·梵高（Vincent van Gogh）",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/sunflowers.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/sunflowers.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "9082",
+"title": "Self Portrait 13",
+"artist": "文森特·梵高（Vincent van Gogh）",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/self-portrait-13.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/self-portrait-13.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "9096",
+"title": "Peach Trees in Blossom",
+"artist": "文森特·梵高（Vincent van Gogh）",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/peach-trees-in-blossom-2.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/peach-trees-in-blossom-2.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "9093",
+"title": "Peach Tree in Bloom (in memory of Mauve)",
+"artist": "文森特·梵高（Vincent van Gogh）",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/peach-tree-in-bloom-in-memory-of-mauve.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/peach-tree-in-bloom-in-memory-of-mauve.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "8790",
+"title": "Red Vineyards at Arles",
+"artist": "文森特·梵高（Vincent van Gogh）",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/red-vineyards-at-arles.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/red-vineyards-at-arles.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "9068",
+"title": "Olive Trees",
+"artist": "文森特·梵高（Vincent van Gogh）",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/olive-trees.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/olive-trees.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "8927",
+"title": "The Balloon",
+"artist": "Maurice Prendergast",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-balloon.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-balloon.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "8744",
+"title": "Plain near Auvers",
+"artist": "文森特·梵高（Vincent van Gogh）",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/plain-near-auvers.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/plain-near-auvers.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "8745",
+"title": "自画像",
+"artist": "文森特·梵高（Vincent van Gogh）",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/self-portrait-23.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/self-portrait-23.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "9040",
+"title": "Wheat Fields at Auvers Under Clouded Sky",
+"artist": "文森特·梵高（Vincent van Gogh）",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/wheat-fields-at-auvers-under-clouded-sky.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/wheat-fields-at-auvers-under-clouded-sky.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "8807",
+"title": "Breton Eve",
+"artist": "保罗·高更 Paul Gauguin",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/breton-eve.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/breton-eve.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "9031",
+"title": "Farmhouses in a Wheat Field Near Arles",
+"artist": "文森特·梵高（Vincent van Gogh）",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/farmhouses-in-a-wheat-field-near-arles.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/farmhouses-in-a-wheat-field-near-arles.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "8787",
+"title": "Portrait of the Postman Joseph Roulin",
+"artist": "文森特·梵高（Vincent van Gogh）",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/portrait-of-the-postman-joseph-roulin-3.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/portrait-of-the-postman-joseph-roulin-3.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "8786",
+"title": "鸢尾花",
+"artist": "文森特·梵高（Vincent van Gogh）",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/irises.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/irises.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "9095",
+"title": "Peach Trees in Blossom",
+"artist": "文森特·梵高（Vincent van Gogh）",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/peach-trees-in-blossom.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/peach-trees-in-blossom.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "8750",
+"title": "梵高的椅子 Van Gogh's Chair",
+"artist": "文森特·梵高（Vincent van Gogh）",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/van-goghs-chair.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/van-goghs-chair.jpg?imageMogr2/thumbnail/1280x"
+}
+],
+"STYLE.west.022": [
+{
+"slug": "663",
+"title": "Portrat des john marquis of monthermer (1760)",
+"artist": "Pompeo Batoni",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/pompeo-batoni/portrat-des-john-marquis-of-monthermer-1760.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/pompeo-batoni/portrat-des-john-marquis-of-monthermer-1760.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "767",
+"title": "Portrait of the countess maria benedetta di san martino (1785)",
+"artist": "Pompeo Batoni",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/pompeo-batoni/portrait-of-the-countess-maria-benedetta-di-san-martino-1785.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/pompeo-batoni/portrait-of-the-countess-maria-benedetta-di-san-martino-1785.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "189",
+"title": "Hero (1898)",
+"artist": "Sir Lawrence Alma Tadema",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/sir-lawrence-alma-tadema/hero-1898.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/sir-lawrence-alma-tadema/hero-1898.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "66",
+"title": "A listner (1899)",
+"artist": "Sir Lawrence Alma Tadema",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/sir-lawrence-alma-tadema/a-listner-1899.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/sir-lawrence-alma-tadema/a-listner-1899.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "373",
+"title": "Sir william pepperrell and family (1778)",
+"artist": "John Singleton Copley",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/john-singleton-copley/sir-william-pepperrell-and-family-1778.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/john-singleton-copley/sir-william-pepperrell-and-family-1778.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "410",
+"title": "Portrait of rebecca boylston (1767)",
+"artist": "John Singleton Copley",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/john-singleton-copley/portrait-of-rebecca-boylston-1767.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/john-singleton-copley/portrait-of-rebecca-boylston-1767.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "94",
+"title": "Expectations",
+"artist": "Sir Lawrence Alma Tadema",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/sir-lawrence-alma-tadema/expectations.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/sir-lawrence-alma-tadema/expectations.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "215",
+"title": "Sappho and alcaeus (1881)",
+"artist": "Sir Lawrence Alma Tadema",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/sir-lawrence-alma-tadema/sappho-and-alcaeus-1881.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/sir-lawrence-alma-tadema/sappho-and-alcaeus-1881.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "401",
+"title": "Mr and mrs isaac winslow (1773)",
+"artist": "John Singleton Copley",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/john-singleton-copley/mr-and-mrs-isaac-winslow-1773.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/john-singleton-copley/mr-and-mrs-isaac-winslow-1773.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "101",
+"title": "Gallo roman women (1865)",
+"artist": "Sir Lawrence Alma Tadema",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/sir-lawrence-alma-tadema/gallo-roman-women-1865.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/sir-lawrence-alma-tadema/gallo-roman-women-1865.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "139",
+"title": "The conversion of paula by saint jerome (1898)",
+"artist": "Sir Lawrence Alma Tadema",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/sir-lawrence-alma-tadema/the-conversion-of-paula-by-saint-jerome-1898.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/sir-lawrence-alma-tadema/the-conversion-of-paula-by-saint-jerome-1898.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "142",
+"title": "The baths of caracalla (1899)",
+"artist": "Sir Lawrence Alma Tadema",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/sir-lawrence-alma-tadema/the-baths-of-caracalla-1899.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/sir-lawrence-alma-tadema/the-baths-of-caracalla-1899.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "823",
+"title": "The family of coriolanus from flex and deflect besiege rome (1771)",
+"artist": "Joseph Marie Vien",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/joseph-marie-vien/the-family-of-coriolanus-from-flex-and-deflect-besiege-rome-1771.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/joseph-marie-vien/the-family-of-coriolanus-from-flex-and-deflect-besiege-rome-1771.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "145",
+"title": "Hadrian visiting a romano british pottery (1884)",
+"artist": "Sir Lawrence Alma Tadema",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/sir-lawrence-alma-tadema/hadrian-visiting-a-romano-british-pottery-1884.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/sir-lawrence-alma-tadema/hadrian-visiting-a-romano-british-pottery-1884.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "320",
+"title": "John bours (1763)",
+"artist": "John Singleton Copley",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/john-singleton-copley/john-bours-1763.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/john-singleton-copley/john-bours-1763.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "659",
+"title": "Otway third baron desart later first viscount and first earl of desart (1769)",
+"artist": "Pompeo Batoni",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/pompeo-batoni/otway-third-baron-desart-later-first-viscount-and-first-earl-of-desart-1769.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/pompeo-batoni/otway-third-baron-desart-later-first-viscount-and-first-earl-of-desart-1769.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "605",
+"title": "Paul i (1800)",
+"artist": "Vladimir Borovikovsky",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/vladimir-borovikovsky/paul-i-1800.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/vladimir-borovikovsky/paul-i-1800.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "597",
+"title": "Skobeeva",
+"artist": "Vladimir Borovikovsky",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/vladimir-borovikovsky/skobeeva.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/vladimir-borovikovsky/skobeeva.jpg?imageMogr2/thumbnail/1280x"
+}
+],
+"STYLE.west.008": [
+{
+"slug": "3115",
+"title": "The Last Supper (Fragment)",
+"artist": "Duccio",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-last-supper-fragment.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-last-supper-fragment.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "3449",
+"title": "St. John Altarpiece left wing",
+"artist": "Hans Memling",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/st-john-altarpiece-left-wing.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/st-john-altarpiece-left-wing.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25387",
+"title": "安托内洛 基督被钉在十字架上",
+"artist": "安托内罗·达·梅西那",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2022/5/13/cjyan7gg76echwf0ty_l.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2022/5/13/cjyan7gg76echwf0ty_l.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "3678",
+"title": "St. Jerome Pulling a Thorn from a Lion's Paw",
+"artist": "Benozzo Gozzoli",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/st-jerome-pulling-a-thorn-from-a-lions-paw.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/st-jerome-pulling-a-thorn-from-a-lions-paw.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "3752",
+"title": "The Madonna and Child with Saints (detail)",
+"artist": "Domenico Veneziano",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-madonna-and-child-with-saints-detail.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-madonna-and-child-with-saints-detail.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25306",
+"title": "安托内洛 圣塞巴斯蒂安",
+"artist": "安托内罗·达·梅西那",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2022/5/13/cjyi020dqn7emvqknf_l.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2022/5/13/cjyi020dqn7emvqknf_l.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "3975",
+"title": "Apparition of St. Francis at Arles",
+"artist": "Fra Angelico",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/apparition-of-st-francis-at-arles.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/apparition-of-st-francis-at-arles.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "3977",
+"title": "Annunciation",
+"artist": "Fra Angelico",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/annunciation-19.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/annunciation-19.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4217",
+"title": "Saint Jerome in Penitence",
+"artist": "Bernardino Luini",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/saint-jerome-in-penitence.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/saint-jerome-in-penitence.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "3671",
+"title": "Saint Ursula with Angels and Donor (detail)",
+"artist": "Benozzo Gozzoli",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/saint-ursula-with-angels-and-donor-detail-4.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/saint-ursula-with-angels-and-donor-detail-4.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4366",
+"title": "Portrait of Gerolamo Casio",
+"artist": "Giovanni Antonio Boltraffio",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/portrait-of-gerolamo-casio.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/portrait-of-gerolamo-casio.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4759",
+"title": "Self-portrait (detail)",
+"artist": "Filippino Lippi",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/self-portrait-detail-4.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/self-portrait-detail-4.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "3925",
+"title": "Annunciation",
+"artist": "Fra Angelico",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/annunciation-24.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/annunciation-24.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2997",
+"title": "De Geseling Van Christus",
+"artist": "Luca di Tommé",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/de-geseling-van-christus.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/de-geseling-van-christus.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4680",
+"title": "The Madonna and Child with St. John the Baptist and St. Nicholas of Bari",
+"artist": "拉斐尔 Raphael",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-madonna-and-child-with-st-john-the-baptist-and-st-nicholas-of-bari.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-madonna-and-child-with-st-john-the-baptist-and-st-nicholas-of-bari.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "3962",
+"title": "Annalena Altarpiece",
+"artist": "Fra Angelico",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/annalena-altarpiece.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/annalena-altarpiece.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "3948",
+"title": "Crucifixion with the Virgin, Mary Magdalene and St. Dominic",
+"artist": "Fra Angelico",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/crucifixion-with-the-virgin-mary-magdalene-and-st-dominic.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/crucifixion-with-the-virgin-mary-magdalene-and-st-dominic.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4562",
+"title": "Madonna Enthroned Cherishing the Sleeping Child",
+"artist": "Giovanni Bellini",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/madonna-enthroned-cherishing-the-sleeping-child.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/madonna-enthroned-cherishing-the-sleeping-child.jpg?imageMogr2/thumbnail/1280x"
+}
+],
+"STYLE.west.026": [
+{
+"slug": "6511",
+"title": "Girl in White, aka Portrait of Irene Dimock",
+"artist": "威廉·梅里特·切斯 William Merritt Chase",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/girl-in-white-aka-portrait-of-irene-dimock.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/girl-in-white-aka-portrait-of-irene-dimock.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4954",
+"title": "吹泡泡的男孩 Boy Blowing Bubbles",
+"artist": "爱德华·马奈 Edouard Manet",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/boy-blowing-bubbles.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/boy-blowing-bubbles.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4959",
+"title": "Fishermen Hauling the Net on Skagen's North Beach",
+"artist": "佩德·瑟夫林·柯罗耶 Peder Severin Kroyer",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/fishermen-hauling-the-net-on-skagens-north-beach.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/fishermen-hauling-the-net-on-skagens-north-beach.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "6523",
+"title": "A Study in Curves",
+"artist": "威廉·梅里特·切斯 William Merritt Chase",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/a-study-in-curves.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/a-study-in-curves.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "6477",
+"title": "Portrait of Emile Zola",
+"artist": "爱德华·马奈 Edouard Manet",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/portrait-of-emile-zola-2.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/portrait-of-emile-zola-2.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "6530",
+"title": "Nude Recumbent",
+"artist": "威廉·梅里特·切斯 William Merritt Chase",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/nude-recumbent.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/nude-recumbent.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "5726",
+"title": "Portrait of Joseph Lindon Smith",
+"artist": "Frank W. Benson",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/portrait-of-joseph-lindon-smith.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/portrait-of-joseph-lindon-smith.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "5937",
+"title": "Portrait of the Painter Benno Becker",
+"artist": "Lovis Corinth",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/portrait-of-the-painter-benno-becker.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/portrait-of-the-painter-benno-becker.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "5983",
+"title": "Matrosen beim Kartenspiel",
+"artist": "Henry Scott Tuke",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/matrosen-beim-kartenspiel.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/matrosen-beim-kartenspiel.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "9110",
+"title": "哀伤 Sorrow - 梵高的高清作品",
+"artist": "文森特·梵高（Vincent van Gogh）",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/sorrow-van-gogh.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/sorrow-van-gogh.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "6640",
+"title": "Artists' Luncheon in Skagen",
+"artist": "佩德·瑟夫林·柯罗耶 Peder Severin Kroyer",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/artists-luncheon-in-skagen.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/artists-luncheon-in-skagen.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7332",
+"title": "Crown of Roses",
+"artist": "Pierre Auguste Renoir",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/crown-of-roses.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/crown-of-roses.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "6430",
+"title": "Still Life with Skate",
+"artist": "欧仁·布丹 Eugene Boudin",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/still-life-with-skate.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/still-life-with-skate.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7400",
+"title": "Portrait of Rene-Hillaire De Gas",
+"artist": "埃德加·德加 Edgar Degas",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/portrait-of-rene-hillaire-de-gas.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/portrait-of-rene-hillaire-de-gas.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4856",
+"title": "Portrait of Marjorie Coldwell Westinghouse",
+"artist": "Frank W. Benson",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/portrait-of-marjorie-coldwell-westinghouse.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/portrait-of-marjorie-coldwell-westinghouse.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "5715",
+"title": "Margaret White Richardson",
+"artist": "Frank W. Benson",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/margaret-white-richardson.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/margaret-white-richardson.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "6728",
+"title": "Portrait of Henry Bernstein",
+"artist": "Pierre Auguste Renoir",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/portrait-of-henry-bernstein.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/portrait-of-henry-bernstein.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "8707",
+"title": "Mountain Landscape at Saint Thomas",
+"artist": "Camille Pissarro",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/mountain-landscape-at-saint-thomas-antilles-unfinished.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/mountain-landscape-at-saint-thomas-antilles-unfinished.jpg?imageMogr2/thumbnail/1280x"
+}
+],
+"STYLE.west.010": [
+{
+"slug": "3891",
+"title": "Laura Pisani",
+"artist": "Dosso Dossi",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/laura-pisani.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/laura-pisani.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "3893",
+"title": "Jupiter, Mercury and Virtue",
+"artist": "Dosso Dossi",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/jupiter-mercury-and-virtue.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/jupiter-mercury-and-virtue.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "3064",
+"title": "Polyptych",
+"artist": "Paolo Veneziano",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/polyptych-6.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/polyptych-6.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4754",
+"title": "Hercules and the Hydra",
+"artist": "安东尼奥·德尔·波拉约洛",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/hercules-and-the-hydra-2.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/hercules-and-the-hydra-2.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4416",
+"title": "St. Jerome in the Desert",
+"artist": "Cima da Conegliano",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/st-jerome-in-the-desert-3.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/st-jerome-in-the-desert-3.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4567",
+"title": "Pesaro Altarpiece (predella)",
+"artist": "Giovanni Bellini",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/pesaro-altarpiece-predella-2.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/pesaro-altarpiece-predella-2.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4403",
+"title": "The Myth of Prometheus",
+"artist": "Piero di Cosimo",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-myth-of-prometheus.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-myth-of-prometheus.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4496",
+"title": "Prudence and Justice with Six Antique Wisemen",
+"artist": "Pietro Perugino",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/prudence-and-justice-with-six-antique-wisemen.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/prudence-and-justice-with-six-antique-wisemen.jpg?imageMogr2/thumbnail/1280x"
+}
+],
+"STYLE.west.030": [
+{
+"slug": "9008",
+"title": "The Pine Tree at St. Tropez",
+"artist": "保罗·西涅克 Paul Signac",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-pine-tree-at-st-tropez.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-pine-tree-at-st-tropez.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7887",
+"title": "Parrot Tulips (II) 亨利·马蒂斯高清作品,无水印大图",
+"artist": "Henri Matisse",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/parrot-tulips-ii.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/parrot-tulips-ii.jpg?imageMogr2/thumbnail/1280x"
+}
+],
+"STYLE.west.012": [
+{
+"slug": "4778",
+"title": "Procession of the True Cross (Procession in St. Mark's Square)",
+"artist": "Gentile Bellini",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/procession-of-the-true-cross-procession-in-st-marks-square.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/procession-of-the-true-cross-procession-in-st-marks-square.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4223",
+"title": "Venus and Cupid",
+"artist": "Palma Vecchio",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/venus-and-cupid-7.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/venus-and-cupid-7.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2897",
+"title": "田园协奏曲 Pastoral Concert",
+"artist": "乔尔乔内 Giorgione",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/pastoral-concert-fte-champtre.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/pastoral-concert-fte-champtre.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4292",
+"title": "Warrior with Groom",
+"artist": "乔尔乔内 Giorgione",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/warrior-with-groom.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/warrior-with-groom.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4784",
+"title": "Flora",
+"artist": "Francesco Melzi",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/flora-12.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/flora-12.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4166",
+"title": "A Knight of Malta",
+"artist": "提香",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/a-knight-of-malta.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/a-knight-of-malta.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4328",
+"title": "Allegorical figure",
+"artist": "米开朗基罗",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/allegorical-figure.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/allegorical-figure.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4132",
+"title": "Virgin and Child with Saint and Saint John",
+"artist": "提香",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/virgin-and-child-with-saint-and-saint-john.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/virgin-and-child-with-saint-and-saint-john.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4169",
+"title": "Sacred and Profane Love",
+"artist": "提香",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/sacred-and-profane-love.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/sacred-and-profane-love.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4172",
+"title": "The Miracle of the Jealous Husband",
+"artist": "提香",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-miracle-of-the-jealous-husband.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-miracle-of-the-jealous-husband.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4827",
+"title": "Heilige Familie Mit Heiligen Und Stiftern",
+"artist": "Sebastiano del Piombo",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/heilige-familie-mit-heiligen-und-stiftern.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/heilige-familie-mit-heiligen-und-stiftern.jpg?imageMogr2/thumbnail/1280x"
+}
+],
+"STYLE.west.014": [
+{
+"slug": "3979",
+"title": "Annunciation and Adoration of the Magi",
+"artist": "Fra Angelico",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/annunciation-and-adoration-of-the-magi.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/annunciation-and-adoration-of-the-magi.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "3057",
+"title": "Rinuccini Chapel (basilica of Santa Croce)",
+"artist": "Giovanni da Milano",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/rinuccini-chapel-basilica-of-santa-croce-2.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/rinuccini-chapel-basilica-of-santa-croce-2.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "3850",
+"title": "Annunciation",
+"artist": "Jacopo Bellini",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/annunciation-25.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/annunciation-25.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2990",
+"title": "Madonna Col Bambino Tra I Santi Nicola E Paolo",
+"artist": "Luca di Tommé",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/madonna-col-bambino-tra-i-santi-nicola-e-paolo.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/madonna-col-bambino-tra-i-santi-nicola-e-paolo.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "3972",
+"title": "Madonna",
+"artist": "Lorenzo Monaco",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/madonna-8.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/madonna-8.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "3053",
+"title": "Choir of Martyrs",
+"artist": "Giovanni da Milano",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/choir-of-martyrs.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/choir-of-martyrs.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "3020",
+"title": "Da Spedale Della Misericordia",
+"artist": "Giovanni da Milano",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/da-spedale-della-misericordia.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/da-spedale-della-misericordia.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "3071",
+"title": "Small Maestà",
+"artist": "Ambrogio Lorenzetti",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/small-maest.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/small-maest.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4462",
+"title": "Polyptych Annunziata (Assumption of Mary)",
+"artist": "Pietro Perugino",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/polyptych-annunziata-assumption-of-mary.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/polyptych-annunziata-assumption-of-mary.jpg?imageMogr2/thumbnail/1280x"
+}
+],
+"STYLE.west.033": [
+{
+"slug": "9089",
+"title": "The Circus Horse",
+"artist": "皮尔·波纳尔Pierre Bonnard",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-circus-horse.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-circus-horse.jpg?imageMogr2/thumbnail/1280x"
+}
+],
+"STYLE.west.A02": [
+{
+"slug": "3834",
+"title": "St. Juvenal Triptych",
+"artist": "Masaccio",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/st-juvenal-triptych.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/st-juvenal-triptych.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "3061",
+"title": "Annunciation",
+"artist": "Ambrogio Lorenzetti",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/annunciation-48.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/annunciation-48.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "3062",
+"title": "The Annunciation",
+"artist": "Paolo Veneziano",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-annunciation-64.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-annunciation-64.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "3445",
+"title": "Entry of Emperor Charles IV in Cambrai",
+"artist": "Jean Fouquet",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/entry-of-emperor-charles-iv-in-cambrai.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/entry-of-emperor-charles-iv-in-cambrai.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "3466",
+"title": "Coronation of Charlemagne",
+"artist": "Jean Fouquet",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/coronation-of-charlemagne.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/coronation-of-charlemagne.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4320",
+"title": "The Confirmation of the Olivetan Order by the Bishop of Arezzo",
+"artist": "Il Sodoma",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-confirmation-of-the-olivetan-order-by-the-bishop-of-arezzo.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-confirmation-of-the-olivetan-order-by-the-bishop-of-arezzo.jpg?imageMogr2/thumbnail/1280x"
+}
+],
+"STYLE.west.031": [
+{
+"slug": "8106",
+"title": "Apple Picking at Eragny-sur-Epte",
+"artist": "Camille Pissarro",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/apple-picking-at-eragny-sur-epte.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/apple-picking-at-eragny-sur-epte.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "8782",
+"title": "Port of Honfleur",
+"artist": "乔治·修拉 Georges Seurat",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/port-of-honfleur.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/port-of-honfleur.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "9002",
+"title": "View of Le Crotoy, from Upstream",
+"artist": "乔治·修拉 Georges Seurat",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/view-of-le-crotoy-from-upstream.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/view-of-le-crotoy-from-upstream.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "9024",
+"title": "Antibes, the towers",
+"artist": "保罗·西涅克 Paul Signac",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/antibes-the-towers.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/antibes-the-towers.jpg?imageMogr2/thumbnail/1280x"
+}
+],
+"STYLE.west.037": [
+{
+"slug": "5899",
+"title": "Self-Portrait",
+"artist": "Lovis Corinth",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/self-portrait-144.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/self-portrait-144.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7839",
+"title": "The White Feather 亨利·马蒂斯高清作品,无水印大图",
+"artist": "Henri Matisse",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-white-feather.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-white-feather.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7855",
+"title": "Moraccan Garden 亨利·马蒂斯高清作品,无水印大图",
+"artist": "Henri Matisse",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/moraccan-garden.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/moraccan-garden.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7758",
+"title": "Portrait of Lydia Delectorskaya 亨利·马蒂斯高清作品,无水印大图",
+"artist": "Henri Matisse",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/portrait-of-lydia-delectorskaya.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/portrait-of-lydia-delectorskaya.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "9290",
+"title": "Stehender Männerakt, Unterengstringen",
+"artist": "Max Gubler",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/stehender-mnnerakt-unterengstringen.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/stehender-mnnerakt-unterengstringen.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "9210",
+"title": "Marina",
+"artist": "Ion Pacea",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/marina-8.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/marina-8.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "5151",
+"title": "Landscape from Baia Mare (With Buffalos)",
+"artist": "Petre Abrudan",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/landscape-from-baia-mare-with-buffalos.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/landscape-from-baia-mare-with-buffalos.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "9079",
+"title": "Harlequin",
+"artist": "George Stefanescu",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/harlequin-10.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/harlequin-10.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "9244",
+"title": "Steel Workers",
+"artist": "Corneliu Baba",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/steel-workers.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/steel-workers.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7844",
+"title": "Zorah Standing 亨利·马蒂斯高清作品,无水印大图",
+"artist": "Henri Matisse",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/zorah-standing.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/zorah-standing.jpg?imageMogr2/thumbnail/1280x"
+}
+],
+"STYLE.east.092": [
+{
+"slug": "25289",
+"title": "威玛 贾塔尤瓦德",
+"artist": "拉贾·拉维·威玛",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/27/cvtkdcy8bcllwbg7m_l.png?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/27/cvtkdcy8bcllwbg7m_l.png?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25281",
+"title": "威玛 阿育王林中的西塔",
+"artist": "拉贾·拉维·威玛",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/27/cvti61ptb7i2j0loi_l.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/27/cvti61ptb7i2j0loi_l.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25287",
+"title": "威玛 哈努曼的演讲",
+"artist": "拉贾·拉维·威玛",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/28/cvu6pif8sxslkkjo9_l.png?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/28/cvu6pif8sxslkkjo9_l.png?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25302",
+"title": "威玛 马哈拉尼·拉克什米·巴伊",
+"artist": "拉贾·拉维·威玛",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/28/cvu7bkhsew77gkxrf_l.png?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/28/cvu7bkhsew77gkxrf_l.png?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25280",
+"title": "威玛 迟疑",
+"artist": "拉贾·拉维·威玛",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/22/cvp54jirrvkhwnhgc_l.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/22/cvp54jirrvkhwnhgc_l.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25293",
+"title": "威玛 克里希纳拉贾.瓦迪亚尔四世与他的姐妹",
+"artist": "拉贾·拉维·威玛",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/28/cvu6xzp1oyq2vbex8x_l.png?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/28/cvu6xzp1oyq2vbex8x_l.png?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25263",
+"title": "威玛 斜倚的奈尔女士",
+"artist": "拉贾·拉维·威玛",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/22/cvp9ur2xz00fwwplht_l.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/22/cvp9ur2xz00fwwplht_l.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25283",
+"title": "威玛 纳格科尔阿马奇",
+"artist": "拉贾·拉维·威玛",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/27/cvtip02qfvl07g0es_l.png?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/27/cvtip02qfvl07g0es_l.png?imageMogr2/thumbnail/1280x"
+}
+],
+"STYLE.west.036": [
+{
+"slug": "7874",
+"title": "Lady on a Terrace 亨利·马蒂斯高清作品,无水印大图",
+"artist": "Henri Matisse",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/lady-on-a-terrace.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/lady-on-a-terrace.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7891",
+"title": "Collioure Interior 亨利·马蒂斯高清作品,无水印大图",
+"artist": "Henri Matisse",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/collioure-interior.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/collioure-interior.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7883",
+"title": "Open Window, Collioure 亨利·马蒂斯高清作品,无水印大图",
+"artist": "Henri Matisse",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/open-window-collioure.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/open-window-collioure.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "5028",
+"title": "The Sea Seen from Collioure 亨利·马蒂斯高清作品,无水印大图",
+"artist": "Henri Matisse",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-sea-seen-from-collioure.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-sea-seen-from-collioure.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7881",
+"title": "Pastoral 亨利·马蒂斯高清作品,无水印大图",
+"artist": "Henri Matisse",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/pastoral-2.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/pastoral-2.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7861",
+"title": "Boy with Butterfly Net 亨利·马蒂斯高清作品,无水印大图",
+"artist": "Henri Matisse",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/boy-with-butterfly-net.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/boy-with-butterfly-net.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "9452",
+"title": "Boy Holding a Ball",
+"artist": "Bela Czobel",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/boy-holding-a-ball.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/boy-holding-a-ball.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "5149",
+"title": "舞蹈 Dance (I) 亨利·马蒂斯高清作品,无水印大图",
+"artist": "Henri Matisse",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/dance-i.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/dance-i.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7882",
+"title": "Portrait of Andre Derain 亨利·马蒂斯高清作品,无水印大图",
+"artist": "Henri Matisse",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/portrait-of-andre-derain.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/portrait-of-andre-derain.jpg?imageMogr2/thumbnail/1280x"
+}
+],
+"STYLE.east.094": [
+{
+"slug": "25142",
+"title": "近现代 朱德群 构图 No.166",
+"artist": "朱德群",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/20/cvnix4m8idvu1ikgp0_l.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/20/cvnix4m8idvu1ikgp0_l.jpg?imageMogr2/thumbnail/1280x"
+}
+],
+"STYLE.west.A04": [
+{
+"slug": "8673",
+"title": "Lhermitage At Pontoise",
+"artist": "Camille Pissarro",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/lhermitage-at-pontoise.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/lhermitage-at-pontoise.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "8739",
+"title": "A Farmyard In Normandy",
+"artist": "Claude Monet",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/a-farmyard-in-normandy.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/a-farmyard-in-normandy.jpg?imageMogr2/thumbnail/1280x"
+}
+],
+"STYLE.west.035": [
+{
+"slug": "9083",
+"title": "At the circus, horse and monkey dressage",
+"artist": "亨利·德·图卢兹·罗特列克 Henri de Toulouse-Lautrec",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/at-the-circus-horse-and-monkey-dressage.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/at-the-circus-horse-and-monkey-dressage.jpg?imageMogr2/thumbnail/1280x"
+}
+],
+"STYLE.west.040": [
+{
+"slug": "7840",
+"title": "Sun's Ray 亨利·马蒂斯高清作品,无水印大图",
+"artist": "Henri Matisse",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/suns-ray.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/suns-ray.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "8881",
+"title": "Mill on the River",
+"artist": "保罗·塞尚 Paul Cezanne",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/mill-on-the-river.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/mill-on-the-river.jpg?imageMogr2/thumbnail/1280x"
+}
+]
+},
+"by_canonical": {
+"ukiyo_e": [
+{
+"slug": "2441",
+"title": "No Kakinomoto Hitomaro",
+"artist": "葛饰北斋的浮世绘",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/no-kakinomoto-hitomaro.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/no-kakinomoto-hitomaro.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2395",
+"title": "The Suspension Bridge Between Hida and Etchu",
+"artist": "葛饰北斋的浮世绘",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-suspension-bridge-between-hida-and-etchu.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-suspension-bridge-between-hida-and-etchu.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2574",
+"title": "Woman selling decorative bowls",
+"artist": "歌川国芳的浮世绘",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/woman-selling-decorative-bowls.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/woman-selling-decorative-bowls.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2800",
+"title": "Seki: Shiratama of the Sano-Matsuya",
+"artist": "溪斋英泉 Keisai Eisen",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/seki-shiratama-of-the-sano-matsuya.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/seki-shiratama-of-the-sano-matsuya.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2546",
+"title": "Two Calligraphers",
+"artist": "Shibata Zeshin",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/two-calligraphers.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/two-calligraphers.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2831",
+"title": "Beauty at toilet",
+"artist": "Kitagawa Utamaro",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/beauty-at-toilet.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/beauty-at-toilet.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2275",
+"title": "富岳三十六景：东海道品川御殿山不二",
+"artist": "葛饰北斋的浮世绘",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-fuji-from-gotenyama-at-shinagawa-on-the-tokaido.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-fuji-from-gotenyama-at-shinagawa-on-the-tokaido.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2279",
+"title": "富岳三十六景：信州诹访湖",
+"artist": "葛饰北斋的浮世绘",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/lake-suwa-in-the-shinano-province.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/lake-suwa-in-the-shinano-province.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2696",
+"title": "The road connecting Edo (Tokyo) and Kyoto",
+"artist": "歌川广重的浮世绘",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-road-connecting-edo-tokyo-and-kyoto-3.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-road-connecting-edo-tokyo-and-kyoto-3.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2259",
+"title": "富岳三十六景：神奈川冲浪里",
+"artist": "葛饰北斋的浮世绘",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-great-wave-off-kanagawa.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-great-wave-off-kanagawa.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2422",
+"title": "Fuji Blue",
+"artist": "葛饰北斋的浮世绘",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/fuji-blue.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/fuji-blue.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2840",
+"title": "Roses (Bara Shou Kin Zu)",
+"artist": "伊藤若冲",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/roses-bara-shou-kin-zu.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/roses-bara-shou-kin-zu.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2807",
+"title": "Basket of eggplants from an untitled series of Three Lucky Dreams",
+"artist": "Toyota Hokkei",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/basket-of-eggplants-from-an-untitled-series-of-three-lucky-dreams.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/basket-of-eggplants-from-an-untitled-series-of-three-lucky-dreams.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2628",
+"title": "Sculptor Jingoro surrounded by statues",
+"artist": "歌川国芳的浮世绘",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/sculptor-jingoro-surrounded-by-statues.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/sculptor-jingoro-surrounded-by-statues.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2269",
+"title": "富岳三十六景：深川万年桥下",
+"artist": "葛饰北斋的浮世绘",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/fuji-seen-through-the-mannen-bridge-at-fukagawa.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/fuji-seen-through-the-mannen-bridge-at-fukagawa.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2444",
+"title": "View of Fuji from a Boat at Ushibori",
+"artist": "葛饰北斋的浮世绘",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/view-of-fuji-from-a-boat-at-ushibori.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/view-of-fuji-from-a-boat-at-ushibori.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2273",
+"title": "富岳三十六景：江户日本桥",
+"artist": "葛饰北斋的浮世绘",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/nihonbashi-bridge-in-edo.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/nihonbashi-bridge-in-edo.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2426",
+"title": "Ceiling of Ganshoin temple at Obuse",
+"artist": "葛饰北斋的浮世绘",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/ceiling-of-ganshoin-temple-at-obuse.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/ceiling-of-ganshoin-temple-at-obuse.jpg?imageMogr2/thumbnail/1280x"
+}
+],
+"renaissance": [
+{
+"slug": "3367",
+"title": "Bath of men",
+"artist": "阿尔布雷特·丢勒",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/bath-of-men.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/bath-of-men.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4534",
+"title": "Madonna and Child with Saints",
+"artist": "Luca Signorelli",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/madonna-and-child-with-saints-3.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/madonna-and-child-with-saints-3.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2918",
+"title": "Study of an Apostle",
+"artist": "Matthias Grünewald",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/study-of-an-apostle.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/study-of-an-apostle.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "3333",
+"title": "Wing of a Blue Roller",
+"artist": "阿尔布雷特·丢勒",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/wing-of-a-blue-roller.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/wing-of-a-blue-roller.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "3518",
+"title": "Piero, Eldest Son of Lorenzo the Magnificent, Called Piero the Unfortunate",
+"artist": "Domenico Ghirlandaio",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/piero-eldest-son-of-lorenzo-the-magnificent-called-piero-the-unfortunate.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/piero-eldest-son-of-lorenzo-the-magnificent-called-piero-the-unfortunate.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "3440",
+"title": "St. John Altarpiece",
+"artist": "Hans Memling",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/st-john-altarpiece-2.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/st-john-altarpiece-2.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2883",
+"title": "抱银鼠的女子 Lady with an Ermine",
+"artist": "达·芬奇 Leonardo da Vinci",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-lady-with-an-ermine-cecilia-gallerani.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-lady-with-an-ermine-cecilia-gallerani.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "3115",
+"title": "The Last Supper (Fragment)",
+"artist": "Duccio",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-last-supper-fragment.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-last-supper-fragment.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2885",
+"title": "圣座上的圣母子与圣徒",
+"artist": "拉斐尔 Raphael",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/madonna-and-child-enthroned-with-saints.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/madonna-and-child-enthroned-with-saints.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "3449",
+"title": "St. John Altarpiece left wing",
+"artist": "Hans Memling",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/st-john-altarpiece-left-wing.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/st-john-altarpiece-left-wing.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25387",
+"title": "安托内洛 基督被钉在十字架上",
+"artist": "安托内罗·达·梅西那",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2022/5/13/cjyan7gg76echwf0ty_l.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2022/5/13/cjyan7gg76echwf0ty_l.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "3823",
+"title": "Madonna and Child Enthroned with Saints",
+"artist": "Filippo Lippi",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/madonna-and-child-enthroned-with-saints-3.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/madonna-and-child-enthroned-with-saints-3.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "3276",
+"title": "Peter II Duke of Bourbon presented by St. Peter, left hand wing of a triptych",
+"artist": "Jean Hey",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/peter-ii-duke-of-bourbon-presented-by-st-peter-left-hand-wing-of-a-triptych.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/peter-ii-duke-of-bourbon-presented-by-st-peter-left-hand-wing-of-a-triptych.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4352",
+"title": "Triptych",
+"artist": "Mariotto Albertinelli",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/triptych-5.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/triptych-5.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "2890",
+"title": "圣母玛利亚和圣婴与乔里斯-范德佩尔教士在一起",
+"artist": "扬·凡·艾克",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/madonna-and-child-with-canon-joris-van-der-paele.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/madonna-and-child-with-canon-joris-van-der-paele.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4698",
+"title": "Views of a Foetus in the Womb.jpg",
+"artist": "达·芬奇 Leonardo da Vinci",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/views-of-a-foetus-in-the-womb-jpg.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/views-of-a-foetus-in-the-womb-jpg.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4334",
+"title": "Adam and Eve",
+"artist": "米开朗基罗",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/adam-and-eve-13.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/adam-and-eve-13.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "3520",
+"title": "Zacharias Writes Down the Name of His Son",
+"artist": "Domenico Ghirlandaio",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/zacharias-writes-down-the-name-of-his-son.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/zacharias-writes-down-the-name-of-his-son.jpg?imageMogr2/thumbnail/1280x"
+}
+],
+"impressionism": [
+{
+"slug": "7368",
+"title": "The Curtain",
+"artist": "埃德加·德加 Edgar Degas",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-curtain.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-curtain.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "6297",
+"title": "Beach scene",
+"artist": "欧仁·布丹 Eugene Boudin",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/beach-scene-12.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/beach-scene-12.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "6009",
+"title": "Lady with a Parasol",
+"artist": "Tom Roberts",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/lady-with-a-parasol.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/lady-with-a-parasol.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "8172",
+"title": "Vetheuil, Paysage",
+"artist": "Claude Monet",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/vetheuil-paysage.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/vetheuil-paysage.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "6440",
+"title": "Study for \"Bar at the Folies-Bergere\"",
+"artist": "爱德华·马奈 Edouard Manet",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/study-for-bar-at-the-folies-bergere.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/study-for-bar-at-the-folies-bergere.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7926",
+"title": "Poplars, Autumn, Pink Effect",
+"artist": "Claude Monet",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/poplars-autumn-pink-effect.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/poplars-autumn-pink-effect.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7269",
+"title": "Three Dancers, Green Blouses",
+"artist": "埃德加·德加 Edgar Degas",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/three-dancers-green-blouses.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/three-dancers-green-blouses.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "5650",
+"title": "Pyryne",
+"artist": "Robert Lewis Reid",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/pyryne.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/pyryne.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "5636",
+"title": "River Epte, Giverny",
+"artist": "Guy Rose",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/river-epte-giverny.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/river-epte-giverny.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "5172",
+"title": "The Japanese Bridge (The Bridge in Monet's Garden)",
+"artist": "Claude Monet",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-japanese-bridge-the-bridge-in-monets-garden.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-japanese-bridge-the-bridge-in-monets-garden.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7671",
+"title": "Thatched Cottage in Normandy",
+"artist": "贝尔特·莫里索 Berthe Morisot",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/thatched-cottage-in-normandy.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/thatched-cottage-in-normandy.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7199",
+"title": "Young Girl in a Straw Hat",
+"artist": "Pierre Auguste Renoir",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/young-girl-in-a-straw-hat.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/young-girl-in-a-straw-hat.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7714",
+"title": "Water Lilies",
+"artist": "Claude Monet",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/water-lilies-62.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/water-lilies-62.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "5809",
+"title": "Breakfast for Three",
+"artist": "Charles Courtney Curran",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/breakfast-for-three.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/breakfast-for-three.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "8209",
+"title": "Afternoon Sun, Playa de Valencia - 华金·索罗拉作品,无水印",
+"artist": "Joaquin Sorolla",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/afternoon-sun-playa-de-valencia.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/afternoon-sun-playa-de-valencia.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "6577",
+"title": "Mountain Lakes, Olden, Norwas",
+"artist": "威拉德·梅特卡夫 Willard Metcalf",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/mountain-lakes-olden-norwas.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/mountain-lakes-olden-norwas.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "6573",
+"title": "Old Homestead Connecticut",
+"artist": "威拉德·梅特卡夫 Willard Metcalf",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/old-homestead-connecticut.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/old-homestead-connecticut.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "5045",
+"title": "布吉瓦尔之舞 Dance at Bougival",
+"artist": "Pierre Auguste Renoir",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/dance-at-bougival.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/dance-at-bougival.jpg?imageMogr2/thumbnail/1280x"
+}
+],
+"neoclassicism": [
+{
+"slug": "682",
+"title": "Portrait of cardinal prospero colonna di sciarra (1750)",
+"artist": "Pompeo Batoni",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/pompeo-batoni/portrait-of-cardinal-prospero-colonna-di-sciarra-1750.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/pompeo-batoni/portrait-of-cardinal-prospero-colonna-di-sciarra-1750.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "750",
+"title": "Virgin and child with saints",
+"artist": "Pompeo Batoni",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/pompeo-batoni/virgin-and-child-with-saints.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/pompeo-batoni/virgin-and-child-with-saints.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "663",
+"title": "Portrat des john marquis of monthermer (1760)",
+"artist": "Pompeo Batoni",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/pompeo-batoni/portrat-des-john-marquis-of-monthermer-1760.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/pompeo-batoni/portrat-des-john-marquis-of-monthermer-1760.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "767",
+"title": "Portrait of the countess maria benedetta di san martino (1785)",
+"artist": "Pompeo Batoni",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/pompeo-batoni/portrait-of-the-countess-maria-benedetta-di-san-martino-1785.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/pompeo-batoni/portrait-of-the-countess-maria-benedetta-di-san-martino-1785.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "189",
+"title": "Hero (1898)",
+"artist": "Sir Lawrence Alma Tadema",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/sir-lawrence-alma-tadema/hero-1898.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/sir-lawrence-alma-tadema/hero-1898.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "66",
+"title": "A listner (1899)",
+"artist": "Sir Lawrence Alma Tadema",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/sir-lawrence-alma-tadema/a-listner-1899.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/sir-lawrence-alma-tadema/a-listner-1899.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "373",
+"title": "Sir william pepperrell and family (1778)",
+"artist": "John Singleton Copley",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/john-singleton-copley/sir-william-pepperrell-and-family-1778.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/john-singleton-copley/sir-william-pepperrell-and-family-1778.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "502",
+"title": "Wasserfall bei tivoli (1818)",
+"artist": "Joseph Anton Koch",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/joseph-anton-koch/wasserfall-bei-tivoli-1818.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/joseph-anton-koch/wasserfall-bei-tivoli-1818.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "665",
+"title": "Manuel de roda y arrieta (1765)",
+"artist": "Pompeo Batoni",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/pompeo-batoni/manuel-de-roda-y-arrieta-1765.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/pompeo-batoni/manuel-de-roda-y-arrieta-1765.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "407",
+"title": "The western brothers (1783)",
+"artist": "John Singleton Copley",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/john-singleton-copley/the-western-brothers-1783.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/john-singleton-copley/the-western-brothers-1783.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "554",
+"title": "The nativity of christ",
+"artist": "Vladimir Borovikovsky",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/vladimir-borovikovsky/the-nativity-of-christ.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/vladimir-borovikovsky/the-nativity-of-christ.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "410",
+"title": "Portrait of rebecca boylston (1767)",
+"artist": "John Singleton Copley",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/john-singleton-copley/portrait-of-rebecca-boylston-1767.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/john-singleton-copley/portrait-of-rebecca-boylston-1767.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "905",
+"title": "Portrait of the artist prince g g gagarin 1",
+"artist": "Karl Bryullov",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/karl-bryullov/portrait-of-the-artist-prince-g-g-gagarin-1.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/karl-bryullov/portrait-of-the-artist-prince-g-g-gagarin-1.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "335",
+"title": "Mrs nathaniel allen sarah sargnet",
+"artist": "John Singleton Copley",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/john-singleton-copley/mrs-nathaniel-allen-sarah-sargnet.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/john-singleton-copley/mrs-nathaniel-allen-sarah-sargnet.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "400",
+"title": "Mrs jerathmael bowers",
+"artist": "John Singleton Copley",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/john-singleton-copley/mrs-jerathmael-bowers.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/john-singleton-copley/mrs-jerathmael-bowers.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "94",
+"title": "Expectations",
+"artist": "Sir Lawrence Alma Tadema",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/sir-lawrence-alma-tadema/expectations.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/sir-lawrence-alma-tadema/expectations.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "252",
+"title": "The townshend family",
+"artist": "Angelica Kauffman",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/angelica-kauffman/the-townshend-family.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/angelica-kauffman/the-townshend-family.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "215",
+"title": "Sappho and alcaeus (1881)",
+"artist": "Sir Lawrence Alma Tadema",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/sir-lawrence-alma-tadema/sappho-and-alcaeus-1881.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/sir-lawrence-alma-tadema/sappho-and-alcaeus-1881.jpg?imageMogr2/thumbnail/1280x"
+}
+],
+"post_impressionism": [
+{
+"slug": "9038",
+"title": "Wheatfield with Sheaves",
+"artist": "文森特·梵高（Vincent van Gogh）",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/wheatfield-with-sheaves.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/wheatfield-with-sheaves.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "9037",
+"title": "Wheat Field with Cornflowers",
+"artist": "文森特·梵高（Vincent van Gogh）",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/wheat-field-with-cornflowers.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/wheat-field-with-cornflowers.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "8998",
+"title": "花瓶里的三朵向日葵",
+"artist": "文森特·梵高（Vincent van Gogh）",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/sunflowers.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/sunflowers.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "9082",
+"title": "Self Portrait 13",
+"artist": "文森特·梵高（Vincent van Gogh）",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/self-portrait-13.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/self-portrait-13.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "9096",
+"title": "Peach Trees in Blossom",
+"artist": "文森特·梵高（Vincent van Gogh）",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/peach-trees-in-blossom-2.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/peach-trees-in-blossom-2.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "9093",
+"title": "Peach Tree in Bloom (in memory of Mauve)",
+"artist": "文森特·梵高（Vincent van Gogh）",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/peach-tree-in-bloom-in-memory-of-mauve.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/peach-tree-in-bloom-in-memory-of-mauve.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "9371",
+"title": "Artist's Father",
+"artist": "Adalbert Erdeli",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/artists-father.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/artists-father.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "9406",
+"title": "not identified",
+"artist": "Moise Kisling",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/not-identified-21.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/not-identified-21.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "9052",
+"title": "Port of Concarneu",
+"artist": "Józef Pankiewicz",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/port-of-concarneu.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/port-of-concarneu.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "9057",
+"title": "Feliks Jasieński Przy Fortepianie",
+"artist": "Józef Pankiewicz",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/feliks-jasienski-przy-fortepianie.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/feliks-jasienski-przy-fortepianie.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "8790",
+"title": "Red Vineyards at Arles",
+"artist": "文森特·梵高（Vincent van Gogh）",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/red-vineyards-at-arles.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/red-vineyards-at-arles.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "9442",
+"title": "Mount Fuji Seen from Ohito",
+"artist": "Umehara Ryuzaburo",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/mount-fuji-seen-from-ohito.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/mount-fuji-seen-from-ohito.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "9411",
+"title": "Kiki de Montparnasse",
+"artist": "Moise Kisling",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/kiki-de-montparnasse.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/kiki-de-montparnasse.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "9068",
+"title": "Olive Trees",
+"artist": "文森特·梵高（Vincent van Gogh）",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/olive-trees.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/olive-trees.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "8927",
+"title": "The Balloon",
+"artist": "Maurice Prendergast",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-balloon.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-balloon.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7873",
+"title": "Dishes and Fruit 亨利·马蒂斯高清作品,无水印大图",
+"artist": "Henri Matisse",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/dishes-and-fruit.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/dishes-and-fruit.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "8744",
+"title": "Plain near Auvers",
+"artist": "文森特·梵高（Vincent van Gogh）",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/plain-near-auvers.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/plain-near-auvers.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "8873",
+"title": "亚当与夏娃",
+"artist": "Suzanne Valadon",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/adam-and-eve-6.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/adam-and-eve-6.jpg?imageMogr2/thumbnail/1280x"
+}
+],
+"expressionism": [
+{
+"slug": "5897",
+"title": "Schlossfreiheit-Berlin",
+"artist": "Lovis Corinth",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/schlossfreiheit-berlin.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/schlossfreiheit-berlin.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7834",
+"title": "Small Odalisque in Purple Robe 亨利·马蒂斯高清作品,无水印大图",
+"artist": "Henri Matisse",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/small-odalisque-in-purple-robe.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/small-odalisque-in-purple-robe.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "9245",
+"title": "Portrait",
+"artist": "Corneliu Baba",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/portrait-30.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/portrait-30.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "5164",
+"title": "Flowers",
+"artist": "Petre Abrudan",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/flowers-27.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/flowers-27.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7782",
+"title": "Interior with Etruscan Vase 亨利·马蒂斯高清作品,无水印大图",
+"artist": "Henri Matisse",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/interior-with-etruscan-vase.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/interior-with-etruscan-vase.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7810",
+"title": "The Ochre Head 亨利·马蒂斯高清作品,无水印大图",
+"artist": "Henri Matisse",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-ochre-head.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-ochre-head.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7865",
+"title": "Still life with aubergines 亨利·马蒂斯高清作品,无水印大图",
+"artist": "Henri Matisse",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/still-life-with-aubergines.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/still-life-with-aubergines.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7851",
+"title": "Conversation 亨利·马蒂斯高清作品,无水印大图",
+"artist": "Henri Matisse",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/conversation.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/conversation.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "5885",
+"title": "Wilhelmine in the Green Dress",
+"artist": "Lovis Corinth",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/wilhelmine-in-the-green-dress.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/wilhelmine-in-the-green-dress.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "5899",
+"title": "Self-Portrait",
+"artist": "Lovis Corinth",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/self-portrait-144.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/self-portrait-144.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7914",
+"title": "The Pink Studio 亨利·马蒂斯高清作品,无水印大图",
+"artist": "Henri Matisse",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-pink-studio.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-pink-studio.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7749",
+"title": "not identified 亨利·马蒂斯高清作品,无水印大图",
+"artist": "Henri Matisse",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/not-identified-7.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/not-identified-7.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "5894",
+"title": "Garden in the West End of Berlin",
+"artist": "Lovis Corinth",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/garden-in-the-west-end-of-berlin.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/garden-in-the-west-end-of-berlin.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "5148",
+"title": "Seated Woman, Back Turned to the Open Window 亨利·马蒂斯高清作品,无水印大图",
+"artist": "Henri Matisse",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/seated-woman-back-turned-to-the-open-window.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/seated-woman-back-turned-to-the-open-window.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7760",
+"title": "Red Interior. Still Life on a Blue Table 亨利·马蒂斯高清作品,无水印大图",
+"artist": "Henri Matisse",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/red-interior-still-life-on-a-blue-table.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/red-interior-still-life-on-a-blue-table.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7759",
+"title": "Interior with Egyptian Curtain 亨利·马蒂斯高清作品,无水印大图",
+"artist": "Henri Matisse",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/interior-with-egyptian-curtain.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/interior-with-egyptian-curtain.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7841",
+"title": "Three Sisters with An African Sculpture 亨利·马蒂斯高清作品,无水印大图",
+"artist": "Henri Matisse",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/three-sisters-with-an-african-sculpture.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/three-sisters-with-an-african-sculpture.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7853",
+"title": "Zorah on the Terrace 亨利·马蒂斯高清作品,无水印大图",
+"artist": "Henri Matisse",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/zorah-on-the-terrace.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/zorah-on-the-terrace.jpg?imageMogr2/thumbnail/1280x"
+}
+],
+"contemporary": [
+{
+"slug": "25250",
+"title": "近现代 朱德群 无形之美",
+"artist": "朱德群",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/21/cvohk02k0aldmpcozv_l.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/21/cvohk02k0aldmpcozv_l.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25196",
+"title": "近现代 朱德群 抽象",
+"artist": "朱德群",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/20/cvnma76hlm4ucx5n6f_l.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/20/cvnma76hlm4ucx5n6f_l.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25356",
+"title": "塞尚 加尔达讷",
+"artist": "保罗·塞尚",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2022/5/24/ck7v6denfm5ip8bs0e_l.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2022/5/24/ck7v6denfm5ip8bs0e_l.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25384",
+"title": "书变裸女",
+"artist": "萨尔瓦多·达利",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/2/17/cqkhjccpoub1xpduyl_l.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/2/17/cqkhjccpoub1xpduyl_l.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25198",
+"title": "近现代 朱德群 喜悦",
+"artist": "朱德群",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/20/cvnlvodayo0n2aigd4_l.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/20/cvnlvodayo0n2aigd4_l.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25373",
+"title": "拉吉利埃尔 查尔斯布朗",
+"artist": "尼古拉·德·拉吉利埃尔",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2022/5/12/cjxnvu72dhpbaxqkkk_l.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2022/5/12/cjxnvu72dhpbaxqkkk_l.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25352",
+"title": "塞尚 玩纸牌者",
+"artist": "保罗·塞尚",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2022/5/24/ck7wni0fcmrfmbhqkb_l.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2022/5/24/ck7wni0fcmrfmbhqkb_l.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25229",
+"title": "近现代 朱德群 火红的暮色",
+"artist": "朱德群",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/21/cvof6jd0ctsamjtraq_l.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/21/cvof6jd0ctsamjtraq_l.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25141",
+"title": "近现代 朱德群 意志坚强（四联幅）",
+"artist": "朱德群",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/20/cvnimozu87cfyinjer_l.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/20/cvnimozu87cfyinjer_l.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25221",
+"title": "近现代 朱德群 构图 2",
+"artist": "朱德群",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/21/cvod5jsqth0qwnoqt_l.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/21/cvod5jsqth0qwnoqt_l.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25191",
+"title": "近现代 朱德群 绿意盎然",
+"artist": "朱德群",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/20/cvnlqy4diclgepqiac_l.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/20/cvnlqy4diclgepqiac_l.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25213",
+"title": "近现代 朱德群 地平线的微光（结构蓝）",
+"artist": "朱德群",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/21/cvocsvl2uj5ircnp08_l.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/21/cvocsvl2uj5ircnp08_l.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25146",
+"title": "近现代 朱德群 春天的香氛",
+"artist": "朱德群",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/20/cvnj1mmk0ctrpjhgb_l.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/20/cvnj1mmk0ctrpjhgb_l.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25142",
+"title": "近现代 朱德群 构图 No.166",
+"artist": "朱德群",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/20/cvnix4m8idvu1ikgp0_l.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/20/cvnix4m8idvu1ikgp0_l.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25144",
+"title": "近现代 朱德群 和谐之音",
+"artist": "朱德群",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/20/cvnj5upy7jzodqgwdb_l.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/20/cvnj5upy7jzodqgwdb_l.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25148",
+"title": "近现代 朱德群 橘黄的笔迹",
+"artist": "朱德群",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/20/cvnjd2hjwdness9rfn_l.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/20/cvnjd2hjwdness9rfn_l.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25153",
+"title": "近现代 朱德群 光之旋回",
+"artist": "朱德群",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/20/cvnjkfcydl15zo2lss_l.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/20/cvnjkfcydl15zo2lss_l.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25159",
+"title": "近现代 朱德群 幸福的相逢",
+"artist": "朱德群",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/20/cvnjrs34ekv8lapjms_l.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/20/cvnjrs34ekv8lapjms_l.jpg?imageMogr2/thumbnail/1280x"
+}
+],
+"realism": [
+{
+"slug": "6511",
+"title": "Girl in White, aka Portrait of Irene Dimock",
+"artist": "威廉·梅里特·切斯 William Merritt Chase",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/girl-in-white-aka-portrait-of-irene-dimock.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/girl-in-white-aka-portrait-of-irene-dimock.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "8730",
+"title": "Still Life With Bottles",
+"artist": "Claude Monet",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/still-life-with-bottles.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/still-life-with-bottles.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4954",
+"title": "吹泡泡的男孩 Boy Blowing Bubbles",
+"artist": "爱德华·马奈 Edouard Manet",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/boy-blowing-bubbles.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/boy-blowing-bubbles.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7302",
+"title": "Woman in a Lace Blouse",
+"artist": "Pierre Auguste Renoir",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/woman-in-a-lace-blouse.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/woman-in-a-lace-blouse.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "8678",
+"title": "View Of Pontoise Quai Au Pothuis",
+"artist": "Camille Pissarro",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/view-of-pontoise-quai-au-pothuis.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/view-of-pontoise-quai-au-pothuis.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4959",
+"title": "Fishermen Hauling the Net on Skagen's North Beach",
+"artist": "佩德·瑟夫林·柯罗耶 Peder Severin Kroyer",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/fishermen-hauling-the-net-on-skagens-north-beach.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/fishermen-hauling-the-net-on-skagens-north-beach.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "6523",
+"title": "A Study in Curves",
+"artist": "威廉·梅里特·切斯 William Merritt Chase",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/a-study-in-curves.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/a-study-in-curves.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "6477",
+"title": "Portrait of Emile Zola",
+"artist": "爱德华·马奈 Edouard Manet",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/portrait-of-emile-zola-2.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/portrait-of-emile-zola-2.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "5719",
+"title": "My Sister",
+"artist": "Frank W. Benson",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/my-sister.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/my-sister.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "6641",
+"title": "In the Store During a Pause from Fishing",
+"artist": "佩德·瑟夫林·柯罗耶 Peder Severin Kroyer",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/in-the-store-during-a-pause-from-fishing.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/in-the-store-during-a-pause-from-fishing.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "6438",
+"title": "Two roses on a tablecloth",
+"artist": "爱德华·马奈 Edouard Manet",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/two-roses-on-a-tablecloth.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/two-roses-on-a-tablecloth.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "6442",
+"title": "Rose and tulip",
+"artist": "爱德华·马奈 Edouard Manet",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/rose-and-tulip.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/rose-and-tulip.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "6488",
+"title": "A boy with a dog",
+"artist": "爱德华·马奈 Edouard Manet",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/a-boy-with-a-dog.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/a-boy-with-a-dog.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "6492",
+"title": "Still Life with Fish",
+"artist": "威廉·梅里特·切斯 William Merritt Chase",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/still-life-with-fish-6.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/still-life-with-fish-6.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "6530",
+"title": "Nude Recumbent",
+"artist": "威廉·梅里特·切斯 William Merritt Chase",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/nude-recumbent.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/nude-recumbent.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "5726",
+"title": "Portrait of Joseph Lindon Smith",
+"artist": "Frank W. Benson",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/portrait-of-joseph-lindon-smith.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/portrait-of-joseph-lindon-smith.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "5862",
+"title": "The Cellist",
+"artist": "Joseph DeCamp",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-cellist-2.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-cellist-2.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "5937",
+"title": "Portrait of the Painter Benno Becker",
+"artist": "Lovis Corinth",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/portrait-of-the-painter-benno-becker.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/portrait-of-the-painter-benno-becker.jpg?imageMogr2/thumbnail/1280x"
+}
+],
+"baroque": [
+{
+"slug": "25427",
+"title": "罗萨 傍晚时分，巫术的场景",
+"artist": "萨尔瓦多·罗萨",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/2/27/cqt80x5ke2sdl384o4_l.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/2/27/cqt80x5ke2sdl384o4_l.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25426",
+"title": "罗萨 奥德修斯和娜乌西卡",
+"artist": "萨尔瓦多·罗萨",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/2/27/cqt917c90wetcnzmn_l.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/2/27/cqt917c90wetcnzmn_l.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25441",
+"title": "罗萨 巫师的安息日",
+"artist": "萨尔瓦多·罗萨",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/2/28/cqu25ixrwy3r64tspf_l.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/2/28/cqu25ixrwy3r64tspf_l.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25445",
+"title": "罗萨 太监的洗礼",
+"artist": "萨尔瓦多·罗萨",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/2/28/cqu3m8muf43ycx3oji_l.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/2/28/cqu3m8muf43ycx3oji_l.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25425",
+"title": "罗萨 岩石景观中的废墟",
+"artist": "萨尔瓦多·罗萨",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/2/27/cqt7vodwxjvcanep7k_l.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/2/27/cqt7vodwxjvcanep7k_l.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25439",
+"title": "罗萨 巫术的场景：早晨",
+"artist": "萨尔瓦多·罗萨",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/2/28/cqu00b9yplmdhollp7_l.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/2/28/cqu00b9yplmdhollp7_l.jpg?imageMogr2/thumbnail/1280x"
+}
+],
+"romanticism": [
+{
+"slug": "25467",
+"title": "库帕西 美国偏远地区",
+"artist": "贾斯珀·弗兰西斯·库帕西",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/3/2/cqvsk1n8hr3kwmophi_l.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/3/2/cqvsk1n8hr3kwmophi_l.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25453",
+"title": "道蒂 山中湖",
+"artist": "托马斯·道蒂",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/2/28/cqtvt1x8bk31eh60ge_l.png?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/2/28/cqtvt1x8bk31eh60ge_l.png?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25468",
+"title": "库帕西  老磨坊",
+"artist": "贾斯珀·弗兰西斯·库帕西",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/3/2/cqvsq3aal35e0f2g9d_l.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/3/2/cqvsq3aal35e0f2g9d_l.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25460",
+"title": "比奇 岩石海岸与沉船",
+"artist": "托马斯·比奇",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/3/1/cquy8s7brz01bvydko_l.png?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/3/1/cquy8s7brz01bvydko_l.png?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25259",
+"title": "艾瓦佐夫斯基 从姆莱塔到古达里",
+"artist": "伊凡·康斯坦丁诺维奇·艾瓦佐夫斯基",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/22/cvp2lnj59wpkfrken0_l.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/22/cvp2lnj59wpkfrken0_l.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25438",
+"title": "道蒂 费城费尔蒙水厂",
+"artist": "托马斯·道蒂",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/2/28/cqtvzsupyw7n983rxh_l.png?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/2/28/cqtvzsupyw7n983rxh_l.png?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25444",
+"title": "道蒂 溪流和山脉景观",
+"artist": "托马斯·道蒂",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/2/28/cqtwirmj90crewswg4_l.png?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/2/28/cqtwirmj90crewswg4_l.png?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25474",
+"title": "库帕西 新泽西州格林伍德湖的景色",
+"artist": "贾斯珀·弗兰西斯·库帕西",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/3/2/cqvsvujsm1fhbzsilu_l.png?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/3/2/cqvsvujsm1fhbzsilu_l.png?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25452",
+"title": "道蒂 有猎人和狗的河边风景",
+"artist": "托马斯·道蒂",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/3/1/cqumy45xzr757sju2f_l.png?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/3/1/cqumy45xzr757sju2f_l.png?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25430",
+"title": "肯希特 哈德逊河上的风景",
+"artist": "约翰·弗瑞德瑞克·肯希特",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/2/27/cqt27fvlw7vp9lpgkb_l.png?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/2/27/cqt27fvlw7vp9lpgkb_l.png?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25476",
+"title": "库帕西 无题-5",
+"artist": "贾斯珀·弗兰西斯·库帕西",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/3/3/cqwds1b2n163fuwmcr_l.png?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/3/3/cqwds1b2n163fuwmcr_l.png?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25419",
+"title": "肯希特 日落",
+"artist": "约翰·弗瑞德瑞克·肯希特",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/2/23/cqpydcwnbx49rwrlxh_l.png?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/2/23/cqpydcwnbx49rwrlxh_l.png?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25436",
+"title": "肯希特 怀特山脉的十月天",
+"artist": "约翰·弗瑞德瑞克·肯希特",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/2/28/cqttett1ophuyhcnpb_l.png?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/2/28/cqttett1ophuyhcnpb_l.png?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25454",
+"title": "肯希特 香普兰湖西岸的骆驼峰",
+"artist": "约翰·弗瑞德瑞克·肯希特",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/2/27/cqt1retenb8ycb5yji_l.png?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/2/27/cqt1retenb8ycb5yji_l.png?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25456",
+"title": "道蒂 新罕布什尔州白山",
+"artist": "托马斯·道蒂",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/2/28/cqtw8v6szm7189kcfc_l.png?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/2/28/cqtw8v6szm7189kcfc_l.png?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25478",
+"title": "库帕西 日落",
+"artist": "贾斯珀·弗兰西斯·库帕西",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/3/3/cqwdbx1s8pv4zdj2oz_l.png?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/3/3/cqwdbx1s8pv4zdj2oz_l.png?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25473",
+"title": "道蒂 景观",
+"artist": "托马斯·道蒂",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/3/1/cqunm4a20w5hnnitgb_l.png?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/3/1/cqunm4a20w5hnnitgb_l.png?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25479",
+"title": "库帕西 纽约高桥",
+"artist": "贾斯珀·弗兰西斯·库帕西",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/3/2/cqvse0e3pflyqifmwy_l.png?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/3/2/cqvse0e3pflyqifmwy_l.png?imageMogr2/thumbnail/1280x"
+}
+],
+"neo_impressionism": [
+{
+"slug": "9008",
+"title": "The Pine Tree at St. Tropez",
+"artist": "保罗·西涅克 Paul Signac",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-pine-tree-at-st-tropez.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-pine-tree-at-st-tropez.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "9103",
+"title": "黄色的基督 Yellow Christ",
+"artist": "保罗·高更 Paul Gauguin",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/yellow-christ.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/yellow-christ.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "8106",
+"title": "Apple Picking at Eragny-sur-Epte",
+"artist": "Camille Pissarro",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/apple-picking-at-eragny-sur-epte.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/apple-picking-at-eragny-sur-epte.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "8202",
+"title": "The cabage place at Pontoise",
+"artist": "Camille Pissarro",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-cabage-place-at-pontoise.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-cabage-place-at-pontoise.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "8165",
+"title": "Women Gathering Grass",
+"artist": "Camille Pissarro",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/women-gathering-grass.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/women-gathering-grass.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "8013",
+"title": "Wallnut and Apple Trees in Bloom at Eragny",
+"artist": "Camille Pissarro",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/wallnut-and-apple-trees-in-bloom-at-eragny.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/wallnut-and-apple-trees-in-bloom-at-eragny.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "8782",
+"title": "Port of Honfleur",
+"artist": "乔治·修拉 Georges Seurat",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/port-of-honfleur.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/port-of-honfleur.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7887",
+"title": "Parrot Tulips (II) 亨利·马蒂斯高清作品,无水印大图",
+"artist": "Henri Matisse",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/parrot-tulips-ii.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/parrot-tulips-ii.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "9002",
+"title": "View of Le Crotoy, from Upstream",
+"artist": "乔治·修拉 Georges Seurat",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/view-of-le-crotoy-from-upstream.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/view-of-le-crotoy-from-upstream.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "8829",
+"title": "Little Circus Camp",
+"artist": "Albert Dubois-Pillet",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/little-circus-camp.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/little-circus-camp.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "8808",
+"title": "Human misery",
+"artist": "保罗·高更 Paul Gauguin",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/human-misery.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/human-misery.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "8778",
+"title": "Mittag in Den Alpen",
+"artist": "Giovanni Segantini",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/mittag-in-den-alpen.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/mittag-in-den-alpen.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "9024",
+"title": "Antibes, the towers",
+"artist": "保罗·西涅克 Paul Signac",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/antibes-the-towers.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/antibes-the-towers.jpg?imageMogr2/thumbnail/1280x"
+}
+],
+"mannerism": [
+{
+"slug": "3999",
+"title": "Madonna with St. Jerome (The Day)",
+"artist": "Correggio",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/madonna-with-st-jerome-the-day.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/madonna-with-st-jerome-the-day.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4058",
+"title": "Venus and an Organist and a Little Dog",
+"artist": "提香",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/venus-and-an-organist-and-a-little-dog.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/venus-and-an-organist-and-a-little-dog.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4066",
+"title": "Danae",
+"artist": "提香",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/danae-9.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/danae-9.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4034",
+"title": "Penitent St. Mary Magdalene",
+"artist": "提香",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/penitent-st-mary-magdalene.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/penitent-st-mary-magdalene.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4095",
+"title": "Sacrifice of Isaac",
+"artist": "提香",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/sacrifice-of-isaac-5.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/sacrifice-of-isaac-5.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "3990",
+"title": "Virgin and Child with an Angel",
+"artist": "Correggio",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/virgin-and-child-with-an-angel.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/virgin-and-child-with-an-angel.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4072",
+"title": "Sorrows",
+"artist": "提香",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/sorrows.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/sorrows.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4075",
+"title": "Portrait of Cardinal Cristoforo Madruzzo",
+"artist": "提香",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/portrait-of-cardinal-cristoforo-madruzzo.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/portrait-of-cardinal-cristoforo-madruzzo.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4801",
+"title": "The Triumph of Titus and Vespasian",
+"artist": "Giulio Romano",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-triumph-of-titus-and-vespasian.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-triumph-of-titus-and-vespasian.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4097",
+"title": "David and Goliath",
+"artist": "提香",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/david-and-goliath-6.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/david-and-goliath-6.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "3899",
+"title": "Witchcraft (Allegory of Hercules)",
+"artist": "Dosso Dossi",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/witchcraft-allegory-of-hercules.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/witchcraft-allegory-of-hercules.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4099",
+"title": "Virgin and Child",
+"artist": "提香",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/virgin-and-child-20.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/virgin-and-child-20.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4776",
+"title": "The Birth of the Virgin (detail)",
+"artist": "Sebastiano del Piombo",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-birth-of-the-virgin-detail.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-birth-of-the-virgin-detail.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4842",
+"title": "Portrait of Giulio De' Medici, Pope Clement VII",
+"artist": "Sebastiano del Piombo",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/portrait-of-giulio-de-medici-pope-clement-vii.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/portrait-of-giulio-de-medici-pope-clement-vii.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4040",
+"title": "St Nicholas",
+"artist": "提香",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/st-nicholas.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/st-nicholas.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4045",
+"title": "Christ and the Good Thief",
+"artist": "提香",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/christ-and-the-good-thief.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/christ-and-the-good-thief.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4053",
+"title": "Madonna and Child with Mary Magdalene",
+"artist": "提香",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/madonna-and-child-with-mary-magdalene.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/madonna-and-child-with-mary-magdalene.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "4056",
+"title": "The Martyrdom of St. Lawrence",
+"artist": "提香",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-martyrdom-of-st-lawrence.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-martyrdom-of-st-lawrence.jpg?imageMogr2/thumbnail/1280x"
+}
+],
+"art_nouveau": [
+{
+"slug": "9106",
+"title": "Untitled",
+"artist": "Paul Ranson",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/untitled-116-paul-ranson.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/untitled-116-paul-ranson.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "6038",
+"title": "Death and the Maiden",
+"artist": "Marianne Stokes",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/death-and-the-maiden.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/death-and-the-maiden.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "6084",
+"title": "A HUNGARIAN BABY",
+"artist": "Marianne Stokes",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/a-hungarian-baby.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/a-hungarian-baby.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "5785",
+"title": "Margaret's Garden",
+"artist": "Konstantin Korovin",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/margarets-garden.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/margarets-garden.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "6052",
+"title": "St Elizabeth of Hungary Spinning for the Poor",
+"artist": "Marianne Stokes",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/st-elizabeth-of-hungary-spinning-for-the-poor.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/st-elizabeth-of-hungary-spinning-for-the-poor.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "5623",
+"title": "The well",
+"artist": "Stefan Luchian",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-well.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-well.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "9092",
+"title": "At the Circus The Animal Trainer",
+"artist": "亨利·德·图卢兹·罗特列克 Henri de Toulouse-Lautrec",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/at-the-circus-the-animal-trainer.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/at-the-circus-the-animal-trainer.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "6068",
+"title": "SLOVAK GIRL IN SUNDAY ATTIRE",
+"artist": "Marianne Stokes",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/slovak-girl-in-sunday-attire.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/slovak-girl-in-sunday-attire.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "9083",
+"title": "At the circus, horse and monkey dressage",
+"artist": "亨利·德·图卢兹·罗特列克 Henri de Toulouse-Lautrec",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/at-the-circus-horse-and-monkey-dressage.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/at-the-circus-horse-and-monkey-dressage.jpg?imageMogr2/thumbnail/1280x"
+}
+],
+"medieval": [
+{
+"slug": "3133",
+"title": "Madonna with Child",
+"artist": "Cimabue",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/madonna-with-child-11.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/madonna-with-child-11.jpg?imageMogr2/thumbnail/1280x"
+}
+],
+"abstract_expressionism": [
+{
+"slug": "7753",
+"title": "The Beasts of the Sea 亨利·马蒂斯高清作品,无水印大图",
+"artist": "Henri Matisse",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-beasts-of-the-sea.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-beasts-of-the-sea.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7778",
+"title": "Papercut 亨利·马蒂斯高清作品,无水印大图",
+"artist": "Henri Matisse",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/papercut.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/papercut.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7755",
+"title": "not identified 亨利·马蒂斯高清作品,无水印大图",
+"artist": "Henri Matisse",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/not-identified-6.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/not-identified-6.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7764",
+"title": "Japanese Mask 亨利·马蒂斯高清作品,无水印大图",
+"artist": "Henri Matisse",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/japanese-mask.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/japanese-mask.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "5127",
+"title": "The Circus 亨利·马蒂斯高清作品,无水印大图",
+"artist": "Henri Matisse",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-circus.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-circus.jpg?imageMogr2/thumbnail/1280x"
+}
+],
+"fauvism": [
+{
+"slug": "7878",
+"title": "Gypsy 亨利·马蒂斯高清作品,无水印大图",
+"artist": "Henri Matisse",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/gypsy.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/gypsy.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7874",
+"title": "Lady on a Terrace 亨利·马蒂斯高清作品,无水印大图",
+"artist": "Henri Matisse",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/lady-on-a-terrace.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/lady-on-a-terrace.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7891",
+"title": "Collioure Interior 亨利·马蒂斯高清作品,无水印大图",
+"artist": "Henri Matisse",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/collioure-interior.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/collioure-interior.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7883",
+"title": "Open Window, Collioure 亨利·马蒂斯高清作品,无水印大图",
+"artist": "Henri Matisse",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/open-window-collioure.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/open-window-collioure.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "5028",
+"title": "The Sea Seen from Collioure 亨利·马蒂斯高清作品,无水印大图",
+"artist": "Henri Matisse",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-sea-seen-from-collioure.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-sea-seen-from-collioure.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7866",
+"title": "Landscape with Brook (Brook with Aloes) 亨利·马蒂斯高清作品,无水印大图",
+"artist": "Henri Matisse",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/landscape-with-brook-brook-with-aloes.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/landscape-with-brook-brook-with-aloes.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7881",
+"title": "Pastoral 亨利·马蒂斯高清作品,无水印大图",
+"artist": "Henri Matisse",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/pastoral-2.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/pastoral-2.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "9463",
+"title": "Man with Straw Hat",
+"artist": "Bela Czobel",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/man-with-straw-hat-3.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/man-with-straw-hat-3.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "9475",
+"title": "Woman at the Window",
+"artist": "Rik Wouters",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/woman-at-the-window-5.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/woman-at-the-window-5.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7861",
+"title": "Boy with Butterfly Net 亨利·马蒂斯高清作品,无水印大图",
+"artist": "Henri Matisse",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/boy-with-butterfly-net.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/boy-with-butterfly-net.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "9452",
+"title": "Boy Holding a Ball",
+"artist": "Bela Czobel",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/boy-holding-a-ball.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/boy-holding-a-ball.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "8776",
+"title": "La Lecture",
+"artist": "Emilio Grau Sala",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/la-lecture-2.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/la-lecture-2.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "5149",
+"title": "舞蹈 Dance (I) 亨利·马蒂斯高清作品,无水印大图",
+"artist": "Henri Matisse",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/dance-i.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/dance-i.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7882",
+"title": "Portrait of Andre Derain 亨利·马蒂斯高清作品,无水印大图",
+"artist": "Henri Matisse",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/portrait-of-andre-derain.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/portrait-of-andre-derain.jpg?imageMogr2/thumbnail/1280x"
+}
+],
+"other": [
+{
+"slug": "25286",
+"title": "威玛 维拉特宫廷中的德劳帕迪",
+"artist": "拉贾·拉维·威玛",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/27/cvthu1cisx6lnk2sv3_l.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/27/cvthu1cisx6lnk2sv3_l.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25289",
+"title": "威玛 贾塔尤瓦德",
+"artist": "拉贾·拉维·威玛",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/27/cvtkdcy8bcllwbg7m_l.png?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/27/cvtkdcy8bcllwbg7m_l.png?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25281",
+"title": "威玛 阿育王林中的西塔",
+"artist": "拉贾·拉维·威玛",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/27/cvti61ptb7i2j0loi_l.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/27/cvti61ptb7i2j0loi_l.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25287",
+"title": "威玛 哈努曼的演讲",
+"artist": "拉贾·拉维·威玛",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/28/cvu6pif8sxslkkjo9_l.png?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/28/cvu6pif8sxslkkjo9_l.png?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25290",
+"title": "威玛 马哈斯维塔",
+"artist": "拉贾·拉维·威玛",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/27/cvtib8rk5en98uxq11_l.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/27/cvtib8rk5en98uxq11_l.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25285",
+"title": "威玛 西塔布米普拉韦什",
+"artist": "拉贾·拉维·威玛",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/27/cvtjukkgutd8emct91_l.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/27/cvtjukkgutd8emct91_l.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25302",
+"title": "威玛 马哈拉尼·拉克什米·巴伊",
+"artist": "拉贾·拉维·威玛",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/28/cvu7bkhsew77gkxrf_l.png?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/28/cvu7bkhsew77gkxrf_l.png?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25330",
+"title": "威玛 曼都达里",
+"artist": "拉贾·拉维·威玛",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/28/cvu72b5aoyajtosnsd_l.png?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/28/cvu72b5aoyajtosnsd_l.png?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25280",
+"title": "威玛 迟疑",
+"artist": "拉贾·拉维·威玛",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/22/cvp54jirrvkhwnhgc_l.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/22/cvp54jirrvkhwnhgc_l.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25277",
+"title": "威玛 库鲁帕姆的拉妮",
+"artist": "拉贾·拉维·威玛",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/22/cvp9z4pebu8qjdjirf_l.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/22/cvp9z4pebu8qjdjirf_l.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25340",
+"title": "威玛 沙昆塔拉简姆",
+"artist": "拉贾·拉维·威玛",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/27/cvtjhmktp1sygmbzxx_l.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/27/cvtjhmktp1sygmbzxx_l.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25339",
+"title": "威玛 阿迪·商羯罗查尔亚",
+"artist": "拉贾·拉维·威玛",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/27/cvtk78kjhqy0u8w0fd_l.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/27/cvtk78kjhqy0u8w0fd_l.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25294",
+"title": "威玛 因德拉吉特的胜利",
+"artist": "拉贾·拉维·威玛",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/28/cvu7fg4pikso0kgff0_l.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/28/cvu7fg4pikso0kgff0_l.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25291",
+"title": "威玛 拉姆潘查亚坦",
+"artist": "拉贾·拉维·威玛",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/27/cvthlkle5q7rse9vbw_l.png?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/27/cvthlkle5q7rse9vbw_l.png?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25296",
+"title": "威玛 基查卡和塞兰德里",
+"artist": "拉贾·拉维·威玛",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/27/cvtgwy80ewjqmkuuot_l.png?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/27/cvtgwy80ewjqmkuuot_l.png?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25288",
+"title": "威玛 沙昆塔拉即将到来的灾难",
+"artist": "拉贾·拉维·威玛",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/27/cvth7acp2f7wybkufc_l.png?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/27/cvth7acp2f7wybkufc_l.png?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25293",
+"title": "威玛 克里希纳拉贾.瓦迪亚尔四世与他的姐妹",
+"artist": "拉贾·拉维·威玛",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/28/cvu6xzp1oyq2vbex8x_l.png?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/28/cvu6xzp1oyq2vbex8x_l.png?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25299",
+"title": "威玛 莎昆塔拉拔除脚上的刺",
+"artist": "拉贾·拉维·威玛",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/28/cvu7k166c9v69tbwlk_l.png?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/9/28/cvu7k166c9v69tbwlk_l.png?imageMogr2/thumbnail/1280x"
+}
+],
+"orientalism": [
+{
+"slug": "7837",
+"title": "Odalisque 亨利·马蒂斯高清作品,无水印大图",
+"artist": "Henri Matisse",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/odalisque.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/odalisque.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7311",
+"title": "Odalisque (An Algerian Woman)",
+"artist": "Pierre Auguste Renoir",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/odalisque-an-algerian-woman.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/odalisque-an-algerian-woman.jpg?imageMogr2/thumbnail/1280x"
+}
+],
+"rococo": [
+{
+"slug": "25389",
+"title": "里奇 内瑟斯绑架戴安娜拉",
+"artist": "塞巴斯蒂亚诺·里奇",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/2/17/cqkiktbej9qrtetkfw_l.png?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/2/17/cqkiktbej9qrtetkfw_l.png?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25386",
+"title": "里奇 圣人的神化习作",
+"artist": "塞巴斯蒂亚诺·里奇",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/2/16/cqjzza7rxvd4wbpi8s_l.png?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/2/16/cqjzza7rxvd4wbpi8s_l.png?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25366",
+"title": "海以森 静物花卉",
+"artist": "扬·凡·海以森",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/7/11/ctz7e63swctahg7ljo_l.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/7/11/ctz7e63swctahg7ljo_l.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25361",
+"title": "海以森 静物",
+"artist": "扬·凡·海以森",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/7/12/ctzyl2vdou84jihkdk_l.png?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/7/12/ctzyl2vdou84jihkdk_l.png?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25388",
+"title": "里奇 约瑟接见他的兄弟",
+"artist": "塞巴斯蒂亚诺·里奇",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/2/16/cqk0nwk7dohzbnkqno_l.png?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/2/16/cqk0nwk7dohzbnkqno_l.png?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25364",
+"title": "海以森 圣彼得和约翰医治跛子的阿卡迪亚风景画",
+"artist": "扬·凡·海以森",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/7/11/ctz6zt9o2w13gwhbrr_l.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/7/11/ctz6zt9o2w13gwhbrr_l.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25391",
+"title": "里奇 斯基皮奥.阿非利加的连续性",
+"artist": "塞巴斯蒂亚诺·里奇",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/2/16/cqk1w9ynnuy33sbgck_l.png?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/2/16/cqk1w9ynnuy33sbgck_l.png?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25397",
+"title": "里奇 保罗三世任命其子皮埃尔-路易吉为帕尔马和皮亚琴察公爵",
+"artist": "塞巴斯蒂亚诺·里奇",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/2/16/cqk0elf1r9b8klpeu4_l.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/2/16/cqk0elf1r9b8klpeu4_l.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25380",
+"title": "海以森 静物与花瓶",
+"artist": "扬·凡·海以森",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/7/11/ctz77jj55nkrdxcjhs_l.png?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/7/11/ctz77jj55nkrdxcjhs_l.png?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "25362",
+"title": "阿卡迪亚风景与花神弗洛拉祭祀",
+"artist": "扬·凡·海以森",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/7/11/ctz6qnosru5cosplf0_l.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/7/11/ctz6qnosru5cosplf0_l.jpg?imageMogr2/thumbnail/1280x"
+}
+],
+"academicism": [
+{
+"slug": "5913",
+"title": "Die Jugend des Zeus",
+"artist": "Lovis Corinth",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/die-jugend-des-zeus.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/die-jugend-des-zeus.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "5924",
+"title": "Witches",
+"artist": "Lovis Corinth",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/witches.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/witches.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "5029",
+"title": "After the misdeed",
+"artist": "Jean Béraud",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/after-the-misdeed.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/after-the-misdeed.jpg?imageMogr2/thumbnail/1280x"
+}
+],
+"naive_art": [
+{
+"slug": "8955",
+"title": "Landing Stage",
+"artist": "Maurice Prendergast",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/landing-stage.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/landing-stage.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "8938",
+"title": "Summer Day",
+"artist": "Maurice Prendergast",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/summer-day-6.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/summer-day-6.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "8946",
+"title": "Figures in a Landscape",
+"artist": "Maurice Prendergast",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/figures-in-a-landscape-2.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/figures-in-a-landscape-2.jpg?imageMogr2/thumbnail/1280x"
+}
+],
+"cubism": [
+{
+"slug": "8884",
+"title": "Still Life with Green Melon",
+"artist": "保罗·塞尚 Paul Cezanne",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/still-life-with-green-melon.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/still-life-with-green-melon.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "7840",
+"title": "Sun's Ray 亨利·马蒂斯高清作品,无水印大图",
+"artist": "Henri Matisse",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/suns-ray.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/suns-ray.jpg?imageMogr2/thumbnail/1280x"
+},
+{
+"slug": "8881",
+"title": "Mill on the River",
+"artist": "保罗·塞尚 Paul Cezanne",
+"thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/mill-on-the-river.jpg?imageMogr2/thumbnail/400x",
+"full": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/mill-on-the-river.jpg?imageMogr2/thumbnail/1280x"
+}
+]
+}
+}

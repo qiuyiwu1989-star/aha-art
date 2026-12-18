@@ -1,0 +1,535 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Artist 艺术家 1.0 · 人类的眼睛，AI 的手</title>
+<meta name="description" content="Artist. 艺术家 1.0 —— 一个人与 AI 共创的艺术家空间。出品：浙江大学国际设计研究院。" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preload" as="image" href="img/jiangnan/hd/recveGVJdKohvt.webp" fetchpriority="high" />
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700;900&family=Noto+Sans+SC:wght@300;400;500&family=JetBrains+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --paper:#f4f1ea; --paper-2:#ece7db; --card:#fffdf8;
+  --line:#ddd5c6; --line-soft:#e8e1d4;
+  --ink:#1d1b18; --ink-soft:#4b463e; --ink-mute:#857d6f; --ink-faint:#a89f8f;
+  --accent:#b0673a; --accent-deep:#9a5530; --accent-soft:#f0e4d8; --accent-line:#e5d3c2;
+  --dk:#16140f; --dk-2:#1f1c15; --dk-card:#23201a; --dk-line:#332e25;
+  --dk-ink:#efe9dc; --dk-soft:#bdb4a2; --dk-mute:#8a8273;
+  --serif:"Noto Serif SC","Source Serif 4",Georgia,serif;
+  --latin:"Source Serif 4",Georgia,serif;
+  --sans:"Noto Sans SC",system-ui,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,monospace;
+  --maxw:1180px;
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);
+  font-size:14px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
+
+/* ───── 顶栏（首屏透明叠在图上，滚动后变实） ───── */
+#top{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .3s var(--ease),border-color .3s,box-shadow .3s}
+#top .wrap{display:flex;align-items:center;gap:28px;height:62px}
+.brand{display:flex;align-items:baseline;gap:9px;font-weight:600}
+.brand .en{font-family:var(--latin);font-size:20px;letter-spacing:.02em}
+.brand .zh{font-family:var(--serif);font-size:15px;letter-spacing:.14em}
+.brand .dot{color:var(--accent)}
+.brand .ver{font-family:var(--mono);font-size:10.5px;letter-spacing:.04em;padding:1px 6px;border:1px solid currentColor;border-radius:999px;opacity:.7;margin-left:2px;align-self:center}
+#top nav{margin-left:auto;display:flex;align-items:center;gap:26px;font-size:13px}
+#top nav a{transition:color .18s;opacity:.92}
+#top nav a .lt{font-family:var(--mono);font-size:10.5px;margin-left:5px;letter-spacing:.04em;opacity:.6}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;font-family:var(--sans);
+  font-size:13px;font-weight:500;padding:9px 18px;cursor:pointer;transition:.2s var(--ease);border:1px solid transparent}
+.btn-pri{background:var(--accent);color:#fff8f1}
+.btn-pri:hover{background:var(--accent-deep);transform:translateY(-1px)}
+.btn-ghost{border:1px solid rgba(255,255,255,.5);color:#fff;background:rgba(255,255,255,.05);backdrop-filter:blur(4px)}
+.btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.14)}
+#top .btn-pri{padding:8px 16px}
+/* 透明态：白字（叠在 hero 上） */
+#top{color:#f4f1ea}
+#top .brand .zh{color:rgba(244,241,234,.82)}
+#top nav a:hover{color:#fff}
+/* 实色态 */
+#top.solid{background:rgba(244,241,234,.86);backdrop-filter:saturate(1.2) blur(10px);
+  border-bottom:1px solid var(--line-soft);color:var(--ink)}
+#top.solid .brand .zh{color:var(--ink-soft)}
+#top.solid nav a{color:var(--ink-soft)}
+#top.solid nav a:hover{color:var(--accent)}
+@media(max-width:760px){#top nav a:not(.navcta){display:none}}
+
+/* ───── Hero · AIAC 满屏大底图 ───── */
+.hero{position:relative;width:100%;height:100svh;min-height:600px;overflow:hidden}
+.hero .slides{position:absolute;inset:0;z-index:0;background:#0d0c0a}
+.hero .slide{position:absolute;inset:0;opacity:0;transition:opacity 1.5s var(--ease)}
+.hero .slide.on{opacity:1;z-index:2}
+.hero .slide img{transform:scale(1.02)}
+.hero .slide.on img{animation:kenburns 7.5s ease-out forwards}
+@keyframes kenburns{from{transform:scale(1.02)}to{transform:scale(1.07)}}
+/* 轮播指示 */
+.hero .dots{position:absolute;left:28px;bottom:24px;z-index:4;display:flex;gap:8px}
+.hero .dots b{width:24px;height:3px;border-radius:2px;background:rgba(255,255,255,.32);cursor:pointer;transition:.3s var(--ease)}
+.hero .dots b.on{background:var(--accent);width:38px}
+.hero .scrim{position:absolute;inset:0;z-index:1;background:
+  linear-gradient(90deg,rgba(11,9,6,.58) 0%,rgba(11,9,6,.3) 42%,rgba(11,9,6,.02) 72%,rgba(11,9,6,.18) 100%),
+  linear-gradient(0deg,rgba(11,9,6,.5),transparent 46%),
+  linear-gradient(180deg,rgba(11,9,6,.34),transparent 20%)}
+.hero .content{position:relative;z-index:3;height:100%;max-width:var(--maxw);margin:0 auto;padding:0 28px;
+  display:flex;flex-direction:column;justify-content:center;color:#f4f1ea}
+.kicker{font-family:var(--mono);font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#e9b98e;
+  display:flex;align-items:center;gap:10px;margin-bottom:24px;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+.kicker::before{content:"";width:30px;height:1px;background:var(--accent)}
+.hero h1{font-family:var(--serif);font-weight:600;line-height:1.12;letter-spacing:.01em;
+  font-size:clamp(42px,7.4vw,86px);text-shadow:0 2px 34px rgba(0,0,0,.5)}
+.hero h1 em{font-style:normal;color:#f0c79c}
+.hero .latin{font-family:var(--latin);font-style:italic;margin-top:18px;font-size:clamp(15px,1.9vw,22px);
+  color:#e8ddcd;text-shadow:0 1px 16px rgba(0,0,0,.5)}
+.hero .seal{margin-top:16px;font-size:13px;letter-spacing:.06em;color:#e9b98e;display:flex;align-items:center;gap:9px}
+.hero .seal::before{content:"";width:18px;height:1px;background:rgba(233,185,142,.7)}
+.hero .lead{margin-top:26px;font-size:15.5px;line-height:1.75;max-width:33em;color:#ece4d6;text-shadow:0 1px 12px rgba(0,0,0,.5)}
+.hero .cta{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap}
+.btn-lg{padding:13px 27px;font-size:14.5px}
+/* 作品署名 */
+.credit{position:absolute;right:30px;bottom:64px;z-index:4;text-align:right;font-size:11.5px;color:rgba(255,255,255,.82);
+  line-height:1.55;text-shadow:0 1px 10px rgba(0,0,0,.6)}
+.credit .nm{font-family:var(--serif);font-size:14px;color:#fff}
+.credit .src{font-family:var(--mono);font-size:10px;letter-spacing:.05em;color:rgba(255,255,255,.64)}
+.credit a:hover{color:#f0c79c}
+/* 向下提示 */
+.scrollcue{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);z-index:4;color:rgba(255,255,255,.62);
+  font-family:var(--mono);font-size:10px;letter-spacing:.2em;text-align:center}
+.scrollcue .ar{display:block;font-size:14px;margin-top:4px;animation:bob 1.8s var(--ease) infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}
+@media(prefers-reduced-motion:reduce){.hero .slide img,.scrollcue .ar{animation:none}}
+@media(max-width:680px){.content{padding:0 24px}.credit{left:24px;right:24px;text-align:left;bottom:58px}.hero .dots{bottom:96px}}
+
+/* ───── 通用分区 ───── */
+section.band{padding:74px 0}
+.sechead{display:flex;align-items:baseline;gap:16px;margin-bottom:34px}
+.sechead .k{font-family:var(--serif);font-size:30px;font-weight:600}
+.sechead .en{font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
+.sechead .desc{margin-left:auto;max-width:30em;font-size:13px;color:var(--ink-mute);text-align:right}
+@media(max-width:680px){.sechead{flex-wrap:wrap}.sechead .desc{text-align:left;margin-left:0;flex-basis:100%}}
+
+/* 看 · 浅色卡 */
+.see{background:linear-gradient(180deg,#f7f4ed,var(--paper))}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+@media(max-width:880px){.grid4{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:460px){.grid4{grid-template-columns:1fr}}
+.tile{display:block;background:var(--card);border:1px solid var(--line);border-radius:13px;overflow:hidden;transition:.24s var(--ease)}
+.tile:hover{transform:translateY(-4px);box-shadow:0 18px 38px -22px rgba(60,48,32,.45);border-color:var(--accent-line)}
+.tile .thumb{aspect-ratio:4/3;overflow:hidden;background:var(--paper-2);position:relative}
+.tile .thumb img{transition:transform .5s var(--ease),opacity .55s var(--ease)}
+.tile:hover .thumb img{transform:scale(1.05)}
+.tile .tag{position:absolute;top:10px;left:10px;font-family:var(--mono);font-size:10px;letter-spacing:.08em;
+  background:rgba(22,20,15,.62);color:#f4f1ea;padding:3px 8px;border-radius:999px;backdrop-filter:blur(4px)}
+.tile .body{padding:15px 16px 17px}
+.tile h3{font-family:var(--serif);font-size:17px;font-weight:600;display:flex;align-items:center;justify-content:space-between}
+.tile h3 .arr{color:var(--accent);font-weight:400;transition:transform .2s}
+.tile:hover h3 .arr{transform:translateX(4px)}
+.tile p{font-size:12.5px;color:var(--ink-mute);margin-top:6px;line-height:1.55}
+
+/* 缝合 */
+.stitch{position:relative;text-align:center;padding:18px 0 0}
+.stitch .ln{height:1px;background:linear-gradient(90deg,transparent,var(--accent) 50%,transparent)}
+.stitch .door{display:inline-flex;flex-direction:column;align-items:center;gap:4px;margin-top:-11px;
+  background:var(--paper);padding:0 18px;color:var(--accent);font-size:12.5px;letter-spacing:.16em;font-family:var(--mono)}
+.stitch .door .ar{font-size:15px}
+
+/* 做 · 深色工作室带 */
+.make{background:var(--dk);color:var(--dk-ink)}
+.make .sechead .k{color:var(--dk-ink)}
+.make .sechead .desc{color:var(--dk-mute)}
+.make .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media(max-width:840px){.make .grid3{grid-template-columns:1fr}}
+.dtile{display:block;background:var(--dk-card);border:1px solid var(--dk-line);border-radius:14px;overflow:hidden;transition:.24s var(--ease)}
+.dtile:hover{transform:translateY(-4px);border-color:var(--accent);box-shadow:0 22px 46px -24px #000}
+.dtile.soon{opacity:.62}
+.dtile.soon:hover{transform:none;border-color:var(--dk-line);box-shadow:none}
+.dtile .thumb{aspect-ratio:16/10;background:#0e0c08;overflow:hidden;position:relative}
+.dtile .thumb img{opacity:.92;transition:transform .5s var(--ease),opacity .3s}
+.dtile:hover .thumb img{transform:scale(1.04);opacity:1}
+.dtile .body{padding:16px 18px 18px}
+.dtile h3{font-family:var(--serif);font-size:18px;font-weight:600;color:var(--dk-ink);display:flex;justify-content:space-between;align-items:center}
+.dtile h3 .arr{color:var(--accent)}
+.dtile p{font-size:12.5px;color:var(--dk-soft);margin-top:7px;line-height:1.6}
+.dtile .pill{display:inline-block;margin-top:11px;font-family:var(--mono);font-size:10px;letter-spacing:.1em;
+  color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:3px 9px}
+.dtile .pill.muted{color:var(--dk-mute);border-color:var(--dk-line)}
+.make-stack{display:flex;flex-direction:column;gap:18px}
+.mfeat{display:grid;grid-template-columns:0.92fr 1.08fr;min-height:300px;background:var(--dk-card);border:1px solid var(--dk-line);border-radius:16px;overflow:hidden;transition:.24s var(--ease)}
+.mfeat:hover{border-color:var(--accent);box-shadow:0 22px 46px -24px #000}
+@media(max-width:680px){.mfeat{grid-template-columns:1fr;min-height:0}}
+.mfeat .mf-img{position:relative;overflow:hidden;background:#0e0c08;min-height:230px}
+.mfeat .mf-img img{opacity:.95;transition:transform .5s var(--ease)}
+.mfeat:hover .mf-img img{transform:scale(1.04)}
+.mfeat .mf-body{padding:34px 40px;display:flex;flex-direction:column;justify-content:center}
+.mfeat .mf-tag{font-family:var(--mono);font-size:11px;letter-spacing:.16em;color:var(--accent)}
+.mfeat .mf-title{font-family:var(--serif);font-size:clamp(24px,2.7vw,32px);font-weight:600;color:var(--dk-ink);line-height:1.22;margin:13px 0}
+.mfeat .mf-title em{font-style:normal;color:#f0c79c}
+.mfeat .mf-desc{font-size:13.5px;color:var(--dk-soft);line-height:1.7;max-width:34em}
+.mfeat .mf-cta{display:inline-flex;align-items:center;gap:8px;margin-top:24px;align-self:flex-start;background:var(--accent);color:#fff8f1;font-size:14.5px;font-weight:500;padding:12px 26px;border-radius:999px;transition:.2s var(--ease)}
+.mfeat:hover .mf-cta{background:var(--accent-deep);transform:translateY(-1px)}
+.make-row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:680px){.make-row{grid-template-columns:1fr}}
+.make-row .dtile .thumb{aspect-ratio:16/9}
+.artor{font-family:var(--mono);font-size:11px;color:var(--dk-mute);letter-spacing:.14em}
+
+/* 我 · 小条 */
+.me .row{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:680px){.me .row{grid-template-columns:1fr}}
+.mcard{border:1px solid var(--line);border-radius:12px;padding:20px 22px;background:var(--card);transition:.2s var(--ease)}
+.mcard:hover{border-color:var(--accent-line);transform:translateY(-3px)}
+.mcard .n{font-family:var(--mono);font-size:11px;color:var(--accent);letter-spacing:.1em}
+.mcard h4{font-family:var(--serif);font-size:16px;font-weight:600;margin:8px 0 5px}
+.mcard p{font-size:12.5px;color:var(--ink-mute)}
+/* 我 · 特写(配图) */
+.me-feature{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center}
+@media(max-width:760px){.me-feature{grid-template-columns:1fr;gap:20px}}
+.me-viz{position:relative;display:block;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card);aspect-ratio:16/12}
+.me-viz img{transition:transform .5s var(--ease)}
+.me-viz:hover img{transform:scale(1.04)}
+.me-viz .vcap{position:absolute;left:14px;bottom:12px;font-family:var(--serif);font-size:14px;color:var(--ink);background:rgba(255,253,248,.86);backdrop-filter:blur(4px);border:1px solid var(--line);border-radius:999px;padding:5px 12px}
+.me-list .mitem{display:block;padding:15px 0;border-bottom:1px solid var(--line-soft);transition:.18s var(--ease)}
+.me-list .mitem:last-child{border-bottom:0}
+.me-list .n{font-family:var(--mono);font-size:11px;color:var(--accent);letter-spacing:.1em}
+.me-list h4{font-family:var(--serif);font-size:17px;font-weight:600;margin:5px 0 4px;display:flex;justify-content:space-between;align-items:center}
+.me-list h4 .arr{color:var(--accent);font-weight:400;transition:transform .2s}
+.me-list .mitem:hover h4{color:var(--accent)}.me-list .mitem:hover h4 .arr{transform:translateX(4px)}
+.me-list p{font-size:12.5px;color:var(--ink-mute);line-height:1.55}
+/* 两幕分界 */
+.actbreak{display:flex;align-items:center;gap:18px;margin:8px auto;color:var(--ink-mute)}
+.actbreak::before,.actbreak::after{content:"";flex:1;height:1px;background:var(--line)}
+.actbreak b{font-family:var(--serif);font-size:17px;font-weight:600;color:var(--ink-soft)}
+.actbreak .en{font-family:var(--mono);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);margin-left:8px}
+
+/* 研究 · Research */
+.research{background:linear-gradient(180deg,#eae1ce,#efe7d7)}
+.rthreads{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:40px}
+@media(max-width:1000px){.rthreads{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.rthreads{grid-template-columns:1fr}}
+.rthread{display:block;background:var(--card);border:1px solid var(--line);border-radius:13px;padding:22px 22px 20px;transition:.22s var(--ease)}
+.rthread:hover{transform:translateY(-4px);border-color:var(--accent-line);box-shadow:0 18px 38px -22px rgba(60,48,32,.4)}
+.rthread .rid{font-family:var(--mono);font-size:11px;letter-spacing:.1em;color:var(--accent);border:1px solid var(--accent-line);border-radius:999px;padding:2px 9px}
+.rthread h3{font-family:var(--serif);font-size:18px;font-weight:600;margin:14px 0 8px;display:flex;justify-content:space-between;align-items:center}
+.rthread h3 .arr{color:var(--accent);font-weight:400;transition:transform .2s}
+.rthread:hover h3 .arr{transform:translateX(4px)}
+.rthread p{font-size:13px;color:var(--ink-mute);line-height:1.62}
+.rthread .rthumb{aspect-ratio:16/10;border-radius:9px;overflow:hidden;margin-bottom:14px;background:var(--paper-2);border:1px solid var(--line-soft)}
+.rthread .rthumb img{transition:transform .5s var(--ease)}
+.rthread:hover .rthumb img{transform:scale(1.04)}
+.papers{border-top:1px solid var(--line);padding-top:26px}
+.papers-h{display:flex;align-items:baseline;gap:12px;margin-bottom:14px}
+.papers-h .en{font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
+.papers-h .zh{font-family:var(--serif);font-size:16px;font-weight:600}
+.paper{display:flex;gap:14px;align-items:flex-start;padding:13px 0;border-bottom:1px dashed var(--line-soft)}
+.paper .pstat{flex:none;font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;color:var(--accent);border:1px solid var(--accent-line);border-radius:999px;padding:2px 8px;margin-top:2px}
+.paper b{font-family:var(--serif);font-weight:600;font-size:14.5px;line-height:1.5}
+.paper .pmeta{display:block;font-size:11.5px;color:var(--ink-faint);margin-top:3px;font-family:var(--mono);letter-spacing:.02em}
+.papers-note{font-size:12.5px;color:var(--ink-mute);margin-top:14px}
+
+/* LAB · 实验室 */
+.lab{background:linear-gradient(180deg,#efe7d7,#eae1ce)}
+.labgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(222px,1fr));gap:16px}
+.labcard{display:block;background:var(--card);border:1px solid var(--line);border-radius:13px;overflow:hidden;transition:.24s var(--ease)}
+.labcard:hover{transform:translateY(-4px);box-shadow:0 18px 38px -22px rgba(60,48,32,.45);border-color:var(--accent-line)}
+.labcard .thumb{aspect-ratio:16/10;overflow:hidden;background:var(--paper-2);position:relative}
+.labcard .thumb img{transition:transform .5s var(--ease)}
+.labcard:hover .thumb img{transform:scale(1.05)}
+.labcard .tag{position:absolute;top:10px;left:10px;font-family:var(--mono);font-size:10px;letter-spacing:.08em;
+  background:rgba(176,103,58,.92);color:#fff;padding:3px 8px;border-radius:999px}
+.labcard .body{padding:15px 17px 17px}
+.labcard h3{font-family:var(--serif);font-size:17px;font-weight:600;display:flex;align-items:center;justify-content:space-between}
+.labcard h3 .arr{color:var(--accent);font-weight:400;transition:transform .2s}
+.labcard:hover h3 .arr{transform:translate(3px,-3px)}
+.labcard p{font-size:12.5px;color:var(--ink-mute);margin-top:6px;line-height:1.55}
+.labcard .dom{display:block;margin-top:10px;font-family:var(--mono);font-size:10.5px;letter-spacing:.03em;color:var(--accent)}
+.labcard.soon{border-style:dashed;background:transparent}
+.labcard.soon .thumb{display:flex;align-items:center;justify-content:center;background:repeating-linear-gradient(45deg,#efe9dc,#efe9dc 10px,#ece6d8 10px,#ece6d8 20px)}
+.labcard.soon .ph{font-family:var(--mono);font-size:12px;color:var(--ink-faint);letter-spacing:.08em}
+
+/* 页脚 */
+footer{border-top:1px solid var(--line-soft);padding:38px 0 46px;background:linear-gradient(180deg,var(--paper),var(--paper-2))}
+footer .wrap{display:flex;align-items:center;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--ink-mute)}
+footer .sig{font-family:var(--serif);color:var(--ink-soft)}
+footer a{color:var(--ink-soft);border-bottom:1px solid var(--accent-line);padding-bottom:1px}
+footer a:hover{color:var(--accent)}
+footer .right{margin-left:auto;display:flex;gap:20px;align-items:center}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <div class="wrap">
+    <a class="brand" href="artist-home.html">
+      <span class="en">Artist<span class="dot">.</span></span>
+      <span class="zh">艺术家</span><span class="ver">1.0</span>
+    </a>
+    <nav>
+      <a href="#see">看 <span class="lt">Witness</span></a>
+      <a href="#make">做 <span class="lt">Make</span></a>
+      <a href="#me">我 <span class="lt">Me</span></a>
+      <a href="#research">研究 <span class="lt">Research</span></a>
+      <a href="#lab">创新实验室 <span class="lt">Lab</span></a>
+      <a class="btn btn-pri navcta" href="https://huabu.yishujia.art/">开始创作 →</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ───────── Hero · AIAC 满屏大底图 ───────── -->
+<section class="hero">
+  <div class="slides">
+    <div class="slide on" data-nm="水上光之歌"><img fetchpriority="high" decoding="async" src="img/jiangnan/hd/recveGVJdKohvt.webp" alt="AIAC 印象江南 · 水上光之歌"></div>
+    <div class="slide" data-nm="金色高塔的沉思"><img loading="lazy" decoding="async" src="img/jiangnan/hd/recveGVJdK52RW.webp" alt="AIAC 印象江南 · 金色高塔的沉思"></div>
+    <div class="slide" data-nm="临水幽居"><img loading="lazy" decoding="async" src="img/jiangnan/hd/recveGVJdKVg97.webp" alt="AIAC 印象江南 · 临水幽居"></div>
+    <div class="slide" data-nm="午后街巷的光影"><img loading="lazy" decoding="async" src="img/jiangnan/hd/recveGVJdK68TJ.webp" alt="AIAC 印象江南 · 午后街巷的光影"></div>
+    <div class="slide" data-nm="浮光碎影"><img loading="lazy" decoding="async" src="img/jiangnan/hd/recveGVJdKdJkZ.webp" alt="AIAC 印象江南 · 浮光碎影"></div>
+  </div>
+  <div class="scrim"></div>
+  <div class="dots">
+    <b class="on"></b><b></b><b></b><b></b><b></b>
+  </div>
+  <div class="content">
+    <div class="kicker">artist.art · 人与 AI 共创的艺术家空间</div>
+    <h1>人机共创，<br>画出下一幅<em>名作</em>。</h1>
+    <div class="latin">Human and AI, co-creating art.</div>
+    <p class="lead">遍览人类艺术名作，并与 AI 协同创作下一幅：人确立意图与审美，AI 完成生成与表现，让每个人都能画出心中所想。</p>
+    <div class="cta">
+      <a class="btn btn-pri btn-lg" href="museum.html">进美术馆 →</a>
+      <a class="btn btn-ghost btn-lg" href="https://huabu.yishujia.art/">开始创作</a>
+    </div>
+  </div>
+  <div class="credit">
+    <div class="nm" id="cnm">水上光之歌</div>
+    <div class="src"><a href="aiac-museum.html">AIAC 印象江南</a> · Artist 1.0 生成</div>
+  </div>
+  <a class="scrollcue" href="#see">SCROLL<span class="ar">↓</span></a>
+</section>
+
+<!-- ───────── 看 · Witness ───────── -->
+<section class="band see" id="see">
+  <div class="wrap">
+    <div class="sechead">
+      <span class="k">看，是创作的起点</span><span class="en">Witness</span>
+      <span class="desc">走进人类与 AI 两座美术馆，理解一幅作品，亦理解自身的审美取向。</span>
+    </div>
+    <div class="grid4">
+      <a class="tile" href="museum.html">
+        <div class="thumb"><span class="tag">真迹</span><img loading="lazy" data-rot='["img/m436001.t720.webp","img/m436176.t720.webp","img/m435817.t720.webp"]' src="img/m436176.t720.webp" alt=""></div>
+        <div class="body"><h3>人类美术馆 <span class="arr">→</span></h3><p>以名作为节点，由 AI 梳理其源流与脉络，构成一部可漫游的人类艺术史。</p></div>
+      </a>
+      <a class="tile" href="aiac-museum.html">
+        <div class="thumb"><span class="tag">人机共创</span><img loading="lazy" src="img/jiangnan/recHERF43k.webp" alt=""></div>
+        <div class="body"><h3>AIAC 美术馆 <span class="arr">→</span></h3><p>首展《印象江南》：由 Artist 1.0 生成的 AI 油画作品，呈现人机共创的艺术成果。</p></div>
+      </a>
+      <a class="tile" href="artists.html">
+        <div class="thumb"><span class="tag">307 位</span><img loading="lazy" data-rot='["img/m435897.t720.webp","img/m435817.t720.webp"]' src="img/sec/artist.webp" alt=""></div>
+        <div class="body"><h3>艺术家 <span class="arr">→</span></h3><p>将每位艺术家表示为可演化的向量点云，呈现其相互影响与风格流变。</p></div>
+      </a>
+      <a class="tile" href="kg-galaxy.html">
+        <div class="thumb"><span class="tag">知识图谱</span><img loading="lazy" data-rot='["img/m436530.t720.webp","img/m437315.t720.webp"]' src="img/sec/galaxy.webp" alt=""></div>
+        <div class="body"><h3>风格星图 <span class="arr">→</span></h3><p>风格被视为各层的投影；在可交互星图中观察流派的聚合与演变。</p></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- 缝合 -->
+<div class="wrap stitch">
+  <div class="ln"></div>
+  <a class="door" href="#make">
+    <span>推门，进工作室</span>
+    <span class="ar">↓</span>
+  </a>
+</div>
+
+<!-- ───────── 做 · Make ───────── -->
+<section class="band make" id="make">
+  <div class="wrap">
+    <div class="sechead">
+      <span class="k">做，人机协同创作</span><span class="en">Make</span>
+      <span class="desc"><span class="artor">ARTIST STUDIO · ARTOR 1.0</span><br>输入创作意图，与 AI 协同完成生成、管理与展陈。</span>
+    </div>
+    <div class="make-stack">
+      <a class="mfeat" href="https://huabu.yishujia.art/">
+        <div class="mf-img"><img loading="lazy" src="img/gen/1780905217_c0482d.t720.webp" alt=""></div>
+        <div class="mf-body">
+          <span class="mf-tag">人机共创画布 · STUDIO</span>
+          <h3 class="mf-title">人机共创，画出下一幅<em>杰作</em></h3>
+          <p class="mf-desc">在画布上整合参考图、文本与意图，AI 据此生成、修改与迭代——Artist 正式的人机共创工作台。</p>
+          <span class="mf-cta">开启新的创作 →</span>
+        </div>
+      </a>
+      <div class="make-row">
+        <a class="dtile" href="/projects">
+          <div class="thumb"><img loading="lazy" src="img/gen/1780909803_4e6c97.t720.webp" alt=""></div>
+          <div class="body">
+            <h3>项目 <span class="arr">→</span></h3>
+            <p>每次创作均为可回溯、可分支、可分享的项目，完整保存创作脉络。</p>
+          </div>
+        </a>
+        <div class="dtile soon">
+          <div class="thumb"><img loading="lazy" src="img/gen/1780909749_bba4e1.t720.webp" alt=""></div>
+          <div class="body">
+            <h3>模型 <span class="arr" style="opacity:.4">→</span></h3>
+            <p>Artist 自研绘画模型与风格微调，将美术馆中的审美沉淀为可调用的能力。</p>
+            <span class="pill muted">即将 · Models</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── 我 · Me ───────── -->
+<section class="band me" id="me">
+  <div class="wrap">
+    <div class="sechead">
+      <span class="k">我，你的审美档案</span><span class="en">Me</span>
+      <span class="desc">看与做的轨迹，最终沉淀为一份持续生长的个人审美档案。</span>
+    </div>
+    <div class="me-feature">
+      <a class="me-viz" href="me.html"><img loading="lazy" src="img/me/cloud.webp" alt="你的审美点云"><span class="vcap">审美档案 · 你看过的，连成一圈轨迹</span></a>
+      <div class="me-list">
+        <a class="mitem" href="me.html"><div class="n">PROFILE</div><h4>我的审美档案 <span class="arr">→</span></h4><p>十二维审美画像、代表性画家与所属流派，随交互持续校准。</p></a>
+        <a class="mitem" href="me.html#collect"><div class="n">COLLECT</div><h4>我的收藏 <span class="arr">→</span></h4><p>收藏触动你的作品，系统据此优化后续推荐。</p></a>
+        <a class="mitem" href="dashboard.html"><div class="n">WORKS</div><h4>我的创作 <span class="arr">→</span></h4><p>工作台中生成的全部作品，可管理、评分，并编排成展。</p></a>
+      </div>
+  </div>
+</section>
+
+<!-- 两幕分界 -->
+<div class="wrap"><div class="actbreak"><b>创新与研究</b><span class="en">Innovation &amp; Research</span></div></div>
+
+<!-- ───────── LAB · 实验室 ───────── -->
+<section class="band lab" id="lab">
+  <div class="wrap">
+    <div class="sechead">
+      <span class="k">创新实验室</span><span class="en">Innovation Lab</span>
+      <span class="desc">一组面向人机共创的探索性产品，持续迭代中。</span>
+    </div>
+    <div class="labgrid">
+      <a class="labcard" href="https://sam.yishujia.art/" target="_blank" rel="noopener">
+        <div class="thumb"><span class="tag">实验中</span><img loading="lazy" src="img/lab/sam.webp" alt="创作工作台 sam"></div>
+        <div class="body">
+          <h3>创作工具 <span class="arr">↗</span></h3>
+          <p>实验性创作工具：输入意图与参考即可生成，内置鉴赏与 SAM 智能分割。</p>
+          <span class="dom">sam.yishujia.art</span>
+        </div>
+      </a>
+      <a class="labcard" href="https://hd.yishujia.art/" target="_blank" rel="noopener">
+        <div class="thumb"><span class="tag">互动</span><img loading="lazy" src="img/lab/hd.webp" alt="艺术家 互动创作 肖像油画"></div>
+        <div class="body">
+          <h3>互动装置 <span class="arr">↗</span></h3>
+          <p>互动体验：与 AI 协同，将肖像生成为五种风格油画（具象、水墨、古典、后印象派、立体主义）。</p>
+          <span class="dom">hd.yishujia.art</span>
+        </div>
+      </a>
+      <a class="labcard" href="arena.html" target="_blank" rel="noopener">
+        <div class="thumb"><span class="tag">竞技场</span><img loading="lazy" src="img/lab/arena.webp" alt="美学竞技场 AB 对决"></div>
+        <div class="body">
+          <h3>美学竞技场 <span class="arr">↗</span></h3>
+          <p>通过两两对比为生成作品评分，形成作品与方法的排名，并反映评审者的审美取向。</p>
+          <span class="dom">aha.yishujia.art/arena</span>
+        </div>
+      </a>
+      <a class="labcard" href="frame.html" target="_blank" rel="noopener">
+        <div class="thumb"><span class="tag">电台</span><img loading="lazy" src="img/lab/radio.webp" alt="艺术电台 名画轮播"></div>
+        <div class="body">
+          <h3>艺术电台 <span class="arr">↗</span></h3>
+          <p>以频道化方式连续播放人类名画，提供沉浸式的鉴赏流。</p>
+          <span class="dom">aha.yishujia.art/frame</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── 研究 · Research ───────── -->
+<section class="band research" id="research">
+  <div class="wrap">
+    <div class="sechead">
+      <span class="k">研究，画背后的科学</span><span class="en">Research</span>
+      <span class="desc">由浙江大学国际设计研究院主导，围绕艺术知识图谱开展的持续性研究。</span>
+    </div>
+    <div class="rthreads">
+      <a class="rthread" href="kg-system.html">
+        <div class="rthumb"><img loading="lazy" src="img/sec/r1.webp" alt=""></div>
+        <span class="rid">R1</span>
+        <h3>知识图谱 · 第一性原理 <span class="arr">→</span></h3>
+        <p>以第一性原理界定「如何观看一幅画」，并据此构建可观测、可生成的艺术知识图谱；可在两个频道间切换。</p>
+      </a>
+      <a class="rthread" href="kg-forces.html">
+        <div class="rthumb"><img loading="lazy" src="img/sec/r2.webp" alt=""></div>
+        <span class="rid">R2</span>
+        <h3>艺术史的力 <span class="arr">→</span></h3>
+        <p>将艺术演化分解为关系力、语境力与个体偶发，建立可考据的艺术史动力学。</p>
+      </a>
+      <a class="rthread" href="kg-validate.html">
+        <div class="rthumb"><img loading="lazy" src="img/sec/r3.webp" alt=""></div>
+        <span class="rid">R3</span>
+        <h3>可证伪与问责 <span class="arr">→</span></h3>
+        <p>区分断言与实测，使每一项量化结论均可由真实作品数据检验与追溯。</p>
+      </a>
+      <a class="rthread" href="kg-me-algo.html">
+        <div class="rthumb"><img loading="lazy" src="img/sec/r4.webp" alt=""></div>
+        <span class="rid">R4</span>
+        <h3>美学推荐算法 <span class="arr">→</span></h3>
+        <p>将作品与用户表示为向量，基于倒 U 型惊奇曲线与多时间尺度，推荐契合当下的下一幅作品。</p>
+      </a>
+    </div>
+    <div class="papers">
+      <div class="papers-h"><span class="en">Papers</span><span class="zh">论文 · 持续产出中</span></div>
+      <div class="paper">
+        <span class="pstat">筹备</span>
+        <div><b>面向千人千面的艺术知识图谱：多层结构与生成机制</b><span class="pmeta">Working paper · 浙江大学国际设计研究院</span></div>
+      </div>
+      <div class="paper">
+        <span class="pstat">在写</span>
+        <div><b>从断言到实测：艺术风格量化的可证伪框架</b><span class="pmeta">Working paper</span></div>
+      </div>
+      <p class="papers-note">更多研究与论文将陆续发布；此处为占位，正式发表后更新为正式题录与链接。</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span class="sig">Artist. 艺术家 1.0</span>
+    <span>· 出品：浙江大学国际设计研究院</span>
+    <div class="right">
+      <a href="log.html">产品日志 →</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+// 顶栏：首屏透明，滚过 hero 变实色
+var navbar=document.getElementById('top');
+var onScroll=function(){navbar.classList.toggle('solid',window.scrollY>window.innerHeight*0.7);};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+// Hero 轮播 —— 全部为 AIAC《印象江南》作品，落款随画切换
+(function(){
+  const slides=[...document.querySelectorAll('.hero .slide')];
+  const dots=[...document.querySelectorAll('.hero .dots b')];
+  const cnm=document.getElementById('cnm');
+  if(slides.length<2)return;
+  let i=0,timer;
+  function show(n){
+    slides[i].classList.remove('on');if(dots[i])dots[i].classList.remove('on');
+    i=(n+slides.length)%slides.length;
+    slides[i].classList.add('on');if(dots[i])dots[i].classList.add('on');
+    if(cnm)cnm.textContent=slides[i].dataset.nm;
+  }
+  function play(){clearInterval(timer);timer=setInterval(function(){show(i+1);},5500);}
+  dots.forEach(function(d,n){d.addEventListener('click',function(){show(n);play();});});
+  play();
+})();
+</script>
+</body>
+</html>

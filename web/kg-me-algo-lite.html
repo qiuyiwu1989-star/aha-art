@@ -1,0 +1,143 @@
+<!doctype html><html lang="zh"><head>
+<script src="/js/imgguard.js"></script>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+<title>aha 是怎么越来越懂你的 · 美学推荐 · 科普版</title>
+<meta name="description" content="不讲公式,用大白话讲清 aha 的美学推荐算法:你做的每件小事它怎么记、怎么分『你说的』和『你做的』、为什么给你看的画大多是你会爱的、偶尔来一张刚刚好的新。"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<style>
+:root{--paper:#f4f1ea;--paper-2:#ece7db;--ink:#1d1b18;--ink-soft:#4b463e;--ink-mute:#857d6f;--ink-faint:#a89f8f;--line:#ddd5c6;--accent:#b0673a;--accent-soft:#f3e6d8;--accent-line:#e3cbb6;--green:#5a7d6f;--gold:#c98a1a;--serif:"Noto Serif SC",serif;--sans:"Noto Sans SC",system-ui,sans-serif;--mono:"JetBrains Mono",monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:radial-gradient(130% 80% at 50% -8%,#fbf8f1,var(--paper));color:var(--ink);font-family:var(--sans);line-height:1.75;-webkit-font-smoothing:antialiased}
+.wrap{max-width:760px;margin:0 auto;padding:22px 20px 96px}
+.switch{display:flex;gap:6px;justify-content:center;font-family:var(--mono);font-size:12px;margin-bottom:26px}
+.switch span,.switch a{padding:7px 15px;border-radius:999px;text-decoration:none}
+.switch .on{background:var(--accent);color:#fff;font-weight:500}
+.switch a{color:var(--ink-mute);background:rgba(255,255,255,.6);border:1px solid var(--line)}
+.switch a:hover{border-color:var(--accent);color:var(--accent)}
+.kick{font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);text-align:center}
+h1{font-family:var(--serif);font-size:clamp(24px,5.4vw,36px);font-weight:700;text-align:center;margin:10px 0 4px;line-height:1.25}
+.lead{text-align:center;color:var(--ink-soft);font-size:15px;max-width:600px;margin:10px auto 0;line-height:1.7}
+.sec{margin-top:46px}
+.sec .st{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.sec h2{font-family:var(--serif);font-size:clamp(19px,3.4vw,24px);font-weight:600;margin:5px 0 10px;line-height:1.35}
+.sec p{font-size:14.5px;color:var(--ink-soft);margin-top:10px}
+.sec p b{color:var(--ink);font-weight:600}
+.big{font-family:var(--serif);font-size:clamp(17px,3vw,20px);color:var(--ink);line-height:1.7;background:var(--accent-soft);border-radius:14px;padding:18px 22px;margin-top:16px}
+.big b{color:var(--accent)}
+.ways{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+@media(max-width:560px){.ways{grid-template-columns:1fr}}
+.way{background:#fff;border:1px solid var(--line);border-radius:13px;padding:15px 16px}
+.way .e{font-size:22px}
+.way .t{font-family:var(--serif);font-size:16px;font-weight:600;margin-top:5px}
+.way .x{font-size:13px;color:var(--ink-mute);margin-top:4px;line-height:1.6}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+@media(max-width:560px){.split{grid-template-columns:1fr}}
+.half{border-radius:13px;padding:16px 17px}
+.half.say{background:#eef2f0;border:1px solid #d3e0da}
+.half.do{background:#f7e9dd;border:1px solid var(--accent-line)}
+.half .h{font-family:var(--serif);font-size:16px;font-weight:600}
+.half.say .h{color:var(--green)}.half.do .h{color:var(--accent)}
+.half .x{font-size:13px;color:var(--ink-soft);margin-top:6px;line-height:1.65}
+.mem{display:flex;flex-direction:column;gap:11px;margin-top:18px}
+.mrow{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:13px;padding:14px 16px}
+.mrow .badge{flex:none;font-family:var(--mono);font-size:10.5px;letter-spacing:.04em;padding:5px 10px;border-radius:999px;white-space:nowrap;margin-top:2px}
+.mrow.now .badge{background:var(--accent-soft);color:var(--accent)}
+.mrow.recent .badge{background:#f5ead2;color:var(--gold)}
+.mrow.id .badge{background:#e7eee9;color:var(--green)}
+.mrow .t{font-family:var(--serif);font-size:16px;font-weight:600}
+.mrow .x{font-size:13px;color:var(--ink-mute);margin-top:3px;line-height:1.6}
+.curve{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 18px 10px;margin-top:18px}
+.curve .cap{display:flex;justify-content:space-between;font-family:var(--mono);font-size:11px;color:var(--ink-faint);margin-top:2px}
+.note{font-size:13px;color:var(--ink-mute);background:var(--paper-2);border-radius:11px;padding:13px 16px;margin-top:16px;line-height:1.7}
+.note b{color:var(--ink-soft)}
+.cta{text-align:center;margin-top:52px}
+.cta a{display:inline-block;font-size:14px;border-radius:999px;padding:11px 24px;text-decoration:none;margin:5px}
+.cta .p{background:var(--accent);color:#fff;font-weight:600}
+.cta .g{background:none;color:var(--accent);border:1px solid var(--accent-line)}
+.foot{text-align:center;font-size:12px;color:var(--ink-faint);margin-top:30px;line-height:1.8}
+</style></head>
+<body><div class="wrap">
+
+<div class="switch"><span class="on">🎈 科普版</span><a href="kg-me-algo.html">🔬 专业版 →</a></div>
+
+<div class="kick">美学推荐 · 大白话</div>
+<h1>aha 是怎么<br>越来越懂你的?</h1>
+<p class="lead">它不查你的户口、不问你"喜欢什么风格"。它只是<b>安静地看你怎么逛</b>,像一个慢慢熟起来的朋友,记下你的眼神停在哪、又匆匆走过哪。下面用大白话,讲讲它脑子里在想什么。</p>
+
+<div class="sec">
+  <div class="st">第一件事</div>
+  <h2>你做的每件小事,它都轻轻记下</h2>
+  <p>你和 aha 相处有四种方式,每一种都留下不一样的"脚印":</p>
+  <div class="ways">
+    <div class="way"><div class="e">🖼️</div><div class="t">看展</div><div class="x">你主动翻看真迹——停下来多看几眼、点了心动、收藏、或者划走。<b style="color:var(--accent)">你亲手做的,分量最重。</b></div></div>
+    <div class="way"><div class="e">📻</div><div class="t">相框电台</div><div class="x">像放着的电台,一幅幅自己换。你双击=喜欢,下滑=不爱。<b style="color:var(--accent)">只是放着没理它,只算瞄了一眼</b>,过几天就淡了。</div></div>
+    <div class="way"><div class="e">🎙️</div><div class="t">说一句</div><div class="x">长按说出"想看点安静的山水",它听懂你的心情。<b style="color:var(--accent)">连"不要太吵"这种否定也能听懂。</b>录音不留,只记心意。</div></div>
+    <div class="way"><div class="e">✨</div><div class="t">生成</div><div class="x">你在编译器里写下灵感、生成一幅画。<b style="color:var(--accent)">你主动想要的方向</b>,是最强的喜欢信号之一。</div></div>
+  </div>
+</div>
+
+<div class="sec">
+  <div class="st">第二件事</div>
+  <h2>它把"你说的"和"你做的"分开看</h2>
+  <p>这是 aha 最聪明的一点。嘴上说的、和实际做的,常常不一样——所以它<b>分两本账记</b>:</p>
+  <div class="split">
+    <div class="half say"><div class="h">🗣 你说的</div><div class="x">"今晚想看点猛的。" 这种话<b>很急、但很善变</b>。它用来调<b>"现在给你看什么"</b>,但<b>绝不写进你是谁</b>——免得一句口头话,永久带偏了你。</div></div>
+    <div class="half do"><div class="h">🤲 你做的</div><div class="x">你真的收藏了、驻足了、跳过了。这些<b>慢,但稳、不会骗人</b>。你究竟是个怎样的人,<b>只由你做过的事</b>算出来。</div></div>
+  </div>
+  <div class="big">一句话记住它:<br><b>你说的话,调"给你看什么";你做的事,定"你是谁"。</b></div>
+</div>
+
+<div class="sec">
+  <div class="st">第三件事</div>
+  <h2>它有三种"记性",长短不一样</h2>
+  <p>同一个你,它分三层来记——就像人既有此刻的情绪,也有一辈子的性子:</p>
+  <div class="mem">
+    <div class="mrow now"><span class="badge">几分钟</span><div><div class="t">此刻心情</div><div class="x">你刚说的话、刚才那几下反应。你说"想看安静的",<b>下一幅马上就偏过去</b>。</div></div></div>
+    <div class="mrow recent"><span class="badge">这几天</span><div><div class="t">近来念想</div><div class="x">这阵子反复提的事,慢慢累积成倾向;<b>偶尔一次的奇想,自己会淡掉</b>,不会赖着不走。</div></div></div>
+    <div class="mrow id"><span class="badge">长 久</span><div><div class="t">你是谁</div><div class="x">只看你做过的事,一句口头话都不算。<b>你的本命画家、你的门派</b>,都从这里长出来。</div></div></div>
+  </div>
+</div>
+
+<div class="sec">
+  <div class="st">第四件事 · 最有意思的一点</div>
+  <h2>给你看的画:大多是你会爱的,<br>偶尔来一张"刚刚好的新"</h2>
+  <p>好朋友推荐东西,不会只给你早就熟的(没惊喜),也不会净挑你接不住的(看不懂)。aha 也一样,它在两头之间找平衡:</p>
+  <div class="curve">
+    <svg viewBox="0 0 700 210" style="width:100%;height:auto">
+      <line x1="40" y1="175" x2="680" y2="175" stroke="#ddd5c6"/>
+      <path id="g" fill="none" stroke="#b0673a" stroke-width="3"/>
+      <line id="dl" stroke="#b0673a" stroke-dasharray="3 5" stroke-opacity=".55"/>
+      <text x="120" y="166" font-family="Noto Serif SC" font-size="13" fill="#a89f8f" text-anchor="middle">太熟·没惊喜</text>
+      <text x="600" y="166" font-family="Noto Serif SC" font-size="13" fill="#a89f8f" text-anchor="middle">太陌生·接不住</text>
+      <text id="pt" font-family="Noto Serif SC" font-size="14" fill="#b0673a" font-weight="700" text-anchor="middle">刚刚好的新 → 「原来如此!」</text>
+    </svg>
+    <div class="cap"><span>← 离你的口味越近</span><span>越远 →</span></div>
+  </div>
+  <p>那个甜点(图里的小尖峰)叫<b>"刚刚好的新"</b>——离你的口味不太近、也不太远。妙的是,<b>每个人的甜点位置不一样</b>:有人爱大跳、有人只想小步走。aha 会<b>从你的反应里慢慢学</b>出你的那个点。</p>
+  <p>而且这个"要熟悉、还是要惊喜"的配比,<b>你可以自己拨</b>。刚认识时它偏保守(多给你会爱的),越熟越敢给你惊喜。</p>
+</div>
+
+<div class="sec">
+  <div class="st">最后,也很重要</div>
+  <h2>它很诚实,不会装懂</h2>
+  <p>刚认识你那几天,它手上的线索还很少。这时它<b>只敢说"初步看你像…"</b>,而不会把一个猜测当成结论塞给你。攒够了你真实的反应(大概二十来次心动),它才会说"现在比较清楚了"。</p>
+  <div class="note"><b>它甚至会给自己打分。</b>aha 把每次推荐都记下来,过后回看:你到底有没有因此心动、收藏、驻足?如果"推给你的"并不比"随便给的"更受欢迎,它就承认这套算法还不够好、得改——而不是自说自话地以为很懂你。</div>
+</div>
+
+<div class="cta">
+  <a class="p" href="me.html">→ 去「我的」,看它眼里的你</a>
+  <a class="g" href="kg-me-algo.html">想看公式和细节?专业版 →</a>
+</div>
+<div class="foot">aha 人类美术馆 · 美学推荐内核<br>这页是「科普版」,把算法讲成人话;严谨的公式、参数、验证在<a href="kg-me-algo.html" style="color:var(--accent)">专业版</a>。</div>
+
+<script>
+// 倒U甜点曲线:峰在 d*=0.32
+(function(){var dS=0.32,sig=0.2,X0=40,X1=680,Y0=175,Y1=28;
+ function sx(d){return X0+d*(X1-X0);} function sy(a){return Y0-a*(Y0-Y1);}
+ var d='';for(var i=0;i<=100;i++){var x=i/100,a=Math.exp(-((x-dS)*(x-dS))/(2*sig*sig));d+=(i?'L':'M')+sx(x).toFixed(1)+' '+sy(a).toFixed(1)+' ';}
+ document.getElementById('g').setAttribute('d',d);
+ var dl=document.getElementById('dl');dl.setAttribute('x1',sx(dS));dl.setAttribute('x2',sx(dS));dl.setAttribute('y1',sy(1));dl.setAttribute('y2',Y0);
+ var pt=document.getElementById('pt');pt.setAttribute('x',sx(dS));pt.setAttribute('y',sy(1)-9);
+})();
+</script>
+</div></body></html>

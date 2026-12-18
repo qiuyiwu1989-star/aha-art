@@ -1,8 +1,9 @@
 <!doctype html>
 <html lang="zh-CN"><head>
+<script src="/js/imgguard.js"></script>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>原型 · 一画入魂 · aha</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400;500;600&family=Noto+Sans+SC:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400;500;600&family=Noto+Sans+SC:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root{--serif:"Noto Serif SC",serif;--sans:"Noto Sans SC",system-ui,sans-serif;--mono:"JetBrains Mono",monospace}
   *{box-sizing:border-box;margin:0;padding:0}
@@ -42,6 +43,16 @@
   .backbar{position:fixed;top:12px;left:12px;z-index:30;display:flex;gap:7px}
   .backbar a{font-family:var(--mono);font-size:11px;color:#3a2c1c;background:rgba(243,238,226,.82);border-radius:999px;padding:6px 11px;text-decoration:none}
   .loading{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;color:#caa46a;font-family:var(--mono);z-index:20}
+  /* 移动端:画放上半屏(绝不出框),画外音落下半屏,互不遮挡 */
+  @media(max-width:600px){
+    .scene .art{top:34%;left:50%;max-width:88vw;max-height:46vh}
+    @keyframes kb{from{transform:translate(-50%,-50%) scale(1)}to{transform:translate(-50%,-50.5%) scale(1.04)}}
+    .scene .cap{padding:0 22px calc(28px + env(safe-area-inset-bottom,0px))}
+    .scene .voice{font-size:clamp(19px,5.6vw,27px);max-width:100%;line-height:1.5}
+    .scene .by{margin-top:12px}.scene .go{margin-top:14px}
+    .counter{top:4%;left:18px}.htag{top:4%;font-size:15px}
+    .dots{right:8px;gap:6px}.hint{bottom:10px;font-size:10px}
+  }
 </style></head>
 <body><div style="text-align:center;font-size:11px;opacity:.65">首页样式预览 · 精选作品样本</div>
 <div class="backbar"><a href="museum.html">现版</a><a href="museum-hero-chroma.html">色谱</a><a href="museum-hero-portal.html">中庭</a></div>
@@ -56,8 +67,8 @@
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
 function mTitle(t){if(!t)return '无题';t=String(t).replace(/\.(jpe?g|png|webp|gif|tiff?|bmp|jfif)$/i,'').replace(/[_]+/g,' ').trim();return t||'无题';}
 function imgT(w,px){const f=(w&&w.file)||'';px=px||1200;
-  if(/myqcloud\.com/i.test(f))return f+'?imageMogr2/thumbnail/'+px+'x/format/webp/quality/85';
-  if(/(^|\/)img\/[^?]*\.(jpe?g|png)$/i.test(f))return f.replace(/\.(jpe?g|png)$/i,'.t720.webp');
+  if(/myqcloud\.com/i.test(f))return f+'?imageMogr2/thumbnail/'+px+'x/quality/85';
+  if(/(^|\/)img\/[^?]*\.(jpe?g|png)$/i.test(f))return f+'?imageMogr2/thumbnail/'+px+'x/quality/82';
   return (w&&w.thumb)||f;}
 function hexOf(c){if(c&&c.hex)return c.hex;if(c&&typeof c.h==='number')return 'hsl('+c.h+','+Math.round((c.s||.4)*60)+'%,'+Math.round((c.v||.5)*45+15)+'%)';return '#3a3026';}
 const VOICE={WV1:['只要看得够久够诚,真实会自己显形。','画家把眼睛全交给了世界,几乎不肯加一笔自己。'],WV2:['个人退到最后,留下图像本该有的庄严。','它不为某个人画,而为一种秩序、一种共同的信仰。'],WV3:['寥寥几笔,画的不是眼前之物,是胸中那口气。','留白处最响,没画的地方才是画的全部。'],WV4:['物的轮廓被光融化,剩下一次呼吸般的观看。','它抓住的,是光落进眼睛的那一瞬。'],WV5:['颜色与笔触都在喊,它先于理智抵达你。','世界在这里,是按情绪重新捏过形状的。'],WV6:['这里没有故事,只有结构在低声说话。','退回到点线色块本身:形式即是内容。']};
@@ -71,6 +82,7 @@ Promise.all([
   fetch('data/work_colors.json').then(r=>r.json()).catch(()=>({}))
 ]).then(([d,COL])=>{
    let W=(d.works||[]).filter(w=>w.file&&w.wv);
+   W.forEach(w=>{const c=COL[w.work_id];if(c)w.color=c;});          // 取色氛围底用真实主色
    // 确定性洗牌取 40 幅,尽量跨世界观
    W.sort((a,b)=>(Math.abs(hash(a.file))%9973)-(Math.abs(hash(b.file))%9973));
    SEQ=W.slice(0,40);

@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="zh-CN"><head>
+<link rel="preload" href="/cat/home" as="fetch" crossorigin="anonymous">
 <script src="/js/aha-request.js"></script>
 <script src="/js/aha-images.js"></script>
 <script src="/js/imgguard.js"></script>
@@ -9,7 +10,7 @@
 <link rel="preconnect" href="https://aha-1254041526.cos.ap-shanghai.myqcloud.com" crossorigin/>
 <link rel="dns-prefetch" href="//aha-1254041526.cos.ap-shanghai.myqcloud.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'"/>
 <link href="css/aha-frames.css" rel="stylesheet"/>
 <script src="js/frames.js"></script>
 <style>
@@ -23,11 +24,14 @@
   .hero .name{font-family:var(--serif);font-size:clamp(30px,6vw,52px);font-weight:700;letter-spacing:.02em;line-height:1.05}.hero .name .d{color:var(--gold)}
   .hero .slogan{font-family:var(--serif);font-size:clamp(14px,3vw,18px);color:var(--gold);margin-top:8px}
   .topnav{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-start;margin:16px 0 0}
+  .twin{display:flex;gap:4px;justify-content:center;background:rgba(255,255,255,.5);border:1px solid rgba(40,30,15,.12);border-radius:999px;padding:4px;width:max-content;margin:0 auto 14px}
+  .twin a,.twin span{font-family:var(--mono);font-size:12.5px;padding:7px 16px;border-radius:999px;text-decoration:none;color:var(--ink-soft);white-space:nowrap}
+  .twin .on{background:var(--frame);color:#f3eee2}.twin a:hover{color:var(--gold)}
   .topnav a{font-family:var(--mono);font-size:11.5px;color:var(--ink-soft);background:rgba(255,255,255,.55);border:1px solid rgba(40,30,15,.12);border-radius:999px;padding:5px 13px;text-decoration:none;cursor:pointer}
   .topnav a:hover{background:var(--frame);color:#f3eee2}.topnav a.gold{color:var(--gold);border-color:var(--gold)}.topnav a.gold:hover{background:var(--gold);color:#fff}
   /* 今日封面 · 大刊式 hero */
   .cover{position:relative;border-radius:16px;overflow:hidden;height:clamp(360px,60vh,620px);background:#1a1510;margin-top:6px;box-shadow:0 30px 60px -30px rgba(40,28,12,.5);cursor:pointer}
-  .cover .cv-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.05);animation:cvkb 26s ease-in-out infinite alternate}
+  .band{content-visibility:auto;contain-intrinsic-size:auto 240px}.cover .cv-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.05);animation:cvkb 26s ease-in-out infinite alternate}
   @keyframes cvkb{from{transform:scale(1.04)}to{transform:scale(1.12) translate(-1.5%,-1.5%)}}
   .cover .cv-scrim{position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,7,4,.85) 0%,rgba(10,7,4,.28) 40%,rgba(10,7,4,.04) 66%,rgba(10,7,4,.3) 100%)}
   .cover .cv-top{position:absolute;top:18px;left:22px;right:22px;display:flex;justify-content:space-between;align-items:center;z-index:2}
@@ -423,9 +427,10 @@
   .card.lab.lab-force{background:linear-gradient(120deg,#241a3a,#6e2a3e 82%)}
   .card.lab.lab-force:before{content:"";position:absolute;inset:0;z-index:0;
     background:repeating-linear-gradient(118deg,transparent,transparent 13px,rgba(255,180,150,.13) 13px,rgba(255,180,150,.13) 15px)}
+@media(prefers-reduced-motion:reduce){.cover .cv-img{animation:none}}
 </style>
 <script src="/js/aha-app.js" defer></script></head><body data-no-top>
-<div id="app"></div>
+<div id="app"><div class="wrap" role="status" style="min-height:70vh;padding-top:80px"><h1>人类美术馆</h1><p style="margin-top:16px">正在为你挂画…</p><div style="margin-top:24px;height:40vh;border-radius:16px;background:rgba(255,255,255,.2)"></div></div></div>
 <div class="lb" id="lb"><span class="x" onclick="closeLb()">✕</span><div class="box" id="lbbox"></div></div>
 <div class="toast" id="toast"></div>
 <script src="js/cloud.js"></script>
@@ -453,9 +458,9 @@ function shareProfile(){
   else {try{prompt('复制下面这段分享',txt);}catch(e){}}
 }
 // 逛展核心 = 4 种结构性走法 + 2 个最好玩的(漂流 / 以色觅画),都摆在台面上
-const FORMS=[['salon','🖼 沙龙墙'],['corridor','🚶 长廊'],['floor','🗺 平面'],['dwell','🔎 专注单幅'],['drift','🌊 漂流'],['chroma','🎨 以色觅画']];
+const FORMS=[['salon','沙龙墙'],['corridor','长廊'],['floor','平面'],['dwell','专注单幅'],['drift','漂流'],['chroma','以色觅画']];
 // 更多玩法 = 其余装置式交互,一个没删,都在下拉里一键可达
-const MORE_FORMS=[['fog','🌫 雾中之馆'],['dial','🎛 情绪方向盘'],['versus','⚖ 二选一'],['eastwest','🌏 东西对望'],['artist','🧑‍🎨 按艺术家'],['vad','🧭 情绪坐标'],['fingerprint','📐 风格指纹']];
+const MORE_FORMS=[['fog','雾中之馆'],['dial','情绪方向盘'],['versus','二选一'],['eastwest','东西对望'],['artist','按艺术家'],['vad','情绪坐标'],['fingerprint','风格指纹']];
 const FORM_NAME=Object.fromEntries(FORMS.concat(MORE_FORMS));
 const AX7=['构图','空间','造型','光影','色彩','笔触','边缘'];
 const POLES7={构图:['均衡','动势'],空间:['平面','纵深'],造型:['消融','扎实'],光影:['柔和','强烈'],色彩:['沉郁','明艳'],笔触:['隐没','显露'],边缘:['柔化','硬朗']};
@@ -614,7 +619,7 @@ function nearestArtists(cx,cy,k){
   arr.sort((p,q)=>p.d-q.d);return arr.slice(0,k);
 }
 function buildProWorlds(best){const box=document.getElementById('proworlds');if(!box)return;
-  box.innerHTML=Object.keys(WVN).map(k=>`<div class="pw${k===best?' on':''}" onclick="proEnterHall('${k}')"><div class="pw-n">${WVN[k]}</div><div class="pw-c">${section(k).count} 幅</div></div>`).join('');
+  box.innerHTML=Object.keys(WVN).map(k=>`<div class="pw${k===best?'on':''}" onclick="proEnterHall('${k}')"><div class="pw-n">${WVN[k]}</div><div class="pw-c">${section(k).count} 幅</div></div>`).join('');
 }
 function proEnterHall(k){try{sessionStorage.setItem('aha_seen_prologue','1');}catch(e){}go('wv:'+k);}
 function proEnter(){route();}
@@ -663,8 +668,12 @@ function coverWork(){if(HOME.cover)return HOME.cover;if(!WORKS.length)return nul
   const pool=WORKS.filter(w=>(w.quality||0)>=0.85);const P=pool.length?pool:WORKS;   // 封面是门面:只从高质量里选
   const d=new Date();const seed=Math.abs(hash(d.getFullYear()+'-'+d.getMonth()+'-'+d.getDate()+'-'+d.getHours()));  // 每小时一张
   return P[seed%P.length];}
-function coverHTML(w){if(!w)return '';const t=String(w.title||'无题').replace(/\.(jpe?g|png|webp|gif|tiff?|bmp|jfif)$/i,'').replace(/[_]+/g,' ').trim()||'无题';
-  return `<img class="cv-img" fetchpriority="high" decoding="async" src="${imgT(w,1400)}" alt="">
+function coverHTML(w){if(!w)return '';const t=String(w.title||'无题').replace(/\.(jpe?g|png|webp|gif|tiff?|bmp|jfif)$/i,'').replace(/[_]+/g,'').trim()||'无题';
+  const full=imgT(w,1100), compact=imgT(w,640);
+  const responsive=compact!==full
+    ? ` srcset="${esc(compact)} 640w, ${esc(full)} 1100w" sizes="(max-width: 560px) 640px, 1100px"`
+    : '';
+  return `<img class="cv-img" fetchpriority="high" decoding="async" src="${esc(full)}"${responsive} alt="">
     <div class="cv-scrim"></div>
     <div class="cv-top"><span class="cv-name">人类美术馆<b>.</b></span><span class="cv-tag">今日封面 · COVER</span></div>
     <div class="cv-cap"><div class="cv-voice">「${esc(readLine(w))}」</div>
@@ -684,7 +693,7 @@ const app=document.getElementById('app');
 // #1 换种逛法:固定右缘的横向切换器(替代原 entryrow)
 function buildEntrySwitch(){
   if(document.getElementById('entryswitch'))return;
-  const opts=[['museum-hero-reel.html','🎬 一画入魂'],['museum-hero-chroma.html','🌈 色谱长河'],['museum-hero-spotlight.html','🔦 光标寻画'],['museum-hero-3d.html','🏛 3D 中庭']];
+  const opts=[['museum-hero-reel.html','一画入魂'],['museum-hero-chroma.html','色谱长河'],['museum-hero-spotlight.html','光标寻画'],['museum-hero-3d.html','3D 中庭']];
   const el=document.createElement('div');el.id='entryswitch';
   el.innerHTML=`<div class="es-panel">${opts.map(o=>`<a href="${o[0]}">${esc(o[1])}</a>`).join('')}</div><div class="es-tab" id="esTab"><span class="es-ic">⇄</span><span class="es-lb">换种入馆</span></div>`;
   document.body.appendChild(el);
@@ -692,7 +701,7 @@ function buildEntrySwitch(){
   document.addEventListener('click',e=>{if(!el.contains(e.target))el.classList.remove('open');});
 }
 // #4 阅读小助理:固定右下角,留你的阅读足迹(继续上次 + 最近看过)
-function _rbTitle(w){return String(w.title||'无题').replace(/\.(jpe?g|png|webp|gif|tiff?|bmp|jfif)$/i,'').replace(/[_]+/g,' ').trim().slice(0,18)||'无题';}
+function _rbTitle(w){return String(w.title||'无题').replace(/\.(jpe?g|png|webp|gif|tiff?|bmp|jfif)$/i,'').replace(/[_]+/g,'').trim().slice(0,18)||'无题';}
 function buildReadbot(){
   if(document.getElementById('readbot'))return;
   const el=document.createElement('div');el.id='readbot';
@@ -702,7 +711,7 @@ function buildReadbot(){
   let recent=[];try{recent=JSON.parse(localStorage.getItem('aha_recent')||'[]');}catch(e){}
   recent.slice(0,4).forEach(f=>{const w=byFile[f]||byFile[decodeURIComponent(f)];if(w)items+=`<a class="rb-item" href="art.html?w=${encodeURIComponent(w.file)}"><img loading="lazy" src="${imgT(w,120)}"><div><div class="t">${esc(_rbTitle(w))}</div><div class="s">${esc(w.artist||'佚名')}</div></div></a>`;});
   const body=items||`<div class="rb-empty">还没有阅读记录。<br>走近任意一幅画、读过它,这里就会记下你的足迹。</div>`;
-  el.innerHTML=`<div class="rb-btn" id="rbBtn"><span class="dot"></span><span class="rb-ic">📖</span><span class="rb-lb">阅读小助理</span></div>
+  el.innerHTML=`<div class="rb-btn" id="rbBtn"><span class="dot"></span><span class="rb-ic"></span><span class="rb-lb">阅读小助理</span></div>
     <div class="rb-panel"><div class="rb-h">你的阅读足迹</div><div class="rb-sub">逛过、读过的画,在这里留个底。</div>${body}<div class="rb-foot"><a href="me.html">完整阅读记录 →</a></div></div>`;
   document.body.appendChild(el);
   el.querySelector('#rbBtn').onclick=(e)=>{e.stopPropagation();el.classList.toggle('open');};
@@ -711,10 +720,10 @@ function buildReadbot(){
 
 function lobby(){
   const cw=coverWork();
-  let h=`<div class="wrap">`;
+  let h=`<div class="wrap"><div class="twin"><span class="on">人类美术馆</span><a href="aiac-museum.html">AIAC 美术馆</a></div>`;
   h+= cw ? `<div class="cover" id="cover" onclick="location.href='art.html?w=${encodeURIComponent(cw.file)}'">${coverHTML(cw)}</div>`
          : `<div class="hero"><div class="name">人类美术馆<span class="d">.</span></div><div class="slogan">让美,来找你。</div></div>`;
-  h+=`<div class="topnav" style="margin-top:18px"><a class="gold" href="kg-foryou.html">✦ 为你生成</a><a href="artists.html">艺术家</a><a href="frame.html">🖼️ 相框</a><a href="kg-system.html">知识图谱</a><a href="kg-compile-v2.html">意图编译器</a><a href="me.html">❤ 我的</a><a href="architecture.html">产品架构</a></div>`;
+  h+=`<div class="topnav" style="margin-top:18px"><a class="gold" href="kg-foryou.html">✦ 为你生成</a><a href="artists.html">艺术家</a><a href="frame.html">相框</a><a href="kg-system.html">知识图谱</a><a href="kg-compile-v2.html">意图编译器</a><a href="me.html"> 我的</a><a href="architecture.html">产品架构</a></div>`;
   if(!hasTaste())h+=`<div class="testcta" onclick="prologue()"><span class="tc-i">✦</span><span class="tc-t"><b>30 秒,测出你的审美门派</b><span class="tc-sub">凭直觉选几幅画,看看你落在哪个世界观、本命画家是谁 · 也可以直接逛</span></span><span class="tc-go">开始 →</span></div>`;
   h+=`<div id="bands"></div></div>`;
   app.innerHTML=h;applyScroll();
@@ -730,36 +739,36 @@ function lobby(){
     fy.length?fy.slice(0,14).map(workCard).concat([hallCard('foryou','看全部为你','✦',fy,'✦')]):[emptyCard('点开几幅、心动几下,aha 就懂你了')]);
   B.appendChild(fyBand);
   loadForyouBand(fyBand);
-  // 📻 智能相框电台:被动看画,换台=换口味权重(接 next_frame reward 内核)
+  // 智能相框电台:被动看画,换台=换口味权重(接 next_frame reward 内核)
   // 每台配一张代表作背景:按"调性"映到某个世界观区,取该区里一幅有代表性的画
   const radioChs=[['','顺心台','跟着你的口味重心 × 惊奇带','WV4'],['calm','安静台','偏低唤醒,夜里也好看','WV3'],['masters','名作台','偏高品质名作','WV1'],['explore','探索台','故意带你出门换换眼睛','WV6'],['surprise','惊喜台','死磕你的惊奇带','WV5']];
   const chCover=(wv)=>{const ws=byWV[wv]||WORKS;if(!ws.length)return null;return ws[Math.abs(hash('radio'+wv))%ws.length];};
-  B.appendChild(band('📻 智能相框 · 电台','被动看画 · 双击收藏 · 换台换口味',
+  B.appendChild(band('智能相框 · 电台','被动看画 · 双击收藏 · 换台换口味',
     radioChs.map(([ch,n,cd,wv])=>{const el=document.createElement('a');el.className='card link';el.href='frame.html'+(ch?('?ch='+ch):'');el.style.textDecoration='none';const cv=chCover(wv);
       el.innerHTML=`${cv?`<div class="bg"><img loading="lazy" src="${imgT(cv)}"></div>`:''}<div class="grad"></div><div class="c"><div class="n">${esc(n)}</div><div class="cd">${esc(cd)}</div></div>`;return el;})));
   // 特展(图谱切片自动策)
   const sps=_SPECIALS.filter(s=>s.public!==false).map(s=>{const ws=specialWorks(s);return hallCard('sp:'+s.id,s.title,'主题精选 · '+(s.note||'').slice(0,12),ws,'特展');});
   const spBand=band('特展 · 临时','主题精选',sps);spBand.hidden=!sps.length;B.appendChild(spBand);_refreshExtras=()=>{if(!B.isConnected)return;const cards=_SPECIALS.filter(s=>s.public!==false).map(s=>hallCard('sp:'+s.id,s.title,'主题精选',specialWorks(s),'特展'));spBand.hidden=!cards.length;fillBand(spBand,cards);loadForyouBand(fyBand);};
   // 主题展(后台 dashboard 策划的 collections,DB 驱动,异步)
-  const ob=band('🏛 主题展 · 策展人',`后台策划的主题展,可在数据后台增删`,[emptyCard('加载中…')]);B.appendChild(ob);
+  const ob=band('主题展 · 策展人',`后台策划的主题展,可在数据后台增删`,[emptyCard('加载中…')]);B.appendChild(ob);
   CAT('exhibitions').then(d=>{const cards=(d.exhibitions||[]).map(collCard);fillBand(ob,cards.length?cards:[emptyCard('还没有主题展——去后台策一个')]);}).catch(()=>fillBand(ob,[emptyCard('暂不可用')]));
   // 热门(异步)
-  const hb=band('🔥 热门',`大家最常驻足的画与展厅`,[emptyCard('加载中…')]);B.appendChild(hb);
-  if(window.AHA)AHA.hot().then(d=>{const cards=[];(d.halls||[]).forEach(x=>{const ex=exhibit(x.hall);if(ex)cards.push(hallCard(x.hall,ex.title,x.c+' 次驻足',ex.works,'热'));});
+  const hb=band('热门',`大家最常驻足的画与展厅`,[emptyCard('加载中…')]);B.appendChild(hb);
+  if(window.AHA)AHA.hot().then(d=>{const cards=[];(d.halls||[]).forEach(x=>{const ex=exhibit(x.hall);if(ex)cards.push(hallCard(x.hall,ex.title,x.c+'次驻足',ex.works,'热'));});
     (d.works||[]).forEach(x=>{const w=byFile[x.file];if(w)cards.push(workCard(w));});
     fillBand(hb,cards.length?cards:[emptyCard('还没有热度——你就是第一个逛的人')]);}).catch(()=>fillBand(hb,[emptyCard('热门暂不可用')]));
   // 策展人(我的展 + 占位)
-  const cb=band('🧑‍🎨 策展人之声',`你已公开展出的展在这;审核中/未公开的在「我的展」`,[emptyCard('加载中…')]);B.appendChild(cb);
+  const cb=band('策展人之声',`你已公开展出的展在这;审核中/未公开的在「我的展」`,[emptyCard('加载中…')]);B.appendChild(cb);
   if(window.AHA)AHA.myExhibitions().then(d=>{const cards=(d.items||[]).filter(ex=>ex.approved).map(ex=>{const ws=(ex.work_ids||[]).map(f=>byFile[f]).filter(Boolean);const _el=hallCard('','',ex.title,ws,'我策',ex.work_ids);_el.onclick=()=>location.href='curate.html?ex='+encodeURIComponent(ex.id);return _el;});
     cards.push(addCard());fillBand(cb,cards);}).catch(()=>fillBand(cb,[addCard()]));
   // 整馆逛法:逛的是整张图谱本身(跨所有展),不是某一个展里的画
   const labCard=(href,kind,n,cd)=>{const el=document.createElement('a');el.className='card lab '+kind;el.href=href;el.innerHTML=`<div class="lab-scrim"></div><div class="c"><div class="n">${n}</div><div class="cd">${cd}</div></div>`;return el;};
-  B.appendChild(band('🎮 互动应用 · 玩转整张图谱','把整座知识图谱、两画之间、让 AI 替你策展,都变成能上手玩的应用(点末张看全部)',[
-    labCard('kg-galaxy.html','lab-glow','✨ 会发光的艺术史','654 条师承与影响连成星图,点亮一个名字,看它照亮了谁'),
-    labCard('kg-system.html','lab-graph','🕸 整个知识体系全图','一台会拿真迹检验自己、猜错就改的引擎——一张图看全(结构 + 突破 + 平台)'),
-    labCard('wander-talk.html','lab-talk','💬 对话策展','用一句话,让 AI 从全馆为你策一组画'),
-    labCard('kg-forces.html','lab-force','🌀 艺术史的动力学','关系力 × 语境力 × 偶然——看风格是被什么推着长出来的'),
-    labCard('apps.html','lab-all','🎮 全部互动应用 →','双画对读 / 潜空间 / 母题之河 / 对话策展…… 都在互动应用中心')
+  B.appendChild(band('互动应用 · 玩转整张图谱','把整座知识图谱、两画之间、让 AI 替你策展,都变成能上手玩的应用(点末张看全部)',[
+    labCard('kg-galaxy.html','lab-glow','会发光的艺术史','654 条师承与影响连成星图,点亮一个名字,看它照亮了谁'),
+    labCard('kg-system.html','lab-graph','整个知识体系全图','一台会拿真迹检验自己、猜错就改的引擎——一张图看全(结构 + 突破 + 平台)'),
+    labCard('wander-talk.html','lab-talk','对话策展','用一句话,让 AI 从全馆为你策一组画'),
+    labCard('kg-forces.html','lab-force','艺术史的动力学','关系力 × 语境力 × 偶然——看风格是被什么推着长出来的'),
+    labCard('apps.html','lab-all','全部互动应用 →','双画对读 / 潜空间 / 母题之河 / 对话策展…… 都在互动应用中心')
   ]));
   // 全部馆藏:Pinterest 式 append-only 瀑布(按 ar 预留高度→不跳闪;分批无限滚动)
   const allSec=document.createElement('div');allSec.className='band allband';
@@ -771,14 +780,14 @@ function lobby(){
   const colCount=()=>Math.max(2,Math.min(7,Math.floor((mason.clientWidth||900)/210)));
   function buildCols(){_colN=colCount();mason.innerHTML='';_cols=[];_ch=[];for(let i=0;i<_colN;i++){const c=document.createElement('div');c.className='mcol';mason.appendChild(c);_cols.push(c);_ch.push(0);}}
   function mTitle(t,artist){if(!t)return '';
-    t=String(t).replace(/\.(jpe?g|png|webp|gif|tiff?|bmp|jfif)$/i,'').replace(/[_]+/g,' ').trim();
+    t=String(t).replace(/\.(jpe?g|png|webp|gif|tiff?|bmp|jfif)$/i,'').replace(/[_]+/g,'').trim();
     var _CC=/^(意大利|法国|法兰西|荷兰|尼德兰|佛兰德斯|弗拉芒|德国|德意志|普鲁士|西班牙|英国|英格兰|苏格兰|爱尔兰|威尔士|美国|美利坚|俄罗斯|俄国|苏联|比利时|奥地利|瑞士|瑞典|挪威|丹麦|芬兰|波兰|希腊|葡萄牙|匈牙利|捷克|斯洛伐克|罗马尼亚|乌克兰|克罗地亚|塞尔维亚|保加利亚|日本|中国|韩国|朝鲜|印度|波斯|伊朗|土耳其|埃及|墨西哥|巴西|阿根廷|智利|加拿大|澳大利亚|新西兰|南非)/,SEP=/[\s·・,，、|/\\–-]/,segs=[];
-    if(artist){var a=String(artist).trim();if(a&&a.length>=2){t=t.split(a).join(' ');a.split(/[·・\s]+/).forEach(function(s){s=s.trim();if(s.length>=2)segs.push(s);});}}
+    if(artist){var a=String(artist).trim();if(a&&a.length>=2){t=t.split(a).join('');a.split(/[·・\s]+/).forEach(function(s){s=s.trim();if(s.length>=2)segs.push(s);});}}
     var g=0;while(g++<6){t=t.replace(new RegExp('^'+SEP.source+'+'),'');var cut=false,m=t.match(_CC);
       if(m&&(t.length===m[0].length||SEP.test(t[m[0].length]))){t=t.slice(m[0].length);cut=true;}
       else for(var i=0;i<segs.length;i++){var s=segs[i];if(t.indexOf(s)===0&&(t.length===s.length||SEP.test(t[s.length]))){t=t.slice(s.length);cut=true;break;}}
       if(!cut)break;}
-    t=t.replace(/\s{2,}/g,' ').replace(new RegExp('^'+SEP.source+'+|'+SEP.source+'+$','g'),'').trim();
+    t=t.replace(/\s{2,}/g,'').replace(new RegExp('^'+SEP.source+'+|'+SEP.source+'+$','g'),'').trim();
     if(/^(无题|untitled|无名|佚名)$/i.test(t))return '';return t;}
   function mArtist(a){a=((a||'').trim());if(!a||/佚名|待考|无名|未知|匿名|不详|无款|unknown|anonymous|untitled/i.test(a))return '';return a;}
   // 缩略图省带宽:COS 作品走腾讯云即时压缩(imageMogr2,不预生成);本地图无转换则原样。只动 <img> 显示,w.file 作为点击身份不变。
@@ -873,11 +882,29 @@ function workCard(w){const el=document.createElement('div');el.className='card w
   el.innerHTML=`<div class="bg"><img loading="lazy" decoding="async" src="${imgT(w,360)}"></div><div class="grad"></div><div class="c"><div class="n" style="font-size:13px">${esc(w.artist)}</div><div class="cd">${esc(w.title||'').slice(0,16)}</div></div>`;
   el.onclick=()=>openLb(w,WORKS);return el;}
 // 后端 reward 内核(/cat/foryou)返回的 item → 卡片:命中馆藏走 openLb,否则跳作品页
+// Try the same-size site thumbnail if a direct recommendation image fails.
+window.addEventListener('error',event=>{
+  const image=event.target;
+  if(image.tagName!=='IMG'||!image.dataset.fyFallback)return;
+  const fallback=image.dataset.fyFallback;
+  delete image.dataset.fyFallback;
+  event.stopPropagation();
+  image.src=fallback;
+},true);
 function fyItemCard(it){
   const w=byFile[it.img]||byFile[it.thumb];
   if(w)return workCard(w);
   const el=document.createElement('a');el.className='card work';el.href='work.html?id='+it.work_id;el.style.textDecoration='none';
-  el.innerHTML=`<div class="bg"><img loading="lazy" src="${it.thumb||it.img}"></div><div class="grad"></div><div class="c"><div class="n" style="font-size:13px">${esc(it.artist||'')}</div><div class="cd">${esc((it.title||'').slice(0,16))}</div></div>`;
+  const src=imgT({work_id:it.work_id,thumb:it.thumb||it.img},360);
+  el.innerHTML=`<div class="bg"><img loading="lazy" decoding="async" alt=""></div><div class="grad"></div><div class="c"><div class="n" style="font-size:13px">${esc(it.artist||'')}</div><div class="cd">${esc((it.title||'').slice(0,12))}</div></div>`;
+  const image=el.querySelector('img');
+  if(src){
+    const url=new URL(src,location.origin);
+    if(url.origin==='https://aha-1254041526.cos.ap-shanghai.myqcloud.com'&&url.pathname.startsWith('/artworks/')){
+      image.dataset.fyFallback='/img'+url.pathname+url.search;
+    }
+    image.src=src;
+  }
   return el;}
 // 用后端 reward 内核(12维μ×惊奇带×calm×质量)升级"为你"区;无档案则保留客户端兜底
 function loadForyouBand(bandEl){
@@ -888,7 +915,7 @@ function loadForyouBand(bandEl){
     window._FYREWARD=d.items.map(it=>byFile[it.img]||byFile[it.thumb]).filter(Boolean);
     const cards=d.items.slice(0,14).map(fyItemCard);
     const more=document.createElement('a');more.className='card link';more.href='#hall=foryou&form=salon';more.style.textDecoration='none';
-    more.innerHTML='<div class="grad"></div><div class="c"><div class="n">✦ 看全部为你</div><div class="cd">reward 内核精排序 · 共 '+(window._FYREWARD.length||d.items.length)+' 幅 →</div></div>';
+    more.innerHTML='<div class="grad"></div><div class="c"><div class="n">✦ 看全部为你</div><div class="cd">reward 内核精排序 · 共 '+(window._FYREWARD.length||d.items.length)+'幅 →</div></div>';
     cards.push(more);
     fillBand(bandEl,cards);
     const n=bandEl.querySelector('.band-h .n');if(n)n.textContent='reward 内核:按你的口味重心 × 惊奇带挑的'+(d.wish?'(含心愿「'+esc(d.wish.text||'')+'」)':'');
@@ -896,7 +923,7 @@ function loadForyouBand(bandEl){
 }
 function emptyCard(t){const el=document.createElement('div');el.className='empty';el.textContent=t;return el;}
 function collCard(c){const el=document.createElement('div');el.className='card';
-  el.innerHTML=`<div class="bg">${c.cover?`<img loading="lazy" src="${c.cover}">`:''}</div><div class="grad"></div><div class="c"><div class="n">${esc(c.name)}</div><div class="cd">${(c.count||0)+' 幅'}${c.desc?' · '+esc(String(c.desc).slice(0,12)):''}</div></div>`;
+  el.innerHTML=`<div class="bg">${c.cover?`<img loading="lazy" src="${c.cover}">`:''}</div><div class="grad"></div><div class="c"><div class="n">${esc(c.name)}</div><div class="cd">${(c.count||0)+'幅'}${c.desc?'· '+esc(String(c.desc).slice(0,12)):''}</div></div>`;
   el.onclick=()=>openCollection(c);return el;}
 function openCollection(c){window._collectionTitle=c.name;go('collection:'+c.id);}
 function addCard(){const el=document.createElement('div');el.className='card hall add';el.innerHTML='<div class="c"><div class="n">＋ 策一个展</div><div class="cd">进任意展厅 → 存为展</div></div>';el.onclick=()=>go('wv:WV3');return el;}
@@ -912,7 +939,7 @@ function renderHall(ex,form){
      <div class="right"><span class="save" onclick="saveHall(${JSON.stringify(ex.title).replace(/"/g,'&quot;')})">＋ 存为展</span>
        <span style="font-family:var(--mono);font-size:10.5px;color:var(--ink-mute)">逛法</span>
        <div class="forms">${FORMS.map(([f,n])=>`<button class="${f===form?'on':''}" onclick="setForm('${f}')">${n}</button>`).join('')}</div>
-       <select class="wsel" onchange="if(this.value)setForm(this.value)">${[['','🎲 更多玩法…']].concat(MORE_FORMS).map(([v,n])=>`<option value="${v}"${v===form?' selected':''}>${n}</option>`).join('')}</select></div>
+       <select class="wsel" onchange="if(this.value)setForm(this.value)">${[['','更多玩法…']].concat(MORE_FORMS).map(([v,n])=>`<option value="${v}"${v===form?'selected':''}>${n}</option>`).join('')}</select></div>
    </div>${ex.note?`<div class="curnote">"${esc(ex.note)}"${ex.type==='wv'?` · <a href="kg-worldview-region.html?id=${ex.key}" style="font-style:normal;font-family:var(--mono);font-size:11px;color:var(--gold);text-decoration:none">看区志 →</a>`:''}</div>`:''}</div>
    <div class="stagewrap" id="stage"></div>`;
   app.innerHTML=h;applyScroll();window._hallWorks=ex.works;
@@ -928,7 +955,7 @@ function renderHall(ex,form){
 function saveHall(title){
   const ws=(window._hallWorks||[]).map(w=>w.file);
   if(!ws.length){toast('展厅是空的');return;}
-  const name=prompt('给这个展起个名字:',title+' · 我的精选');if(name==null)return;
+  const name=prompt('给这个展起个名字:',title+'· 我的精选');if(name==null)return;
   if(!window.AHA){toast('需要服务器');return;}
   AHA.saveExhibition(name,'',ws,false).then(d=>{if(d.ok)toast('已存为「'+name+'」,在大厅「策展人之声」可见');else toast('保存失败');});
 }
@@ -969,7 +996,7 @@ function formFloor(stage,works){const box=document.createElement('div');box.clas
 function hash(s){let h=0;for(let k=0;k<s.length;k++)h=(h*31+s.charCodeAt(k))|0;return h;}
 
 // ============ 更多逛法:同一批 works,不同交互 ============
-// 🌊 漂流:从这批画里随机起步,每次"漂"到空间上最近的、还没看过的一幅
+// 漂流:从这批画里随机起步,每次"漂"到空间上最近的、还没看过的一幅
 function formDrift(stage,works){
   if(!works.length){stage.innerHTML='<div class="mempty">这个展里还没有画</div>';return;}
   const pool=works.slice();let seen=new Set(),cur=pool[Math.abs(hash(pool[0].file+pool.length))%pool.length];
@@ -978,14 +1005,14 @@ function formDrift(stage,works){
   stage.appendChild(box);
   const img=box.querySelector('.dr-img'),t=box.querySelector('.dr-t'),v=box.querySelector('.dr-v');
   function show(w){cur=w;seen.add(w.file);img.style.opacity=0;
-    setTimeout(()=>{img.src=imgT(w);img.style.opacity=1;t.textContent=(w.title||'无题')+' · '+w.artist;v.textContent=readLine(w);},180);
+    setTimeout(()=>{img.src=imgT(w);img.style.opacity=1;t.textContent=(w.title||'无题')+'· '+w.artist;v.textContent=readLine(w);},180);
     if(window.AHA)AHA.event('open',{target_type:'work',target_id:w.file,x:w.x,y:w.y});}
   function next(){let cand=pool.filter(o=>!seen.has(o.file));if(!cand.length){seen=new Set([cur.file]);cand=pool.filter(o=>o.file!==cur.file);}
     if(!cand.length)return;let b=cand[0],bd=1e9;cand.forEach(o=>{const d=Math.hypot(o.x-cur.x,o.y-cur.y);if(d<bd){bd=d;b=o;}});show(b);}
   box.onclick=()=>next();img.onclick=e=>{e.stopPropagation();openLb(cur,works);};
   show(cur);
 }
-// 🔎 专注单幅:一次只看一幅,顺着这批画逐幅深看
+// 专注单幅:一次只看一幅,顺着这批画逐幅深看
 function formDwell(stage,works){
   if(!works.length){stage.innerHTML='<div class="mempty">这个展里还没有画</div>';return;}
   let i=0;const box=document.createElement('div');box.className='mdwell';
@@ -993,13 +1020,13 @@ function formDwell(stage,works){
   stage.appendChild(box);
   const img=box.querySelector('.dw-img'),idx=box.querySelector('.dw-idx'),t=box.querySelector('.dw-t'),a=box.querySelector('.dw-a'),v=box.querySelector('.dw-v'),go=box.querySelector('.dw-go');
   function show(){const w=works[i];img.style.opacity=0;setTimeout(()=>{img.src=imgT(w);img.style.opacity=1;},150);
-    idx.textContent=(i+1)+' / '+works.length;t.textContent=w.title||'无题';a.textContent=w.artist+(w.year?' · '+w.year:'');v.textContent=readLine(w);
+    idx.textContent=(i+1)+'/ '+works.length;t.textContent=w.title||'无题';a.textContent=w.artist+(w.year?'· '+w.year:'');v.textContent=readLine(w);
     go.onclick=()=>openLb(w,works);if(window.AHA)AHA.event('open',{target_type:'work',target_id:w.file,x:w.x,y:w.y});}
   box.querySelector('.dw-next').onclick=()=>{i=(i+1)%works.length;show();};
   box.querySelector('.dw-prev').onclick=()=>{i=(i-1+works.length)%works.length;show();};
   img.onclick=()=>openLb(works[i],works);show();
 }
-// ⚖ 二选一:在这批画里两两 PK,点你更心动的那张
+// 二选一:在这批画里两两 PK,点你更心动的那张
 function formVersus(stage,works){
   if(works.length<2){stage.innerHTML='<div class="mempty">这个展至少要两幅画才能二选一</div>';return;}
   const box=document.createElement('div');box.className='mversus';
@@ -1016,8 +1043,8 @@ function formVersus(stage,works){
     h.onpointerdown=()=>{lt=setTimeout(()=>{openLb(pair[k],works);},550);};h.onpointerup=h.onpointerleave=()=>clearTimeout(lt);});
   round();
 }
-// 🎛 情绪方向盘:这批画里实际出现的情绪做成转盘,拨到哪种就只看哪种
-// 🎛 情绪方向盘:可转动的情绪罗盘(情绪按 VAD 愉悦×唤起排布),拨到哪种,哪批画从盘心绽开
+// 情绪方向盘:这批画里实际出现的情绪做成转盘,拨到哪种就只看哪种
+// 情绪方向盘:可转动的情绪罗盘(情绪按 VAD 愉悦×唤起排布),拨到哪种,哪批画从盘心绽开
 function formDial(stage,works){
   const cnt={},va={};
   works.forEach(w=>{if(!w.emo)return;(cnt[w.emo]=cnt[w.emo]||[]).push(w);
@@ -1049,7 +1076,7 @@ function formDial(stage,works){
   onView(window,'pointerup',()=>{if(!dragging)return;dragging=false;snapTo(nearestTop());});
   snapTo(0);
 }
-// 🌫 雾中之馆:整批画蒙着雾,挪到/点到哪幅,哪幅才显形
+// 雾中之馆:整批画蒙着雾,挪到/点到哪幅,哪幅才显形
 function formFog(stage,works){
   if(!works.length){stage.innerHTML='<div class="mempty">这个展里还没有画</div>';return;}
   const box=document.createElement('div');box.className='mfog';stage.appendChild(box);
@@ -1059,7 +1086,7 @@ function formFog(stage,works){
     el.onclick=()=>{if(el.classList.contains('seen'))openLb(w,works);else el.classList.add('seen');};
     box.appendChild(el);});
 }
-// 🧑‍🎨 按艺术家:把这批画按作者分成一面面"个人小墙"
+// 按艺术家:把这批画按作者分成一面面"个人小墙"
 function formArtist(stage,works){
   if(!works.length){stage.innerHTML='<div class="mempty">这个展里还没有画</div>';return;}
   const g={};works.forEach(w=>{(g[w.artist]=g[w.artist]||[]).push(w);});
@@ -1073,8 +1100,8 @@ function formArtist(stage,works){
     box.appendChild(sec);});
   stage.appendChild(box);
 }
-// 🧭 情绪坐标:用 VAD 的 愉悦×唤起 摆一张情绪平面(区别于世界观平面)
-// 🧭 情绪坐标:愉悦×唤起平面,拖动在画上框一片情绪,框中的画落进下方的盘子
+// 情绪坐标:用 VAD 的 愉悦×唤起 摆一张情绪平面(区别于世界观平面)
+// 情绪坐标:愉悦×唤起平面,拖动在画上框一片情绪,框中的画落进下方的盘子
 function formVad(stage,works){
   const has=works.filter(w=>w.vad&&w.vad.v!=null&&w.vad.a!=null);
   if(!has.length){stage.innerHTML='<div class="mempty">这个展的画还没有情绪坐标</div>';return;}
@@ -1086,7 +1113,7 @@ function formVad(stage,works){
   stage.appendChild(box);
   const plot=box.querySelector('#vplot'),rect=box.querySelector('#vrect'),th=box.querySelector('#vth'),trow=box.querySelector('#vtrow');
   const pts=has.map(w=>{const e=document.createElement('div');e.className='vad-pt';e.style.left=(w.vad.v*100)+'%';e.style.top=((1-w.vad.a)*100)+'%';
-    e.innerHTML=`<img loading="lazy" src="${imgT(w)}">`;e.title=(w.title||'无题')+' · '+w.artist;e.onclick=()=>openLb(w,works);plot.appendChild(e);return {w,el:e,fx:w.vad.v,fy:1-w.vad.a};});
+    e.innerHTML=`<img loading="lazy" src="${imgT(w)}">`;e.title=(w.title||'无题')+'· '+w.artist;e.onclick=()=>openLb(w,works);plot.appendChild(e);return {w,el:e,fx:w.vad.v,fy:1-w.vad.a};});
   const miss=works.length-has.length;if(miss)box.querySelector('.vad-plotwrap').insertAdjacentHTML('beforeend',`<div class="vad-note">另有 ${miss} 幅缺情绪坐标,未显示</div>`);
   function showTray(sel){trow.innerHTML='';if(!sel.length){th.textContent='这一片里没有画 · 再拖一个框试试';return;}
     th.textContent=`框住了 ${sel.length} 幅 · 点开走近`;sel.forEach(p=>{const c=document.createElement('div');c.className='vt-card';c.innerHTML=`<img src="${imgT(p.w)}"><div class="vt-t">${esc(p.w.title||'无题')}</div>`;c.onclick=()=>openLb(p.w,works);trow.appendChild(c);});}
@@ -1100,7 +1127,7 @@ function formVad(stage,works){
     const sel=pts.filter(p=>p.fx>=l&&p.fx<=r&&p.fy>=t&&p.fy<=b),selected=new Set(sel);
     pts.forEach(p=>{const on=selected.has(p);p.el.classList.toggle('sel',on);p.el.classList.toggle('dim',!on);});showTray(sel);});
 }
-// 📐 风格指纹:一根可拖的滑杆扫过 7 大构成,这批画沿数轴实时滑到各自的位置
+// 风格指纹:一根可拖的滑杆扫过 7 大构成,这批画沿数轴实时滑到各自的位置
 function formFingerprint(stage,works){
   const have=works.filter(w=>w.lang&&AX7.every(a=>w.lang[a]!=null));
   if(!have.length){stage.innerHTML='<div class="mempty">这个展的画还没有风格指纹</div>';return;}
@@ -1110,7 +1137,7 @@ function formFingerprint(stage,works){
   stage.appendChild(box);
   const track=box.querySelector('#fptrack'),fill=box.querySelector('#fpfill'),handle=box.querySelector('#fphandle'),ticks=box.querySelector('#fpticks'),poles=box.querySelector('#fppoles'),plot=box.querySelector('#fpplot');
   const items=have.map(w=>{const el=document.createElement('div');el.className='fp-pt';el.style.top=(11+(Math.abs(hash(w.file))%78))+'%';
-    el.innerHTML=`<img loading="lazy" src="${imgT(w)}"><span class="fp-v"></span>`;el.title=(w.title||'无题')+' · '+w.artist;el.onclick=()=>openLb(w,works);plot.appendChild(el);return {w,el};});
+    el.innerHTML=`<img loading="lazy" src="${imgT(w)}"><span class="fp-v"></span>`;el.title=(w.title||'无题')+'· '+w.artist;el.onclick=()=>openLb(w,works);plot.appendChild(el);return {w,el};});
   AX7.forEach((a,i)=>{const t=document.createElement('button');t.className='fp-tick';t.textContent=a;t.onclick=()=>setDim(i);ticks.appendChild(t);});
   const last=AX7.length-1;let di=Math.max(0,AX7.indexOf('笔触'));
   let lastDim=null;function setDim(i){if(i===lastDim)return;lastDim=i;di=i;const dim=AX7[i];
@@ -1125,7 +1152,7 @@ function formFingerprint(stage,works){
   onView(window,'pointerup',()=>{drag=false;});
   setDim(di);
 }
-// 🌏 东西对望:东方 / 西方 两栏并置
+// 东西对望:东方 / 西方 两栏并置
 function formEastWest(stage,works){
   const east=works.filter(w=>w.region==='east'),west=works.filter(w=>w.region==='west');
   const box=document.createElement('div');box.className='mew';
@@ -1135,7 +1162,7 @@ function formEastWest(stage,works){
     list.forEach(w=>{const el=document.createElement('div');el.className='art';el.innerHTML=`<div class="frame"><img loading="lazy" src="${imgT(w)}"></div><div class="plate"><div class="t">${esc(w.title||'无题')}</div><div class="m">${esc(w.artist)}</div></div>`;el.onclick=()=>openLb(w,works);wall.appendChild(el);});};
   put(east,'[data-s=e]');put(west,'[data-s=w]');
 }
-// 🎨 觅色:整批画落在色环上(角=色相,半径=饱和;中心素净,外缘浓烈),拖动光束去"觅"一种颜色
+// 觅色:整批画落在色环上(角=色相,半径=饱和;中心素净,外缘浓烈),拖动光束去"觅"一种颜色
 function formChroma(stage,works){
   const have=works.filter(w=>w.color&&w.color.h!=null);
   if(!have.length){stage.innerHTML='<div class="mempty">这个展的画还没有色彩数据</div>';return;}
@@ -1146,7 +1173,7 @@ function formChroma(stage,works){
   const pts=[];
   have.forEach(w=>{const h=w.color.h,s=Math.min(1,w.color.s*1.7),rad=9+s*39,a=h*Math.PI/180;
     const e=document.createElement('div');e.className='cw-pt';e.style.left=(50+rad*Math.cos(a))+'%';e.style.top=(50+rad*Math.sin(a))+'%';
-    e.innerHTML=`<img loading="lazy" src="${imgT(w)}">`;e.title=(w.title||'无题')+' · '+w.artist;e.onclick=()=>openLb(w,works);
+    e.innerHTML=`<img loading="lazy" src="${imgT(w)}">`;e.title=(w.title||'无题')+'· '+w.artist;e.onclick=()=>openLb(w,works);
     field.appendChild(e);pts.push({h,el:e});});
   let beamH=null;
   function lite(){if(beamH==null){pts.forEach(p=>{p.el.classList.remove('dim','pop');});beam.style.opacity=0;reset.style.opacity=0;return;}
@@ -1164,7 +1191,7 @@ function formChroma(stage,works){
 // ---- 看画节奏:静观→点破→坐标 + 三扇门 + 收藏 ----
 const VOICE={WV1:['画家把眼睛全交给了世界,几乎不肯加一笔自己。','在这里,看清楚本身就是一种虔诚。','只要看得够久够诚,真实会自己显形。'],WV2:['它不为某个人画,而为一种秩序、一种共同的信仰。','程式之下,藏着一整套看待世界的敬畏。','个人退到最后,留下图像本该有的庄严。'],WV3:['寥寥几笔,画的不是眼前之物,是胸中那口气。','形似在其次——要紧的是落笔时的心境。','留白处最响,没画的地方才是画的全部。'],WV4:['它抓住的,是光落进眼睛的那一瞬。','在这里,瞬间比永恒更真。','物的轮廓被光融化,剩下一次呼吸般的观看。'],WV5:['内心的情绪被直接泼在画面上,不加掩饰。','世界在这里,是按情绪重新捏过形状的。','颜色与笔触都在喊,它先于理智抵达你。'],WV6:['退回到点线色块本身:形式即是内容。','这里没有故事,只有结构在低声说话。','它不再描摹世界,而是另起一套语法。']};
 const MOODTAIL={沉思:'一种安静在画里漫开。',空灵:'气息清透,像刚下过雨。',神秘:'有什么没说出口,留在暗处。',忧伤:'底色压着一点怅然。',孤独:'人与物都各自单独着。',虚无:'像凝视一片无边的沉默。',怀旧:'时间的味道扑面而来。',崇高:'面对它,人会安静下来。',张力:'一根弦绷着,随时会响。',热烈:'热度几乎溢出画框。',喜悦:'明朗得让人想多看一眼。',鲜活:'每一处都在轻轻跳动。',恐惧:'一种不安从画里渗出。'};
-function readLine(w){const v=VOICE[w.wv]||['一幅人类留下的画。'];const m=v[Math.abs(hash(w.file))%v.length];const t=w.emo&&MOODTAIL[w.emo]?(' '+MOODTAIL[w.emo]):'';return m+t;}
+function readLine(w){const v=VOICE[w.wv]||['一幅人类留下的画。'];const m=v[Math.abs(hash(w.file))%v.length];const t=w.emo&&MOODTAIL[w.emo]?(''+MOODTAIL[w.emo]):'';return m+t;}
 function nearestOther(w){let best=null,bd=1e9;WORKS.forEach(o=>{if(o.file===w.file)return;const d=Math.hypot(o.x-w.x,o.y-w.y);if(d<bd){bd=d;best=o;}});return best;}
 function randFrom(list,not){const a=(list||[]).filter(o=>o&&o.file!==(not&&not.file));return a.length?a[Math.floor((Date.now()/97+a.length)%a.length)]:null;}
 function door(label,w){if(!w)return '';return `<div class="door" onclick="walkTo('${encodeURIComponent(w.file)}')"><img src="${imgT(w)}"><div class="dt"><div>${label}</div><b>${esc(w.title||w.artist)}</b></div></div>`;}
@@ -1182,9 +1209,9 @@ function openLb(w){
 function walkTo(f){f=decodeURIComponent(f);const w=byFile[f];if(w){flushDwell();openLb(w,window._ctx);}}
 function toggleLike(f){f=decodeURIComponent(f);const on=!(STATE.collections||[]).includes(f);
   STATE.collections=STATE.collections||[];if(on)STATE.collections.push(f);else STATE.collections=STATE.collections.filter(x=>x!==f);
-  const heart=document.querySelector('.lb .heart');if(heart)heart.textContent=on?'❤️':'🤍';
+  const heart=document.querySelector('.lb .heart');if(heart)heart.textContent=on?'★':'☆';
   const w=byFile[f];if(window.AHA){AHA.collect(f,on);if(on)AHA.event('like',{target_type:'work',target_id:f,x:w?w.x:null,y:w?w.y:null});}
-  toast(on?'❤ 已收藏':'已取消');}
+  toast(on?'已收藏':'已取消');}
 function flushDwell(){if(curW&&openTs){const ms=Date.now()-openTs;if(window.AHA&&ms>1500)AHA.event('dwell',{target_type:'work',target_id:curW.file,x:curW.x,y:curW.y,dwell_ms:ms});openTs=0;}}
 function closeLb(){flushDwell();document.getElementById('lb').classList.remove('on');document.body.style.overflow='';}
 document.getElementById('lb').onclick=e=>{if(e.target.id==='lb')closeLb();};

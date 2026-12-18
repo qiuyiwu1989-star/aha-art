@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<script src="/js/imgguard.js"></script>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>aha · 知识体系全图 · 一台会自我检验的绘画知识引擎</title>
+<meta name="description" content="aha 把人类绘画拆成一条生成因果链,再用真实作品检验每一条断言,敢撤回猜错的。如今已长成一个网站+平台:理解一幅画 · 生成一幅画 · 懂你的眼睛。">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600&family=Noto+Sans+SC:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/aha-kit.css">
+<style>
+  /* 页面专属微调 —— 仅用 token,不重定义颜色 */
+  .hero{text-align:center;max-width:780px;margin:0 auto}
+  .hero h1{font-family:var(--serif);font-size:clamp(26px,5vw,40px);font-weight:600;line-height:1.25;margin:var(--s2) 0}
+  .hero h1 .hl{color:var(--accent)}
+  .hero .lead{font-size:var(--fz-h3);color:var(--ink-soft);line-height:1.85;margin:var(--s3) auto 0;max-width:60ch}
+  .hero .lead b{color:var(--ink);font-weight:500}
+  .hero .stats{justify-content:center;gap:var(--s4) var(--s5);margin-top:var(--s5)}
+  .hero .stat{text-align:center}
+  .seclead{text-align:center;color:var(--ink-mute);font-size:var(--fz-body);line-height:1.8;max-width:64ch;margin:0 auto var(--s4)}.seclead b{color:var(--ink-soft)}
+  .sec-h.ctr{justify-content:center;text-align:center;border:0;padding:0;margin-bottom:var(--s2);flex-direction:column;gap:2px}
+  .sec-h.ctr .t{font-family:var(--serif);font-size:var(--fz-h2);font-weight:600}
+  /* 生成因果链 */
+  .chain{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:var(--s5) var(--s4);box-shadow:var(--sh-1)}
+  .flow{display:flex;align-items:center;gap:5px;flex-wrap:wrap;justify-content:center}
+  .node{border-radius:var(--r);padding:11px 12px;text-align:center;min-width:104px;text-decoration:none;color:var(--paper);display:flex;flex-direction:column;transition:transform var(--dur) var(--ease)}
+  .node:hover{transform:translateY(-2px)}
+  .node .nn{font-family:var(--serif);font-size:14.5px;font-weight:600}.node .nd{font-size:var(--fz-label);margin-top:3px;opacity:.92}
+  .node.root{background:var(--accent)}.node.real{background:var(--green)}.node.eff{background:var(--blue)}.node.mean{background:var(--gold)}
+  .flow .ar{font-family:var(--serif);font-size:20px;color:var(--ink-faint)}
+  .emerge{margin-top:var(--s4);text-align:center;font-size:var(--fz-small);color:var(--ink-soft);background:var(--accent-soft);border-radius:var(--r);padding:var(--s3) var(--s4);line-height:1.7}.emerge b{color:var(--accent)}.emerge a{color:var(--accent);font-weight:600;text-decoration:none}
+  /* 突破:断言→测量闭环 */
+  .bk{background:var(--accent-soft);border-radius:var(--r-lg);padding:var(--s5) var(--s4);box-shadow:var(--sh-1)}
+  .loop{display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap}
+  .lp{background:var(--card);border:1px solid var(--accent-line);border-radius:var(--r);padding:9px 13px;text-align:center;font-size:var(--fz-small);color:var(--ink-mute);min-width:96px}
+  .lp b{display:block;font-family:var(--serif);font-size:14px;color:var(--ink);font-weight:600}
+  .lp.hot{background:var(--accent);border-color:var(--accent);color:var(--paper)}.lp.hot b{color:var(--paper)}
+  .loop .la{font-size:17px;color:var(--accent)}
+  .prc .pn{font-family:var(--mono);font-size:var(--fz-small);color:var(--rej);margin:6px 0;font-weight:500;font-variant-numeric:tabular-nums}
+  .prc .pp{font-size:var(--fz-small);color:var(--ink-mute);line-height:1.65}.prc .pp a{color:var(--accent);text-decoration:none}
+  .bkline{text-align:center;font-family:var(--serif);font-size:var(--fz-h3);color:var(--ink);margin-top:var(--s4);line-height:1.75}.bkline b{color:var(--accent)}
+  /* 能力 / 实体 / 入口卡内 */
+  .cap .ct{font-family:var(--serif);font-size:var(--fz-h3);font-weight:600}
+  .cap .cq{font-family:var(--mono);font-size:var(--fz-label);color:var(--ink-faint);letter-spacing:.08em;text-transform:uppercase;margin-top:2px}
+  .cap .cd{font-size:var(--fz-small);color:var(--ink-mute);line-height:1.65;margin-top:var(--s2)}
+  .cap .cgo{font-family:var(--mono);font-size:var(--fz-tiny);color:var(--accent);margin-top:var(--s3)}
+  .cap [data-ic]{color:var(--accent)}
+  .ent{text-align:center}
+  .ent .en{font-family:var(--serif);font-size:30px;font-weight:600;color:var(--accent);font-variant-numeric:tabular-nums;line-height:1.1}
+  .ent .et{font-family:var(--serif);font-size:var(--fz-h3);font-weight:600;margin-top:2px}
+  .ent .ed{font-size:var(--fz-tiny);color:var(--ink-mute);margin-top:var(--s1);line-height:1.55}
+  .ribbon{display:flex;flex-wrap:wrap;justify-content:center;gap:var(--s2)}
+  .ribbon a{display:inline-flex;align-items:center;gap:6px;font-size:var(--fz-small);color:var(--ink-soft);background:var(--card);border:1px solid var(--line);border-radius:var(--r-pill);padding:8px 16px;text-decoration:none;transition:border-color var(--dur) var(--ease),color var(--dur) var(--ease)}
+  .ribbon a:hover{border-color:var(--accent);color:var(--accent)}
+  .ribbon a [data-ic]{color:var(--accent)}
+  .ctarow{text-align:center;margin-top:var(--s6)}
+  .ctarow a{margin:var(--s1) var(--s2)}
+</style></head>
+<body data-no-top>
+<style>
+.chan-switch{display:flex;gap:4px;justify-content:center;width:max-content;margin:14px auto 6px;background:rgba(255,253,248,.7);border:1px solid var(--line,#ddd5c6);border-radius:999px;padding:4px;position:relative;z-index:70}
+.chan-switch a,.chan-switch span{font-family:var(--mono,ui-monospace,monospace);font-size:12.5px;line-height:1;padding:7px 16px;border-radius:999px;text-decoration:none;color:var(--ink-soft,#4b463e);white-space:nowrap}
+.chan-switch .on{background:var(--accent,#b0673a);color:#fff8f1}
+.chan-switch a:hover{color:var(--accent,#b0673a)}
+.back-fab{position:fixed;left:14px;bottom:14px;z-index:80;font-family:var(--mono,ui-monospace,monospace);font-size:12px;text-decoration:none;color:var(--ink,#1a1814);background:rgba(255,253,248,.92);border:1px solid var(--line,#ddd5c6);border-radius:999px;padding:8px 14px;box-shadow:0 6px 18px -8px rgba(0,0,0,.3);cursor:pointer}
+.back-fab:hover{color:var(--accent,#b0673a)}
+.brandmark{display:inline-flex;align-items:baseline;gap:5px;text-decoration:none;line-height:1}
+.brandmark .ben{font-family:var(--serif,Georgia,serif);font-weight:600;font-size:16px;color:var(--ink,#1a1814);letter-spacing:.01em}
+.brandmark .bdot{color:var(--accent,#b0673a)}
+.brandmark .bzh{font-family:var(--serif,serif);font-weight:600;font-size:13px;color:var(--ink-soft,#4b463e);letter-spacing:.12em}
+.brandmark .bver{font-family:var(--mono,ui-monospace,monospace);font-size:9px;border:1px solid currentColor;border-radius:999px;padding:1px 5px;opacity:.6;color:var(--ink-soft,#4b463e)}
+.brandmark:hover .ben{color:var(--accent,#b0673a)}
+</style>
+<div class="chan-switch"><a href="first-principles.html">第一性原理</a><span class="on">知识图谱</span></div>
+<a class="back-fab" href="artist-home.html#research" onclick="if(history.length>1){history.back();return false}">← 返回</a>
+<div class="page">
+
+  <div class="pagehead hero">
+    <a href="artist-home.html" class="brandmark" style="margin-bottom:16px"><span class="ben">Artist<span class="bdot">.</span></span><span class="bzh">艺术家</span><span class="bver">1.0</span></a>
+    <div class="kicker">知识体系全图 · The Whole System</div>
+    <h1>把一幅画拆开,<br>再让<span class="hl">真迹</span>检验我们拆得对不对</h1>
+    <p class="lead">aha 把人类绘画建成一条<b>生成因果链</b>;但它和一本写死的词典最大的不同是——它会<b>拿真实作品检验自己的每一条断言,猜错就改</b>。如今这套图谱已长成一个网站+平台:<b>理解一幅画 · 生成一幅画 · 懂你的眼睛</b>。</p>
+    <div class="stats">
+      <div class="stat"><span class="num" id="nArt">282</span><span class="lab">艺术家</span></div>
+      <div class="stat"><span class="num" id="nSty">202</span><span class="lab">风格</span></div>
+      <div class="stat"><span class="num" id="nWork">20万+</span><span class="lab">画作连库</span></div>
+      <div class="stat"><span class="num">6</span><span class="lab">层 · 2真轴 · 6区</span></div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-h ctr"><span class="kicker">第一步 · 结构</span><span class="t">我们怎么拆一幅画</span></div>
+    <p class="seclead">不是五层并列,而是一条有方向的<b>生成因果链</b>:从「为何而画」的立场出发,落成可观测的题材与语言,被感知为效应,被推断为意义。<b>风格不是一层,是这条链上反复出现、被历史命名的涌现签名。</b></p>
+    <div class="chain">
+      <div class="flow">
+        <a class="node root" href="kg-worldview.html"><span class="nn">世界观</span><span class="nd">立场·根</span></a>
+        <span class="ar">→</span>
+        <a class="node real" href="kg-subject.html"><span class="nn">题材</span><span class="nd">画什么</span></a>
+        <a class="node real" href="kg-language.html"><span class="nn">7大构成</span><span class="nd">怎么画</span></a>
+        <span class="ar">→</span>
+        <a class="node eff" href="kg-affect.html"><span class="nn">感知效应</span><span class="nd">什么感受·可测</span></a>
+        <a class="node mean" href="kg-subtext.html"><span class="nn">画外音</span><span class="nd">为什么画·正交</span></a>
+      </div>
+      <div class="emerge">「风格」= 在 <b>世界观 × 题材 × 语言</b> 这段链上反复出现的被命名签名(<b>投影,非独立层</b>)。完整方法论与第一性推导 → <a href="kg-v2.html">生成因果链总览 →</a></div>
+    </div>
+  </div>
+
+  <hr class="rule">
+
+  <div class="sec">
+    <div class="sec-h ctr"><span class="kicker">这一版的突破 · The Breakthrough</span><span class="t">从「断言的词典」到「会自我检验的引擎」</span></div>
+    <p class="seclead">市面上的艺术标签体系,本质是<b>专家写死的断言</b>。aha 不一样:每一条断言都要<b>拿真迹/像素去测</b>,实测和断言对账,<b>猜错的当场撤回、纠偏</b>。这才是这套图谱「经得起推敲」的地方。</p>
+    <div class="bk">
+      <div class="loop">
+        <div class="lp"><b>策展断言</b>专家/散文派生</div>
+        <span class="la">→</span>
+        <div class="lp hot"><b>拿真迹测</b>像素 / VLM 读图</div>
+        <span class="la">→</span>
+        <div class="lp"><b>对账</b>派生 vs 实测</div>
+        <span class="la">→</span>
+        <div class="lp"><b>撤回 / 纠偏</b>诚实标注</div>
+        <span class="la">↺</span>
+      </div>
+      <div class="grid cols-2 tight" style="margin-top:var(--s4)">
+        <div class="card prc"><div class="card-h"><span class="chip rej">撤回</span><span class="nm serif">一条人人引用的"定律"</span></div><div class="pn">"饱和度→唤起 r≈0.78" → 实测 ≈0.2</div><div class="pp">那条相关其实是拿饱和度预测它自己(循环论证)。换独立人工判断只剩弱相关,旧结论撤回。 <a href="kg-affect.html">看实测 →</a></div></div>
+        <div class="card prc"><div class="card-h"><span class="chip warn">纠偏</span><span class="nm serif">真迹纠偏风格断言</span></div><div class="pn">印象派「边缘」散文 0.05 → 真迹 0.65</div><div class="pp">"印象派=朦胧"的刻板印象,被 12 幅真迹实测纠偏了 0.6。 <a href="kg-style-detail.html?id=STYLE.west.029">看风格页双点对账 →</a></div></div>
+        <div class="card prc"><div class="card-h"><span class="chip warn">纠偏</span><span class="nm serif">对抗式复核 AI 标注</span></div><div class="pn">动机"感知实验"过度归类 111 → 50</div><div class="pp">282 位艺术家动机经第二评审复核,维持 208 / 纠偏 74,砍掉被滥用的类目。 <a href="kg-subtext.html">看正交叉乘 →</a></div></div>
+        <div class="card prc"><div class="card-h"><span class="chip info">问责</span><span class="nm serif">量化每层能解释多少</span></div><div class="pn">技法只解释情绪 ~20%,余 ~80% 在语义/动机</div><div class="pp">不夸大:R²≈0.19,残差诚实地交给"为什么画"那根不可测的轴。 <a href="kg-validate.html">看投影问责账本 →</a></div></div>
+      </div>
+      <div class="bkline">一句话:<b>别人的图谱写死,aha 的图谱会和真迹对账、猜错就改。</b><br>新数据越多,断言被校准得越准——这是一台<b>会随作品越长越可信的引擎</b>。</div>
+    </div>
+  </div>
+
+  <hr class="rule">
+
+  <div class="sec">
+    <div class="sec-h ctr"><span class="kicker">长成了什么 · Platform</span><span class="t">一套图谱,长出三种能力</span></div>
+    <p class="seclead">同一条因果链,既能<b>读懂</b>一幅画、又能<b>生成</b>一幅画、还能<b>懂你</b>的眼睛——这就是从知识图谱到平台的那一步。</p>
+    <div class="grid">
+      <a class="card link cap" href="kg-artworks.html"><i data-ic="frame"></i><div class="ct">理解一幅画</div><div class="cq">Understand</div><div class="cd">任一画 → 沿链命中它的世界观、语言、情绪、画外音,逐层解读、附证据链。</div><div class="cgo">真迹读图 →</div></a>
+      <a class="card link cap" href="kg-compile-v2.html"><i data-ic="sparkles"></i><div class="ct">生成一幅画</div><div class="cq">Create</div><div class="cd">一句话 → 命中节点 → 按风格剖面扩写 → 结构化 Prompt(每字段挂真实节点)→ 出图。</div><div class="cgo">意图编译器 →</div></a>
+      <a class="card link cap" href="kg-me.html"><i data-ic="user"></i><div class="ct">懂你的眼睛</div><div class="cq">Know You</div><div class="cd">你=与艺术家同构的 12 维审美点云;本命画家、门派原型、千人千面的推荐内核。</div><div class="cgo">我的审美档案 →</div></a>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-h ctr"><span class="kicker">最小单元 · Atomic Pages</span><span class="t">每个实体,都有自己的一页</span></div>
+    <p class="seclead">艺术家、风格、画作——每个都是一页,是<b>所有层在单个实体上的汇合点</b>,随数据增长而成百上千。点开任一个。</p>
+    <div class="grid tight">
+      <a class="card link ent" href="artists.html"><div class="en" id="eArt">282</div><div class="et">艺术家页</div><div class="ed">链上会动的点云:重心·离散·轨迹·情绪环</div></a>
+      <a class="card link ent" href="kg-style.html"><div class="en" id="eSty">202</div><div class="et">风格页</div><div class="ed">7 构成双极指纹 · 散文派生 vs 真迹实测对账</div></a>
+      <a class="card link ent" href="kg-catalog.html"><div class="en" id="eWork">20万+</div><div class="et">画作页</div><div class="ed">连 Postgres · 每幅 VAD+构成+画外音+相关作品</div></a>
+    </div>
+  </div>
+
+</div>
+<script>
+// 真实计数(优雅降级):艺术家/风格来自静态 KG;画作连库数走 /cat(yishujia 面)
+Promise.all([
+  fetch('data/kg_artists.json').then(r=>r.json()).then(d=>Object.keys(d.artists||{}).length).catch(()=>null),
+  fetch('data/kg_style.json').then(r=>r.json()).then(d=>(d.nodes||[]).length||null).catch(()=>null),
+  fetch('/cat/healthz').then(r=>r.json()).then(d=>d.works).catch(()=>null)
+]).then(([na,ns,nw])=>{
+  const set=(id,v)=>{const e=document.getElementById(id);if(e&&v!=null)e.textContent=v;};
+  if(na){set('nArt',na);set('eArt',na);}
+  if(ns){set('nSty',ns);set('eSty',ns);}
+  if(nw){const t=(nw>=10000?(Math.round(nw/1000)/10+'万').replace('.0',''):nw)+'+';set('nWork',t);set('eWork',t);}
+});
+</script>
+<script src="js/aha-chrome.js"></script>
+<script src="js/aha-icons.js"></script>
+</body></html>

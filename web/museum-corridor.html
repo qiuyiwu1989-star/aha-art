@@ -1,8 +1,9 @@
 <!doctype html>
 <html lang="zh-CN"><head>
+<script src="/js/imgguard.js"></script>
 <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
 <title>人类美术馆 · 无限长廊</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
 <style>
   :root{--wall:#d8cfbd;--wall-top:#cabfa8;--ink:#2a2620;--ink-soft:#5c554a;--ink-mute:#8a8170;--mat:#f3eee2;--frame:#2c2620;--gold:#b0673a;--serif:"Noto Serif SC",serif;--sans:"Noto Sans SC",system-ui,sans-serif;--mono:"JetBrains Mono",monospace}
   *{box-sizing:border-box;margin:0;padding:0}
@@ -54,7 +55,7 @@
 <div class="scroller" id="scroller"><div class="rail" id="rail"></div></div>
 <div class="hint">↔ 滚轮 / 拖拽 · 往里走</div>
 <div class="nav"><div class="now" id="now">—</div><div class="axis"><div class="dot" id="dot" style="left:0"></div></div><div class="ends"><span>← 再现</span><span>表现 →</span></div></div>
-<div class="lb" id="lb"><span class="x" onclick="closeLb()"><i data-ic="close"></i></span><div class="box" id="lbbox"></div></div>
+<div class="lb" id="lb"><span class="x" onclick="closeLb()">✕</span><div class="box" id="lbbox"></div></div>
 <script>
 const MODES=[['museum-salon.html','沙龙墙'],['museum-corridor.html','无限长廊'],['museum-halls.html','展厅之馆'],['museum-floor.html','馆即平面']];
 const mc=document.getElementById('modes');MODES.forEach(([h,n])=>{const a=document.createElement('a');a.href=h;a.textContent=n;if(location.pathname.endsWith(h))a.className='on';mc.appendChild(a);});
@@ -63,7 +64,7 @@ let WORKS=[];const rail=document.getElementById('rail'),scroller=document.getEle
 function art(w){
   const wireH=20+((Math.abs(hash(w.file))%70));
   const el=document.createElement('div');el.className='art';el.dataset.x=w.x;el.dataset.wv=w.wvcn||'';
-  el.innerHTML=`<div class="wire" style="height:${wireH}px"></div><div class="frame"><img loading="lazy" decoding="async" src="${w.file}" alt=""></div><div class="plate"><div class="t">${esc(w.title||'无题')}</div><div class="m">${esc(w.artist)}${w.year?' · '+esc(w.year):''}</div></div>`;
+  el.innerHTML=`<div class="wire" style="height:${wireH}px"></div><div class="frame"><img loading="lazy" src="${w.file}" alt=""></div><div class="plate"><div class="t">${esc(w.title||'无题')}</div><div class="m">${esc(w.artist)}${w.year?' · '+esc(w.year):''}</div></div>`;
   el.onclick=()=>openLb(w);return el;
 }
 function hash(s){let h=0;for(let k=0;k<s.length;k++)h=(h*31+s.charCodeAt(k))|0;return h;}
@@ -90,5 +91,4 @@ fetch('data/gallery_works.json').then(r=>r.json()).then(d=>{
   scroller.dispatchEvent(new Event('scroll'));
 }).catch(e=>{rail.innerHTML='<div style="padding:40px;color:#4b4639">需服务器加载:'+e+'</div>';});
 </script>
-<script src="js/aha-icons.js"></script>
 </body></html>

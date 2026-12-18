@@ -1,8 +1,9 @@
 <!doctype html>
 <html lang="zh-CN"><head>
+<script src="/js/imgguard.js"></script>
 <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
 <title>aha · 风格星辰大海 · 路线图</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600&family=Noto+Sans+SC:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600&family=Noto+Sans+SC:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
 <style>
   :root{--paper:#f4f1ea;--paper-2:#ece7db;--ink:#1d1b18;--ink-soft:#4b463e;--ink-mute:#857d6f;--ink-faint:#a89f8f;--line:#ddd5c6;--accent:#b0673a;--accent-soft:#f0e4d8;--green:#5a7d6f;--green-soft:#eef3f0;--blue:#5b6f9c;--serif:"Noto Serif SC",serif;--sans:"Noto Sans SC",system-ui,sans-serif;--mono:"JetBrains Mono",monospace}
   *{box-sizing:border-box;margin:0;padding:0}
@@ -48,19 +49,19 @@
   .star-fab{position:fixed;right:14px;bottom:14px;z-index:50;display:inline-flex;align-items:center;gap:6px;font-family:var(--mono);font-size:12px;text-decoration:none;color:#fff;background:var(--accent);border-radius:999px;padding:9px 15px;box-shadow:0 4px 16px rgba(176,103,58,.4)}
 </style>
 </head><body>
-<a class="home-fab" href="museum.html"><i data-ic="home"></i> 首页</a>
-<a class="star-fab" href="kg-galaxy.html"><i data-ic="galaxy"></i> 进星辰大海</a>
+<a class="home-fab" href="home.html">🏠 首页</a>
+<a class="star-fab" href="kg-galaxy.html">🌌 进星辰大海</a>
 <div class="wrap">
   <div class="kick">aha · 风格星辰大海 · Roadmap</div>
   <h1>星辰大海 · 路线图</h1>
   <p class="lead">把这件「<b>艺术人类史的汇总</b>」一步步做成能震撼世界的交互作品。下面是<b>已完成</b>、<b>可继续做</b>、<b>能更上一层</b>的全部清单——按期排布，标注价值与工作量，随做随更新。</p>
-  <div class="breadcrumb"><a style="color:var(--accent);text-decoration:none" href="museum.html"><i data-ic="home"></i> 首页</a> › <a style="color:var(--accent);text-decoration:none" href="kg-v2.html"><i data-ic="compass"></i> 艺术图谱</a> › <a style="color:var(--accent);text-decoration:none" href="kg-v2.html#g-graph">图谱·关系</a> › <b style="color:var(--ink-soft)">星空 Roadmap</b></div>
+  <div class="breadcrumb"><a style="color:var(--accent);text-decoration:none" href="home.html">🏠 首页</a> › <a style="color:var(--accent);text-decoration:none" href="kg-v2.html">🧭 艺术图谱</a> › <a style="color:var(--accent);text-decoration:none" href="kg-v2.html#g-graph">图谱·关系</a> › <b style="color:var(--ink-soft)">星空 Roadmap</b></div>
 
   <div class="legend">
     <span class="lg"><span class="eff S">S</span> <b>小</b>·半天内</span>
     <span class="lg"><span class="eff M">M</span> <b>中</b>·1–2 天</span>
     <span class="lg"><span class="eff L">L</span> <b>大</b>·需数据/多日</span>
-    <span class="lg"><i data-ic="star"></i> = 我推荐优先</span>
+    <span class="lg">★ = 我推荐优先</span>
   </div>
 
   <!-- 已完成 -->
@@ -94,7 +95,7 @@
   </div>
 
   <div class="pri">
-    <h3><i data-ic="star"></i> 接下来怎么走</h3>
+    <h3>★ 接下来怎么走</h3>
     <ol>
       <li><b>团队并行补真实语料</b> — 下载下方两份清单,关系理由 + 作品真图边填边亮(纯数据,不挡前端)。</li>
       <li><b>真实作品缩略图</b>(L,只放可核实真图) — 拿到作品图后,第四层"作品宇宙"点亮,四层真正打通。</li>
@@ -103,7 +104,7 @@
   </div>
 
   <div class="pri" style="background:linear-gradient(180deg,#fff,#eef3f0);border-color:#cfe0d6">
-    <h3 style="color:var(--green)"><i data-ic="download"></i> 待补清单下载(给团队并行填)</h3>
+    <h3 style="color:var(--green)">📥 待补清单下载(给团队并行填)</h3>
     <ol style="list-style:none;margin-left:0">
       <li>① <a href="exports/缺why关系清单.csv" style="color:var(--accent)">缺 why 关系清单.csv</a> — 394 条,附两端 born/def,写一句真实出处即可。</li>
       <li>② <a href="exports/艺术家作品待补图清单.csv" style="color:var(--accent)">艺术家作品待补图清单.csv</a> — 562 行,填可核实真图 URL 与来源。</li>
@@ -177,5 +178,4 @@ document.getElementById('p3').innerHTML=ITEMS.p3.map(x=>card(x,'blue')).join('')
 document.getElementById('data').innerHTML=ITEMS.data.map(x=>card(x,'')).join('');
 document.getElementById('acad').innerHTML=ITEMS.acad.map(x=>card(x,'green')).join('');
 </script>
-<script src="js/aha-icons.js"></script>
 </body></html>

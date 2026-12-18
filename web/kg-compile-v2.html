@@ -1,8 +1,9 @@
 <!doctype html>
 <html lang="zh-CN"><head>
+<script src="/js/imgguard.js"></script>
 <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
 <title>aha · 意图编译器 v2 · 灵感 → 扩写 → 调整 → 生产</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
 <style>
   :root{--paper:#f4f1ea;--paper-2:#ece7db;--ink:#1d1b18;--ink-soft:#4b463e;--ink-mute:#857d6f;--ink-faint:#a89f8f;--line:#ddd5c6;--accent:#b0673a;--accent-soft:#f0e4d8;--green:#5a7d6f;--blue:#5b7596;--gold:#c98a1a;--serif:"Noto Serif SC",serif;--sans:"Noto Sans SC",system-ui,sans-serif;--mono:"JetBrains Mono",monospace}
   *{box-sizing:border-box;margin:0;padding:0}
@@ -52,20 +53,19 @@
   .home-fab{position:fixed;left:14px;bottom:14px;z-index:9999;display:inline-flex;align-items:center;gap:6px;font-family:var(--mono);font-size:12px;text-decoration:none;color:var(--ink);background:rgba(255,255,255,.9);border:1px solid rgba(0,0,0,.12);border-radius:999px;padding:8px 13px;box-shadow:0 4px 14px rgba(0,0,0,.2)}
 </style>
 </head><body>
-<a class="home-fab" href="museum.html" title="返回首页"><i data-ic="home"></i> 首页</a>
+<a class="home-fab" href="home.html" title="返回首页">🏠 首页</a>
 <div class="wrap">
   <div class="kick">aha · 知识图谱 V3 · 意图编译器 v2</div>
   <h1>一点灵感 → 图谱扩写 → 你调整 → 生产</h1>
   <p class="lead">输入<b>几个词、一种感受,或一位大师的名字</b>,编译器按策略沿生成链<b>扩写</b>成完整方案;每个维度都<b>可改</b>(改一处,其余顺图谱重算);满意了一键<b>出图</b>(自动入库)。<br><span style="font-size:11.5px">策略 A 语义扩散 · 策略 D 艺术家基因 · <a href="kg-compile.html" style="color:var(--accent)">旧版 v1 →</a></span></p>
-  <div class="breadcrumb"><a href="museum.html"><i data-ic="home"></i> 首页</a> › <a href="kg-v2.html"><i data-ic="compass"></i> 艺术图谱</a> › <b style="color:var(--ink-soft)">意图编译器 v2</b></div>
-  <div class="inbar"><input id="q" type="text" placeholder="如:孤独的城市 / 压抑但有一丝希望 / 像梵高那种 / 宁静的宋代山水" value="孤独的城市 黄昏"/><button id="go" title="规则版:图谱即时扩散(秒出)"><i data-ic="bolt"></i> 即时</button><button id="gollm" style="background:var(--green)" title="LLM 在图谱上真实推理,约 30–60 秒,更懂矛盾与细腻输入"><i data-ic="brain"></i> 深度推理</button><button id="goimg" style="background:var(--blue)" title="传一张图,VLM 沿生成链拆解并映射到图谱;输入框可写「重画成X」"><i data-ic="camera"></i> 传图</button><input type="file" id="file" accept="image/*" style="display:none"/></div>
+  <div class="breadcrumb"><a href="home.html">🏠 首页</a> › <a href="kg-v2.html">🧭 艺术图谱</a> › <b style="color:var(--ink-soft)">意图编译器 v2</b></div>
+  <div class="inbar"><input id="q" type="text" placeholder="如:孤独的城市 / 压抑但有一丝希望 / 像梵高那种 / 宁静的宋代山水" value="孤独的城市 黄昏"/><button id="go" title="规则版:图谱即时扩散(秒出)">⚡ 即时</button><button id="gollm" style="background:var(--green)" title="LLM 在图谱上真实推理,约 30–60 秒,更懂矛盾与细腻输入">🧠 深度推理</button><button id="goimg" style="background:var(--blue)" title="传一张图,VLM 沿生成链拆解并映射到图谱;输入框可写「重画成X」">📷 传图</button><input type="file" id="file" accept="image/*" style="display:none"/></div>
   <div class="ex" id="ex"></div>
   <div class="routed" id="routed"></div>
   <div id="out"></div>
   <a class="back" href="kg-v2.html">← 返回 艺术图谱</a>
 </div>
 <script>
-const DEMO=/[?&](demo\b|mode=demo)/.test(location.search);
 const $=(h)=>{const t=document.createElement('template');t.innerHTML=h.trim();return t.content.firstChild;};
 function esc(s){return (s==null?'':String(s)).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));}
 const AX=['构图','空间','造型','光影','色彩','笔触','边缘'];
@@ -133,18 +133,6 @@ document.getElementById('goimg').addEventListener('click',()=>document.getElemen
 document.getElementById('file').addEventListener('change',e=>{const f=e.target.files[0];if(f)handleImg(f);e.target.value='';});
 document.getElementById('q').addEventListener('keydown',e=>{if(e.key==='Enter')compile();});
 
-// ---------- 只读演示模式 (?demo):保留免费的图谱即时扩写,关掉一切花额度/入库的动作 ----------
-if(DEMO){
-  document.body.classList.add('demo');
-  ['gollm','goimg'].forEach(id=>{const b=document.getElementById(id);if(b)b.style.display='none';});
-  const go=document.getElementById('go');if(go)go.title='图谱即时扩散(规则版·免费·秒出)';
-  const bc=document.querySelector('.breadcrumb');
-  if(bc){const b=document.createElement('div');
-    b.style.cssText='max-width:760px;margin:11px auto 0;background:var(--accent-soft,#f0e4d8);border:1px solid #e0c4a8;border-radius:10px;padding:9px 14px;font-size:12px;line-height:1.6;color:var(--ink-soft);text-align:center';
-    b.innerHTML='<b style="color:var(--accent)">演示装置 · 只读模式</b> · 只看图谱怎么把一点灵感<b>扩写成方案、改一处其余顺图谱重算</b>;<b>不出图、不花额度、不入库</b>。要真生产出图入库 → <a href="kg-compile-v2.html" style="color:var(--accent);text-decoration:none;font-weight:600">意图编译器(产品版)→</a>';
-    bc.insertAdjacentElement('afterend',b);}
-}
-
 // ---------- 策略 C:传图解析 ----------
 function downscale(file){return new Promise((res,rej)=>{const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{
   const max=1024,sc=Math.min(1,max/Math.max(im.width,im.height));const c=document.createElement('canvas');
@@ -174,7 +162,7 @@ async function handleImg(file){
         <div class="grow"><b>媒介</b> ${esc(an.媒介||'')}　<b>题材</b> ${esc(an.题材||'')}</div>
         <div class="grow"><b>风格观察</b> ${esc(an.风格观察||'')}</div>
         <div class="grow"><b>视觉重心</b> ${esc(an.视觉重心||'')}　<b>情绪</b> ${esc(an.情绪||'')}</div>
-        ${card.reasoning?`<div class="grow" style="color:var(--ink-mute)"><i data-ic="brain"></i> ${esc(card.reasoning)}</div>`:''}
+        ${card.reasoning?`<div class="grow" style="color:var(--ink-mute)">🧠 ${esc(card.reasoning)}</div>`:''}
       </div></div>`);
     o.insertBefore(panel,o.firstChild);
   }catch(e){document.getElementById('routed').innerHTML='⚠️ '+e;}
@@ -222,7 +210,7 @@ async function compileLLM(text){
     if(!cards.length){out.innerHTML='<div style="color:#a89f8f;padding:20px;text-align:center">无方向返回,试试 ⚡ 即时</div>';return;}
     renderDirections(cards,text);
     const o=document.getElementById('out');
-    o.insertBefore($(`<div style="background:#fff;border:1px solid var(--line);border-left:4px solid var(--green);border-radius:10px;padding:10px 14px;font-size:13px;color:var(--ink-soft);line-height:1.7;margin-bottom:4px"><i data-ic="brain"></i> <b>推理</b>:${esc(card.reasoning||'')}</div>`),o.firstChild);
+    o.insertBefore($(`<div style="background:#fff;border:1px solid var(--line);border-left:4px solid var(--green);border-radius:10px;padding:10px 14px;font-size:13px;color:var(--ink-soft);line-height:1.7;margin-bottom:4px">🧠 <b>推理</b>:${esc(card.reasoning||'')}</div>`),o.firstChild);
   }catch(e){document.getElementById('routed').innerHTML='⚠️ '+e+' — 可改用 ⚡ 即时';}
 }
 
@@ -410,16 +398,16 @@ function renderCard(c){
       <label>画外音</label><select class="f-anchor">${ancOpts}</select>
       <label>动机</label><select class="f-motive">${vOpts}</select>
       <div class="lang7">${lang7}</div>
-      <div class="refart"><i data-ic="create"></i> 参考艺术家:${refs||'—'}</div>
+      <div class="refart">🎨 参考艺术家:${refs||'—'}</div>
     </div>
     <div class="promptbox"><div class="ph">正向提示词(可改)</div><textarea class="f-prompt" rows="4">${esc(c.prompt)}</textarea></div>
     <div class="promptbox neg"><div class="ph">负向提示词 · 不要画什么(来自该风格负空间)</div><textarea class="f-neg" rows="2">${esc(c.negative)}</textarea></div>
-    ${DEMO?`<div class="genrow" style="font-size:12px;color:var(--ink-mute)">演示模式:方案到此为止——<b style="color:var(--ink-soft)">不出图、不入库、不花额度</b>。要真出图 → <a href="kg-compile-v2.html" style="color:var(--accent)">产品版 →</a></div>`:`<div class="genrow">
+    <div class="genrow">
       <select class="f-model">${MODELS.map(m=>`<option value="${m.id}">${esc(m.label)}</option>`).join('')}</select>
-      <button class="genbtn"><i data-ic="create"></i> 生产</button>
-      ${MODELS.length>1?'<button class="cmpbtn" style="font-family:var(--mono);font-size:13px;color:var(--accent);background:#fff;border:1px solid var(--accent);border-radius:9px;padding:9px 14px;cursor:pointer"><i data-ic="create"></i>×N 对比出图</button>':''}
+      <button class="genbtn">🎨 生产</button>
+      ${MODELS.length>1?'<button class="cmpbtn" style="font-family:var(--mono);font-size:13px;color:var(--accent);background:#fff;border:1px solid var(--accent);border-radius:9px;padding:9px 14px;cursor:pointer">🎨×N 对比出图</button>':''}
       <span class="genstat"></span>
-    </div>`}
+    </div>
     <div class="genimg"></div>
   </div>`);
   // 交互:改风格→重算
@@ -443,7 +431,7 @@ function renderCard(c){
   el.querySelector('.f-anchor').addEventListener('change',()=>reflow(true));
   el.querySelector('.f-motive').addEventListener('change',()=>reflow(true));
   el.querySelector('.f-subj').addEventListener('change',()=>reflow(true));
-  const gb=el.querySelector('.genbtn'); if(gb) gb.addEventListener('click',()=>doGen(el,c));
+  el.querySelector('.genbtn').addEventListener('click',()=>doGen(el,c));
   const cmp=el.querySelector('.cmpbtn'); if(cmp) cmp.addEventListener('click',()=>doCompare(el,c));
   return el;
 }
@@ -485,5 +473,4 @@ async function doCompare(el,c){
   st.innerHTML='✅ 对比组已入库 · <a href="kg-gallery.html" style="color:var(--accent)">去图库看对比 →</a>';
 }
 </script>
-<script src="js/aha-icons.js"></script>
 </body></html>

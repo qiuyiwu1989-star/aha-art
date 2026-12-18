@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="zh">
 <head>
+<script src="/js/imgguard.js"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>aha 核心资产画廊 · 连库 VLM 标注</title>
@@ -29,20 +30,19 @@ input[type=search]{min-width:180px}
 #m.on{display:block}
 .mw{max-width:1000px;margin:0 auto;background:#fff;border-radius:14px;overflow:hidden;display:grid;grid-template-columns:1fr 1fr}
 @media(max-width:780px){.mw{grid-template-columns:1fr}}
-.mimg{background:#111;display:flex;align-items:center;justify-content:center}.mimg img{max-width:100%;max-height:88vh;display:block;cursor:zoom-in}
-#zoom{position:fixed;inset:0;background:rgba(0,0,0,.96);z-index:100;display:none;overflow:hidden;cursor:grab}
-#zoom.on{display:block}
-#zoom img{position:absolute;transform-origin:0 0;user-select:none;-webkit-user-drag:none;will-change:transform}
-#zoom .zx{position:fixed;top:14px;right:22px;color:#fff;font-size:34px;cursor:pointer;z-index:101;line-height:1}
-#zoom .zhint{position:fixed;bottom:14px;left:0;right:0;text-align:center;color:#bbb;font-size:12px;z-index:101;pointer-events:none}
-#zoom .zload{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;color:#ccc;font-size:14px}
+.mimg{background:#111;display:flex;align-items:center;justify-content:center}.mimg img{max-width:100%;max-height:88vh;display:block}
 .mbody{padding:20px 22px;max-height:88vh;overflow:auto}
 .mttl{font-size:20px;font-weight:700}.msub{color:var(--soft);font-size:13px;margin:3px 0 14px}
 .sec{margin:13px 0;padding-top:11px;border-top:1px solid var(--line)}
 .lbl{font-size:11px;color:var(--accent);letter-spacing:.5px;font-weight:700;margin-bottom:5px}
 .tag{display:inline-block;font-size:12px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:2px 9px;margin:2px 4px 2px 0}
-.bar7{display:flex;align-items:center;gap:8px;margin:3px 0;font-size:12px}.bar7 i{width:62px;color:var(--soft);font-style:normal}
-.track{flex:1;height:7px;background:var(--bg);border-radius:4px;overflow:hidden}.fill{height:100%;background:var(--accent)}
+.bar7{display:flex;align-items:center;gap:7px;margin:5px 0;font-size:11px}.bar7 i{width:30px;color:var(--ink,#1a1a1a);font-style:normal;font-weight:600;text-align:right;flex-shrink:0}
+.bar7 .pl,.bar7 .pr{width:78px;color:var(--soft);font-size:9px;line-height:1.2;flex-shrink:0}.bar7 .pl{text-align:right}
+.track{flex:1;height:7px;background:var(--bg);border-radius:4px;position:relative}
+.track::before{content:'';position:absolute;left:50%;top:0;height:100%;width:1px;background:#d8d2c6}
+.dot{position:absolute;top:50%;width:12px;height:12px;border-radius:50%;background:var(--accent);transform:translate(-50%,-50%);border:2px solid #fff;box-shadow:0 1px 3px rgba(0,0,0,.18);cursor:help}
+.bar7 .bv{width:28px;text-align:right;color:var(--soft);font-size:10px;flex-shrink:0}
+.openpage{display:inline-block;margin-left:8px;font-size:12px;color:var(--accent);text-decoration:none;border:1px solid var(--accent);border-radius:8px;padding:2px 9px}
 .vad{display:flex;gap:14px;font-size:13px}.vad b{color:var(--accent)}
 .fused{font-size:13.5px;line-height:1.85;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:11px 13px}
 .vo{font-style:italic;color:var(--accent);border-left:3px solid var(--line);padding-left:10px;margin-top:8px}
@@ -53,7 +53,6 @@ input[type=search]{min-width:180px}
 <header>
   <div class="h1">aha 核心资产画廊 <small id="hcount">连 Postgres · VLM 标注</small></div>
   <div class="bar">
-    <span class="chip" id="forYou" title="按你逛出的审美口味推荐"><i data-ic="sparkles"></i> 为你推荐</span>
     <select id="fStatus"></select>
     <select id="fSource"><option value="">全部来源</option></select>
     <select id="fStyle"><option value="">全部风格</option></select>
@@ -67,46 +66,13 @@ input[type=search]{min-width:180px}
 <div id="sentinel"></div>
 
 <div id="m"><span class="x" onclick="closeM()">×</span><div class="mw" id="mw"></div></div>
-<div id="zoom"><span class="zx" onclick="closeZoom()">×</span><div class="zload" id="zload">原图加载中…</div><img id="zimg" alt=""><div class="zhint">滚轮缩放 · 拖动平移 · 点空白处 / Esc 关闭</div></div>
 
-<script src="aha-mem.js"></script>
 <script>
 const API='/cat/';
-let st={status:'kept',source:'',style:'',anchor:'',q:'',offset:0,limit:60,total:0,loading:false,done:false,foryou:false};
-let IDS=[],curIdx=-1;
+let st={status:'kept',source:'',style:'',anchor:'',q:'',offset:0,limit:60,total:0,loading:false,done:false};
 
 async function j(u,signal){const r=await fetch(API+u,{signal});if(!r.ok)throw new Error(`HTTP ${r.status}`);return r.json()}
 let generation=0,pageRequest,facetGeneration=0;
-
-// ✦ 为你推荐:吃 12 维审美档案的 reward 内核(/cat/foryou),按个人口味排序
-async function loadForYou(){
-  if(st.loading)return;st.loading=true;
-  const uid=(window.AHA&&AHA.uid)||'';
-  const g=document.getElementById('grid');
-  const d=await j('foryou?uid='+encodeURIComponent(uid)+'&limit=60').catch(()=>({ready:false,items:[]}));
-  if(!d.ready||!d.items.length){
-    g.innerHTML=`<div style="grid-column:1/-1;padding:60px 20px;text-align:center;color:var(--soft);line-height:1.9">
-      还在了解你的口味——去<a href="art.html" style="color:var(--accent)">展厅</a>或点开几幅画看看,<br>这里就会按你逛出的审美为你重排整馆。</div>`;
-    document.getElementById('meta').textContent='为你推荐 · 待积累';st.loading=false;st.done=true;return;
-  }
-  document.getElementById('meta').textContent=`为你推荐 · ${d.items.length} 件 · 按你的审美 μ 排序`;
-  d.items.forEach(it=>{
-    const c=document.createElement('div');c.className='card';
-    c.innerHTML=`<img loading="lazy" decoding="async" src="${it.thumb}" alt="">
-      <span class="q" title="契合度">${Math.round(it.score*100)}</span>
-      <div class="cap"><b>${esc(it.title||'无题')}</b><br><span>${esc(it.artist||'')}</span></div>`;
-    IDS.push(it.work_id);c.onclick=()=>location.href=workUrl(it.work_id);g.appendChild(c);
-  });
-  st.loading=false;st.done=true;
-  document.getElementById('sentinel').textContent=`— 为你挑了 ${d.items.length} 件 —`;
-}
-function toggleForYou(){
-  st.foryou=!st.foryou;
-  document.getElementById('forYou').classList.toggle('on',st.foryou);
-  ['fStatus','fSource','fStyle','fq'].forEach(id=>document.getElementById(id).disabled=st.foryou);
-  st.offset=0;st.done=false;IDS=[];document.getElementById('grid').innerHTML='';
-  if(st.foryou)loadForYou();else load();
-}
 
 async function loadFacets(){
   const version=++facetGeneration,status=st.status;
@@ -127,7 +93,7 @@ async function loadFacets(){
 }
 function srcName(k){return k.startsWith('nbfox')?'麦田艺术':k.startsWith('yh')?'油画数据集':k.startsWith('wikiart')?'WikiArt·'+k.split(':')[1]:k}
 
-function reset(){generation++;if(pageRequest)pageRequest.abort();st.loading=false;st.offset=0;st.done=false;IDS=[];document.getElementById('grid').innerHTML='';load()}
+function reset(){generation++;if(pageRequest)pageRequest.abort();st.loading=false;st.offset=0;st.done=false;document.getElementById('grid').innerHTML='';load()}
 async function load(){
   if(st.loading||st.done)return;st.loading=true;
   const qs=`works?status=${st.status}&source=${encodeURIComponent(st.source)}&style=${encodeURIComponent(st.style)}&anchor=${encodeURIComponent(st.anchor)}&q=${encodeURIComponent(st.q)}&offset=${st.offset}&limit=${st.limit}`;
@@ -137,10 +103,10 @@ async function load(){
   const g=document.getElementById('grid');
   d.items.forEach(it=>{
     const c=document.createElement('div');c.className='card';
-    c.innerHTML=`<img loading="lazy" decoding="async" src="${it.thumb}" alt="">
+    c.innerHTML=`<img loading="lazy" src="${it.thumb}" alt="">
       ${it.quality!=null?`<span class="q">${it.quality.toFixed(2)}</span>`:''}
       <div class="cap"><b>${esc(it.title||'无题')}</b><br><span>${esc(it.artist||'')} ${it.anchor?'· '+it.anchor:''}</span></div>`;
-    IDS.push(it.id);c.onclick=()=>location.href=workUrl(it.id);g.appendChild(c);
+    c.onclick=()=>openM(it.id);g.appendChild(c);
   });
   st.offset+=d.items.length;
   if(d.items.length<st.limit||st.offset>=d.total)st.done=true;
@@ -149,113 +115,49 @@ async function load(){
 }
 document.getElementById('sentinel').onclick=()=>load();
 function esc(s){return(s||'').replace(/[<>&]/g,m=>({'<':'&lt;','>':'&gt;','&':'&amp;'}[m]))}
-function workUrl(id){let i=IDS.indexOf(id),w=IDS;if(IDS.length>120){const s=Math.max(0,i-60);w=IDS.slice(s,s+120)}return `work.html?id=${id}&seq=${w.join(',')}`}
 
-async function openM(id){
-  curIdx=IDS.indexOf(id);
+const DIMS=[['构图与组织','构图','对称稳态·秩序','动态失衡·张力'],['透视与空间','空间','平面铺陈·装饰','纵深幻觉·体积'],['形状与造型','造型','写实摹形·精确','变形抽象·写意'],['光影与明暗','光影','平光匀涂·无戏剧','强光暗对比·戏剧'],['色彩系统','色彩','素净单色·克制','浓烈高彩·饱和'],['笔触与肌理','笔触','光滑隐笔·无痕','厚重显笔·书写性'],['边缘与节奏','边缘','虚化柔边·朦胧','清晰硬边·界限分明']];
+async function openM(id,push){
+  if(push!==false) history.pushState({id},'','?id='+id);
   const a=await j('work/'+id);const v=a.vlm||{};
   const L7=v.language7||{};
-  const l7h=Object.keys(L7).map(k=>{const o=L7[k];const val=(o&&typeof o==='object')?o.v:o;
-    return `<div class="bar7"><i>${k}</i><div class="track"><div class="fill" style="width:${Math.round((val||0)*100)}%"></div></div></div>`}).join('');
+  const l7h=DIMS.map(([lk,sk,lo,hi])=>{let o=(lk in L7)?L7[lk]:(sk in L7?L7[sk]:null);if(o==null)return'';const val=(o&&typeof o==='object')?o.v:o;const desc=(o&&typeof o==='object')?(o.desc||''):'';if(val==null)return'';
+    return `<div class="bar7"><i>${sk}</i><span class="pl">${lo}</span><div class="track"><div class="dot" style="left:${(val||0)*100}%"${desc?` title="${esc(desc)}"`:''}></div></div><span class="pr">${hi}</span><span class="bv">${(+val).toFixed(2)}</span></div>`}).join('');
   const af=v.affect||{};const vad=af.vad||{};
   const tags=(v.subject_tags||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join('');
   const st_=v.style||{};
-  // 画面动力学 · 视觉重心 / 阅读路径(并入自 kg-artworks-live 的读图叙事)
-  const rd=v.reading||{};
-  const foc=(rd.focus_top3||[]).map((f,i)=>`<div style="font-size:12.5px;margin:4px 0"><b style="color:var(--accent)">${i+1}.</b> <b>${esc(f.what||'')}</b> <span style="color:var(--soft)">· ${esc(f.where||'')}</span><br><span style="color:var(--soft);font-size:12px">${esc(f.why||'')}</span></div>`).join('');
-  const ch=af.channels||{};
-  const chh=Object.keys(ch).length?Object.entries(ch).map(([k,t])=>`<div style="font-size:12px;margin:3px 0;color:var(--soft)"><b style="color:var(--ink)">${esc(k)}</b> ${esc(t)}</div>`).join(''):'';
   document.getElementById('mw').innerHTML=`
-    <div class="mimg"><img src="${a.image.thumb}" alt="" onclick="openZoom('${a.image.full}')" title="点击放大看原图"></div>
+    <div class="mimg"><img src="${a.image.thumb}" alt=""></div>
     <div class="mbody">
-      <div class="mttl">${esc(a.title||'无题')}</div>
+      <div class="mttl">${esc(a.title||'无题')}<a class="openpage" href="artwork.html?id=${a.id}">独立页 ↗</a></div>
       <div class="msub">${esc(a.artist.name_cn||a.artist.name_en||'')}${a.artist.born?` · ${a.artist.born}–${a.artist.death||''}`:''} ${a.year?'· '+a.year:''} ${a.school?'· '+esc(a.school):''} ${a.medium?'· '+esc(a.medium):''}</div>
       ${v.voiceover?`<div class="vo">"${esc(v.voiceover)}"</div>`:''}
       <div class="sec"><div class="lbl">题材 · ${esc(v.subject||'')}</div>${tags}</div>
       ${st_.流派?`<div class="sec"><div class="lbl">风格</div>${esc(st_.流派||'')} · ${esc(st_.审美倾向||'')} · ${esc(st_.表现特征||'')}</div>`:''}
-      ${foc?`<div class="sec"><div class="lbl">画面动力学 · 视线最先落在哪</div>${foc}${rd.path?`<div style="font-size:12px;color:var(--soft);margin-top:5px">动线:${esc(rd.path)}</div>`:''}</div>`:(v.reading&&rd.path?`<div class="sec"><div class="lbl">阅读路径</div>${esc(rd.path)}</div>`:'')}
+      ${v.reading?`<div class="sec"><div class="lbl">阅读路径</div>${esc(v.reading.path||'')}</div>`:''}
       ${l7h?`<div class="sec"><div class="lbl">七大构成</div>${l7h}</div>`:''}
-      <div class="sec"><div class="lbl">感知效应 · 情绪坐标</div>${affectViz(af)}${chh?`<div style="margin-top:8px"><div style="font-family:var(--mono);font-size:10px;color:var(--accent);margin-bottom:3px">情绪从哪来</div>${chh}</div>`:''}</div>
+      <div class="sec"><div class="lbl">情绪 · ${esc(af.primary_anchor||'')}</div>
+        <div class="vad"><span>愉悦 <b>${fmt(vad.valence)}</b></span><span>唤起 <b>${fmt(vad.arousal)}</b></span><span>支配 <b>${fmt(vad.dominance)}</b></span></div></div>
       ${v.fused?`<div class="sec"><div class="lbl">整体解读</div><div class="fused">${esc(v.fused)}</div></div>`:''}
-      <div class="sec" style="color:#aaa;font-size:11px">#${a.id} · ${esc(a.source||'')} · 质量 ${a.quality??'—'} · <a href="javascript:void(0)" onclick="openZoom('${a.image.full}')" style="color:var(--accent)"><i data-ic="search"></i> 放大看原图</a> · <a href="${workUrl(a.id)}" style="color:var(--accent)">↗ 独立详情页</a></div>
+      <div class="sec" style="color:#aaa;font-size:11px">#${a.id} · ${esc(a.source||'')} · 质量 ${a.quality??'—'} · <a href="${a.image.full}" target="_blank" style="color:var(--accent)">原图</a></div>
     </div>`;
   document.getElementById('m').classList.add('on');
 }
 function fmt(x){return x==null?'—':(+x).toFixed(2)}
-function affectViz(af){
-  const v=af.vad||{}, va=+v.valence||0, ar=+v.arousal||0, dom=v.dominance;
-  const W=176,H=176,p=16,cx=p+va*(W-2*p),cy=p+(1-ar)*(H-2*p);
-  const dbar=dom==null?'—':`<span style="display:inline-block;width:84px;height:9px;background:var(--bg);border-radius:5px;vertical-align:middle;border:1px solid var(--line)"><span style="display:block;height:100%;width:${Math.round(dom*100)}%;background:var(--accent);border-radius:5px"></span></span> <b>${fmt(dom)}</b>`;
-  const ch=af.channels||{};
-  const chh=Object.keys(ch).length?`<div style="font-size:11.5px;color:var(--soft);margin-top:10px;line-height:1.7">${Object.entries(ch).map(([k,t])=>`· <b style="color:var(--ink)">${k}</b> ${esc(t)}`).join('<br>')}</div>`:'';
-  return `<div style="display:flex;gap:16px;align-items:center;flex-wrap:wrap">
-    <svg width="${W}" height="${H}" style="background:#fff;border:1px solid var(--line);border-radius:8px;flex:none">
-      <defs><radialGradient id="gq"><stop offset="0%" stop-color="#f6efe6"/><stop offset="100%" stop-color="#fff"/></radialGradient></defs>
-      <rect x="${p}" y="${p}" width="${W-2*p}" height="${H-2*p}" fill="url(#gq)"/>
-      <line x1="${W/2}" y1="${p}" x2="${W/2}" y2="${H-p}" stroke="#ece8e1"/>
-      <line x1="${p}" y1="${H/2}" x2="${W-p}" y2="${H/2}" stroke="#ece8e1"/>
-      <text x="${W-p+1}" y="${H/2-3}" font-size="9" fill="#b3a999" text-anchor="end">积极</text>
-      <text x="${p}" y="${H/2-3}" font-size="9" fill="#b3a999">消极</text>
-      <text x="${W/2+3}" y="${p+9}" font-size="9" fill="#b3a999">激越</text>
-      <text x="${W/2+3}" y="${H-p-2}" font-size="9" fill="#b3a999">平静</text>
-      <circle cx="${cx}" cy="${cy}" r="8" fill="var(--accent)" opacity=".9"/>
-      <circle cx="${cx}" cy="${cy}" r="13" fill="none" stroke="var(--accent)" opacity=".35"/>
-    </svg>
-    <div style="font-size:12.5px;min-width:120px">
-      <div style="font-size:16px;font-weight:700;color:var(--accent)">${esc(af.primary_anchor||'—')}</div>
-      <div style="margin-top:8px;color:var(--soft)">愉悦 V <b style="color:var(--ink)">${fmt(va)}</b><br>唤起 A <b style="color:var(--ink)">${fmt(ar)}</b><br>支配 D ${dbar}</div>
-    </div>${chh}</div>`;
-}
-function closeM(){document.getElementById('m').classList.remove('on')}
+function closeM(push){document.getElementById('m').classList.remove('on');if(push!==false&&location.search)history.pushState({},'',location.pathname)}
 document.getElementById('m').onclick=e=>{if(e.target.id==='m')closeM()};
+// 浏览器前进/后退:URL 有 id 就开对应画,没有就关
+window.addEventListener('popstate',e=>{const id=new URLSearchParams(location.search).get('id');if(id)openM(id,false);else closeM(false)});
 
-document.getElementById('forYou').onclick=toggleForYou;
 document.getElementById('fStatus').onchange=e=>{st.status=e.target.value;loadFacets();reset()};
 document.getElementById('fSource').onchange=e=>{st.source=e.target.value;reset()};
 document.getElementById('fStyle').onchange=e=>{st.style=e.target.value;reset()};
 let qt;document.getElementById('fq').oninput=e=>{clearTimeout(qt);qt=setTimeout(()=>{st.q=e.target.value;reset()},350)};
 new IntersectionObserver(es=>{if(es[0].isIntersecting)load()}).observe(document.getElementById('sentinel'));
 
-// ---- 放大看图(滚轮缩放+拖动平移) ----
-let zS=1,zX=0,zY=0,zDrag=false,zPx=0,zPy=0;
-const zEl=document.getElementById('zoom'),zImg=document.getElementById('zimg'),zLoad=document.getElementById('zload');
-function applyZ(){zImg.style.transform=`translate(${zX}px,${zY}px) scale(${zS})`}
-function openZoom(url){
-  zEl.classList.add('on');zImg.style.visibility='hidden';zLoad.style.display='flex';zImg.src=url;
-  zImg.onload=()=>{const sw=innerWidth,sh=innerHeight,iw=zImg.naturalWidth,ih=zImg.naturalHeight;
-    zS=Math.min(sw/iw,sh/ih);zX=(sw-iw*zS)/2;zY=(sh-ih*zS)/2;applyZ();
-    zImg.style.visibility='visible';zLoad.style.display='none';};
-}
-function closeZoom(){zEl.classList.remove('on');zImg.src=''}
-zEl.addEventListener('wheel',e=>{e.preventDefault();const f=e.deltaY<0?1.18:1/1.18;const nx=e.clientX,ny=e.clientY;
-  zX=nx-(nx-zX)*f;zY=ny-(ny-zY)*f;zS=Math.max(.05,Math.min(zS*f,20));applyZ();},{passive:false});
-zEl.addEventListener('mousedown',e=>{if(e.target===zEl){closeZoom();return}zDrag=true;zPx=e.clientX;zPy=e.clientY;zEl.style.cursor='grabbing'});
-addEventListener('mousemove',e=>{if(!zDrag)return;zX+=e.clientX-zPx;zY+=e.clientY-zPy;zPx=e.clientX;zPy=e.clientY;applyZ()});
-addEventListener('mouseup',()=>{zDrag=false;zEl.style.cursor='grab'});
-async function navM(dir){
-  if(curIdx<0||!document.getElementById('m').classList.contains('on'))return;
-  let ni=curIdx+dir;
-  if(ni>=IDS.length-3 && !st.done){await load()}      // 接近末尾自动多加载
-  if(ni<0||ni>=IDS.length)return;
-  openM(IDS[ni]);
-}
-addEventListener('keydown',e=>{
-  if(e.key==='Escape'){zEl.classList.contains('on')?closeZoom():closeM();return}
-  if(zEl.classList.contains('on'))return;            // 缩放态不切换
-  if(e.key==='ArrowLeft')navM(-1);
-  else if(e.key==='ArrowRight')navM(1);
-});
-// 双指缩放(触屏)
-let pinch=0;
-zEl.addEventListener('touchmove',e=>{if(e.touches.length===2){e.preventDefault();const d=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);
-  if(pinch){const f=d/pinch;const cx=(e.touches[0].clientX+e.touches[1].clientX)/2,cy=(e.touches[0].clientY+e.touches[1].clientY)/2;zX=cx-(cx-zX)*f;zY=cy-(cy-zY)*f;zS*=f;applyZ()}pinch=d;}},{passive:false});
-zEl.addEventListener('touchend',()=>pinch=0);
-
 loadFacets().then(load);
-// ?id= 深链(看板/外链直达某件深读)
-const _pid=new URLSearchParams(location.search).get('id');
-if(_pid) location.replace('work.html?id='+_pid);
+// 深链:URL 带 ?id= 时直接打开该画(可分享/可后退)
+{const id=new URLSearchParams(location.search).get('id');if(id)openM(id,false);}
 </script>
-<script src="js/aha-icons.js"></script>
 </body>
 </html>

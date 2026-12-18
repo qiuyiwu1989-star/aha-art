@@ -1,0 +1,2020 @@
+{
+ "note": "202风格库→标准码桥表。canonical=西方32码;eastern_lineage=东方12子谱系(inferred,需人工审)。生成于2026-06-11",
+ "west_canon": [
+  {
+   "id": "medieval",
+   "zh": "中世纪艺术"
+  },
+  {
+   "id": "renaissance",
+   "zh": "文艺复兴"
+  },
+  {
+   "id": "mannerism",
+   "zh": "风格主义"
+  },
+  {
+   "id": "baroque",
+   "zh": "巴洛克"
+  },
+  {
+   "id": "rococo",
+   "zh": "洛可可"
+  },
+  {
+   "id": "classicism",
+   "zh": "古典主义"
+  },
+  {
+   "id": "neoclassicism",
+   "zh": "新古典主义"
+  },
+  {
+   "id": "academicism",
+   "zh": "学院派"
+  },
+  {
+   "id": "romanticism",
+   "zh": "浪漫主义"
+  },
+  {
+   "id": "realism",
+   "zh": "现实主义"
+  },
+  {
+   "id": "pre_raphaelite",
+   "zh": "拉斐尔前派"
+  },
+  {
+   "id": "impressionism",
+   "zh": "印象派"
+  },
+  {
+   "id": "neo_impressionism",
+   "zh": "新印象派"
+  },
+  {
+   "id": "post_impressionism",
+   "zh": "后印象派"
+  },
+  {
+   "id": "symbolism",
+   "zh": "象征主义"
+  },
+  {
+   "id": "art_nouveau",
+   "zh": "新艺术运动"
+  },
+  {
+   "id": "fauvism",
+   "zh": "野兽派"
+  },
+  {
+   "id": "expressionism",
+   "zh": "表现主义"
+  },
+  {
+   "id": "cubism",
+   "zh": "立体主义"
+  },
+  {
+   "id": "futurism",
+   "zh": "未来主义"
+  },
+  {
+   "id": "dada",
+   "zh": "达达主义"
+  },
+  {
+   "id": "surrealism",
+   "zh": "超现实主义"
+  },
+  {
+   "id": "abstract_art",
+   "zh": "抽象艺术"
+  },
+  {
+   "id": "abstract_expressionism",
+   "zh": "抽象表现主义"
+  },
+  {
+   "id": "pop_art",
+   "zh": "波普艺术"
+  },
+  {
+   "id": "art_deco",
+   "zh": "装饰艺术"
+  },
+  {
+   "id": "ecole_de_paris",
+   "zh": "巴黎画派"
+  },
+  {
+   "id": "naive_art",
+   "zh": "素朴艺术"
+  },
+  {
+   "id": "ukiyo_e",
+   "zh": "浮世绘"
+  },
+  {
+   "id": "orientalism",
+   "zh": "东方主义"
+  },
+  {
+   "id": "contemporary",
+   "zh": "现当代艺术"
+  },
+  {
+   "id": "other",
+   "zh": "其它/未分类"
+  }
+ ],
+ "east_canon": [
+  {
+   "id": "e_prehistoric_object",
+   "zh": "史前与器物纹饰",
+   "scope": "岩画/彩陶/青铜纹饰/画像石砖"
+  },
+  {
+   "id": "e_tomb_silk",
+   "zh": "墓葬与帛画",
+   "scope": "帛画/墓室壁画/画像"
+  },
+  {
+   "id": "e_religious",
+   "zh": "宗教绘画",
+   "scope": "佛教/道教/造像/敦煌/永乐宫/唐卡/藏传"
+  },
+  {
+   "id": "e_landscape",
+   "zh": "山水画",
+   "scope": "青绿/水墨/写意/院体山水/金碧"
+  },
+  {
+   "id": "e_literati_ink",
+   "zh": "文人水墨",
+   "scope": "文人画/墨竹梅/四僧八大/禅意"
+  },
+  {
+   "id": "e_bird_flower",
+   "zh": "花鸟画",
+   "scope": "工笔/写意花鸟/没骨"
+  },
+  {
+   "id": "e_figure",
+   "zh": "人物画",
+   "scope": "仕女/白描/工笔写意人物"
+  },
+  {
+   "id": "e_regional_school",
+   "zh": "地域画派",
+   "scope": "浙吴松江海派岭南金陵新安常州金石"
+  },
+  {
+   "id": "e_gongbi_color",
+   "zh": "工笔与重彩",
+   "scope": "工笔/重彩/岩彩/界画"
+  },
+  {
+   "id": "e_japan",
+   "zh": "日本绘画",
+   "scope": "琳派/狩野派/大和绘/南画(浮世绘归西32)"
+  },
+  {
+   "id": "e_korea",
+   "zh": "朝鲜绘画",
+   "scope": "朝鲜民画"
+  },
+  {
+   "id": "e_contemporary_ink",
+   "zh": "现当代水墨",
+   "scope": "实验/观念/数字/新中国画/政治题材/民间转型"
+  },
+  {
+   "id": "e_folk",
+   "zh": "民间美术",
+   "scope": "年画/剪纸/漆画/少数民族/地方民俗"
+  }
+ ],
+ "map": [
+  {
+   "id": "STYLE.west.001",
+   "cn": "古希腊风格",
+   "region": "west",
+   "wv": "WV1",
+   "canonical": "classicism",
+   "eastern_lineage": null,
+   "bridge_conf": "rule_zh_supplement"
+  },
+  {
+   "id": "STYLE.west.002",
+   "cn": "古罗马风格",
+   "region": "west",
+   "wv": "WV1",
+   "canonical": "classicism",
+   "eastern_lineage": null,
+   "bridge_conf": "rule_zh_supplement"
+  },
+  {
+   "id": "STYLE.west.003",
+   "cn": "拜占庭风格",
+   "region": "west",
+   "wv": "WV2",
+   "canonical": "medieval",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.west.004",
+   "cn": "罗马式风格",
+   "region": "west",
+   "wv": "WV2",
+   "canonical": "medieval",
+   "eastern_lineage": null,
+   "bridge_conf": "rule_zh_supplement"
+  },
+  {
+   "id": "STYLE.west.005",
+   "cn": "哥特式风格",
+   "region": "west",
+   "wv": "WV2",
+   "canonical": "medieval",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.west.006",
+   "cn": "中世纪风格",
+   "region": "west",
+   "wv": "WV2",
+   "canonical": "medieval",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.west.007",
+   "cn": "古埃及风格",
+   "region": "west",
+   "wv": "WV2",
+   "canonical": "other",
+   "eastern_lineage": null,
+   "bridge_conf": null
+  },
+  {
+   "id": "STYLE.west.008",
+   "cn": "早期文艺复兴",
+   "region": "west",
+   "wv": "WV1",
+   "canonical": "renaissance",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.west.009",
+   "cn": "高文艺复兴",
+   "region": "west",
+   "wv": "WV1",
+   "canonical": "renaissance",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.west.010",
+   "cn": "晚期文艺复兴",
+   "region": "west",
+   "wv": "WV1",
+   "canonical": "renaissance",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.west.011",
+   "cn": "佛罗伦萨画派",
+   "region": "west",
+   "wv": "WV1",
+   "canonical": "renaissance",
+   "eastern_lineage": null,
+   "bridge_conf": "rule_zh_supplement"
+  },
+  {
+   "id": "STYLE.west.012",
+   "cn": "威尼斯画派",
+   "region": "west",
+   "wv": "WV1",
+   "canonical": "renaissance",
+   "eastern_lineage": null,
+   "bridge_conf": "rule_zh_supplement"
+  },
+  {
+   "id": "STYLE.west.013",
+   "cn": "北方文艺复兴",
+   "region": "west",
+   "wv": "WV1",
+   "canonical": "renaissance",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.west.014",
+   "cn": "锡耶纳画派",
+   "region": "west",
+   "wv": "WV2",
+   "canonical": "renaissance",
+   "eastern_lineage": null,
+   "bridge_conf": "rule_zh_supplement"
+  },
+  {
+   "id": "STYLE.west.015",
+   "cn": "意大利巴洛克",
+   "region": "west",
+   "wv": "WV1",
+   "canonical": "baroque",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.west.016",
+   "cn": "西班牙巴洛克",
+   "region": "west",
+   "wv": "WV1",
+   "canonical": "baroque",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.west.017",
+   "cn": "荷兰黄金时代",
+   "region": "west",
+   "wv": "WV1",
+   "canonical": "baroque",
+   "eastern_lineage": null,
+   "bridge_conf": "rule_zh_supplement"
+  },
+  {
+   "id": "STYLE.west.018",
+   "cn": "法国巴洛克",
+   "region": "west",
+   "wv": "WV1",
+   "canonical": "baroque",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.west.019",
+   "cn": "法国洛可可",
+   "region": "west",
+   "wv": "WV3",
+   "canonical": "rococo",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.west.020",
+   "cn": "德国洛可可",
+   "region": "west",
+   "wv": "WV3",
+   "canonical": "rococo",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.west.021",
+   "cn": "英国洛可可",
+   "region": "west",
+   "wv": "WV3",
+   "canonical": "rococo",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.west.022",
+   "cn": "新古典主义",
+   "region": "west",
+   "wv": "WV1",
+   "canonical": "neoclassicism",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.west.023",
+   "cn": "法国浪漫主义",
+   "region": "west",
+   "wv": "WV4",
+   "canonical": "romanticism",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.west.024",
+   "cn": "英国浪漫主义",
+   "region": "west",
+   "wv": "WV4",
+   "canonical": "romanticism",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.west.025",
+   "cn": "德国浪漫主义",
+   "region": "west",
+   "wv": "WV4",
+   "canonical": "romanticism",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.west.026",
+   "cn": "现实主义",
+   "region": "west",
+   "wv": "WV1",
+   "canonical": "realism",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.west.027",
+   "cn": "自然主义",
+   "region": "west",
+   "wv": "WV1",
+   "canonical": "realism",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.west.028",
+   "cn": "社会现实主义",
+   "region": "west",
+   "wv": "WV1",
+   "canonical": "realism",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.west.029",
+   "cn": "印象派",
+   "region": "west",
+   "wv": "WV4",
+   "canonical": "impressionism",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.west.030",
+   "cn": "新印象派",
+   "region": "west",
+   "wv": "WV4",
+   "canonical": "neo_impressionism",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.west.031",
+   "cn": "点彩派",
+   "region": "west",
+   "wv": "WV4",
+   "canonical": "neo_impressionism",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.west.032",
+   "cn": "后印象派",
+   "region": "west",
+   "wv": "WV5",
+   "canonical": "post_impressionism",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.west.033",
+   "cn": "纳比派",
+   "region": "west",
+   "wv": "WV3",
+   "canonical": "post_impressionism",
+   "eastern_lineage": null,
+   "bridge_conf": "rule_zh_supplement"
+  },
+  {
+   "id": "STYLE.west.034",
+   "cn": "象征主义",
+   "region": "west",
+   "wv": "WV5",
+   "canonical": "symbolism",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.west.035",
+   "cn": "新艺术运动",
+   "region": "west",
+   "wv": "WV3",
+   "canonical": "art_nouveau",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.west.036",
+   "cn": "野兽派",
+   "region": "west",
+   "wv": "WV5",
+   "canonical": "fauvism",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.west.037",
+   "cn": "表现主义",
+   "region": "west",
+   "wv": "WV5",
+   "canonical": "expressionism",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.west.038",
+   "cn": "蓝骑士派",
+   "region": "west",
+   "wv": "WV5",
+   "canonical": "expressionism",
+   "eastern_lineage": null,
+   "bridge_conf": "rule_zh_supplement"
+  },
+  {
+   "id": "STYLE.west.039",
+   "cn": "桥社",
+   "region": "west",
+   "wv": "WV5",
+   "canonical": "expressionism",
+   "eastern_lineage": null,
+   "bridge_conf": "rule_zh_supplement"
+  },
+  {
+   "id": "STYLE.west.040",
+   "cn": "立体主义",
+   "region": "west",
+   "wv": "WV6",
+   "canonical": "cubism",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.west.041",
+   "cn": "分析立体主义",
+   "region": "west",
+   "wv": "WV6",
+   "canonical": "cubism",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.west.042",
+   "cn": "综合立体主义",
+   "region": "west",
+   "wv": "WV6",
+   "canonical": "cubism",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.west.043",
+   "cn": "未来主义",
+   "region": "west",
+   "wv": "WV6",
+   "canonical": "futurism",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.west.044",
+   "cn": "形而上绘画",
+   "region": "west",
+   "wv": "WV2",
+   "canonical": "surrealism",
+   "eastern_lineage": null,
+   "bridge_conf": "rule_zh_supplement"
+  },
+  {
+   "id": "STYLE.west.045",
+   "cn": "至上主义",
+   "region": "west",
+   "wv": "WV6",
+   "canonical": "abstract_art",
+   "eastern_lineage": null,
+   "bridge_conf": "rule_zh_supplement"
+  },
+  {
+   "id": "STYLE.west.046",
+   "cn": "构成主义",
+   "region": "west",
+   "wv": "WV6",
+   "canonical": "abstract_art",
+   "eastern_lineage": null,
+   "bridge_conf": "rule_zh_supplement"
+  },
+  {
+   "id": "STYLE.west.047",
+   "cn": "新造型主义",
+   "region": "west",
+   "wv": "WV6",
+   "canonical": "abstract_art",
+   "eastern_lineage": null,
+   "bridge_conf": "rule_zh_supplement"
+  },
+  {
+   "id": "STYLE.west.048",
+   "cn": "苏黎世达达",
+   "region": "west",
+   "wv": "WV5",
+   "canonical": "dada",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.west.049",
+   "cn": "柏林达达",
+   "region": "west",
+   "wv": "WV5",
+   "canonical": "dada",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.west.050",
+   "cn": "自动主义",
+   "region": "west",
+   "wv": "WV5",
+   "canonical": "surrealism",
+   "eastern_lineage": null,
+   "bridge_conf": "rule_zh_supplement"
+  },
+  {
+   "id": "STYLE.west.051",
+   "cn": "超现实主义",
+   "region": "west",
+   "wv": "WV5",
+   "canonical": "surrealism",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.west.053",
+   "cn": "几何抽象",
+   "region": "west",
+   "wv": "WV6",
+   "canonical": "abstract_art",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.west.054",
+   "cn": "抒情抽象",
+   "region": "west",
+   "wv": "WV5",
+   "canonical": "abstract_art",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.west.055",
+   "cn": "非形式艺术",
+   "region": "west",
+   "wv": "WV5",
+   "canonical": "abstract_art",
+   "eastern_lineage": null,
+   "bridge_conf": "rule_zh_supplement"
+  },
+  {
+   "id": "STYLE.west.056",
+   "cn": "动作绘画",
+   "region": "west",
+   "wv": "WV5",
+   "canonical": "abstract_expressionism",
+   "eastern_lineage": null,
+   "bridge_conf": "rule_zh_supplement"
+  },
+  {
+   "id": "STYLE.west.057",
+   "cn": "抽象表现主义",
+   "region": "west",
+   "wv": "WV5",
+   "canonical": "abstract_expressionism",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.west.058",
+   "cn": "色域绘画",
+   "region": "west",
+   "wv": "WV5",
+   "canonical": "abstract_expressionism",
+   "eastern_lineage": null,
+   "bridge_conf": "rule_zh_supplement"
+  },
+  {
+   "id": "STYLE.west.059",
+   "cn": "硬边绘画",
+   "region": "west",
+   "wv": "WV6",
+   "canonical": "abstract_art",
+   "eastern_lineage": null,
+   "bridge_conf": "rule_zh_supplement"
+  },
+  {
+   "id": "STYLE.west.060",
+   "cn": "欧普艺术",
+   "region": "west",
+   "wv": "WV6",
+   "canonical": "abstract_art",
+   "eastern_lineage": null,
+   "bridge_conf": "rule_zh_supplement"
+  },
+  {
+   "id": "STYLE.west.061",
+   "cn": "极简主义",
+   "region": "west",
+   "wv": "WV6",
+   "canonical": "abstract_art",
+   "eastern_lineage": null,
+   "bridge_conf": "rule_zh_supplement"
+  },
+  {
+   "id": "STYLE.west.062",
+   "cn": "光效应艺术",
+   "region": "west",
+   "wv": "WV6",
+   "canonical": "abstract_art",
+   "eastern_lineage": null,
+   "bridge_conf": "rule_zh_supplement"
+  },
+  {
+   "id": "STYLE.west.063",
+   "cn": "魔幻现实主义",
+   "region": "west",
+   "wv": "WV1",
+   "canonical": "surrealism",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.west.064",
+   "cn": "照相写实主义",
+   "region": "west",
+   "wv": "WV1",
+   "canonical": "realism",
+   "eastern_lineage": null,
+   "bridge_conf": "rule_zh_supplement"
+  },
+  {
+   "id": "STYLE.west.065",
+   "cn": "超写实主义",
+   "region": "west",
+   "wv": "WV1",
+   "canonical": "realism",
+   "eastern_lineage": null,
+   "bridge_conf": "rule_zh_supplement"
+  },
+  {
+   "id": "STYLE.west.066",
+   "cn": "观念艺术",
+   "region": "west",
+   "wv": "WV6",
+   "canonical": "contemporary",
+   "eastern_lineage": null,
+   "bridge_conf": "rule_zh_supplement"
+  },
+  {
+   "id": "STYLE.west.069",
+   "cn": "素人绘画",
+   "region": "west",
+   "wv": "WV2",
+   "canonical": "naive_art",
+   "eastern_lineage": null,
+   "bridge_conf": "rule_zh_supplement"
+  },
+  {
+   "id": "STYLE.west.070",
+   "cn": "社会介入艺术",
+   "region": "west",
+   "wv": "WV5",
+   "canonical": "abstract_art",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.west.077",
+   "cn": "算法与生成艺术",
+   "region": "west",
+   "wv": "WV6",
+   "canonical": "contemporary",
+   "eastern_lineage": null,
+   "bridge_conf": "rule_zh_supplement"
+  },
+  {
+   "id": "STYLE.west.078",
+   "cn": "波普艺术",
+   "region": "west",
+   "wv": "WV3",
+   "canonical": "pop_art",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.west.081",
+   "cn": "新表现主义",
+   "region": "west",
+   "wv": "WV5",
+   "canonical": "expressionism",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.west.084",
+   "cn": "后现代拼贴绘画",
+   "region": "west",
+   "wv": "WV5",
+   "canonical": "contemporary",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.west.090",
+   "cn": "街头与涂鸦艺术",
+   "region": "west",
+   "wv": "WV5",
+   "canonical": "contemporary",
+   "eastern_lineage": null,
+   "bridge_conf": "rule_zh_supplement"
+  },
+  {
+   "id": "STYLE.west.093",
+   "cn": "数字绘画",
+   "region": "west",
+   "wv": "WV3",
+   "canonical": "contemporary",
+   "eastern_lineage": null,
+   "bridge_conf": "rule_zh_supplement"
+  },
+  {
+   "id": "STYLE.west.098",
+   "cn": "沉浸与环境艺术",
+   "region": "west",
+   "wv": "WV5",
+   "canonical": "contemporary",
+   "eastern_lineage": null,
+   "bridge_conf": "rule_zh_supplement"
+  },
+  {
+   "id": "STYLE.west.099",
+   "cn": "网络与后互联网艺术",
+   "region": "west",
+   "wv": "WV5",
+   "canonical": "contemporary",
+   "eastern_lineage": null,
+   "bridge_conf": "rule_zh_supplement"
+  },
+  {
+   "id": "STYLE.west.102",
+   "cn": "区块链与NFT艺术",
+   "region": "west",
+   "wv": "WV5",
+   "canonical": "contemporary",
+   "eastern_lineage": null,
+   "bridge_conf": "rule_zh_supplement"
+  },
+  {
+   "id": "STYLE.west.116",
+   "cn": "当代具象",
+   "region": "west",
+   "wv": "WV1",
+   "canonical": "contemporary",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.east.001",
+   "cn": "岩画风格",
+   "region": "east",
+   "wv": "WV2",
+   "canonical": "other",
+   "eastern_lineage": "e_prehistoric_object",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.002",
+   "cn": "青铜纹饰风格",
+   "region": "east",
+   "wv": "WV6",
+   "canonical": "other",
+   "eastern_lineage": "e_prehistoric_object",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.003",
+   "cn": "汉代画像石",
+   "region": "east",
+   "wv": "WV2",
+   "canonical": "other",
+   "eastern_lineage": "e_prehistoric_object",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.004",
+   "cn": "壁画风格",
+   "region": "east",
+   "wv": "WV2",
+   "canonical": "other",
+   "eastern_lineage": "e_religious",
+   "bridge_conf": "manual"
+  },
+  {
+   "id": "STYLE.east.005",
+   "cn": "宗庙绘画",
+   "region": "east",
+   "wv": "WV2",
+   "canonical": "other",
+   "eastern_lineage": "e_prehistoric_object",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.006",
+   "cn": "彩陶装饰风格",
+   "region": "east",
+   "wv": "WV2",
+   "canonical": "other",
+   "eastern_lineage": "e_prehistoric_object",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.007",
+   "cn": "战国帛画风格",
+   "region": "east",
+   "wv": "WV2",
+   "canonical": "other",
+   "eastern_lineage": "e_tomb_silk",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.008",
+   "cn": "汉帛画风格",
+   "region": "east",
+   "wv": "WV2",
+   "canonical": "other",
+   "eastern_lineage": "e_tomb_silk",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.009",
+   "cn": "汉代画像砖",
+   "region": "east",
+   "wv": "WV2",
+   "canonical": "other",
+   "eastern_lineage": "e_prehistoric_object",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.010",
+   "cn": "墓室壁画",
+   "region": "east",
+   "wv": "WV2",
+   "canonical": "other",
+   "eastern_lineage": "e_tomb_silk",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.011",
+   "cn": "佛教壁画风格",
+   "region": "east",
+   "wv": "WV2",
+   "canonical": "other",
+   "eastern_lineage": "e_religious",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.012",
+   "cn": "唐代宫廷绘画",
+   "region": "east",
+   "wv": "WV2",
+   "canonical": "other",
+   "eastern_lineage": "e_figure",
+   "bridge_conf": "manual"
+  },
+  {
+   "id": "STYLE.east.019",
+   "cn": "金碧山水风格",
+   "region": "east",
+   "wv": "WV2",
+   "canonical": "other",
+   "eastern_lineage": "e_landscape",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.021",
+   "cn": "唐代仕女风格",
+   "region": "east",
+   "wv": "WV2",
+   "canonical": "other",
+   "eastern_lineage": "e_figure",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.022",
+   "cn": "佛像造像风格",
+   "region": "east",
+   "wv": "WV2",
+   "canonical": "other",
+   "eastern_lineage": "e_religious",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.023",
+   "cn": "道教图像风格",
+   "region": "east",
+   "wv": "WV2",
+   "canonical": "other",
+   "eastern_lineage": "e_religious",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.024",
+   "cn": "唐代青绿风格",
+   "region": "east",
+   "wv": "WV2",
+   "canonical": "other",
+   "eastern_lineage": "e_landscape",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.025",
+   "cn": "李思训派风格",
+   "region": "east",
+   "wv": "WV2",
+   "canonical": "other",
+   "eastern_lineage": "e_landscape",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.026",
+   "cn": "北宋院体风格",
+   "region": "east",
+   "wv": "WV1",
+   "canonical": "other",
+   "eastern_lineage": "e_landscape",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.027",
+   "cn": "文人画风格",
+   "region": "east",
+   "wv": "WV3",
+   "canonical": "other",
+   "eastern_lineage": "e_literati_ink",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.028",
+   "cn": "山水正宗风格",
+   "region": "east",
+   "wv": "WV3",
+   "canonical": "other",
+   "eastern_lineage": "e_landscape",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.029",
+   "cn": "北宋山水风格",
+   "region": "east",
+   "wv": "WV1",
+   "canonical": "other",
+   "eastern_lineage": "e_landscape",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.030",
+   "cn": "南宋山水风格",
+   "region": "east",
+   "wv": "WV3",
+   "canonical": "other",
+   "eastern_lineage": "e_landscape",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.031",
+   "cn": "小景山水风格",
+   "region": "east",
+   "wv": "WV2",
+   "canonical": "other",
+   "eastern_lineage": "e_landscape",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.032",
+   "cn": "写意山水风格",
+   "region": "east",
+   "wv": "WV3",
+   "canonical": "other",
+   "eastern_lineage": "e_landscape",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.034",
+   "cn": "青绿山水风格",
+   "region": "east",
+   "wv": "WV2",
+   "canonical": "other",
+   "eastern_lineage": "e_landscape",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.035",
+   "cn": "水墨山水风格",
+   "region": "east",
+   "wv": "WV3",
+   "canonical": "other",
+   "eastern_lineage": "e_landscape",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.037",
+   "cn": "文人水墨风格",
+   "region": "east",
+   "wv": "WV3",
+   "canonical": "other",
+   "eastern_lineage": "e_literati_ink",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.040",
+   "cn": "写意人物风格",
+   "region": "east",
+   "wv": "WV3",
+   "canonical": "other",
+   "eastern_lineage": "e_figure",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.047",
+   "cn": "写意花鸟风格",
+   "region": "east",
+   "wv": "WV3",
+   "canonical": "other",
+   "eastern_lineage": "e_bird_flower",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.049",
+   "cn": "牧溪风格",
+   "region": "east",
+   "wv": "WV3",
+   "canonical": "other",
+   "eastern_lineage": "e_literati_ink",
+   "bridge_conf": "manual"
+  },
+  {
+   "id": "STYLE.east.050",
+   "cn": "元代文人风格",
+   "region": "east",
+   "wv": "WV3",
+   "canonical": "other",
+   "eastern_lineage": "e_literati_ink",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.055",
+   "cn": "禅意绘画风格",
+   "region": "east",
+   "wv": "WV5",
+   "canonical": "other",
+   "eastern_lineage": "e_literati_ink",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.056",
+   "cn": "墨竹风格",
+   "region": "east",
+   "wv": "WV3",
+   "canonical": "other",
+   "eastern_lineage": "e_literati_ink",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.057",
+   "cn": "墨梅风格",
+   "region": "east",
+   "wv": "WV3",
+   "canonical": "other",
+   "eastern_lineage": "e_literati_ink",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.058",
+   "cn": "浙派风格",
+   "region": "east",
+   "wv": "WV3",
+   "canonical": "other",
+   "eastern_lineage": "e_regional_school",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.059",
+   "cn": "吴派风格",
+   "region": "east",
+   "wv": "WV3",
+   "canonical": "other",
+   "eastern_lineage": "e_regional_school",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.060",
+   "cn": "松江派风格",
+   "region": "east",
+   "wv": "WV3",
+   "canonical": "other",
+   "eastern_lineage": "e_regional_school",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.061",
+   "cn": "南宗画风",
+   "region": "east",
+   "wv": "WV3",
+   "canonical": "other",
+   "eastern_lineage": "e_regional_school",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.062",
+   "cn": "北宗画风",
+   "region": "east",
+   "wv": "WV1",
+   "canonical": "other",
+   "eastern_lineage": "e_regional_school",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.069",
+   "cn": "八大山人风格",
+   "region": "east",
+   "wv": "WV5",
+   "canonical": "other",
+   "eastern_lineage": "e_literati_ink",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.072",
+   "cn": "四僧风格",
+   "region": "east",
+   "wv": "WV3",
+   "canonical": "other",
+   "eastern_lineage": "e_literati_ink",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.073",
+   "cn": "扬州八怪风格",
+   "region": "east",
+   "wv": "WV5",
+   "canonical": "other",
+   "eastern_lineage": "e_regional_school",
+   "bridge_conf": "manual"
+  },
+  {
+   "id": "STYLE.east.079",
+   "cn": "工笔花鸟风格",
+   "region": "east",
+   "wv": "WV1",
+   "canonical": "other",
+   "eastern_lineage": "e_bird_flower",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.081",
+   "cn": "文人花鸟风格",
+   "region": "east",
+   "wv": "WV3",
+   "canonical": "other",
+   "eastern_lineage": "e_bird_flower",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.082",
+   "cn": "宫廷画风",
+   "region": "east",
+   "wv": "WV1",
+   "canonical": "other",
+   "eastern_lineage": "e_figure",
+   "bridge_conf": "manual"
+  },
+  {
+   "id": "STYLE.east.083",
+   "cn": "乾隆院体风格",
+   "region": "east",
+   "wv": "WV1",
+   "canonical": "other",
+   "eastern_lineage": "e_landscape",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.088",
+   "cn": "山水诗画风格",
+   "region": "east",
+   "wv": "WV3",
+   "canonical": "other",
+   "eastern_lineage": "e_landscape",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.090",
+   "cn": "留白风格",
+   "region": "east",
+   "wv": "WV3",
+   "canonical": "other",
+   "eastern_lineage": "e_literati_ink",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.092",
+   "cn": "写实主义风格",
+   "region": "east",
+   "wv": "WV1",
+   "canonical": "other",
+   "eastern_lineage": "e_contemporary_ink",
+   "bridge_conf": "manual"
+  },
+  {
+   "id": "STYLE.east.094",
+   "cn": "现代水墨",
+   "region": "east",
+   "wv": "WV3",
+   "canonical": "contemporary",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.east.108",
+   "cn": "现代花鸟风格",
+   "region": "east",
+   "wv": "WV3",
+   "canonical": "contemporary",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.east.109",
+   "cn": "现代山水风格",
+   "region": "east",
+   "wv": "WV3",
+   "canonical": "contemporary",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.east.111",
+   "cn": "重彩风格",
+   "region": "east",
+   "wv": "WV2",
+   "canonical": "other",
+   "eastern_lineage": "e_gongbi_color",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.112",
+   "cn": "现代工笔风格",
+   "region": "east",
+   "wv": "WV1",
+   "canonical": "contemporary",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.east.113",
+   "cn": "学院派风格",
+   "region": "east",
+   "wv": "WV1",
+   "canonical": "academicism",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.east.114",
+   "cn": "革新文人画风格",
+   "region": "east",
+   "wv": "WV3",
+   "canonical": "other",
+   "eastern_lineage": "e_contemporary_ink",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.115",
+   "cn": "抽象水墨",
+   "region": "east",
+   "wv": "WV5",
+   "canonical": "abstract_art",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.east.116",
+   "cn": "现代人物画风格",
+   "region": "east",
+   "wv": "WV1",
+   "canonical": "contemporary",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.east.119",
+   "cn": "表现水墨",
+   "region": "east",
+   "wv": "WV5",
+   "canonical": "other",
+   "eastern_lineage": "e_contemporary_ink",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.120",
+   "cn": "现代写意风格",
+   "region": "east",
+   "wv": "WV3",
+   "canonical": "contemporary",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.east.121",
+   "cn": "新中国画风格",
+   "region": "east",
+   "wv": "WV1",
+   "canonical": "other",
+   "eastern_lineage": "e_contemporary_ink",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.122",
+   "cn": "政治题材风格",
+   "region": "east",
+   "wv": "WV1",
+   "canonical": "other",
+   "eastern_lineage": "e_contemporary_ink",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.123",
+   "cn": "宣传画风格",
+   "region": "east",
+   "wv": "WV1",
+   "canonical": "other",
+   "eastern_lineage": "e_contemporary_ink",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.124",
+   "cn": "海派风格",
+   "region": "east",
+   "wv": "WV3",
+   "canonical": "other",
+   "eastern_lineage": "e_regional_school",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.125",
+   "cn": "岭南画派风格",
+   "region": "east",
+   "wv": "WV3",
+   "canonical": "other",
+   "eastern_lineage": "e_japan",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.126",
+   "cn": "白描人物风格",
+   "region": "east",
+   "wv": "WV1",
+   "canonical": "other",
+   "eastern_lineage": "e_figure",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.129",
+   "cn": "观念水墨",
+   "region": "east",
+   "wv": "WV5",
+   "canonical": "other",
+   "eastern_lineage": "e_contemporary_ink",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.130",
+   "cn": "实验水墨",
+   "region": "east",
+   "wv": "WV5",
+   "canonical": "other",
+   "eastern_lineage": "e_contemporary_ink",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.134",
+   "cn": "极简水墨风格",
+   "region": "east",
+   "wv": "WV5",
+   "canonical": "other",
+   "eastern_lineage": "e_literati_ink",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.136",
+   "cn": "数字与AI水墨",
+   "region": "east",
+   "wv": "WV5",
+   "canonical": "other",
+   "eastern_lineage": "e_contemporary_ink",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.139",
+   "cn": "书写性水墨",
+   "region": "east",
+   "wv": "WV5",
+   "canonical": "other",
+   "eastern_lineage": "e_contemporary_ink",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.143",
+   "cn": "行为与影像水墨",
+   "region": "east",
+   "wv": "WV5",
+   "canonical": "other",
+   "eastern_lineage": "e_contemporary_ink",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.146",
+   "cn": "社会与生态水墨",
+   "region": "east",
+   "wv": "WV5",
+   "canonical": "other",
+   "eastern_lineage": "e_contemporary_ink",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.150",
+   "cn": "禅性水墨风格",
+   "region": "east",
+   "wv": "WV3",
+   "canonical": "other",
+   "eastern_lineage": "e_literati_ink",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.152",
+   "cn": "多媒介水墨风格",
+   "region": "east",
+   "wv": "WV5",
+   "canonical": "other",
+   "eastern_lineage": "e_contemporary_ink",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.161",
+   "cn": "年画风格",
+   "region": "east",
+   "wv": "WV2",
+   "canonical": "other",
+   "eastern_lineage": "e_folk",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.162",
+   "cn": "剪纸风格",
+   "region": "east",
+   "wv": "WV2",
+   "canonical": "other",
+   "eastern_lineage": "e_folk",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.164",
+   "cn": "敦煌壁画风格",
+   "region": "east",
+   "wv": "WV2",
+   "canonical": "other",
+   "eastern_lineage": "e_religious",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.165",
+   "cn": "永乐宫壁画风格",
+   "region": "east",
+   "wv": "WV2",
+   "canonical": "other",
+   "eastern_lineage": "e_religious",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.166",
+   "cn": "唐卡风格",
+   "region": "east",
+   "wv": "WV2",
+   "canonical": "other",
+   "eastern_lineage": "e_religious",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.167",
+   "cn": "藏传绘画风格",
+   "region": "east",
+   "wv": "WV2",
+   "canonical": "other",
+   "eastern_lineage": "e_religious",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.176",
+   "cn": "漆画风格",
+   "region": "east",
+   "wv": "WV2",
+   "canonical": "other",
+   "eastern_lineage": "e_folk",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.179",
+   "cn": "西北岩彩风格",
+   "region": "east",
+   "wv": "WV3",
+   "canonical": "other",
+   "eastern_lineage": "e_gongbi_color",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.193",
+   "cn": "工笔人物风格",
+   "region": "east",
+   "wv": "WV1",
+   "canonical": "other",
+   "eastern_lineage": "e_figure",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.195",
+   "cn": "工笔山水风格",
+   "region": "east",
+   "wv": "WV1",
+   "canonical": "other",
+   "eastern_lineage": "e_landscape",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.199",
+   "cn": "小写意风格",
+   "region": "east",
+   "wv": "WV3",
+   "canonical": "other",
+   "eastern_lineage": "e_literati_ink",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.200",
+   "cn": "大写意风格",
+   "region": "east",
+   "wv": "WV5",
+   "canonical": "other",
+   "eastern_lineage": "e_literati_ink",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.201",
+   "cn": "白描风格",
+   "region": "east",
+   "wv": "WV1",
+   "canonical": "other",
+   "eastern_lineage": "e_figure",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.202",
+   "cn": "重彩工笔风格",
+   "region": "east",
+   "wv": "WV1",
+   "canonical": "other",
+   "eastern_lineage": "e_gongbi_color",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.203",
+   "cn": "青绿工笔风格",
+   "region": "east",
+   "wv": "WV1",
+   "canonical": "other",
+   "eastern_lineage": "e_landscape",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.204",
+   "cn": "淡彩工笔风格",
+   "region": "east",
+   "wv": "WV1",
+   "canonical": "other",
+   "eastern_lineage": "e_gongbi_color",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.216",
+   "cn": "寫形風格",
+   "region": "east",
+   "wv": "WV1",
+   "canonical": "other",
+   "eastern_lineage": "e_literati_ink",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.217",
+   "cn": "寫神風格",
+   "region": "east",
+   "wv": "WV3",
+   "canonical": "other",
+   "eastern_lineage": "e_literati_ink",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.218",
+   "cn": "情绪笔墨风格",
+   "region": "east",
+   "wv": "WV5",
+   "canonical": "other",
+   "eastern_lineage": "e_contemporary_ink",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.219",
+   "cn": "自然笔墨风格",
+   "region": "east",
+   "wv": "WV3",
+   "canonical": "other",
+   "eastern_lineage": "e_contemporary_ink",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.220",
+   "cn": "文人笔墨风格",
+   "region": "east",
+   "wv": "WV3",
+   "canonical": "other",
+   "eastern_lineage": "e_literati_ink",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.231",
+   "cn": "综合材料绘画",
+   "region": "east",
+   "wv": "WV5",
+   "canonical": "other",
+   "eastern_lineage": "e_contemporary_ink",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.233",
+   "cn": "装置与空间绘画",
+   "region": "east",
+   "wv": "WV5",
+   "canonical": "other",
+   "eastern_lineage": "e_contemporary_ink",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.236",
+   "cn": "观念绘画",
+   "region": "east",
+   "wv": "WV6",
+   "canonical": "other",
+   "eastern_lineage": "e_contemporary_ink",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.238",
+   "cn": "新媒体绘画",
+   "region": "east",
+   "wv": "WV5",
+   "canonical": "other",
+   "eastern_lineage": "e_contemporary_ink",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.257",
+   "cn": "科技山水风格",
+   "region": "east",
+   "wv": "WV3",
+   "canonical": "other",
+   "eastern_lineage": "e_contemporary_ink",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.260",
+   "cn": "虚空绘画风格",
+   "region": "east",
+   "wv": "WV5",
+   "canonical": "other",
+   "eastern_lineage": "e_contemporary_ink",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.M180",
+   "cn": "少数民族绘画风格",
+   "region": "east",
+   "wv": "WV2",
+   "canonical": "other",
+   "eastern_lineage": "e_folk",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.M181",
+   "cn": "地方民俗绘画风格",
+   "region": "east",
+   "wv": "WV2",
+   "canonical": "other",
+   "eastern_lineage": "e_folk",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.west.A01",
+   "cn": "矫饰主义",
+   "region": "west",
+   "wv": "WV3",
+   "canonical": "mannerism",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.west.A02",
+   "cn": "国际哥特式",
+   "region": "west",
+   "wv": "WV1",
+   "canonical": "renaissance",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.west.A03",
+   "cn": "拉斐尔前派",
+   "region": "west",
+   "wv": "WV1",
+   "canonical": "pre_raphaelite",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.west.A04",
+   "cn": "巴比松画派",
+   "region": "west",
+   "wv": "WV1",
+   "canonical": "realism",
+   "eastern_lineage": null,
+   "bridge_conf": "rule_zh_supplement"
+  },
+  {
+   "id": "STYLE.west.A05",
+   "cn": "新即物主义",
+   "region": "west",
+   "wv": "WV1",
+   "canonical": "expressionism",
+   "eastern_lineage": null,
+   "bridge_conf": "rule_zh_supplement"
+  },
+  {
+   "id": "STYLE.west.A06",
+   "cn": "巴黎画派",
+   "region": "west",
+   "wv": "WV3",
+   "canonical": "ecole_de_paris",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.west.A07",
+   "cn": "贫穷艺术",
+   "region": "west",
+   "wv": "WV6",
+   "canonical": "contemporary",
+   "eastern_lineage": null,
+   "bridge_conf": "rule_zh_supplement"
+  },
+  {
+   "id": "STYLE.west.A08",
+   "cn": "大地艺术",
+   "region": "west",
+   "wv": "WV6",
+   "canonical": "contemporary",
+   "eastern_lineage": null,
+   "bridge_conf": "rule_zh_supplement"
+  },
+  {
+   "id": "STYLE.east.A09",
+   "cn": "没骨派",
+   "region": "east",
+   "wv": "WV3",
+   "canonical": "other",
+   "eastern_lineage": "e_gongbi_color",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.A10",
+   "cn": "界画",
+   "region": "east",
+   "wv": "WV1",
+   "canonical": "other",
+   "eastern_lineage": "e_gongbi_color",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.A11",
+   "cn": "金陵画派",
+   "region": "east",
+   "wv": "WV3",
+   "canonical": "other",
+   "eastern_lineage": "e_regional_school",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.A12",
+   "cn": "新安画派",
+   "region": "east",
+   "wv": "WV3",
+   "canonical": "other",
+   "eastern_lineage": "e_regional_school",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.A13",
+   "cn": "常州画派",
+   "region": "east",
+   "wv": "WV1",
+   "canonical": "other",
+   "eastern_lineage": "e_regional_school",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.A14",
+   "cn": "金石画派",
+   "region": "east",
+   "wv": "WV3",
+   "canonical": "other",
+   "eastern_lineage": "e_regional_school",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.A15",
+   "cn": "浮世绘",
+   "region": "east",
+   "wv": "WV2",
+   "canonical": "ukiyo_e",
+   "eastern_lineage": null,
+   "bridge_conf": "rule"
+  },
+  {
+   "id": "STYLE.east.A16",
+   "cn": "琳派",
+   "region": "east",
+   "wv": "WV2",
+   "canonical": "other",
+   "eastern_lineage": "e_japan",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.A17",
+   "cn": "狩野派",
+   "region": "east",
+   "wv": "WV1",
+   "canonical": "other",
+   "eastern_lineage": "e_japan",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.A18",
+   "cn": "大和绘",
+   "region": "east",
+   "wv": "WV2",
+   "canonical": "other",
+   "eastern_lineage": "e_japan",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.A19",
+   "cn": "日本南画",
+   "region": "east",
+   "wv": "WV3",
+   "canonical": "other",
+   "eastern_lineage": "e_japan",
+   "bridge_conf": "inferred"
+  },
+  {
+   "id": "STYLE.east.A20",
+   "cn": "朝鲜民画",
+   "region": "east",
+   "wv": "WV3",
+   "canonical": "other",
+   "eastern_lineage": "e_korea",
+   "bridge_conf": "inferred"
+  }
+ ]
+}

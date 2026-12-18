@@ -1,8 +1,9 @@
 <!doctype html>
 <html lang="zh-CN"><head>
+<script src="/js/imgguard.js"></script>
 <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
 <title>aha · 艺术家名单 · 区 × 流派</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
 <style>
   :root{--paper:#f4f1ea;--paper-2:#ece7db;--ink:#1d1b18;--ink-soft:#4b463e;--ink-mute:#857d6f;--ink-faint:#a89f8f;--line:#ddd5c6;--accent:#b0673a;--accent-soft:#f0e4d8;--green:#5a7d6f;--blue:#5b7596;--gold:#c98a1a;--serif:"Noto Serif SC",serif;--sans:"Noto Sans SC",system-ui,sans-serif;--mono:"JetBrains Mono",monospace}
   *{box-sizing:border-box;margin:0;padding:0}
@@ -40,12 +41,12 @@
   .home-fab{position:fixed;left:14px;bottom:14px;z-index:9999;display:inline-flex;align-items:center;gap:6px;font-family:var(--mono);font-size:12px;text-decoration:none;color:var(--ink);background:rgba(255,255,255,.9);border:1px solid rgba(0,0,0,.12);border-radius:999px;padding:8px 13px;box-shadow:0 4px 14px rgba(0,0,0,.2)}
 </style>
 </head><body>
-<a class="home-fab" href="museum.html" title="返回首页"><i data-ic="home"></i> 首页</a>
+<a class="home-fab" href="home.html" title="返回首页">🏠 首页</a>
 <div class="wrap">
   <div class="kick">aha · 知识图谱 V3 · 艺术家建设清单</div>
   <h1>艺术家名单 · 世界观区 × 流派</h1>
   <p class="lead" id="lead"></p>
-  <div class="breadcrumb"><a style="color:var(--accent);text-decoration:none" href="museum.html"><i data-ic="home"></i> 首页</a> › <a style="color:var(--accent);text-decoration:none" href="kg-v2.html"><i data-ic="compass"></i> 艺术图谱</a> › <a style="color:var(--accent);text-decoration:none" href="kg-v2.html#g-artist">实例·艺术家</a> › <b style="color:var(--ink-soft)">建设清单</b></div>
+  <div class="breadcrumb"><a style="color:var(--accent);text-decoration:none" href="home.html">🏠 首页</a> › <a style="color:var(--accent);text-decoration:none" href="kg-v2.html">🧭 艺术图谱</a> › <a style="color:var(--accent);text-decoration:none" href="kg-v2.html#g-artist">实例·艺术家</a> › <b style="color:var(--ink-soft)">建设清单</b></div>
   <div class="prog" id="prog"></div>
   <div id="regions"></div>
   <div class="cross" id="cross"></div>
@@ -66,7 +67,7 @@ Promise.all([
   const builtId=cn=> (byCn[cn]&&byCn[cn].rich)?byCn[cn].id:null;
   const rosterCns=new Set();
   let total=0,built=0;
-  const chip=(cn)=>{const id=builtId(cn); rosterCns.add(cn); total++; if(id){built++; return `<a class="chip" href="kg-artist.html?id=${id}">${cn} <span class="ck"><i data-ic="check"></i></span></a>`;} return `<span class="chip">${cn}</span>`;};
+  const chip=(cn)=>{const id=builtId(cn); rosterCns.add(cn); total++; if(id){built++; return `<a class="chip" href="kg-artist.html?id=${id}">${cn} <span class="ck">✓</span></a>`;} return `<span class="chip">${cn}</span>`;};
   const rc=document.getElementById('regions');
   R.regions.forEach(rg=>{
     const box=$(`<div class="reg"><div class="rh"><span class="rid">${rg.id}</span><span class="rn">${rg.name}</span><span class="rx">${rg.axis}</span></div></div>`);
@@ -93,7 +94,7 @@ Promise.all([
     e.appendChild($(`<div class="ch">清单外已建 · ${extra.length} 位</div>`));
     e.appendChild($(`<div class="cd">不在正典清单里、但已有完整主页的(多为扩充考究)。点进可看。</div>`));
     const ch=$(`<div class="chips"></div>`);
-    extra.sort((x,y)=>(x.region||'').localeCompare(y.region||'')).forEach(a=>ch.appendChild($(`<a class="chip" href="kg-artist.html?id=${a.id}">${a.cn} <span class="ck"><i data-ic="check"></i></span></a>`)));
+    extra.sort((x,y)=>(x.region||'').localeCompare(y.region||'')).forEach(a=>ch.appendChild($(`<a class="chip" href="kg-artist.html?id=${a.id}">${a.cn} <span class="ck">✓</span></a>`)));
     e.appendChild(ch);
   }
   // 进度(正典)+ 全库已考究实测
@@ -104,5 +105,4 @@ Promise.all([
   prog.appendChild($(`<span>${pct}% · 全库已考究 <b style="color:var(--accent)">${totalRich}</b></span>`));
 }).catch(e=>{document.getElementById('regions').innerHTML='加载失败:'+e;});
 </script>
-<script src="js/aha-icons.js"></script>
 </body></html>

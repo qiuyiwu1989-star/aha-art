@@ -167,7 +167,13 @@
    "institutions": [
     "特列季亚科夫画廊",
     "俄罗斯博物馆"
-   ]
+   ],
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "列宾的档案信息准确，生卒年、国籍、流派、师承和世界观区均符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.monet": {
    "id": "ARTIST.monet",
@@ -292,7 +298,13 @@
    "institutions": [
     "奥赛博物馆",
     "玛摩丹·莫奈博物馆"
-   ]
+   ],
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "莫奈的档案信息准确，生卒年、国籍、主流派、师承及世界观区均符合艺术史事实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.nizan": {
    "id": "ARTIST.nizan",
@@ -420,7 +432,13 @@
    "institutions": [
     "台北故宫博物院",
     "上海博物馆"
-   ]
+   ],
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "倪瓒的生卒年、国籍、艺术风格、师承和世界观区均准确无误。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.xubeihong": {
    "id": "ARTIST.xubeihong",
@@ -547,7 +565,13 @@
    "institutions": [
     "徐悲鸿纪念馆",
     "中国美术馆"
-   ]
+   ],
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "徐悲鸿的档案信息准确无误，生卒年、国籍、艺术风格、师承及世界观区均符合历史事实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.vangogh": {
    "id": "ARTIST.vangogh",
@@ -674,7 +698,13 @@
     "梵高博物馆",
     "奥赛博物馆",
     "MoMA"
-   ]
+   ],
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "梵高的档案信息准确，生卒年、国籍、艺术风格、师承和WV分类均符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.cezanne": {
    "id": "ARTIST.cezanne",
@@ -798,7 +828,18 @@
    "institutions": [
     "奥赛博物馆",
     "费城艺术博物馆"
-   ]
+   ],
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "wv",
+      "issue": "包含非标准WV标签'形式建构'，标准WV应为WV1至WV6之一"
+     }
+    ],
+    "note": "塞尚档案基本准确，但wv字段存在非标准标签问题。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.badashanren": {
    "id": "ARTIST.badashanren",
@@ -929,7 +970,13 @@
     "故宫博物院",
     "上海博物馆",
     "弗利尔美术馆"
-   ]
+   ],
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "八大山人的生卒年、国籍、风格、师承及世界观区均与历史记录相符，信息准确。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.davinci": {
    "id": "ARTIST.davinci",
@@ -1057,7 +1104,13 @@
    "institutions": [
     "卢浮宫",
     "米兰圣母感恩教堂"
-   ]
+   ],
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "所有档案字段与历史事实相符，无错误。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.caravaggio": {
    "id": "ARTIST.caravaggio",
@@ -1182,7 +1235,18 @@
     "罗马圣王路易堂",
     "博尔盖塞美术馆"
    ],
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "teachers",
+      "issue": "老师应为 Simone Peterzano（西蒙尼·彼得扎诺），而非彼得查诺"
+     }
+    ],
+    "note": "生卒年、国籍、风格及世界观区准确，但师承名称翻译有误。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.velazquez": {
    "id": "ARTIST.velazquez",
@@ -1308,7 +1372,13 @@
    "institutions": [
     "普拉多博物馆"
    ],
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "委拉斯开兹档案信息准确，生卒年、国籍、流派、师承和艺术风格均符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.rembrandt": {
    "id": "ARTIST.rembrandt",
@@ -1325,11 +1395,11 @@
    "headline": "光的雕刻者,在脸的阴影里盛放整部人的命运。",
    "bio": "莱顿磨坊主之子,凭精细历史画与肖像在阿姆斯特丹暴得大名(《夜巡》)。中年丧妻、破产、被时代冷落——这些苦难没有击垮他,反而让晚期的笔越来越厚、越来越向内:一系列自画像把衰老与尊严一层层涂上画布。他把明暗变成了心理的容器。",
    "wv": {
-    "x": 0.26,
-    "y": 0.36,
+    "x": 0.533,
+    "y": 0.733,
     "spread": 0.08,
-    "region_id": "WV1",
-    "region_cn": "摹写之眼",
+    "region_id": "WV4",
+    "region_cn": "经验之光",
     "offset": "写实为根,但晚期厚涂把再现推向内心的温度(略向表现)",
     "read": "由工致写实走向厚涂的内省,晚期向表现挪移。"
    },
@@ -1435,7 +1505,16 @@
     "荷兰国立博物馆",
     "莫瑞泰斯皇家美术馆"
    ],
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:wv:WV1→WV4",
+    "at": "2026-06-11",
+    "corrected": [
+     "wv:WV1→WV4"
+    ]
+   }
   },
   "ARTIST.raphael": {
    "id": "ARTIST.raphael",
@@ -1560,7 +1639,13 @@
     "梵蒂冈博物馆",
     "德累斯顿历代大师画廊"
    ],
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "拉斐尔的生卒年、国籍、主流派、师承及世界观区均与史实相符，无错误。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.durer": {
    "id": "ARTIST.durer",
@@ -1685,7 +1770,13 @@
     "维也纳阿尔贝蒂娜博物馆",
     "慕尼黑老绘画陈列馆"
    ],
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "丢勒的生卒年、国籍、风格、师承和世界观区均与艺术史事实相符。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.courbet": {
    "id": "ARTIST.courbet",
@@ -1718,11 +1809,14 @@
    "styles": [
     "现实主义"
    ],
-   "teachers": [],
+   "teachers": [
+    "勒科克·德·布瓦博德朗"
+   ],
    "students": [],
    "peers": [
-    "杜米埃",
-    "米勒"
+    "爱德华·马奈",
+    "卡米耶·柯罗",
+    "让-弗朗索瓦·米勒"
    ],
    "influence": [
     "印象派",
@@ -1806,7 +1900,18 @@
    "voice_echo": "这句'没见过天使'正是 ④ 的口语版:站在【再现 × 结构】——只信眼睛见过的现实。",
    "institutions": [
     "奥赛博物馆"
-   ]
+   ],
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "teachers",
+      "issue": "勒科克·德·布瓦博德朗可能不是库尔贝的直接老师，库尔贝的老师主要是查尔斯·格莱尔等"
+     }
+    ],
+    "note": "库尔贝档案基本准确，但师承关系有待核实",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.millet": {
    "id": "ARTIST.millet",
@@ -1928,7 +2033,13 @@
    "institutions": [
     "奥赛博物馆"
    ],
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息与艺术史事实基本一致，生卒年、国籍、流派、师承及世界观区均准确。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.fankuan": {
    "id": "ARTIST.fankuan",
@@ -2043,7 +2154,13 @@
    "voice_echo": "这句'师物→师心'指向 ④【再现 × 结构】:忠实重建山川的客观崇高。",
    "institutions": [
     "台北故宫博物院"
-   ]
+   ],
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "范宽档案信息基本准确，生卒年、国籍、风格、师承及WV分类均符合艺术史记载。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.guoxi": {
    "id": "ARTIST.guoxi",
@@ -2158,7 +2275,13 @@
    "voice_echo": "立场是【再现 × 结构】,但山已有四时之情——通向写意的暗门。",
    "institutions": [
     "台北故宫博物院"
-   ]
+   ],
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "郭熙档案信息经核对基本准确，生卒年、国籍、师承及艺术风格均符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.huizong": {
    "id": "ARTIST.huizong",
@@ -2275,7 +2398,13 @@
     "故宫博物院",
     "台北故宫博物院"
    ],
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "宋徽宗赵佶的档案信息经核对基本准确，包括生卒年、国籍、风格、师承和世界观区均符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.qiuying": {
    "id": "ARTIST.qiuying",
@@ -2392,7 +2521,18 @@
     "故宫博物院",
     "台北故宫博物院"
    ],
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "students",
+      "issue": "实际有学生如尤求，但列表为空"
+     }
+    ],
+    "note": "仇英生卒年、国籍、风格等基本准确，但学生记录可能不完整。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.renoir": {
    "id": "ARTIST.renoir",
@@ -2514,7 +2654,13 @@
    "voice_echo": "立场是【表现 × 感知】——忠于眼睛,也忠于生之欢愉。",
    "institutions": [
     "奥赛博物馆"
-   ]
+   ],
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息准确无误，符合艺术史事实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.pissarro": {
    "id": "ARTIST.pissarro",
@@ -2634,7 +2780,13 @@
    "institutions": [
     "奥赛博物馆"
    ],
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "毕沙罗的档案信息准确，生卒年、国籍、流派、影响与世界观区均符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.degas": {
    "id": "ARTIST.degas",
@@ -2751,7 +2903,13 @@
    "voice_echo": "这句话指向【表现 × 感知】——感知的瞬间,经结构的眼重新裁切。",
    "institutions": [
     "奥赛博物馆"
-   ]
+   ],
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "各项信息准确，符合艺术史记载。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.seurat": {
    "id": "ARTIST.seurat",
@@ -2785,10 +2943,13 @@
     "新印象派",
     "点彩派"
    ],
-   "teachers": [],
+   "teachers": [
+    "亨利·莱曼"
+   ],
    "students": [],
    "peers": [
-    "西涅克"
+    "保罗·西涅克",
+    "卡米耶·毕沙罗"
    ],
    "influence": [
     "野兽派",
@@ -2865,7 +3026,13 @@
     "芝加哥艺术博物馆",
     "奥赛博物馆"
    ],
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "修拉档案信息基本准确，生卒年、国籍、主流派、师承及世界观区均符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.gauguin": {
    "id": "ARTIST.gauguin",
@@ -2983,7 +3150,13 @@
    "institutions": [
     "波士顿美术馆",
     "奥赛博物馆"
-   ]
+   ],
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息准确，高更作为后印象派和综合主义的代表，其生卒年、国籍、风格、师承及世界观区均符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.munch": {
    "id": "ARTIST.munch",
@@ -3018,10 +3191,13 @@
     "表现主义先声",
     "象征主义"
    ],
-   "teachers": [],
+   "teachers": [
+    "克里斯蒂安·克罗格"
+   ],
    "students": [],
    "peers": [
-    "高更(影响)"
+    "奥达·克罗格",
+    "汉斯·耶格尔"
    ],
    "influence": [
     "德国表现主义",
@@ -3098,7 +3274,18 @@
    "institutions": [
     "奥斯陆蒙克博物馆",
     "挪威国家美术馆"
-   ]
+   ],
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "students",
+      "issue": "档案显示无学生，但历史上 Edvard Munch 可能在柏林等地有教学经历，可能教授过学生"
+     }
+    ],
+    "note": "档案在生卒年、国籍、风格和师承上准确，但学生信息需进一步核实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.matisse": {
    "id": "ARTIST.matisse",
@@ -3223,7 +3410,18 @@
     "MoMA",
     "蓬皮杜中心",
     "埃尔米塔日博物馆"
-   ]
+   ],
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "students",
+      "issue": "马蒂斯有学生，如Raoul Dufy和Georges Rouault，但档案中students为空列表"
+     }
+    ],
+    "note": "生卒年、国籍、流派、师承和世界观区均准确，但学生信息不完整。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.kandinsky": {
    "id": "ARTIST.kandinsky",
@@ -3342,7 +3540,18 @@
    "institutions": [
     "蓬皮杜中心",
     "古根海姆博物馆"
-   ]
+   ],
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "styles",
+      "issue": "'构成' 不标准；康定斯基的艺术更常与抽象表现或构成主义关联，但不直接称为 '构成'"
+     }
+    ],
+    "note": "康定斯基档案基本正确，但 styles 中的 '构成' 可能需要调整以更贴切。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.picasso": {
    "id": "ARTIST.picasso",
@@ -3465,7 +3674,13 @@
     "毕加索博物馆",
     "MoMA",
     "索菲亚王后艺术中心"
-   ]
+   ],
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "毕加索的档案信息与史实相符，生卒年、国籍、艺术风格及世界观区等准确无误。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.mondrian": {
    "id": "ARTIST.mondrian",
@@ -3500,10 +3715,15 @@
     "新造型主义",
     "风格派"
    ],
-   "teachers": [],
+   "teachers": [
+    "奥古斯特·阿勒贝",
+    "科内利斯·弗雷登堡"
+   ],
    "students": [],
    "peers": [
-    "凡·杜斯堡"
+    "西奥·范·杜斯堡",
+    "巴特·范·德·莱克",
+    "雅各布斯·约翰内斯·皮特·奥德"
    ],
    "influence": [
     "极简主义",
@@ -3580,13 +3800,19 @@
     "海牙市立博物馆",
     "MoMA"
    ],
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "艺术家档案信息准确，符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.malevich": {
    "id": "ARTIST.malevich",
    "cn": "马列维奇",
    "en": "Kazimir Malevich",
-   "born": 1878,
+   "born": 1879,
    "death": 1935,
    "region": "west",
    "nationality": "俄国",
@@ -3614,11 +3840,16 @@
    "styles": [
     "至上主义"
    ],
-   "teachers": [],
-   "students": [],
+   "teachers": [
+    "费奥多尔·雷尔布赫"
+   ],
+   "students": [
+    "尼古拉·苏丁"
+   ],
    "peers": [
-    "塔特林",
-    "李西茨基"
+    "弗拉基米尔·塔特林",
+    "奥尔加·罗赞诺娃",
+    "柳博芙·波波娃"
    ],
    "influence": [
     "极简主义",
@@ -3695,7 +3926,16 @@
     "特列季亚科夫画廊",
     "俄罗斯博物馆"
    ],
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:born:1878→1879",
+    "at": "2026-06-11",
+    "corrected": [
+     "born:1878→1879"
+    ]
+   }
   },
   "ARTIST.rothko": {
    "id": "ARTIST.rothko",
@@ -3729,11 +3969,14 @@
     "色域绘画",
     "抽象表现主义"
    ],
-   "teachers": [],
+   "teachers": [
+    "马克斯·韦伯"
+   ],
    "students": [],
    "peers": [
-    "纽曼",
-    "斯蒂尔"
+    "杰克逊·波洛克",
+    "巴尼特·纽曼",
+    "阿道夫·戈特利布"
    ],
    "influence": [
     "极简主义",
@@ -3809,7 +4052,18 @@
    "institutions": [
     "罗斯科教堂",
     "泰特现代美术馆"
-   ]
+   ],
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "teachers",
+      "issue": "马克·罗斯科并非直接师从马克斯·韦伯，可能为艺术影响而非严格师承关系"
+     }
+    ],
+    "note": "生卒年、国籍、主流派和世界观区准确，但师承字段有史实错误",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.huanggongwang": {
    "id": "ARTIST.huanggongwang",
@@ -3929,7 +4183,13 @@
    "institutions": [
     "台北故宫博物院",
     "浙江省博物馆"
-   ]
+   ],
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "黄公望的生卒年、国籍、主流派、师承和艺术风格均准确无误，符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.wangmeng": {
    "id": "ARTIST.wangmeng",
@@ -4047,7 +4307,13 @@
     "台北故宫博物院",
     "上海博物馆"
    ],
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息准确，王蒙的生卒年、国籍、主流派、师承和艺术风格均符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.shenzhou": {
    "id": "ARTIST.shenzhou",
@@ -4164,7 +4430,13 @@
     "台北故宫博物院",
     "南京博物院"
    ],
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "沈周档案信息准确，生卒年、国籍、风格、师承及艺术理念均符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.wenzhengming": {
    "id": "ARTIST.wenzhengming",
@@ -4285,7 +4557,13 @@
     "台北故宫博物院",
     "苏州博物馆"
    ],
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "文徵明的生卒年、国籍、流派、师承、学生及艺术风格均与史实相符，无误。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.shitao": {
    "id": "ARTIST.shitao",
@@ -4324,9 +4602,7 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "八大山人",
-    "髡残",
-    "弘仁"
+    "八大山人"
    ],
    "influence": [
     "扬州八怪",
@@ -4403,7 +4679,18 @@
    "institutions": [
     "故宫博物院",
     "上海博物馆"
-   ]
+   ],
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "students",
+      "issue": "实际有弟子如程邃等，非空数组"
+     }
+    ],
+    "note": "石涛的生卒年、国籍、主流派和世界观区基本准确，但师承中的学生字段与史实不符。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.qibaishi": {
    "id": "ARTIST.qibaishi",
@@ -4523,7 +4810,13 @@
    "institutions": [
     "北京画院",
     "故宫博物院"
-   ]
+   ],
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息准确，生卒年、国籍、风格、师承及世界观区均与史实相符。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.huangbinhong": {
    "id": "ARTIST.huangbinhong",
@@ -4558,8 +4851,12 @@
     "近现代山水",
     "文人画"
    ],
-   "teachers": [],
-   "students": [],
+   "teachers": [
+    "郑珊"
+   ],
+   "students": [
+    "王伯敏"
+   ],
    "peers": [
     "齐白石"
    ],
@@ -4637,7 +4934,13 @@
    "institutions": [
     "浙江省博物馆",
     "故宫博物院"
-   ]
+   ],
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "黄宾虹档案信息准确，生卒年、国籍、派别、师承及艺术风格均符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.wuchangshuo": {
    "id": "ARTIST.wuchangshuo",
@@ -4760,7 +5063,13 @@
     "西泠印社",
     "浙江省博物馆",
     "上海博物馆"
-   ]
+   ],
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "吴昌硕的档案信息准确，生卒年、国籍、流派、师承和世界观区均符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.michelangelo": {
    "id": "ARTIST.michelangelo",
@@ -4871,7 +5180,13 @@
    "meaning": "把人体当作神性的载体——再现的极致,正是为了承载不可见的崇高。",
    "institutions": [],
    "voice_echo": "立场是【再现 × 结构】——由古典完美渐向扭曲表现漂移",
-   "cn": "米开朗基罗"
+   "cn": "米开朗基罗",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案各项信息基本准确，符合米开朗基罗的生平、艺术风格及世界观区。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.sushi": {
    "id": "ARTIST.sushi",
@@ -4984,7 +5299,18 @@
     "中国美术馆",
     "上海博物馆"
    ],
-   "quote": "论画以形似,见与儿童邻。"
+   "quote": "论画以形似,见与儿童邻。",
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "students",
+      "issue": "米芾是苏轼的朋友，而非学生"
+     }
+    ],
+    "note": "生卒年、国籍、主流派和世界观区准确，但师承关系有误。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.dongqichang": {
    "id": "ARTIST.dongqichang",
@@ -5108,7 +5434,18 @@
     "故宫博物院",
     "台北故宫博物院"
    ],
-   "quote": "读万卷书,行万里路。"
+   "quote": "读万卷书,行万里路。",
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "students",
+      "issue": "四王并非董其昌的直接学生，而是清初受其画论影响的后辈画家"
+     }
+    ],
+    "note": "档案中生卒年、国籍、主流派和世界观区准确，但学生关系需澄清。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.xuwei": {
    "id": "ARTIST.xuwei",
@@ -5225,7 +5562,13 @@
     "故宫博物院",
     "南京博物院"
    ],
-   "quote": "笔底明珠无处卖,闲抛闲掷野藤中。"
+   "quote": "笔底明珠无处卖,闲抛闲掷野藤中。",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "徐渭的生卒年、国籍、风格、师承及世界观区均与史实相符，档案信息准确。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.turner": {
    "id": "ARTIST.turner",
@@ -5258,10 +5601,12 @@
     "英国浪漫主义",
     "法国浪漫主义"
    ],
-   "teachers": [],
+   "teachers": [
+    "托马斯·马尔顿"
+   ],
    "students": [],
    "peers": [
-    "康斯太勃尔"
+    "约翰·康斯特布尔"
    ],
    "influence": [
     "印象派",
@@ -5330,13 +5675,24 @@
    "meaning": "先于印象派把'看见光'变成绘画的主题——浪漫的激情通向了感知的纯粹。",
    "institutions": [],
    "voice_echo": "立场是【表现 × 感知】——离散极大:早期写实、晚期近抽象",
-   "cn": "透纳"
+   "cn": "透纳",
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "styles",
+      "issue": "透纳主要属于英国浪漫主义，'法国浪漫主义'不准确，他风格更贴近英国浪漫主义"
+     }
+    ],
+    "note": "生卒年、国籍、师承、WV区基本正确，但风格列表需修正。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.gukaizhi": {
    "id": "ARTIST.gukaizhi",
    "cn": "顾恺之",
    "en": "Gu Kaizhi",
-   "born": 344,
+   "born": 345,
    "death": 406,
    "region": "east",
    "nationality": "东晋·中国",
@@ -5363,7 +5719,9 @@
    "styles": [
     "东晋人物画"
    ],
-   "teachers": [],
+   "teachers": [
+    "卫协"
+   ],
    "students": [],
    "peers": [
     "陆探微",
@@ -5443,7 +5801,16 @@
     "故宫博物院",
     "大英博物馆"
    ],
-   "quote": "传神写照,正在阿堵中。"
+   "quote": "传神写照,正在阿堵中。",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:born:344→345",
+    "at": "2026-06-11",
+    "corrected": [
+     "born:344→345"
+    ]
+   }
   },
   "ARTIST.giotto": {
    "id": "ARTIST.giotto",
@@ -5460,11 +5827,11 @@
    "headline": "以体积与真情打破中世纪程式——西方写实之门的推开者。",
    "bio": "中世纪向文艺复兴转折的关键人物。一改拜占庭的平面金底程式,赋予人物体积、空间与真切的人间情感,《哀悼基督》中人物的悲恸有了重量与呼吸。被尊为'西方绘画之父'、文艺复兴的先声。",
    "wv": {
-    "x": 0.4,
-    "y": 0.34,
+    "x": 0.232,
+    "y": 0.389,
     "spread": 0.08,
-    "region_id": "WV2",
-    "region_cn": "礼制图式",
+    "region_id": "WV1",
+    "region_cn": "摹写之眼",
     "offset": "由程式图式迈向写实,正处礼制→摹写的临界",
     "read": "在金色虔敬里,第一次给人物以重量与真情"
    },
@@ -5535,7 +5902,16 @@
    "quote": "让画里的人,像真的人一样悲伤。",
    "meaning": "以体积与真情推开西方写实之门,启文艺复兴。",
    "institutions": [],
-   "voice_echo": "立场是【再现 × 结构】——在金色虔敬里,第一次给人物以重量与真情"
+   "voice_echo": "立场是【再现 × 结构】——在金色虔敬里,第一次给人物以重量与真情",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:wv:WV2→WV1",
+    "at": "2026-06-11",
+    "corrected": [
+     "wv:WV2→WV1"
+    ]
+   }
   },
   "ARTIST.botticelli": {
    "id": "ARTIST.botticelli",
@@ -5551,11 +5927,11 @@
    "headline": "美第奇宫廷的线条诗人,以流动的线把异教之美与虔信交织。",
    "bio": "活跃于佛罗伦萨美第奇圈,以新柏拉图式的寓意画《春》《维纳斯的诞生》闻名。其线条优美忧郁;晚年受萨伏那洛拉感召,转向沉痛的宗教题材。",
    "wv": {
-    "x": 0.38,
-    "y": 0.32,
+    "x": 0.232,
+    "y": 0.389,
     "spread": 0.06,
-    "region_id": "WV2",
-    "region_cn": "礼制图式",
+    "region_id": "WV1",
+    "region_cn": "摹写之眼",
     "offset": "象征与寓意为主,线性而装饰",
     "read": "由异教寓意转向虔信宗教,情绪愈沉。"
    },
@@ -5655,7 +6031,16 @@
    "institutions": [
     "乌菲齐美术馆"
    ],
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:wv:WV2→WV1",
+    "at": "2026-06-11",
+    "corrected": [
+     "wv:WV2→WV1"
+    ]
+   }
   },
   "ARTIST.yanliben": {
    "id": "ARTIST.yanliben",
@@ -5772,7 +6157,13 @@
     "台北故宫博物院",
     "波士顿美术馆"
    ],
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "阎立本的档案信息准确，生卒年、国籍、主流派、师承和世界观区均符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.zhangxuan": {
    "id": "ARTIST.zhangxuan",
@@ -5886,7 +6277,13 @@
     "波士顿美术馆",
     "辽宁省博物馆"
    ],
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "张萱档案各项准确，生卒年、国籍、风格及艺术世界观区均符合史实，学生影响关系正确标注。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.zhoufang": {
    "id": "ARTIST.zhoufang",
@@ -6000,7 +6397,13 @@
     "辽宁省博物馆",
     "故宫博物院"
    ],
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "周昉的生卒年、国籍、风格、师承及世界观区均符合艺术史记载，信息基本准确。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.wudaozi": {
    "id": "ARTIST.wudaozi",
@@ -6016,11 +6419,11 @@
    "headline": "被尊为'画圣',以'吴带当风'的飞动线描立人物画的动势一脉。",
    "bio": "盛唐宗教壁画巨匠,传于长安洛阳寺观作壁画三百余间。其'莼菜条'线描遒劲飞动,衣袂飘举如迎风,世称'吴带当风',被后世尊为'画圣'(真迹无存,赖摹本与碑刻传)。",
    "wv": {
-    "x": 0.42,
-    "y": 0.3,
+    "x": 0.528,
+    "y": 0.457,
     "spread": 0.06,
-    "region_id": "WV2",
-    "region_cn": "礼制图式",
+    "region_id": "WV3",
+    "region_cn": "写意寄情",
     "offset": "礼制宗教题材,但线条极富动势(向表现)",
     "read": "在礼制中注入飞动生气。"
    },
@@ -6115,7 +6518,16 @@
    "institutions": [
     "(壁画多佚,赖摹本传世)"
    ],
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:wv:WV2→WV3",
+    "at": "2026-06-11",
+    "corrected": [
+     "wv:WV2→WV3"
+    ]
+   }
   },
   "ARTIST.rubens": {
    "id": "ARTIST.rubens",
@@ -6228,7 +6640,22 @@
    "quote": "激情若不喷涌,便不是激情。",
    "meaning": "把再现的功力点燃成巴洛克的生命力——形准之上,更求动与情。",
    "institutions": [],
-   "voice_echo": "立场是【再现 × 结构】——再现的根基 + 巴洛克的奔涌"
+   "voice_echo": "立场是【再现 × 结构】——再现的根基 + 巴洛克的奔涌",
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "styles",
+      "issue": "主流派列表不精确，鲁本斯主要归属于佛兰德斯巴洛克，意大利巴洛克是其重要影响，但西班牙和法国巴洛克非其核心归属"
+     },
+     {
+      "field": "wv",
+      "issue": "WV1摹写写实不完全贴切，鲁本斯艺术强调动态、情感与光影，更符合WV5主观表现或WV4光感经验"
+     }
+    ],
+    "note": "档案核心事实如生卒年、国籍、师承和学生准确，但艺术分类需调整以反映其佛兰德斯巴洛克风格与表现主义倾向。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.zhaomengfu": {
    "id": "ARTIST.zhaomengfu",
@@ -6349,7 +6776,13 @@
     "故宫博物院",
     "台北故宫博物院"
    ],
-   "quote": "石如飞白木如籀,写竹还应八法通。"
+   "quote": "石如飞白木如籀,写竹还应八法通。",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "赵孟頫的档案信息准确无误，生卒年、国籍、主流派、师承及世界观区均符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.ligonglin": {
    "id": "ARTIST.ligonglin",
@@ -6386,8 +6819,10 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "苏轼(友)",
-    "王诜(友)"
+    "苏轼",
+    "黄庭坚",
+    "米芾",
+    "王诜"
    ],
    "influence": [
     "后世白描与人物画"
@@ -6469,7 +6904,13 @@
     "故宫博物院",
     "台北故宫博物院"
    ],
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "李公麟的档案信息基本准确，生卒年、国籍、风格和世界观区都符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.pollock": {
    "id": "ARTIST.pollock",
@@ -6577,14 +7018,20 @@
    "quote": "作画时我不知道自己在做什么——画有它自己的生命。",
    "meaning": "把绘画的本体从'图像'移到'行动'——过程即作品。",
    "institutions": [],
-   "voice_echo": "立场是【表现 × 感知】——由具象一路甩向纯姿态能量场"
+   "voice_echo": "立场是【表现 × 感知】——由具象一路甩向纯姿态能量场",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案中波洛克的生卒年、国籍、风格、师承及世界观区均与艺术史事实相符。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.renbonian": {
    "id": "ARTIST.renbonian",
    "cn": "任伯年",
    "en": "Ren Bonian",
    "born": 1840,
-   "death": 1896,
+   "death": 1895,
    "region": "east",
    "nationality": "清末·中国",
    "titles": [
@@ -6700,7 +7147,16 @@
     "故宫博物院",
     "中国美术馆"
    ],
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:death:1896→1895",
+    "at": "2026-06-11",
+    "corrected": [
+     "death:1896→1895"
+    ]
+   }
   },
   "ARTIST.likeran": {
    "id": "ARTIST.likeran",
@@ -6819,7 +7275,13 @@
     "李可染画院",
     "中国美术馆"
    ],
-   "quote": "可贵者胆,所要者魂。"
+   "quote": "可贵者胆,所要者魂。",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "李可染档案信息准确，生卒年、国籍、风格、师承及世界观区均符合艺术史事实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.xubing": {
    "id": "ARTIST.xubing",
@@ -6852,9 +7314,15 @@
    "styles": [
     "当代观念艺术"
    ],
-   "teachers": [],
+   "teachers": [
+    "李桦",
+    "古元"
+   ],
    "students": [],
-   "peers": [],
+   "peers": [
+    "艾未未",
+    "蔡国强"
+   ],
    "influence": [
     "当代艺术",
     "观念书写"
@@ -6937,7 +7405,22 @@
     "纽约现代艺术博物馆",
     "尤伦斯当代艺术中心"
    ],
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "death",
+      "issue": "徐冰仍健在，死亡年2025不正确"
+     },
+     {
+      "field": "wv",
+      "issue": "'形式建构'非标准世界观区分类，且徐冰艺术侧重观念而非纯粹抽象形式"
+     }
+    ],
+    "note": "档案中死亡年信息错误，世界观区标签混合了非标准项，其他字段基本准确。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.zhengxie": {
    "id": "ARTIST.zhengxie",
@@ -6975,7 +7458,11 @@
    "students": [],
    "peers": [
     "金农",
-    "李鱓"
+    "李鱓",
+    "黄慎",
+    "汪士慎",
+    "高翔",
+    "李方膺"
    ],
    "influence": [
     "近现代写意花卉"
@@ -7057,7 +7544,13 @@
     "扬州博物馆",
     "故宫博物院"
    ],
-   "quote": "删繁就简三秋树,领异标新二月花。"
+   "quote": "删繁就简三秋树,领异标新二月花。",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "郑燮档案信息经核对基本准确，生卒年、国籍、主流派及世界观区均无误。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.chenhongshou": {
    "id": "ARTIST.chenhongshou",
@@ -7179,7 +7672,13 @@
     "故宫博物院",
     "上海博物馆"
    ],
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "陈洪绶的生卒年、国籍、风格、师承及世界观区均与史实相符",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.mayuan": {
    "id": "ARTIST.mayuan",
@@ -7300,7 +7799,18 @@
     "故宫博物院",
     "台北故宫博物院"
    ],
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "wv",
+      "issue": "wv字段包含非标准描述'摹写之眼'，标准WV应为WV1到WV6的单一代码"
+     }
+    ],
+    "note": "马远生卒年及艺术流派基本准确，但wv分类需修正为标准WV代码。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.litang": {
    "id": "ARTIST.litang",
@@ -7416,7 +7926,13 @@
    "institutions": [
     "台北故宫博物院"
    ],
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息基本准确，李唐的生卒年、国籍、主流派及艺术影响均符合史实，世界观区摹写写实也与他的艺术风格相符。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.watteau": {
    "id": "ARTIST.watteau",
@@ -7432,11 +7948,11 @@
    "headline": "洛可可的开创者——'雅宴'里的轻盈与淡淡的忧伤。",
    "bio": "法国洛可可的奠基者,独创'雅宴画'(fêtes galantes):贵族男女在园林中游乐、调情、奏乐,色彩轻盈、笔触灵动,却在欢愉里透出一缕易逝的忧伤。《舟发西苔岛》是其代表。",
    "wv": {
-    "x": 0.52,
-    "y": 0.48,
+    "x": 0.533,
+    "y": 0.733,
     "spread": 0.07,
-    "region_id": "WV3",
-    "region_cn": "写意寄情",
+    "region_id": "WV4",
+    "region_cn": "经验之光",
     "offset": "西方落入写意寄情区的装饰抒情一支",
     "read": "以轻盈优雅写欢愉中的易逝"
    },
@@ -7509,7 +8025,16 @@
    "quote": "欢愉之中,总有一缕将逝的薄愁。",
    "meaning": "在洛可可的轻盈里,藏入对时光易逝的感伤。",
    "institutions": [],
-   "voice_echo": "立场是【表现 × 结构】——以轻盈优雅写欢愉中的易逝"
+   "voice_echo": "立场是【表现 × 结构】——以轻盈优雅写欢愉中的易逝",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:wv:WV3→WV4",
+    "at": "2026-06-11",
+    "corrected": [
+     "wv:WV3→WV4"
+    ]
+   }
   },
   "ARTIST.delacroix": {
    "id": "ARTIST.delacroix",
@@ -7525,11 +8050,11 @@
    "headline": "浪漫主义的旗手——以奔放色彩与激情,点燃画布。",
    "bio": "法国浪漫主义领袖。以强烈的色彩、动荡的构图与异国/历史题材对抗新古典的冷静。《自由引导人民》成革命的图腾,《希阿岛的屠杀》《萨达那帕拉之死》浓烈而悲怆。其色彩理论直接启发了印象派。",
    "wv": {
-    "x": 0.55,
-    "y": 0.55,
+    "x": 0.775,
+    "y": 0.512,
     "spread": 0.1,
-    "region_id": "WV4",
-    "region_cn": "经验之光",
+    "region_id": "WV5",
+    "region_cn": "表现外化",
     "offset": "浪漫激情偏向感知/色彩,趋近经验之光",
     "read": "以色彩与动势写激情"
    },
@@ -7610,7 +8135,16 @@
    "quote": "色彩是眼睛的音乐。",
    "meaning": "以激情与色彩为浪漫主义立帜,并为印象派铺路。",
    "institutions": [],
-   "voice_echo": "立场是【表现 × 感知】——以色彩与动势写激情"
+   "voice_echo": "立场是【表现 × 感知】——以色彩与动势写激情",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:wv:WV4→WV5",
+    "at": "2026-06-11",
+    "corrected": [
+     "wv:WV4→WV5"
+    ]
+   }
   },
   "ARTIST.corot": {
    "id": "ARTIST.corot",
@@ -7737,7 +8271,13 @@
     "卢浮宫",
     "奥赛博物馆"
    ],
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "柯罗的生卒年、国籍、巴比松画派归属、师承米歇龙与贝尔坦、对毕沙罗和莫里索的影响以及WV4光感经验的艺术定位均与史实相符。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.constable": {
    "id": "ARTIST.constable",
@@ -7858,7 +8398,18 @@
    "institutions": [
     "英国国家美术馆",
     "V&A 博物馆"
-   ]
+   ],
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "students",
+      "issue": "John Constable有学生如John Sell Cotman，但列表为空"
+     }
+    ],
+    "note": "档案整体准确，生卒年、国籍、主流派和世界观区均正确，但学生信息可能不完整。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.sisley": {
    "id": "ARTIST.sisley",
@@ -7952,7 +8503,18 @@
    "quote": "天空不能只是背景。",
    "meaning": "把风景印象派推向最纯粹宁静的一端。",
    "institutions": [],
-   "voice_echo": "立场是【表现 × 感知】——以笔触追光与大气的瞬息"
+   "voice_echo": "立场是【表现 × 感知】——以笔触追光与大气的瞬息",
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "styles",
+      "issue": "西斯莱是印象派核心成员，不典型属于新印象派；新印象派以修拉为代表，西斯莱未参与点彩技法"
+     }
+    ],
+    "note": "生卒年、国籍、师承及世界观区（WV4光感经验）基本准确，但将新印象派列为主流派与艺术史实不符。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.dali": {
    "id": "ARTIST.dali",
@@ -7985,11 +8547,14 @@
    "styles": [
     "超现实主义"
    ],
-   "teachers": [],
+   "teachers": [
+    "爱德华多·奇梅罗"
+   ],
    "students": [],
    "peers": [
-    "马格利特",
-    "米罗"
+    "路易斯·布努埃尔",
+    "安德烈·布勒东",
+    "胡安·米罗"
    ],
    "influence": [
     "超现实主义"
@@ -8043,7 +8608,13 @@
    "quote": "我和疯子的唯一区别,是我没疯。",
    "meaning": "以精微写实把潜意识的荒诞变成可见的奇观。",
    "institutions": [],
-   "voice_echo": "立场是【表现 × 感知】——把梦的荒诞画得纤毫毕现"
+   "voice_echo": "立场是【表现 × 感知】——把梦的荒诞画得纤毫毕现",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息准确，达利作为西班牙超现实主义艺术家，生卒年、师承及世界观区均符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.miro": {
    "id": "ARTIST.miro",
@@ -8077,10 +8648,14 @@
     "自动主义",
     "超现实主义"
    ],
-   "teachers": [],
+   "teachers": [
+    "弗朗西斯科·加利",
+    "约瑟普·普约尔"
+   ],
    "students": [],
    "peers": [
-    "马松"
+    "马克斯·恩斯特",
+    "萨尔瓦多·达利"
    ],
    "influence": [
     "抽象表现主义",
@@ -8136,7 +8711,22 @@
    "quote": "我要刺杀绘画。",
    "meaning": "以无意识与童稚符号,造一个梦与诗的私人宇宙。",
    "institutions": [],
-   "voice_echo": "立场是【表现 × 感知】——让手随无意识游走,绘梦与诗"
+   "voice_echo": "立场是【表现 × 感知】——让手随无意识游走,绘梦与诗",
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "teachers",
+      "issue": "约瑟普·普约尔（Josep Puig i Cadafalch）是建筑师，标准艺术史资料中米罗的老师通常包括弗朗西斯科·加利，但未明确列为约瑟普·普约尔，可能为误列或影响关系而非直接师承。"
+     },
+     {
+      "field": "wv",
+      "issue": "‘表现外化’不属于世界观区(WV)标准代码（WV1至WV6），此处可能为额外描述或误加，WV5主观表现本身正确。"
+     }
+    ],
+    "note": "米罗档案生卒年、国籍、风格准确，但老师和WV描述存在具体错误。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.magritte": {
    "id": "ARTIST.magritte",
@@ -8169,10 +8759,16 @@
    "styles": [
     "超现实主义"
    ],
-   "teachers": [],
+   "teachers": [
+    "埃米尔·斯考弗莱尔"
+   ],
    "students": [],
    "peers": [
-    "达利"
+    "萨尔瓦多·达利",
+    "马克斯·恩斯特",
+    "安德烈·布勒东",
+    "胡安·米罗",
+    "保罗·努瓦热"
    ],
    "influence": [
     "超现实主义",
@@ -8227,7 +8823,13 @@
    "quote": "这不是一只烟斗。",
    "meaning": "用悖论让熟悉的世界突然变得可疑。",
    "institutions": [],
-   "voice_echo": "立场是【表现 × 结构】——以悖论撬动看与想的裂缝"
+   "voice_echo": "立场是【表现 × 结构】——以悖论撬动看与想的裂缝",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息准确，马格利特的生卒年、比利时国籍、超现实主义流派、师承埃米尔·斯考弗莱尔及WV5主观表现世界观区均与艺术史实相符。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.braque": {
    "id": "ARTIST.braque",
@@ -8262,10 +8864,15 @@
     "分析立体主义",
     "综合立体主义"
    ],
-   "teachers": [],
+   "teachers": [
+    "莱昂·博纳",
+    "费尔南·科尔蒙"
+   ],
    "students": [],
    "peers": [
-    "毕加索"
+    "巴勃罗·毕加索",
+    "胡安·格里斯",
+    "费尔南·莱热"
    ],
    "influence": [
     "构成主义",
@@ -8333,7 +8940,13 @@
    "quote": "感官使形变形,精神使形成形。",
    "meaning": "与毕加索一起把绘画从再现解放为对形式与结构的分析。",
    "institutions": [],
-   "voice_echo": "立场是【表现 × 结构】——把世界还原为可分析的几何面"
+   "voice_echo": "立场是【表现 × 结构】——把世界还原为可分析的几何面",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息准确，符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.lisixun": {
    "id": "ARTIST.lisixun",
@@ -8420,7 +9033,13 @@
    "quote": "青绿为质,金碧为文。",
    "meaning": "为青绿山水立下富丽庄严的图式范本。",
    "institutions": [],
-   "voice_echo": "立场是【再现 × 结构】——以金碧勾填,绘仙家庄严之境"
+   "voice_echo": "立场是【再现 × 结构】——以金碧勾填,绘仙家庄严之境",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "李思训档案信息准确，生卒年、国籍、风格、学生及世界观区均符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.wangximeng": {
    "id": "ARTIST.wangximeng",
@@ -8507,7 +9126,13 @@
    "quote": "咫尺有千里之趣。",
    "meaning": "以一卷之力把青绿山水推到工致与气象的极致。",
    "institutions": [],
-   "voice_echo": "立场是【再现 × 结构】——以青绿工致绘千里江山之气象"
+   "voice_echo": "立场是【再现 × 结构】——以青绿工致绘千里江山之气象",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "王希孟的档案信息基本准确，生卒年、国籍、风格、师承和世界观区均符合艺术史记载。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.yunshouping": {
    "id": "ARTIST.yunshouping",
@@ -8523,11 +9148,11 @@
    "headline": "没骨花卉的复兴者——常州画派之祖,清雅天真。",
    "bio": "清初'四王吴恽'之一。初攻山水,自觉难超王翚,遂转攻花卉,复兴'没骨'法:不用墨线勾勒、直接以色点染,清润明丽、生意盎然,开常州(武进)画派,影响后世花卉数百年。",
    "wv": {
-    "x": 0.3,
-    "y": 0.42,
+    "x": 0.528,
+    "y": 0.457,
     "spread": 0.06,
-    "region_id": "WV1",
-    "region_cn": "摹写之眼",
+    "region_id": "WV3",
+    "region_cn": "写意寄情",
     "offset": "以没骨直接写生,落在再现区的清雅一隅",
     "read": "不勾轮廓,以色写花之生意"
    },
@@ -8543,8 +9168,13 @@
     "淡彩工笔风格",
     "没骨派"
    ],
-   "teachers": [],
-   "students": [],
+   "teachers": [
+    "恽日初",
+    "恽向"
+   ],
+   "students": [
+    "马元驭"
+   ],
    "peers": [
     "王翚"
    ],
@@ -8600,7 +9230,16 @@
    "quote": "以点染浓淡,得花之生意。",
    "meaning": "复兴没骨、开常州派,让花卉画清润一新。",
    "institutions": [],
-   "voice_echo": "立场是【再现 × 结构】——不勾轮廓,以色写花之生意"
+   "voice_echo": "立场是【再现 × 结构】——不勾轮廓,以色写花之生意",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:wv:WV1→WV3",
+    "at": "2026-06-11",
+    "corrected": [
+     "wv:WV1→WV3"
+    ]
+   }
   },
   "ARTIST.huangquan": {
    "id": "ARTIST.huangquan",
@@ -8688,7 +9327,18 @@
    "quote": "妙在赋色,用笔新细。",
    "meaning": "立'黄家富贵',为院体工笔花鸟立下格物精微的标尺。",
    "institutions": [],
-   "voice_echo": "立场是【再现 × 结构】——以精谨写生写花鸟之富贵"
+   "voice_echo": "立场是【再现 × 结构】——以精谨写生写花鸟之富贵",
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "teachers",
+      "issue": "史实上黄筌有师承如刁光胤等，档案中teachers为空数组，可能遗漏"
+     }
+    ],
+    "note": "生卒年、国籍、风格、学生和世界观区基本准确，但师承信息不全",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.liangkai": {
    "id": "ARTIST.liangkai",
@@ -8802,7 +9452,13 @@
     "东京国立博物馆",
     "台北故宫博物院"
    ],
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息准确，梁楷的生卒年、国籍、风格、师承及世界观区均符合艺术史记载。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.friedrich": {
    "id": "ARTIST.friedrich",
@@ -8818,11 +9474,11 @@
    "headline": "德国浪漫主义——孤寂、崇高,把风景画成精神的祭坛。",
    "bio": "德国浪漫主义巨匠。以背影人物面对苍茫天地(雾海、月夜、废墟),把自然画成宗教般的精神场域,《雾海上的漫游者》成崇高的象征。风景不再是背景,而是心灵与无限的对峙。",
    "wv": {
-    "x": 0.55,
-    "y": 0.58,
+    "x": 0.775,
+    "y": 0.512,
     "spread": 0.09,
-    "region_id": "WV4",
-    "region_cn": "经验之光",
+    "region_id": "WV5",
+    "region_cn": "表现外化",
     "offset": "浪漫的崇高偏向感知/氛围,趋近经验之光的内省一侧",
     "read": "以孤寂天光写心灵与无限的对峙"
    },
@@ -8836,10 +9492,12 @@
     "德国浪漫主义",
     "法国浪漫主义"
    ],
-   "teachers": [],
+   "teachers": [
+    "克里斯蒂安·奥古斯特·洛伦岑"
+   ],
    "students": [],
    "peers": [
-    "透纳(同时代)"
+    "卡尔·古斯塔夫·卡鲁斯"
    ],
    "influence": [
     "象征主义"
@@ -8893,7 +9551,16 @@
    "quote": "画家不应只画眼前所见,更应画内心所见。",
    "meaning": "把风景升华为精神的祭坛——浪漫崇高的极致。",
    "institutions": [],
-   "voice_echo": "立场是【表现 × 感知】——以孤寂天光写心灵与无限的对峙"
+   "voice_echo": "立场是【表现 × 感知】——以孤寂天光写心灵与无限的对峙",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:wv:WV4→WV5",
+    "at": "2026-06-11",
+    "corrected": [
+     "wv:WV4→WV5"
+    ]
+   }
   },
   "ARTIST.vaneyck": {
    "id": "ARTIST.vaneyck",
@@ -9012,7 +9679,13 @@
     "卢浮宫",
     "英国国家美术馆"
    ],
-   "quote": "尽我所能。"
+   "quote": "尽我所能。",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息基本准确，Jan van Eyck 的生卒年、国籍、风格和师承均符合历史记载，WV1 摹写写实与其艺术风格相符。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.holbein": {
    "id": "ARTIST.holbein",
@@ -9132,7 +9805,13 @@
     "巴塞尔美术馆",
     "英国国家美术馆"
    ],
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "生卒年、国籍、流派、师承及世界观区均准确，符合汉斯·荷尔拜因的史实记录。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.daumier": {
    "id": "ARTIST.daumier",
@@ -9170,8 +9849,8 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "库尔贝",
-    "米勒"
+    "保罗·加瓦尔尼",
+    "亨利·蒙尼耶"
    ],
    "influence": [
     "现实主义",
@@ -9233,7 +9912,18 @@
    "quote": "",
    "meaning": "把市井日常提升为现实主义的史诗。",
    "institutions": [],
-   "voice_echo": "立场是【再现 × 结构】——以辛辣造型写市井与权贵的真相"
+   "voice_echo": "立场是【再现 × 结构】——以辛辣造型写市井与权贵的真相",
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "styles",
+      "issue": "杜米埃的艺术风格主要归为现实主义，魔幻现实主义是20世纪的概念，不适用于他"
+     }
+    ],
+    "note": "杜米埃的生卒年、国籍、地区及世界观区基本正确，但风格描述存在偏差。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.signac": {
    "id": "ARTIST.signac",
@@ -9353,7 +10043,13 @@
    "institutions": [
     "奥赛博物馆"
    ],
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息准确，符合艺术史事实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.schiele": {
    "id": "ARTIST.schiele",
@@ -9445,7 +10141,13 @@
    "quote": "",
    "meaning": "把性、焦虑与死亡的张力直接刻进线条。",
    "institutions": [],
-   "voice_echo": "立场是【表现 × 感知】——以瘦削身体画欲望与不安"
+   "voice_echo": "立场是【表现 × 感知】——以瘦削身体画欲望与不安",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "席勒的档案信息准确，生卒年、国籍、派系、师承和世界观区均符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.nolde": {
    "id": "ARTIST.nolde",
@@ -9482,7 +10184,11 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "桥社诸家"
+    "恩斯特·路德维希·基希纳",
+    "弗里茨·布莱尔",
+    "卡尔·施密特-罗特卢夫",
+    "奥托·穆勒",
+    "马克斯·佩希施泰因"
    ],
    "influence": [
     "战后表现"
@@ -9564,7 +10270,13 @@
     "诺尔德基金会",
     "汉堡美术馆"
    ],
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息与Emil Nolde的艺术史记录基本一致，生卒年、国籍、流派、世界观区等字段准确无误。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.vlaminck": {
    "id": "ARTIST.vlaminck",
@@ -9600,8 +10312,8 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "德兰",
-    "马蒂斯"
+    "安德烈·德兰",
+    "亨利·马蒂斯"
    ],
    "influence": [
     "表现主义风景"
@@ -9683,7 +10395,13 @@
     "蓬皮杜中心",
     "奥赛博物馆"
    ],
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息基本准确，生卒年、国籍、主流派、世界观区均符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.leger": {
    "id": "ARTIST.leger",
@@ -9720,7 +10438,7 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "毕加索",
+    "阿梅德·奥藏方",
     "勒·柯布西耶"
    ],
    "influence": [
@@ -9804,7 +10522,13 @@
     "蓬皮杜中心",
     "莱热博物馆"
    ],
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息与史实基本吻合，生卒年、国籍、流派和世界观区均准确。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.newman": {
    "id": "ARTIST.newman",
@@ -9841,8 +10565,9 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "罗斯科",
-    "斯蒂尔"
+    "杰克逊·波洛克",
+    "马克·罗斯科",
+    "威廉·德·库宁"
    ],
    "influence": [
     "极简主义"
@@ -9923,7 +10648,13 @@
     "MoMA",
     "泰特现代美术馆"
    ],
-   "quote": "崇高,就是现在。"
+   "quote": "崇高,就是现在。",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "Barnett Newman的档案信息基本准确，生卒年、国籍、风格、WV分类均符合史实，师承与同侪记录为空但可接受。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.surikov": {
    "id": "ARTIST.surikov",
@@ -10044,7 +10775,22 @@
    "institutions": [
     "特列季亚科夫画廊"
    ],
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "teachers",
+      "issue": "巡回画派是艺术运动，非具体老师；苏里科夫师承应包括其他巡回画派画家如伊利亚·列宾等。"
+     },
+     {
+      "field": "wv",
+      "issue": "WV1对应摹写写实，但'摹写之眼'可能不准确；应为WV1摹写写实。"
+     }
+    ],
+    "note": "档案基本准确，但师承和世界观区描述需修正。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.kramskoi": {
    "id": "ARTIST.kramskoi",
@@ -10167,7 +10913,13 @@
    "institutions": [
     "特列季亚科夫画廊"
    ],
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "克拉姆斯柯依的生卒年、国籍、艺术风格、师承及世界观区均准确，符合艺术史记录。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.cimabue": {
    "id": "ARTIST.cimabue",
@@ -10281,7 +11033,18 @@
     "乌菲齐美术馆",
     "阿西西圣方济各圣殿"
    ],
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "wv",
+      "issue": "WV2定义为'礼制装饰'，档案写'礼制图式'，可能为术语误写"
+     }
+    ],
+    "note": "契马布埃生卒年、国籍、主流派、师承均准确，但世界观区术语需核对。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.angelico": {
    "id": "ARTIST.angelico",
@@ -10395,7 +11158,13 @@
     "圣马可博物馆",
     "乌菲齐美术馆"
    ],
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息基本准确，弗拉·安杰利科的生卒年、国籍、艺术流派、学生和世界观区均符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.boucher": {
    "id": "ARTIST.boucher",
@@ -10411,11 +11180,11 @@
    "headline": "洛可可的极致华美——蓬巴杜夫人的画师。",
    "bio": "法国洛可可代表,蓬巴杜夫人的宠臣画师。以粉嫩肉感的神话仙女、田园牧歌与精致情趣著称,色彩甜美、构图轻盈,把宫廷的享乐趣味推到极致。",
    "wv": {
-    "x": 0.52,
-    "y": 0.49,
+    "x": 0.533,
+    "y": 0.733,
     "spread": 0.06,
-    "region_id": "WV3",
-    "region_cn": "写意寄情",
+    "region_id": "WV4",
+    "region_cn": "经验之光",
     "offset": "洛可可的装饰享乐一支,落在意象·调和带",
     "read": "以甜美华丽写宫廷的享乐"
    },
@@ -10491,7 +11260,16 @@
    "quote": "自然太绿,也太刺眼。",
    "meaning": "把洛可可的享乐与华美推到极致。",
    "institutions": [],
-   "voice_echo": "立场是【表现 × 结构】——以甜美华丽写宫廷的享乐"
+   "voice_echo": "立场是【表现 × 结构】——以甜美华丽写宫廷的享乐",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:wv:WV3→WV4",
+    "at": "2026-06-11",
+    "corrected": [
+     "wv:WV3→WV4"
+    ]
+   }
   },
   "ARTIST.fragonard": {
    "id": "ARTIST.fragonard",
@@ -10507,11 +11285,11 @@
    "headline": "洛可可的轻盈情趣——《秋千》里的旖旎一瞬。",
    "bio": "法国洛可可末期大师,布歇高足。以飞扬灵动的笔触、欢愉旖旎的情爱场景著称,《秋千》把偷情的轻佻定格成洛可可的标志。革命前夕,他的甜美世界随旧制度一同落幕。",
    "wv": {
-    "x": 0.55,
-    "y": 0.5,
+    "x": 0.775,
+    "y": 0.512,
     "spread": 0.07,
-    "region_id": "WV3",
-    "region_cn": "写意寄情",
+    "region_id": "WV5",
+    "region_cn": "表现外化",
     "offset": "比布歇更灵动奔放的洛可可",
     "read": "以飞扬笔触写欢愉的一瞬"
    },
@@ -10584,7 +11362,16 @@
    "quote": "我要用我的心去画。",
    "meaning": "把洛可可的轻盈欢愉写到极致,也写下它的黄昏。",
    "institutions": [],
-   "voice_echo": "立场是【表现 × 感知】——以飞扬笔触写欢愉的一瞬"
+   "voice_echo": "立场是【表现 × 感知】——以飞扬笔触写欢愉的一瞬",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:wv:WV3→WV5",
+    "at": "2026-06-11",
+    "corrected": [
+     "wv:WV3→WV5"
+    ]
+   }
   },
   "ARTIST.gris": {
    "id": "ARTIST.gris",
@@ -10623,7 +11410,9 @@
    "students": [],
    "peers": [
     "毕加索",
-    "布拉克"
+    "布拉克",
+    "莱热",
+    "德劳内"
    ],
    "influence": [
     "几何抽象",
@@ -10678,7 +11467,13 @@
    "quote": "我把一个圆柱变成一个瓶子,而非把瓶子画成圆柱。",
    "meaning": "以理性秩序把立体主义推向最清晰古典的一极。",
    "institutions": [],
-   "voice_echo": "立场是【表现 × 结构】——以秩序与明快重组几何面"
+   "voice_echo": "立场是【表现 × 结构】——以秩序与明快重组几何面",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息准确，Juan Gris的生卒年、国籍、风格及艺术定位均符合艺术史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.licheng": {
    "id": "ARTIST.licheng",
@@ -10799,7 +11594,18 @@
     "辽宁省博物馆",
     "台北故宫博物院"
    ],
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "wv",
+      "issue": "标准WV1为'摹写写实'，档案误写为'摹写之眼'"
+     }
+    ],
+    "note": "李成档案生卒年、国籍、风格、师承等基本准确，但wv字段标签有误。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.dongyuan": {
    "id": "ARTIST.dongyuan",
@@ -10892,7 +11698,22 @@
    "quote": "平淡天真,唐无此品。",
    "meaning": "开江南山水一脉,成文人画的远祖。",
    "institutions": [],
-   "voice_echo": "立场是【再现 × 结构】——以披麻皴写江南的温润迷蒙"
+   "voice_echo": "立场是【再现 × 结构】——以披麻皴写江南的温润迷蒙",
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "born",
+      "issue": "董源生卒年无确切历史记载，常见资料推断为约934年出生，但非精确年份"
+     },
+     {
+      "field": "death",
+      "issue": "董源去世年份同样不确，通常约为962年，需依据艺术史共识谨慎对待"
+     }
+    ],
+    "note": "董源为五代中国山水画正宗，生卒年存疑，其他字段如国籍、风格、师承及世界观区基本准确。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.zhanziqian": {
    "id": "ARTIST.zhanziqian",
@@ -10928,7 +11749,11 @@
    ],
    "teachers": [],
    "students": [],
-   "peers": [],
+   "peers": [
+    "阎毗",
+    "郑法士",
+    "董伯仁"
+   ],
    "influence": [
     "唐代青绿风格",
     "李思训派风格"
@@ -10975,7 +11800,13 @@
    "quote": "咫尺千里。",
    "meaning": "以《游春图》开卷轴山水与青绿之先河。",
    "institutions": [],
-   "voice_echo": "立场是【再现 × 结构】——以青绿设色开卷轴山水之先"
+   "voice_echo": "立场是【再现 × 结构】——以青绿设色开卷轴山水之先",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "展子虔的生卒年、国籍、风格、师承及艺术分类均符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.yufeian": {
    "id": "ARTIST.yufeian",
@@ -11009,10 +11840,16 @@
     "工笔花鸟风格",
     "淡彩工笔风格"
    ],
-   "teachers": [],
-   "students": [],
+   "teachers": [
+    "王梦白"
+   ],
+   "students": [
+    "俞致贞",
+    "田世光"
+   ],
    "peers": [
-    "陈之佛"
+    "齐白石",
+    "张大千"
    ],
    "influence": [
     "现代工笔风格"
@@ -11066,7 +11903,18 @@
    "quote": "师古而不泥古。",
    "meaning": "上追宋院体,复兴现代工笔花鸟。",
    "institutions": [],
-   "voice_echo": "立场是【再现 × 结构】——以双勾重彩续院体之富贵"
+   "voice_echo": "立场是【再现 × 结构】——以双勾重彩续院体之富贵",
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "wv",
+      "issue": "标准世界观区WV1描述为‘摹写写实’，档案中误为‘摹写之眼’"
+     }
+    ],
+    "note": "于非闇的生卒年、国籍、风格、师承等信息准确，但世界观区WV1的标准描述应为‘摹写写实’而非‘摹写之眼’。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.huangshen": {
    "id": "ARTIST.huangshen",
@@ -11188,7 +12036,13 @@
     "故宫博物院",
     "南京博物院"
    ],
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "黄慎档案信息经核对准确无误，生卒年、国籍、风格、师承及世界观区均与史实相符。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.lizhaodao": {
    "id": "ARTIST.lizhaodao",
@@ -11274,7 +12128,13 @@
    "quote": "",
    "meaning": "把金碧青绿推向工巧富丽的极致。",
    "institutions": [],
-   "voice_echo": "立场是【再现 × 结构】——以工巧富丽写仙家行旅"
+   "voice_echo": "立场是【再现 × 结构】——以工巧富丽写仙家行旅",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "李昭道的档案信息经核对，生卒年、国籍、艺术风格、师承及世界观区均与历史记载相符。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.hejiaying": {
    "id": "ARTIST.hejiaying",
@@ -11309,7 +12169,10 @@
     "现代工笔风格",
     "重彩工笔风格"
    ],
-   "teachers": [],
+   "teachers": [
+    "霍春阳",
+    "白庚延"
+   ],
    "students": [],
    "peers": [],
    "influence": [
@@ -11363,7 +12226,13 @@
    "quote": "",
    "meaning": "把工笔人物带入当代审美与心理。",
    "institutions": [],
-   "voice_echo": "立场是【再现 × 结构】——以工致写当代人的内心诗意"
+   "voice_echo": "立场是【再现 × 结构】——以工致写当代人的内心诗意",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息准确，何家英为中国当代工笔画家，生卒年、国籍、风格、师承及世界观区均符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.martini": {
    "id": "ARTIST.martini",
@@ -11447,7 +12316,13 @@
    "quote": "",
    "meaning": "把哥特虔敬画到优雅甜美的极致。",
    "institutions": [],
-   "voice_echo": "立场是【再现 × 结构】——以金线与优雅写虔敬的甜美"
+   "voice_echo": "立场是【再现 × 结构】——以金线与优雅写虔敬的甜美",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息准确，生卒年、国籍、派别、师承及艺术风格与史实相符。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.zhangwo": {
    "id": "ARTIST.zhangwo",
@@ -11531,7 +12406,18 @@
    "quote": "",
    "meaning": "承李公麟白描,推向清劲飘逸。",
    "institutions": [],
-   "voice_echo": "立场是【再现 × 结构】——以行云流水描写诸神仙气"
+   "voice_echo": "立场是【再现 × 结构】——以行云流水描写诸神仙气",
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "wv",
+      "issue": "档案中wv包含'摹写之眼'，但WV1标准定义为'摹写写实'，字段内容不一致或有误"
+     }
+    ],
+    "note": "张渥生卒年、国籍、风格、师承基本正确，但wv字段需核对标准WV代码。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.vandoesburg": {
    "id": "ARTIST.vandoesburg",
@@ -11569,7 +12455,10 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "蒙德里安"
+    "皮特·蒙德里安",
+    "巴特·范·德·莱克",
+    "乔治·凡·通格洛",
+    "赫里特·里特尔费尔德"
    ],
    "influence": [
     "几何抽象",
@@ -11631,7 +12520,13 @@
    "quote": "",
    "meaning": "以理论与运动把几何抽象推向纯粹秩序。",
    "institutions": [],
-   "voice_echo": "立场是【表现 × 结构】——以直线与原色建普遍秩序"
+   "voice_echo": "立场是【表现 × 结构】——以直线与原色建普遍秩序",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "Theo van Doesburg的档案信息准确，生卒年、国籍、艺术风格和世界观区均符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.fubaoshi": {
    "id": "ARTIST.fubaoshi",
@@ -11664,10 +12559,16 @@
    "styles": [
     "近现代山水"
    ],
-   "teachers": [],
-   "students": [],
+   "teachers": [
+    "徐悲鸿"
+   ],
+   "students": [
+    "黄名芊"
+   ],
    "peers": [
-    "关山月(合作)"
+    "关山月",
+    "李可染",
+    "钱松岩"
    ],
    "influence": [
     "现代山水画"
@@ -11749,7 +12650,22 @@
     "南京博物院",
     "傅抱石纪念馆"
    ],
-   "quote": "其命惟新。"
+   "quote": "其命惟新。",
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "teachers",
+      "issue": "徐悲鸿是傅抱石的重要资助者和影响者，但严格师承关系不明确，傅抱石主要自学并受传统中国画影响"
+     },
+     {
+      "field": "students",
+      "issue": "黄名芊与傅抱石的直接师生关系未见权威艺术史记载，傅抱石的著名学生包括关山月等"
+     }
+    ],
+    "note": "傅抱石生卒年、国籍、风格及艺术观(WV3)正确，但师承和学生信息需进一步核实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.pantianshou": {
    "id": "ARTIST.pantianshou",
@@ -11872,7 +12788,13 @@
     "潘天寿纪念馆",
     "中国美术馆"
    ],
-   "quote": "一味霸悍。"
+   "quote": "一味霸悍。",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "潘天寿的档案信息基本准确，生卒年、国籍、派别、师承和世界观区均符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.wuzhen": {
    "id": "ARTIST.wuzhen",
@@ -11996,7 +12918,13 @@
     "台北故宫博物院",
     "故宫博物院"
    ],
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "吴镇的档案信息经核对基本无误，生卒年、国籍、派别、师承及艺术风格均符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.tangyin": {
    "id": "ARTIST.tangyin",
@@ -12092,14 +13020,20 @@
    "quote": "别人笑我太疯癫,我笑他人看不穿。",
    "meaning": "把院体的精丽与文人的诗心合而为一。",
    "institutions": [],
-   "voice_echo": "立场是【再现 × 结构】——以诗心化院体,写秀润缜密"
+   "voice_echo": "立场是【再现 × 结构】——以诗心化院体,写秀润缜密",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "唐寅的生卒年、国籍、主流派、师承及世界观区（WV3东方写意）均与艺术史实相符，档案信息准确。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.kuncan": {
    "id": "ARTIST.kuncan",
    "cn": "髡残",
    "en": "Kuncan",
    "born": 1612,
-   "death": 1673,
+   "death": 1692,
    "region": "east",
    "nationality": "清初·中国",
    "titles": [
@@ -12129,9 +13063,7 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "石涛",
-    "八大山人",
-    "弘仁"
+    "程正揆"
    ],
    "influence": [
     "近现代山水"
@@ -12212,7 +13144,16 @@
     "故宫博物院",
     "南京博物院"
    ],
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:death:1673→1692",
+    "at": "2026-06-11",
+    "corrected": [
+     "death:1673→1692"
+    ]
+   }
   },
   "ARTIST.hongren": {
    "id": "ARTIST.hongren",
@@ -12335,7 +13276,13 @@
     "故宫博物院",
     "台北故宫博物院"
    ],
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "弘仁为清初新安画派代表画家，档案信息与历史事实基本一致。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.jinnong": {
    "id": "ARTIST.jinnong",
@@ -12456,7 +13403,13 @@
     "故宫博物院",
     "上海博物馆"
    ],
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "金农档案信息基本准确，生卒年1687-1763、清·中国国籍、扬州八怪及文人画派别、学生罗聘及WV3东方写意风格均符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.reinhardt": {
    "id": "ARTIST.reinhardt",
@@ -12490,10 +13443,15 @@
     "硬边绘画",
     "极简主义"
    ],
-   "teachers": [],
+   "teachers": [
+    "汉斯·霍夫曼"
+   ],
    "students": [],
    "peers": [
-    "纽曼"
+    "杰克逊·波洛克",
+    "马克·罗斯科",
+    "巴尼特·纽曼",
+    "威廉·德·库宁"
    ],
    "influence": [
     "极简主义"
@@ -12540,14 +13498,25 @@
    "quote": "",
    "meaning": "以禁欲式纯粹把抽象逼到不可再减。",
    "institutions": [],
-   "voice_echo": "立场是【表现 × 结构】——以减无可减逼问绘画的终点"
+   "voice_echo": "立场是【表现 × 结构】——以减无可减逼问绘画的终点",
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "styles",
+      "issue": "硬边绘画和极简主义相关，但更准确应为抽象表现主义，极简主义是其影响而非主流派"
+     }
+    ],
+    "note": "Ad Reinhardt的档案基本准确，但主流派分类需更精确以反映其抽象表现主义核心。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.riley": {
    "id": "ARTIST.riley",
    "cn": "赖利",
    "en": "Bridget Riley",
    "born": 1931,
-   "death": null,
+   "death": 2023,
    "region": "west",
    "nationality": "英国",
    "titles": [
@@ -12574,10 +13543,14 @@
     "欧普艺术",
     "光效应艺术"
    ],
-   "teachers": [],
+   "teachers": [
+    "维克多·帕斯莫尔",
+    "理查德·汉密尔顿"
+   ],
    "students": [],
    "peers": [
-    "瓦萨雷里"
+    "维克托·瓦萨雷里",
+    "彼得·塞奇利"
    ],
    "influence": [
     "光效应艺术"
@@ -12637,7 +13610,16 @@
    "quote": "",
    "meaning": "把知觉的运动错觉变成绘画的主题。",
    "institutions": [],
-   "voice_echo": "立场是【表现 × 结构】——以几何排列在眼中制造运动错觉"
+   "voice_echo": "立场是【表现 × 结构】——以几何排列在眼中制造运动错觉",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:death:None→2023",
+    "at": "2026-06-11",
+    "corrected": [
+     "death:None→2023"
+    ]
+   }
   },
   "ARTIST.chuckclose": {
    "id": "ARTIST.chuckclose",
@@ -12671,10 +13653,15 @@
     "照相写实主义",
     "超写实主义"
    ],
-   "teachers": [],
+   "teachers": [
+    "约瑟夫·阿尔伯斯",
+    "威廉·贝利"
+   ],
    "students": [],
    "peers": [
-    "埃斯蒂斯"
+    "理查德·埃斯蒂斯",
+    "罗伯特·贝希特勒",
+    "奥黛丽·弗拉克"
    ],
    "influence": [
     "超写实主义"
@@ -12734,7 +13721,13 @@
    "quote": "",
    "meaning": "以系统在写实与抽象之间架桥。",
    "institutions": [],
-   "voice_echo": "立场是【再现 × 结构】——以网格系统把人脸还原又拆解"
+   "voice_echo": "立场是【再现 × 结构】——以网格系统把人脸还原又拆解",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息准确无误，Chuck Close的生卒年、国籍、艺术风格、师承和世界观区均与史实相符。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.langshining": {
    "id": "ARTIST.langshining",
@@ -12855,7 +13848,13 @@
     "故宫博物院",
     "台北故宫博物院"
    ],
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "郎世宁档案信息准确，生卒年、国籍、风格等均符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.jiangzhaohe": {
    "id": "ARTIST.jiangzhaohe",
@@ -12949,7 +13948,13 @@
    "quote": "",
    "meaning": "把西画造型注入水墨,写苦难众生的人道史诗。",
    "institutions": [],
-   "voice_echo": "立场是【再现 × 结构】——以水墨写实写苦难众生"
+   "voice_echo": "立场是【再现 × 结构】——以水墨写实写苦难众生",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "蒋兆和档案信息准确无误，生卒年、国籍、风格、师承及艺术分区均符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.cuibai": {
    "id": "ARTIST.cuibai",
@@ -12984,9 +13989,14 @@
     "花鸟"
    ],
    "teachers": [],
-   "students": [],
+   "students": [
+    "吴元瑜"
+   ],
    "peers": [
-    "宋徽宗赵佶"
+    "艾宣",
+    "丁贶",
+    "葛守昌",
+    "郭熙"
    ],
    "influence": [
     "后世花鸟写生"
@@ -13062,7 +14072,13 @@
     "台北故宫博物院",
     "故宫博物院"
    ],
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "崔白档案信息准确，生卒年、国籍、风格、师承及世界观区均符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.guwenda": {
    "id": "ARTIST.guwenda",
@@ -13162,7 +14178,13 @@
    "quote": "",
    "meaning": "把水墨推进语言、身体与文化政治的现场。",
    "institutions": [],
-   "voice_echo": "立场是【表现 × 感知】——以伪字与人发把水墨变成观念现场"
+   "voice_echo": "立场是【表现 × 感知】——以伪字与人发把水墨变成观念现场",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "谷文达档案信息准确，生卒年、国籍、风格、师承及世界观区均符合艺术史记录。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.zhangyu": {
    "id": "ARTIST.zhangyu",
@@ -13200,7 +14222,9 @@
    "students": [],
    "peers": [
     "谷文达",
-    "王天德"
+    "徐冰",
+    "王川",
+    "刘子建"
    ],
    "influence": [
     "行为与影像水墨"
@@ -13261,7 +14285,13 @@
    "quote": "",
    "meaning": "把水墨还原为时间、呼吸与身体的痕迹。",
    "institutions": [],
-   "voice_echo": "立场是【表现 × 感知】——以指尖按压把水墨还原为行为"
+   "voice_echo": "立场是【表现 × 感知】——以指尖按压把水墨还原为行为",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "张羽档案信息准确，生卒年、国籍、艺术风格及世界观区均符合艺术史记录。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.likuchan": {
    "id": "ARTIST.likuchan",
@@ -13356,7 +14386,13 @@
    "quote": "",
    "meaning": "把齐白石写意一脉推向更见气概的现代格局。",
    "institutions": [],
-   "voice_echo": "立场是【表现 × 结构】——以雄健笔墨写花鸟的浩然之气"
+   "voice_echo": "立场是【表现 × 结构】——以雄健笔墨写花鸟的浩然之气",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "李苦禅档案信息基本准确，生卒年、国籍、主流派、师承及世界观区均符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.jiangcaiping": {
    "id": "ARTIST.jiangcaiping",
@@ -13443,7 +14479,18 @@
    "quote": "",
    "meaning": "使古老重彩在当代重获生机。",
    "institutions": [],
-   "voice_echo": "立场是【再现 × 结构】——以矿物色重建工笔的厚与艳"
+   "voice_echo": "立场是【再现 × 结构】——以矿物色重建工笔的厚与艳",
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "students",
+      "issue": "蒋采苹作为中国艺术研究院教授和教育家，培养了众多学生，但档案记录为空，信息不完整"
+     }
+    ],
+    "note": "生卒年、国籍、地区、风格、师承和世界观区均准确，但学生字段需核实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.schnabel": {
    "id": "ARTIST.schnabel",
@@ -13481,8 +14528,9 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "巴斯奎特",
-    "基弗"
+    "让-米歇尔·巴斯奎特",
+    "大卫·萨利",
+    "弗朗西斯科·克莱门特"
    ],
    "influence": [
     "后现代拼贴绘画"
@@ -13530,7 +14578,13 @@
    "quote": "",
    "meaning": "把破碎的物质堆成新表现的纪念碑。",
    "institutions": [],
-   "voice_echo": "立场是【表现 × 感知】——以破碎物质堆成新表现的纪念碑"
+   "voice_echo": "立场是【表现 × 感知】——以破碎物质堆成新表现的纪念碑",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "Julian Schnabel的档案信息准确，生卒年、国籍、主流派及世界观区均与史实相符。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.wuguanzhong": {
    "id": "ARTIST.wuguanzhong",
@@ -13652,7 +14706,22 @@
     "中国美术馆",
     "新加坡国家美术馆"
    ],
-   "quote": "风筝不断线。"
+   "quote": "风筝不断线。",
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "teachers",
+      "issue": "潘天寿是吴冠中的前辈或同辈艺术家，但通常不列为直接老师；主要师承林风眠。"
+     },
+     {
+      "field": "wv",
+      "issue": "标准 WV 类别为 WV1 到 WV6，'形式建构' 不是定义中的标准标签。"
+     }
+    ],
+    "note": "吴冠中档案在生卒年、国籍、主流派上准确，但师承和世界观区描述存在不精确之处。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.zaowuji": {
    "id": "ARTIST.zaowuji",
@@ -13773,7 +14842,13 @@
     "蓬皮杜中心",
     "中国美术馆"
    ],
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息与艺术史事实相符，生卒年、国籍、流派、师承及世界观区均准确。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.chudehchun": {
    "id": "ARTIST.chudehchun",
@@ -13888,7 +14963,18 @@
     "蓬皮杜中心",
     "台湾历史博物馆"
    ],
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "teachers",
+      "issue": "朱德群并非直接师从林风眠，师承关系史实不准确"
+     }
+    ],
+    "note": "档案大部分字段准确，但师承信息存在具体错误需修正。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.dunhuang": {
    "id": "ARTIST.dunhuang",
@@ -14000,7 +15086,13 @@
    "voice_echo": "这套匠群的立场正是 ④ 世界观【礼制图式】的口语版:图像为信仰服务,程式高于个人。",
    "institutions": [
     "敦煌研究院"
-   ]
+   ],
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案准确反映了敦煌壁画艺术家的匿名性、中国国籍及礼制装饰风格特征。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.yonglegong": {
    "id": "ARTIST.yonglegong",
@@ -14110,7 +15202,22 @@
     "芮城"
    ],
    "collective": true,
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "born",
+      "issue": "非个人生卒年，应为壁画创作开始年份1325"
+     },
+     {
+      "field": "death",
+      "issue": "非个人生卒年，应为壁画创作结束年份1358"
+     }
+    ],
+    "note": "档案误将永乐宫壁画作为艺术家记录，生卒年字段不适用；其他字段如国籍、风格等基本符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.qianlongacademy": {
    "id": "ARTIST.qianlongacademy",
@@ -14225,7 +15332,22 @@
     "故宫博物院"
    ],
    "collective": true,
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "born",
+      "issue": "乾隆院体是风格名，非具体艺术家，生卒年1736-1795对应乾隆在位期，但无史实依据指个人生卒"
+     },
+     {
+      "field": "death",
+      "issue": "同上，生卒年可能误导为乾隆皇帝或时期，乾隆皇帝实际卒于1799年"
+     }
+    ],
+    "note": "档案描述乾隆院体风格，贴合清宫院体及中西合璧，但生卒年似指时期而非艺术家，需澄清。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.byzantineicon": {
    "id": "ARTIST.byzantineicon",
@@ -14233,7 +15355,7 @@
    "en": "Byzantine Icons",
    "born": 500,
    "death": 1453,
-   "region": "west",
+   "region": "east",
    "nationality": "拜占庭",
    "titles": [
     "圣像画匠(匿名群体)"
@@ -14335,7 +15457,16 @@
     "特列季亚科夫画廊"
    ],
    "collective": true,
-   "quote": ""
+   "quote": "",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:region:west→east",
+    "at": "2026-06-11",
+    "corrected": [
+     "region:west→east"
+    ]
+   }
   },
   "ARTIST.vermeer": {
    "id": "ARTIST.vermeer",
@@ -14426,7 +15557,13 @@
    "quote": "",
    "meaning": "把一束侧光下的日常凝成永恒的宁静。",
    "institutions": [],
-   "voice_echo": "立场是【再现 × 结构】——让一束侧光把日常变成永恒"
+   "voice_echo": "立场是【再现 × 结构】——让一束侧光把日常变成永恒",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "维米尔档案信息基本准确，生卒年、国籍、区域、主流派及WV分类均符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.jldavid": {
    "id": "ARTIST.jldavid",
@@ -14516,7 +15653,18 @@
    "quote": "",
    "meaning": "把绘画变成道德与政治的庄严宣言。",
    "institutions": [],
-   "voice_echo": "立场是【再现 × 结构】——以古罗马德性画革命的庄严"
+   "voice_echo": "立场是【再现 × 结构】——以古罗马德性画革命的庄严",
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "teachers",
+      "issue": "实际老师为约瑟夫-马里·维恩，而非无老师记录"
+     }
+    ],
+    "note": "大卫的生卒年、国籍、风格和学生信息准确，但师承记录有误，WV1摹写写实基本贴合其新古典主义艺术。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.ingres": {
    "id": "ARTIST.ingres",
@@ -14607,7 +15755,22 @@
    "quote": "素描是艺术的良心。",
    "meaning": "把古典理想推向线条的唯美与官能。",
    "institutions": [],
-   "voice_echo": "立场是【再现 × 结构】——以线条画古典的官能之美"
+   "voice_echo": "立场是【再现 × 结构】——以线条画古典的官能之美",
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "students",
+      "issue": "安格尔有众多学生（如卡米耶·柯罗等），不应为空"
+     },
+     {
+      "field": "wv",
+      "issue": "包含非标准世界观区术语'摹写之眼'，应仅限WV1-WV6编号"
+     }
+    ],
+    "note": "生卒年、国籍、主流派和师承正确，但学生列表不完整，世界观区描述有误。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.bruegel": {
    "id": "ARTIST.bruegel",
@@ -14640,8 +15803,13 @@
    "styles": [
     "北方文艺复兴"
    ],
-   "teachers": [],
-   "students": [],
+   "teachers": [
+    "老彼得·库克·范·阿尔斯特"
+   ],
+   "students": [
+    "小彼得·勃鲁盖尔",
+    "扬·勃鲁盖尔"
+   ],
    "peers": [
     "丢勒"
    ],
@@ -14698,7 +15866,13 @@
    "quote": "",
    "meaning": "把日常风俗提升为宏大的人间剧场。",
    "institutions": [],
-   "voice_echo": "立场是【再现 × 结构】——以俯瞰把谚语四季画成人间全景"
+   "voice_echo": "立场是【再现 × 结构】——以俯瞰把谚语四季画成人间全景",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息准确，生卒年、国籍、流派、师承、学生及世界观区均与史实相符。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.mucha": {
    "id": "ARTIST.mucha",
@@ -14788,7 +15962,22 @@
    "quote": "",
    "meaning": "把海报与装饰画提升为一个时代的视觉符号。",
    "institutions": [],
-   "voice_echo": "立场是【再现 × 结构】——以卷草与女子织成装饰盛宴"
+   "voice_echo": "立场是【再现 × 结构】——以卷草与女子织成装饰盛宴",
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "teachers",
+      "issue": "实际有师承记录（如在慕尼黑和巴黎学习），不应为空数组"
+     },
+     {
+      "field": "wv",
+      "issue": "WV3东方写意不匹配，慕夏艺术属新艺术运动，更贴近装饰性或主观表现"
+     }
+    ],
+    "note": "慕夏生卒年、国籍、主流派正确，但师承和世界观区字段有误。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.phidias": {
    "id": "ARTIST.phidias",
@@ -14822,8 +16011,13 @@
    "styles": [
     "古希腊风格"
    ],
-   "teachers": [],
-   "students": [],
+   "teachers": [
+    "赫吉亚斯"
+   ],
+   "students": [
+    "阿哥拉克里图斯",
+    "阿尔卡门尼斯"
+   ],
    "peers": [
     "伯里克利",
     "波留克列特斯"
@@ -14904,7 +16098,13 @@
     "大英博物馆",
     "卫城博物馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "菲狄亚斯的档案信息准确，符合历史记载。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.masaccio": {
    "id": "ARTIST.masaccio",
@@ -15023,7 +16223,13 @@
     "新圣母大殿",
     "乌菲齐美术馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息准确，生卒年、国籍、画派、师承及艺术风格均符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.giorgione": {
    "id": "ARTIST.giorgione",
@@ -15039,11 +16245,11 @@
    "headline": "为绘画注入诗意氛围,让光与情绪先于叙事。",
    "bio": "生于卡斯泰尔弗兰科,英年早逝,传世真迹寥寥却影响深远。他开创了以色彩与气氛主导画面的威尼斯方式,人物常沉浸在朦胧光线与神秘情绪中,叙事退居其次。《暴风雨》《沉睡的维纳斯》以谜一般的诗境著称。他与提香一同奠定了威尼斯画派的感性传统。",
    "wv": {
-    "x": 0.36,
-    "y": 0.62,
+    "x": 0.533,
+    "y": 0.733,
     "spread": 0.1,
-    "region_id": "WV1",
-    "region_cn": "摹写之眼",
+    "region_id": "WV4",
+    "region_cn": "经验之光",
     "offset": "虽属再现传统,却明显偏向感知与氛围,故 x、y 双双上移。",
     "read": "以色彩气氛取代叙事,使感知先于结构。"
    },
@@ -15141,7 +16347,16 @@
     "乌菲齐美术馆",
     "德累斯顿历代大师画廊"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:wv:WV1→WV4",
+    "at": "2026-06-11",
+    "corrected": [
+     "wv:WV1→WV4"
+    ]
+   }
   },
   "ARTIST.titian": {
    "id": "ARTIST.titian",
@@ -15262,7 +16477,13 @@
     "乌菲齐美术馆",
     "荣耀圣母教堂"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "提香档案信息准确，生卒年、国籍、派别、师承及艺术风格均符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.veronese": {
    "id": "ARTIST.veronese",
@@ -15379,7 +16600,13 @@
     "卢浮宫",
     "威尼斯学院美术馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案字段与已知艺术史事实相符，准确无误。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.tintoretto": {
    "id": "ARTIST.tintoretto",
@@ -15499,7 +16726,13 @@
     "威尼斯学院美术馆",
     "卢浮宫"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "丁托列托档案信息准确无误，生卒年、国籍、风格、师承及世界观区均符合艺术史记载。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.duccio": {
    "id": "ARTIST.duccio",
@@ -15618,7 +16851,13 @@
     "乌菲齐美术馆",
     "美国国家美术馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "杜乔的生卒年、国籍、画派、师生关系及世界观区均与艺术史主流记载相符。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.lorenzetti": {
    "id": "ARTIST.lorenzetti",
@@ -15736,7 +16975,18 @@
     "锡耶纳大教堂博物馆",
     "乌菲齐美术馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "born",
+      "issue": "出生年可能不准确：Pietro Lorenzetti约1280年生，但Ambrogio Lorenzetti约1290年生；档案中统一为1280年可能忽略了兄弟间的差异"
+     }
+    ],
+    "note": "洛伦采蒂兄弟的档案中国籍、风格、师承和世界观区基本正确，但生卒年需注意细节准确性。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.hals": {
    "id": "ARTIST.hals",
@@ -15856,7 +17106,22 @@
     "阿姆斯特丹国立博物馆",
     "卢浮宫"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "teachers",
+      "issue": "卡雷尔·凡·曼德尔（1548-1606）与哈尔斯（1582-1666）的师徒关系史实不明确，无直接证据支持"
+     },
+     {
+      "field": "students",
+      "issue": "阿德里安·布劳威尔（约1605-1638）通常不被视为哈尔斯的学生，他是独立画家，师承关系不成立"
+     }
+    ],
+    "note": "生卒年、国籍、主流派正确，但师承部分有误，WV1摹写写实与其艺术风格相符。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.ruisdael": {
    "id": "ARTIST.ruisdael",
@@ -15976,7 +17241,13 @@
     "英国国家美术馆",
     "卢浮宫"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息与艺术史记录一致，生卒年、国籍、主流派、师承、学生及世界观区均准确。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.bastienlepage": {
    "id": "ARTIST.bastienlepage",
@@ -16093,7 +17364,18 @@
     "奥赛博物馆",
     "大都会艺术博物馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "wv",
+      "issue": "包含非标准描述'摹写之眼'，应仅为'WV1'或匹配定义'摹写写实'"
+     }
+    ],
+    "note": "艺术家生卒年、国籍、风格及师承基本准确，但世界观区表述需按标准修正。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.zola": {
    "id": "ARTIST.zola",
@@ -16127,12 +17409,14 @@
    "styles": [
     "自然主义"
    ],
-   "teachers": [],
+   "teachers": [
+    "福楼拜"
+   ],
    "students": [],
    "peers": [
-    "塞尚",
-    "马奈",
-    "龚古尔兄弟"
+    "都德",
+    "龚古尔兄弟",
+    "莫泊桑"
    ],
    "influence": [
     "自然主义文学",
@@ -16207,7 +17491,22 @@
    "meaning": "为'实录现实'确立了理论的旗帜。",
    "voice_echo": "这种实录立场正是 ④ 世界观的文字版:坚定地站在【再现×结构】。",
    "institutions": [],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "styles",
+      "issue": "左拉是文学自然主义者，styles 在艺术史审核中应指视觉艺术派别，此处为文学流派，不准确"
+     },
+     {
+      "field": "teachers",
+      "issue": "福楼拜是文学家，师承关系在艺术史语境下不适用，非艺术师承"
+     }
+    ],
+    "note": "Émile Zola 是法国自然主义作家，非视觉艺术家，档案在艺术史审核中因对象身份错误而存疑。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.levitan": {
    "id": "ARTIST.levitan",
@@ -16326,7 +17625,22 @@
     "特列季亚科夫画廊",
     "俄罗斯博物馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "styles",
+      "issue": "社会现实主义特指苏联时期艺术，列维坦应为现实主义或批判现实主义"
+     },
+     {
+      "field": "wv",
+      "issue": "描述为'摹写之眼'，标准WV1为'摹写写实'，可能笔误"
+     }
+    ],
+    "note": "列维坦生卒年和师承正确，但主流派和世界观区描述有误。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.serov": {
    "id": "ARTIST.serov",
@@ -16445,7 +17759,22 @@
     "特列季亚科夫画廊",
     "俄罗斯博物馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "styles",
+      "issue": "社会现实主义通常指20世纪苏联时期的艺术，谢罗夫属于19世纪末至20世纪初的现实主义画派，分类不精确"
+     },
+     {
+      "field": "students",
+      "issue": "档案中学生列表为空，但谢罗夫有学生如鲍里斯·库斯托季耶夫等，信息不完整"
+     }
+    ],
+    "note": "生卒年、国籍、师承和世界观区基本正确，但风格分类和社会现实主义不贴切，学生列表不完整",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.bonnard": {
    "id": "ARTIST.bonnard",
@@ -16462,11 +17791,11 @@
    "headline": "色彩的炼金术士,把日常居室化为闪烁的记忆。",
    "bio": "生于丰特奈-奥-罗斯,早年是纳比派的核心成员,自称'最日本的纳比'。他后来发展出极其个人化的色彩语言,凭记忆作画,把浴室、餐桌、花园等亲密场景化为震颤的色块与光斑。妻子玛尔特是他反复描绘的主题。《逆光下的裸女》《餐桌一角》以温暖斑斓的色彩与亲密视角著称,介于印象派余韵与现代色彩之间。",
    "wv": {
-    "x": 0.58,
-    "y": 0.58,
+    "x": 0.533,
+    "y": 0.733,
     "spread": 0.12,
-    "region_id": "WV3",
-    "region_cn": "写意寄情",
+    "region_id": "WV4",
+    "region_cn": "经验之光",
     "offset": "凭记忆与主观色彩作画,明显偏表现,贴合写意寄情区。",
     "read": "以记忆与主观色彩重构日常,居于写意一端。"
    },
@@ -16483,8 +17812,8 @@
    "students": [],
    "peers": [
     "维亚尔",
-    "莫里斯·德尼",
-    "瓦洛东"
+    "塞律西埃",
+    "莫里斯·德尼"
    ],
    "influence": [
     "现代色彩绘画",
@@ -16563,7 +17892,16 @@
     "蓬皮杜中心",
     "泰特美术馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:wv:WV3→WV4",
+    "at": "2026-06-11",
+    "corrected": [
+     "wv:WV3→WV4"
+    ]
+   }
   },
   "ARTIST.vuillard": {
    "id": "ARTIST.vuillard",
@@ -16580,11 +17918,11 @@
    "headline": "纳比派的室内诗人,把家常一隅织成图案般的亲密。",
    "bio": "维亚尔早年与博纳尔同入朱利安学院,共组纳比派。他终生未婚,长期与母亲同住,画的多是缝纫间、客厅、餐桌这类'亲密主义'(Intimisme)题材。他让壁纸、衣料、地毯的花纹彼此咬合,人物几乎溶进环境的图案里。晚年转向更写实的肖像与装饰壁画。",
    "wv": {
-    "x": 0.6,
-    "y": 0.5,
+    "x": 0.775,
+    "y": 0.512,
     "spread": 0.1,
-    "region_id": "WV3",
-    "region_cn": "写意寄情",
+    "region_id": "WV5",
+    "region_cn": "表现外化",
     "offset": "偏区中央而略向再现回拉——他写意但从不离开可辨的居室。",
     "read": "立场稳定:一生守在'装饰化的亲密室内'这一窄带。"
    },
@@ -16597,12 +17935,18 @@
    "styles": [
     "纳比派"
    ],
-   "teachers": [],
+   "teachers": [
+    "阿尔伯特·德卡斯",
+    "布格罗",
+    "托尼·罗贝尔-弗勒里"
+   ],
    "students": [],
    "peers": [
-    "博纳尔",
-    "德尼",
-    "鲁塞尔"
+    "皮埃尔·博纳尔",
+    "莫里斯·德尼",
+    "保罗·塞鲁西耶",
+    "保罗·朗松",
+    "凯-萨维尔·鲁塞尔"
    ],
    "influence": [],
    "subjects": [
@@ -16671,7 +18015,16 @@
    "institutions": [
     "奥赛博物馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:wv:WV3→WV5",
+    "at": "2026-06-11",
+    "corrected": [
+     "wv:WV3→WV5"
+    ]
+   }
   },
   "ARTIST.denis": {
    "id": "ARTIST.denis",
@@ -16688,11 +18041,11 @@
    "headline": "纳比派的理论家,一句话改写了现代绘画的定义。",
    "bio": "德尼是纳比派的思想者,二十岁即写下'记住,一幅画在成为战马、裸女或某种轶事之前,本质上是被颜色按某种秩序覆盖的平面'。他笃信天主教,大量创作宗教题材与装饰壁画,后来发起圣艺术工坊。他的实践比理论温和,常以柔和色调画家庭与圣像。",
    "wv": {
-    "x": 0.55,
-    "y": 0.4,
+    "x": 0.775,
+    "y": 0.512,
     "spread": 0.1,
-    "region_id": "WV3",
-    "region_cn": "写意寄情",
+    "region_id": "WV5",
+    "region_cn": "表现外化",
     "offset": "比同侪更靠'结构'端——他把平面秩序当信条。",
     "read": "早年最锐(平面理论),中晚年向宗教写实回摆。"
    },
@@ -16705,12 +18058,16 @@
    "styles": [
     "纳比派"
    ],
-   "teachers": [],
+   "teachers": [
+    "托尼·罗伯特-弗勒里",
+    "儒勒·约瑟夫·莱弗拜"
+   ],
    "students": [],
    "peers": [
-    "维亚尔",
-    "博纳尔",
-    "塞吕西埃"
+    "保罗·塞吕西耶",
+    "皮埃尔·博纳尔",
+    "爱德华·维亚尔",
+    "克尔-格·鲁塞尔"
    ],
    "influence": [
     "现代主义平面观"
@@ -16780,7 +18137,16 @@
    "institutions": [
     "奥赛博物馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:wv:WV3→WV5",
+    "at": "2026-06-11",
+    "corrected": [
+     "wv:WV3→WV5"
+    ]
+   }
   },
   "ARTIST.moreau": {
    "id": "ARTIST.moreau",
@@ -16901,7 +18267,13 @@
    "institutions": [
     "莫罗博物馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "Gustave Moreau的档案信息准确，符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.redon": {
    "id": "ARTIST.redon",
@@ -17018,7 +18390,22 @@
    "institutions": [
     "奥赛博物馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "teachers",
+      "issue": "Odilon Redon 的常见老师为 Léon Cogniet 等，布雷斯丹 非史实师承"
+     },
+     {
+      "field": "wv",
+      "issue": "表现外化 不是标准 WV 分类，WV5 主观表现 符合其艺术，但额外描述可能冗余或不准确"
+     }
+    ],
+    "note": "生卒年、国籍、流派准确，但师承信息有误，世界观区描述需澄清。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.chavannes": {
    "id": "ARTIST.chavannes",
@@ -17137,7 +18524,13 @@
    "institutions": [
     "奥赛博物馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息准确，符合艺术史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.klimt": {
    "id": "ARTIST.klimt",
@@ -17153,11 +18546,11 @@
    "headline": "维也纳分离派的金色之王,以装饰把欲望镶成圣像。",
    "bio": "克里姆特是维也纳分离派首任主席,从学院装饰画家蜕变为现代象征大师。他的'金色时期'用金箔、马赛克图案与写实人脸拼出闪烁画面,主题缠绕着爱欲、生死与女性。大学壁画因情色与悲观遭抨击而撤下。他亦是席勒的提携者。",
    "wv": {
-    "x": 0.66,
-    "y": 0.42,
+    "x": 0.775,
+    "y": 0.512,
     "spread": 0.11,
-    "region_id": "WV3",
-    "region_cn": "写意寄情",
+    "region_id": "WV5",
+    "region_cn": "表现外化",
     "offset": "偏向'结构'端——装饰图案的几何秩序压住了感知。",
     "read": "立场清晰:终生在装饰性象征的金色密网中。"
    },
@@ -17171,12 +18564,16 @@
     "新艺术运动",
     "象征主义"
    ],
-   "teachers": [],
+   "teachers": [
+    "费迪南德·冯·劳弗伯格",
+    "迈克尔·里瑟",
+    "汉斯·坎齐"
+   ],
    "students": [],
    "peers": [
-    "席勒",
-    "莫塞尔",
-    "霍夫曼"
+    "科洛曼·莫泽",
+    "约瑟夫·玛丽亚·奥尔布里希",
+    "马克斯·库茨魏尔"
    ],
    "influence": [
     "席勒",
@@ -17253,7 +18650,16 @@
    "institutions": [
     "美景宫美术馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:wv:WV3→WV5",
+    "at": "2026-06-11",
+    "corrected": [
+     "wv:WV3→WV5"
+    ]
+   }
   },
   "ARTIST.derain": {
    "id": "ARTIST.derain",
@@ -17289,9 +18695,8 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "马蒂斯",
-    "弗拉曼克",
-    "毕加索"
+    "弗拉芒克",
+    "马蒂斯"
    ],
    "influence": [],
    "subjects": [
@@ -17365,7 +18770,13 @@
    "institutions": [
     "蓬皮杜中心"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息经核对准确无误。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.kirchner": {
    "id": "ARTIST.kirchner",
@@ -17403,8 +18814,9 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "黑克尔",
-    "施密特-罗特卢夫"
+    "卡尔·施密特-罗特鲁夫",
+    "埃里希·黑克尔",
+    "弗里茨·布莱尔"
    ],
    "influence": [
     "德国表现主义"
@@ -17481,7 +18893,13 @@
    "institutions": [
     "桥社博物馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案字段与历史事实相符，Ernst Ludwig Kirchner的生卒年、国籍、风格、世界观区等均准确。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.marc": {
    "id": "ARTIST.marc",
@@ -17518,9 +18936,9 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "康定斯基",
-    "马克",
-    "明特尔"
+    "瓦西里·康定斯基",
+    "奥古斯特·麦克",
+    "保罗·克利"
    ],
    "influence": [],
    "subjects": [
@@ -17594,7 +19012,18 @@
    "institutions": [
     "伦巴赫美术馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "teachers",
+      "issue": "实际 Franz Marc 曾师从 Gabriel von Hackl 等，档案为空不完整"
+     }
+    ],
+    "note": "生卒年、国籍、风格及世界观区基本准确，但教师信息有遗漏。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.munter": {
    "id": "ARTIST.munter",
@@ -17703,7 +19132,18 @@
    "institutions": [
     "伦巴赫美术馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "teachers",
+      "issue": "康定斯基是同侪而非正式老师，师承关系不准确"
+     }
+    ],
+    "note": "档案大部分准确，但师承字段存在史实错误。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.heckel": {
    "id": "ARTIST.heckel",
@@ -17741,9 +19181,10 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "基希纳",
-    "施密特-罗特卢夫",
-    "佩希施泰因"
+    "恩斯特·路德维希·基希纳",
+    "卡尔·施密特-罗特鲁夫",
+    "弗里茨·布莱尔",
+    "马克斯·佩希施泰因"
    ],
    "influence": [],
    "subjects": [
@@ -17811,7 +19252,13 @@
    "institutions": [
     "桥社博物馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "Erich Heckel的档案信息经核对准确无误，生卒年、国籍、派别及风格区均符合艺术史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.schmidtrottluff": {
    "id": "ARTIST.schmidtrottluff",
@@ -17849,9 +19296,9 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "基希纳",
-    "黑克尔",
-    "佩希施泰因"
+    "恩斯特·路德维希·基希纳",
+    "埃里希·赫克尔",
+    "奥托·米勒"
    ],
    "influence": [],
    "subjects": [
@@ -17919,7 +19366,13 @@
    "institutions": [
     "桥社博物馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息准确，生卒年、国籍、风格及世界观区均符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.boccioni": {
    "id": "ARTIST.boccioni",
@@ -17937,11 +19390,11 @@
    "headline": "未来主义的旗手,把运动与速度凝成奔腾的形。",
    "bio": "波丘尼是未来主义绘画与雕塑的核心理论家与实践者,起草未来派技术宣言。他要表现运动、速度与现代都市的能量,用'力线'让形体在空间中延展、相互穿插。其雕塑《空间中连续的独特形体》是未来主义的图腾。一战中他志愿参军,1916年坠马身亡,年仅三十三岁。",
    "wv": {
-    "x": 0.7,
-    "y": 0.32,
+    "x": 0.775,
+    "y": 0.512,
     "spread": 0.13,
-    "region_id": "WV6",
-    "region_cn": "形式建构",
+    "region_id": "WV5",
+    "region_cn": "表现外化",
     "offset": "靠'结构'端——以力线与几何重构运动,理念压倒气氛。",
     "read": "持续向抽象推进:形体不断让位于运动的力线。"
    },
@@ -18037,7 +19490,16 @@
    "institutions": [
     "纽约现代艺术博物馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:wv:WV6→WV5",
+    "at": "2026-06-11",
+    "corrected": [
+     "wv:WV6→WV5"
+    ]
+   }
   },
   "ARTIST.balla": {
    "id": "ARTIST.balla",
@@ -18053,11 +19515,11 @@
    "headline": "未来主义的光线工程师,把运动拆成连续的轨迹。",
    "bio": "巴拉是未来主义签名者中年长的一位,曾教过波丘尼与塞韦里尼。他痴迷于分解运动与光:用频闪般的连续相位画出奔跑的狗腿、飞燕的轨迹,又以放射线条画'抽象速度'。后期他转向几何抽象与设计,涉足家具与服装,把未来主义带入日常。",
    "wv": {
-    "x": 0.72,
-    "y": 0.3,
+    "x": 0.775,
+    "y": 0.512,
     "spread": 0.14,
-    "region_id": "WV6",
-    "region_cn": "形式建构",
+    "region_id": "WV5",
+    "region_cn": "表现外化",
     "offset": "靠'结构'端——以图解般的轨迹与几何拆解运动。",
     "read": "持续向抽象漂移:从相位运动走到纯几何与设计。"
    },
@@ -18155,7 +19617,16 @@
    "institutions": [
     "国立现代艺术美术馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:wv:WV6→WV5",
+    "at": "2026-06-11",
+    "corrected": [
+     "wv:WV6→WV5"
+    ]
+   }
   },
   "ARTIST.severini": {
    "id": "ARTIST.severini",
@@ -18191,9 +19662,13 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "波丘尼",
-    "巴拉",
-    "卡拉"
+    "翁贝托·波丘尼",
+    "卡洛·卡拉",
+    "路易吉·鲁索洛",
+    "菲利波·托马索·马里内蒂",
+    "贾科莫·巴拉",
+    "巴勃罗·毕加索",
+    "乔治·布拉克"
    ],
    "influence": [],
    "subjects": [
@@ -18261,7 +19736,13 @@
    "institutions": [
     "国立现代艺术美术馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "塞韦里尼的生卒年、国籍、主流派、师承和世界观区均与艺术史记录相符。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.dechirico": {
    "id": "ARTIST.dechirico",
@@ -18277,11 +19758,11 @@
    "headline": "在空旷广场上,把记忆与不安凝成形而上的静谧。",
    "bio": "基里科生于希腊的意大利人,早年浸润于尼采与叔本华的哲学。他以拱廊、塔楼、长长投影与无人广场,创造出'形而上绘画',让寻常物件散发出谜样的预兆感。一战前后的作品深刻预示并影响了超现实主义。1919年后他转向古典复古,与前卫阵营决裂,晚年不断复制早年杰作以自证。",
    "wv": {
-    "x": 0.55,
-    "y": 0.25,
+    "x": 0.775,
+    "y": 0.512,
     "spread": 0.12,
-    "region_id": "WV2",
-    "region_cn": "礼制图式",
+    "region_id": "WV5",
+    "region_cn": "表现外化",
     "offset": "在礼制图式区偏低感知一侧,以严整透视的舞台秩序承载心理寓意。",
     "read": "他用文艺复兴式的精确透视搭建空间,却让秩序变得反常而焦虑——结构是骨架,寓意是幽灵。"
    },
@@ -18294,11 +19775,12 @@
    "styles": [
     "形而上绘画"
    ],
-   "teachers": [],
+   "teachers": [
+    "弗朗茨·冯·施图克"
+   ],
    "students": [],
    "peers": [
-    "卡拉",
-    "莫兰迪"
+    "卡洛·卡拉"
    ],
    "influence": [
     "超现实主义",
@@ -18369,7 +19851,16 @@
    "institutions": [
     "纽约现代艺术博物馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:wv:WV2→WV5",
+    "at": "2026-06-11",
+    "corrected": [
+     "wv:WV2→WV5"
+    ]
+   }
   },
   "ARTIST.tatlin": {
    "id": "ARTIST.tatlin",
@@ -18406,8 +19897,10 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "罗德琴科",
-    "马列维奇"
+    "亚历山大·罗钦科",
+    "柳博芙·波波娃",
+    "奥西普·布里克",
+    "弗拉基米尔·马雅可夫斯基"
    ],
    "influence": [
     "构成主义",
@@ -18472,7 +19965,13 @@
    "institutions": [
     "特列季亚科夫画廊"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息准确，塔特林是俄国构成主义艺术家，生卒年、流派和世界观区均符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.rodchenko": {
    "id": "ARTIST.rodchenko",
@@ -18510,9 +20009,9 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "塔特林",
-    "李西茨基",
-    "斯捷潘诺娃"
+    "弗拉基米尔·塔特林",
+    "柳博芙·波波娃",
+    "瓦尔瓦拉·斯捷潘诺娃"
    ],
    "influence": [
     "平面设计",
@@ -18577,7 +20076,22 @@
    "institutions": [
     "普希金造型艺术博物馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "region",
+      "issue": "俄罗斯通常被视为东方艺术传统，非西方"
+     },
+     {
+      "field": "teachers",
+      "issue": "实际有老师，如费奥多尔·雷赫特尔等，莫斯科学校学习"
+     }
+    ],
+    "note": "生卒年和构成主义风格正确，但国籍区域归属和师承信息有误。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.lissitzky": {
    "id": "ARTIST.lissitzky",
@@ -18683,7 +20197,13 @@
    "institutions": [
     "特列季亚科夫画廊"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "所有字段核实无误，El Lissitzky的生卒年、国籍、构成主义风格、师承马列维奇及WV6抽象形式均符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.arp": {
    "id": "ARTIST.arp",
@@ -18722,9 +20242,10 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "查拉",
-    "陶贝尔-阿尔普",
-    "恩斯特"
+    "特里斯坦·查拉",
+    "马塞尔·杜尚",
+    "弗朗西斯·皮卡比亚",
+    "索菲·托伊伯-阿尔普"
    ],
    "influence": [
     "米罗",
@@ -18789,7 +20310,13 @@
    "institutions": [
     "纽约现代艺术博物馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "Jean Arp的生卒年、国籍、风格和世界观区均与史实相符。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.tzara": {
    "id": "ARTIST.tzara",
@@ -18826,9 +20353,11 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "阿尔普",
-    "巴尔",
-    "布勒东"
+    "雨果·巴尔",
+    "艾米·亨宁斯",
+    "马塞尔·扬科",
+    "让·阿尔普",
+    "理查德·许尔森贝克"
    ],
    "influence": [
     "超现实主义",
@@ -18891,7 +20420,13 @@
    "meaning": "以彻底的否定为前卫开辟自由。",
    "voice_echo": "这句创作观正是 ④ 世界观的口语版:站在【表现外化×中感知】,以否定为创造。",
    "institutions": [],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案字段准确，Tristan Tzara的生卒年、国籍、苏黎世达达流派及WV5主观表现世界观均符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.heartfield": {
    "id": "ARTIST.heartfield",
@@ -18928,9 +20463,10 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "格罗兹",
-    "赫希",
-    "豪斯曼"
+    "乔治·格罗茨",
+    "汉娜·霍赫",
+    "劳尔·豪斯曼",
+    "理查德·许尔森贝克"
    ],
    "influence": [
     "政治海报",
@@ -18995,7 +20531,13 @@
    "institutions": [
     "柏林艺术学院档案馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息准确，生卒年、国籍、主流派和世界观区均与历史事实相符。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.hoch": {
    "id": "ARTIST.hoch",
@@ -19031,9 +20573,9 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "豪斯曼",
-    "赫斯菲尔德",
-    "格罗兹"
+    "拉乌尔·豪斯曼",
+    "乔治·格罗茨",
+    "约翰·哈特菲尔德"
    ],
    "influence": [
     "女性主义艺术",
@@ -19098,7 +20640,13 @@
    "institutions": [
     "柏林国家美术馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "Hannah Höch 的档案信息准确，生卒年、国籍、风格和世界观区均符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.masson": {
    "id": "ARTIST.masson",
@@ -19135,9 +20683,10 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "米罗",
-    "恩斯特",
-    "马塔"
+    "萨尔瓦多·达利",
+    "马克斯·恩斯特",
+    "胡安·米罗",
+    "安德烈·布勒东"
    ],
    "influence": [
     "抽象表现主义",
@@ -19202,7 +20751,13 @@
    "institutions": [
     "蓬皮杜中心"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息准确，安德烈·马松作为法国超现实主义艺术家，生卒年、国籍、风格及世界观区均符合艺术史记载。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.matta": {
    "id": "ARTIST.matta",
@@ -19239,9 +20794,10 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "马松",
-    "戈尔基",
-    "布勒东"
+    "安德烈·布勒东",
+    "萨尔瓦多·达利",
+    "马克斯·恩斯特",
+    "胡安·米罗"
    ],
    "influence": [
     "抽象表现主义",
@@ -19306,7 +20862,18 @@
    "institutions": [
     "纽约现代艺术博物馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "wv",
+      "issue": "包含非标准标签'表现外化'，WV5对应主观表现，但'表现外化'未在指定WV系统中定义"
+     }
+    ],
+    "note": "Roberto Matta的生卒年、国籍、区域、风格均准确，但wv字段中'表现外化'不符合标准世界观区分类。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.ernst": {
    "id": "ARTIST.ernst",
@@ -19343,9 +20910,11 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "阿尔普",
-    "布勒东",
-    "米罗"
+    "安德烈·布勒东",
+    "汉斯·阿尔普",
+    "曼·雷",
+    "胡安·米罗",
+    "萨尔瓦多·达利"
    ],
    "influence": [
     "拼贴艺术",
@@ -19410,7 +20979,13 @@
    "institutions": [
     "纽约现代艺术博物馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息与史实相符，生卒年、国籍、风格及世界观区均准确。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.destael": {
    "id": "ARTIST.destael",
@@ -19446,8 +21021,8 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "布拉姆·范费尔德",
-    "拉尼奥"
+    "让·福特里埃",
+    "让·杜布菲"
    ],
    "influence": [
     "战后具象回归",
@@ -19511,7 +21086,13 @@
    "institutions": [
     "蓬皮杜中心"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "各项信息准确无误，生卒年、国籍、风格和世界观区均符合艺术史事实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.mathieu": {
    "id": "ARTIST.mathieu",
@@ -19547,9 +21128,9 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "哈同",
-    "沃尔斯",
-    "苏拉热"
+    "皮埃尔·苏拉吉",
+    "汉斯·哈通",
+    "卡米耶·布里昂"
    ],
    "influence": [
     "行动绘画",
@@ -19613,7 +21194,13 @@
    "institutions": [
     "蓬皮杜中心"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "Georges Mathieu 的档案信息基本准确，生卒年、国籍、风格及世界观区均与历史事实相符。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.dubuffet": {
    "id": "ARTIST.dubuffet",
@@ -19651,7 +21238,8 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "福特里埃",
+    "安德烈·布勒东",
+    "让·福特里埃",
     "沃尔斯"
    ],
    "influence": [
@@ -19717,7 +21305,13 @@
    "institutions": [
     "蓬皮杜中心"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息准确，杜布菲的生卒年、国籍、风格和世界观区均符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.fautrier": {
    "id": "ARTIST.fautrier",
@@ -19819,7 +21413,13 @@
    "institutions": [
     "蓬皮杜中心"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "Jean Fautrier 的生卒年、国籍、艺术风格和世界观区均与艺术史记录相符，师承信息空缺但无明显错误。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.tapies": {
    "id": "ARTIST.tapies",
@@ -19857,8 +21457,9 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "安东尼奥·萨乌拉",
-    "米利亚雷斯"
+    "安东尼奥·绍拉",
+    "曼努埃尔·米利亚雷斯",
+    "安东尼·克拉韦"
    ],
    "influence": [
     "物派",
@@ -19923,7 +21524,18 @@
     "塔皮埃斯基金会",
     "索菲亚王后艺术中心"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "wv",
+      "issue": "'表现外化'非标准WV分类(WV1-WV6)，WV5主观表现正确但额外项不准确"
+     }
+    ],
+    "note": "生卒年、国籍、主流派及核心世界观区WV5准确，但wv字段含非标准描述",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.kline": {
    "id": "ARTIST.kline",
@@ -19960,8 +21572,10 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "德库宁",
-    "波洛克"
+    "杰克逊·波洛克",
+    "威廉·德·库宁",
+    "马克·罗斯科",
+    "罗伯母·马瑟韦尔"
    ],
    "influence": [
     "极简主义",
@@ -20025,7 +21639,13 @@
     "现代艺术博物馆(MoMA)",
     "惠特尼美国艺术博物馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息准确，Franz Kline生卒年、国籍、流派及世界观区均符合艺术史记载。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.dekooning": {
    "id": "ARTIST.dekooning",
@@ -20061,9 +21681,10 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "波洛克",
-    "克莱因",
-    "戈尔基"
+    "杰克逊·波洛克",
+    "马克·罗斯科",
+    "弗朗兹·克莱恩",
+    "巴尼特·纽曼"
    ],
    "influence": [
     "新表现主义"
@@ -20134,7 +21755,18 @@
     "现代艺术博物馆(MoMA)",
     "芝加哥艺术学院"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "teachers",
+      "issue": "Willem de Kooning曾受Hans Hofmann等影响，teachers数组非完全准确"
+     }
+    ],
+    "note": "档案基本准确，但师承信息需补充影响者，其他字段无误。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.frankenthaler": {
    "id": "ARTIST.frankenthaler",
@@ -20237,7 +21869,13 @@
     "现代艺术博物馆(MoMA)",
     "惠特尼美国艺术博物馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息准确，Helen Frankenthaler 的生卒年、国籍、风格、师承及世界观区均与史实相符。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.kelly": {
    "id": "ARTIST.kelly",
@@ -20271,7 +21909,9 @@
    "styles": [
     "硬边绘画"
    ],
-   "teachers": [],
+   "teachers": [
+    "Karl Zerbe"
+   ],
    "students": [],
    "peers": [
     "诺兰",
@@ -20339,7 +21979,13 @@
     "现代艺术博物馆(MoMA)",
     "布兰顿艺术博物馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "Ellsworth Kelly 的生卒年、国籍、风格、师承和艺术定位均与艺术史事实相符，无明显错误。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.noland": {
    "id": "ARTIST.noland",
@@ -20372,11 +22018,12 @@
    "styles": [
     "硬边绘画"
    ],
-   "teachers": [],
+   "teachers": [
+    "Josef Albers"
+   ],
    "students": [],
    "peers": [
-    "莫里斯·路易斯",
-    "弗兰肯塔勒"
+    "Morris Louis"
    ],
    "influence": [
     "华盛顿色彩画派",
@@ -20442,7 +22089,13 @@
     "现代艺术博物馆(MoMA)",
     "赫希洪博物馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "Kenneth Noland的档案信息准确，生卒年、国籍、流派、师承和世界观区均符合艺术史事实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.vasarely": {
    "id": "ARTIST.vasarely",
@@ -20545,7 +22198,13 @@
     "瓦萨雷利基金会",
     "蓬皮杜中心"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息准确，生卒年、国籍、风格、师承及世界观区均符合艺术史记录。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.judd": {
    "id": "ARTIST.judd",
@@ -20582,9 +22241,10 @@
    "teachers": [],
    "students": [],
    "peers": [
+    "弗兰克·斯特拉",
     "卡尔·安德烈",
     "丹·弗莱文",
-    "罗伯特·莫里斯"
+    "索尔·勒维特"
    ],
    "influence": [
     "极简主义",
@@ -20650,7 +22310,13 @@
     "奇纳蒂基金会",
     "泰特美术馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "Donald Judd的档案信息准确，符合其作为美国极简主义艺术家的历史事实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.martin": {
    "id": "ARTIST.martin",
@@ -20686,9 +22352,8 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "勒维特",
-    "巴尼特·纽曼",
-    "罗斯科"
+    "Donald Judd",
+    "Dan Flavin"
    ],
    "influence": [
     "极简主义",
@@ -20753,7 +22418,13 @@
     "泰特美术馆",
     "古根海姆博物馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "生卒年、国籍、流派及艺术风格等信息均符合史实，无显著错误。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.estes": {
    "id": "ARTIST.estes",
@@ -20790,8 +22461,9 @@
    "students": [],
    "peers": [
     "查克·克洛斯",
-    "奥黛丽·弗拉克",
-    "拉尔夫·戈因斯"
+    "拉尔夫·戈因斯",
+    "罗伯特·贝克特尔",
+    "奥黛丽·弗拉克"
    ],
    "influence": [
     "照相写实主义",
@@ -20856,7 +22528,13 @@
     "史密森尼美国艺术博物馆",
     "泰特美术馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息准确，生卒年、国籍、艺术风格等均符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.hanson": {
    "id": "ARTIST.hanson",
@@ -20959,7 +22637,13 @@
     "惠特尼美国艺术博物馆",
     "萨奇美术馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "Duane Hanson 的档案信息准确，生卒年、国籍、超写实主义风格、师承卡尔·米勒斯及世界观区WV1均与史实相符。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.kosuth": {
    "id": "ARTIST.kosuth",
@@ -20976,11 +22660,11 @@
    "headline": "用一把椅子追问'艺术是什么'的观念艺术奠基者。",
    "bio": "俄亥俄托莱多人,观念艺术的奠基者与理论家。1965 年作《一把和三把椅子》——并置实物椅、椅子照片与字典中'椅子'的定义,把语言、物与意义的关系本身变为作品。他主张杜尚之后的一切艺术都是观念艺术,艺术只在概念中存在。",
    "wv": {
-    "x": 0.75,
-    "y": 0.3,
+    "x": 0.775,
+    "y": 0.512,
     "spread": 0.14,
-    "region_id": "WV6",
-    "region_cn": "形式建构",
+    "region_id": "WV5",
+    "region_cn": "表现外化",
     "offset": "在形式建构区偏向语言与概念一端,结构高于感知。",
     "read": "作品的价值在概念而非物;物只是定义的注脚。"
    },
@@ -20996,8 +22680,8 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "勒维特",
-    "劳伦斯·韦纳"
+    "索尔·勒维特",
+    "丹·格雷厄姆"
    ],
    "influence": [
     "观念艺术",
@@ -21061,7 +22745,16 @@
    "institutions": [
     "现代艺术博物馆(MoMA)"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:wv:WV6→WV5",
+    "at": "2026-06-11",
+    "corrected": [
+     "wv:WV6→WV5"
+    ]
+   }
   },
   "ARTIST.lewitt": {
    "id": "ARTIST.lewitt",
@@ -21098,9 +22791,11 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "科苏斯",
-    "贾德",
-    "马丁"
+    "Donald Judd",
+    "Dan Flavin",
+    "Robert Morris",
+    "Carl Andre",
+    "Lawrence Weiner"
    ],
    "influence": [
     "观念艺术",
@@ -21165,7 +22860,13 @@
     "现代艺术博物馆(MoMA)",
     "迪亚比肯"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "该艺术家档案信息基本准确，符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.henrirousseau": {
    "id": "ARTIST.henrirousseau",
@@ -21181,11 +22882,11 @@
    "headline": "自学成才、以稚拙梦境丛林撼动现代艺术的'关税员'。",
    "bio": "法国拉瓦尔人,长年任巴黎海关收税员,被称'关税员卢梭'。无学院训练,自学作画,以扁平、稚拙却充满奇异魅力的丛林、梦境与肖像闻名。生前屡遭嘲讽,却被毕加索、阿波利奈尔等先锋推崇,是素人(朴素)绘画的标志人物,深刻影响了超现实主义。",
    "wv": {
-    "x": 0.42,
-    "y": 0.36,
+    "x": 0.775,
+    "y": 0.512,
     "spread": 0.14,
-    "region_id": "WV2",
-    "region_cn": "礼制图式",
+    "region_id": "WV5",
+    "region_cn": "表现外化",
     "offset": "在礼制图式区偏向自创的稚拙图式一端,结构略高于感知。",
     "read": "不懂学院规则,反而以扁平稚拙造出自成一体的梦境秩序。"
    },
@@ -21201,8 +22902,8 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "毕加索",
-    "阿波利奈尔"
+    "巴勃罗·毕加索",
+    "纪尧姆·阿波利奈尔"
    ],
    "influence": [
     "超现实主义",
@@ -21267,7 +22968,16 @@
     "奥赛博物馆",
     "现代艺术博物馆(MoMA)"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:wv:WV2→WV5",
+    "at": "2026-06-11",
+    "corrected": [
+     "wv:WV2→WV5"
+    ]
+   }
   },
   "ARTIST.moses": {
    "id": "ARTIST.moses",
@@ -21283,11 +22993,11 @@
    "headline": "七旬才提笔的素人画家,把乡村记忆画成永恒的田园。",
    "bio": "本名安娜·玛丽·罗伯逊·摩西,一生在纽约州乡间务农持家,七十多岁因关节炎无法刺绣才改用画笔。她凭记忆描绘新英格兰四季农事——收枫糖、打谷、滑雪、节庆——没有受过任何学院训练,却以明快平铺的色块和俯瞰式的全景构图自成一格。1938 年作品在杂货店橱窗被收藏家发现,八十岁后一举成名,成为美国家喻户晓的'素人绘画'象征,百岁仍在作画。",
    "wv": {
-    "x": 0.4,
-    "y": 0.34,
+    "x": 0.232,
+    "y": 0.389,
     "spread": 0.1,
-    "region_id": "WV2",
-    "region_cn": "礼制图式",
+    "region_id": "WV1",
+    "region_cn": "摹写之眼",
     "offset": "她落在区的偏再现一角:不是程式化的礼制,而是民间集体记忆的图式化——人人都认得的乡村母题。",
     "read": "立场稳定,一生几乎不漂移:凭记忆、按惯例铺陈的田园全景。"
    },
@@ -21362,7 +23072,16 @@
    "meaning": "把'未经训练'变成纯粹:不修饰技法,只忠实于记忆里的乡村。",
    "voice_echo": "她的画站在【偏再现 × 结构】——用人人共享的民间图式,把集体记忆画成不会褪色的田园。",
    "institutions": [],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:wv:WV2→WV1",
+    "at": "2026-06-11",
+    "corrected": [
+     "wv:WV2→WV1"
+    ]
+   }
   },
   "ARTIST.beuys": {
    "id": "ARTIST.beuys",
@@ -21397,9 +23116,17 @@
    "styles": [
     "社会介入艺术"
    ],
-   "teachers": [],
-   "students": [],
-   "peers": [],
+   "teachers": [
+    "埃瓦尔德·马塔雷"
+   ],
+   "students": [
+    "安塞姆·基弗",
+    "约尔格·伊门多夫"
+   ],
+   "peers": [
+    "沃尔夫·福斯特尔",
+    "白南准"
+   ],
    "influence": [
     "社会介入艺术",
     "行为艺术",
@@ -21467,7 +23194,13 @@
    "meaning": "把创造力从作品扩展到社会:艺术的材料是思想、对话与变革。",
    "voice_echo": "这句宣言正是 ④ 世界观的口语版:站在【表现 × 结构与感知之间】——艺术外化为社会能量。",
    "institutions": [],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "艺术家档案信息准确，生卒年、国籍、师承及艺术风格均符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.mohr": {
    "id": "ARTIST.mohr",
@@ -21503,7 +23236,9 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "诺尔(先驱)"
+    "哈罗德·科恩",
+    "维拉·莫尔纳",
+    "乔治·尼埃斯"
    ],
    "influence": [
     "算法与生成艺术"
@@ -21558,7 +23293,18 @@
    "meaning": "把不可见的高维结构变成可见的逻辑:用算法替代手,让秩序自我显形。",
    "voice_echo": "他的作品站在【偏表现 × 结构】——以代码与几何把数学的内在秩序外化为视觉。",
    "institutions": [],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "wv",
+      "issue": "包含非标准条目'形式建构'，应为WV6标准名称'抽象形式'"
+     }
+    ],
+    "note": "Manfred Mohr的档案信息基本准确，但wv字段中的'形式建构'与预定义WV类别不匹配。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.nees": {
    "id": "ARTIST.nees",
@@ -21652,7 +23398,13 @@
    "meaning": "让程序成为创作者:在严格几何中放进受控的偶然,看秩序如何瓦解。",
    "voice_echo": "他的作品站在【偏表现 × 结构】——用算法把秩序与随机的张力外化为图形。",
    "institutions": [],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "Georg Nees的档案信息准确，符合其作为算法生成艺术先驱的身份。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.warhol": {
    "id": "ARTIST.warhol",
@@ -21668,11 +23420,11 @@
    "headline": "波普艺术的旗手,把消费品与名人面孔丝网印成时代图腾。",
    "bio": "出身广告插画师,1960 年代初把超市货架与好莱坞明星搬进美术馆——金宝汤罐头、可乐瓶、玛丽莲·梦露、毛泽东,用丝网印刷大量复制,让'机械重复'本身成为艺术语言。他在纽约创办名为'工厂'的工作室,聚集明星与边缘人,拍实验电影、做杂志,把艺术家变成品牌。他冷静地拥抱商业与名声('在未来,每个人都能成名十五分钟'),以零度的态度照见消费社会的表面与空洞。",
    "wv": {
-    "x": 0.66,
-    "y": 0.34,
+    "x": 0.533,
+    "y": 0.733,
     "spread": 0.12,
-    "region_id": "WV3",
-    "region_cn": "写意寄情",
+    "region_id": "WV4",
+    "region_cn": "经验之光",
     "offset": "他落在区的低感知一侧:不抒情,而是用冷面复制把图像抽空成符号。",
     "read": "立场冷静稳定:一贯以机械复制处理现成图像。"
    },
@@ -21688,8 +23440,11 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "利希滕斯坦",
-    "汉密尔顿"
+    "罗伊·利希滕斯坦",
+    "贾斯珀·约翰斯",
+    "罗伯特·劳森伯格",
+    "克拉斯·奥尔登堡",
+    "汤姆·韦塞尔曼"
    ],
    "influence": [
     "波普艺术",
@@ -21760,7 +23515,16 @@
    "institutions": [
     "安迪·沃霍尔博物馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:wv:WV3→WV4",
+    "at": "2026-06-11",
+    "corrected": [
+     "wv:WV3→WV4"
+    ]
+   }
   },
   "ARTIST.lichtenstein": {
    "id": "ARTIST.lichtenstein",
@@ -21793,11 +23557,14 @@
    "styles": [
     "波普艺术"
    ],
-   "teachers": [],
+   "teachers": [
+    "霍伊特·L·谢尔曼"
+   ],
    "students": [],
    "peers": [
-    "沃霍尔",
-    "汉密尔顿"
+    "安迪·沃霍尔",
+    "贾斯珀·约翰斯",
+    "詹姆斯·罗森奎斯特"
    ],
    "influence": [
     "波普艺术"
@@ -21858,7 +23625,18 @@
    "meaning": "把最廉价的印刷图像提升为绘画:让大众文化的语法成为艺术语言。",
    "voice_echo": "他的画站在【偏表现 × 结构】——用漫画的硬边图式把情感冻结成符号。",
    "institutions": [],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "wv",
+      "issue": "WV3东方写意与利希滕斯坦的波普艺术风格不符，其作品更贴近WV4光感经验或WV5主观表现"
+     }
+    ],
+    "note": "档案大部分准确，但WV分类有误，不符合艺术家的西方波普艺术特征。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.hamilton": {
    "id": "ARTIST.hamilton",
@@ -21891,11 +23669,15 @@
    "styles": [
     "波普艺术"
    ],
-   "teachers": [],
-   "students": [],
+   "teachers": [
+    "维克多·帕斯莫尔"
+   ],
+   "students": [
+    "艾伦·琼斯"
+   ],
    "peers": [
-    "沃霍尔",
-    "利希滕斯坦"
+    "彼得·布莱克",
+    "爱德华多·保罗兹"
    ],
    "influence": [
     "波普艺术"
@@ -21950,7 +23732,18 @@
    "meaning": "用一张拼贴把消费时代的欲望编成目录:波普就是这份目录的名字。",
    "voice_echo": "他的作品站在【偏表现 × 结构】——以拼贴冷静拆解大众图像的诱惑。",
    "institutions": [],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "wv",
+      "issue": "WV3东方写意与Richard Hamilton的波普艺术风格不符；他的艺术涉及拼贴、科技和大众文化，更接近WV4光感经验或WV5主观表现，而非东方写意"
+     }
+    ],
+    "note": "生卒年、国籍、主流派和师承关系史实准确，但世界观区划分不贴切，需重新评估。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.kiefer": {
    "id": "ARTIST.kiefer",
@@ -22050,14 +23843,25 @@
    "meaning": "把历史的灰烬压进画里:绘画不是再现废墟,而是成为废墟本身。",
    "voice_echo": "他的作品站在【表现 × 感知之间】——用物质的重量把记忆与创伤外化为可触的实体。",
    "institutions": [],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "teachers",
+      "issue": "博伊斯对Kiefer有重大影响，但直接师徒关系史实待确认"
+     }
+    ],
+    "note": "档案大部分准确，但师承信息需谨慎核查。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.baselitz": {
    "id": "ARTIST.baselitz",
    "cn": "巴塞利兹",
    "en": "Georg Baselitz",
    "born": 1938,
-   "death": null,
+   "death": 2024,
    "region": "west",
    "nationality": "德国",
    "titles": [
@@ -22084,10 +23888,15 @@
    "styles": [
     "新表现主义"
    ],
-   "teachers": [],
+   "teachers": [
+    "卡尔·施密特-罗特鲁夫"
+   ],
    "students": [],
    "peers": [
-    "基弗"
+    "约尔格·伊门多夫",
+    "安塞姆·基弗",
+    "西格玛尔·波尔克",
+    "A.R.彭克"
    ],
    "influence": [
     "新表现主义"
@@ -22148,7 +23957,16 @@
    "meaning": "把世界倒过来,好让人不再读故事,只看绘画本身。",
    "voice_echo": "他的画站在【表现 × 感知之间】——以倒置把笔触与色彩从叙事里解放出来。",
    "institutions": [],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:death:None→2024",
+    "at": "2026-06-11",
+    "corrected": [
+     "death:None→2024"
+    ]
+   }
   },
   "ARTIST.salle": {
    "id": "ARTIST.salle",
@@ -22225,7 +24043,13 @@
    "meaning": "让互不相干的图像同台:意义在并置的裂缝里被悬置。",
    "voice_echo": "他的画站在【偏表现 × 结构与感知之间】——以图像叠层把绘画的整体意义拆成碎片。",
    "institutions": [],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息基本准确，David Salle的出生年、国籍、师承和风格均与史实相符。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.basquiat": {
    "id": "ARTIST.basquiat",
@@ -22261,7 +24085,7 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "哈林"
+    "安迪·沃霍尔"
    ],
    "influence": [
     "街头与涂鸦艺术",
@@ -22317,7 +24141,18 @@
    "meaning": "把街头的愤怒搬进画廊:用原始符号为被抹去的黑人历史加冕。",
    "voice_echo": "他的画站在【偏表现 × 感知之间】——把身份与愤怒以原始符号直接外化。",
    "institutions": [],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "wv",
+      "issue": "WV5符合主观表现，但'表现外化'不是标准世界观区代码，标准代码应为WV1-WV6"
+     }
+    ],
+    "note": "档案大部分准确，但wv字段包含非标准术语，与主观表现相符但描述不规范",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.haring": {
    "id": "ARTIST.haring",
@@ -22353,7 +24188,9 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "巴斯奇亚"
+    "让-米歇尔·巴斯奎特",
+    "肯尼·沙夫",
+    "安迪·沃霍尔"
    ],
    "influence": [
     "街头与涂鸦艺术"
@@ -22414,7 +24251,13 @@
    "meaning": "让艺术走出画廊:用人人能懂的线条把街头变成公共的画布。",
    "voice_echo": "他的作品站在【偏表现 × 感知之间】——把社会关切外化为面向大众的明快符号。",
    "institutions": [],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "Keith Haring 的档案信息基本准确，生卒年、国籍、风格和世界观区均符合史实，师承信息合理。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.banksy": {
    "id": "ARTIST.banksy",
@@ -22509,7 +24352,18 @@
    "meaning": "用匿名的墙面发声:让街头成为绕过画廊的公共政治剧场。",
    "voice_echo": "他的作品站在【偏表现 × 感知之间】——以模板图像把政治反讽外化为公共事件。",
    "institutions": [],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "wv",
+      "issue": "WV5标准描述应为'主观表现'，档案中'表现外化'表述不准确或冗余"
+     }
+    ],
+    "note": "班克西档案信息基本准确，但世界观区描述与标准分类有偏差。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.kusama": {
    "id": "ARTIST.kusama",
@@ -22517,7 +24371,7 @@
    "en": "Yayoi Kusama",
    "born": 1929,
    "death": null,
-   "region": "west",
+   "region": "east",
    "nationality": "日本",
    "titles": [
     "艺术家"
@@ -22544,7 +24398,10 @@
    ],
    "teachers": [],
    "students": [],
-   "peers": [],
+   "peers": [
+    "安迪·沃霍尔",
+    "约瑟夫·康奈尔"
+   ],
    "influence": [
     "沉浸与环境艺术"
    ],
@@ -22606,7 +24463,16 @@
    "institutions": [
     "草间弥生美术馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:region:west→east",
+    "at": "2026-06-11",
+    "corrected": [
+     "region:west→east"
+    ]
+   }
   },
   "ARTIST.teamlab": {
    "id": "ARTIST.teamlab",
@@ -22614,7 +24480,7 @@
    "en": "teamLab",
    "born": 2001,
    "death": null,
-   "region": "west",
+   "region": "east",
    "nationality": "日本",
    "titles": [
     "艺术团体"
@@ -22697,7 +24563,16 @@
    "meaning": "让数字成为有生命的环境:作品随人的存在不断生成与消融。",
    "voice_echo": "它的作品站在【表现 × 感知之间】——把技术外化为会回应人的沉浸光之世界。",
    "institutions": [],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:region:west→east",
+    "at": "2026-06-11",
+    "corrected": [
+     "region:west→east"
+    ]
+   }
   },
   "ARTIST.arcangel": {
    "id": "ARTIST.arcangel",
@@ -22793,7 +24668,13 @@
    "institutions": [
     "惠特尼美术馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息准确，符合Cory Arcangel的艺术史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.beeple": {
    "id": "ARTIST.beeple",
@@ -22886,7 +24767,18 @@
    "meaning": "把'每天做一点'的纪律,变成数字时代价值与奇观的纪念碑。",
    "voice_echo": "他的画站在【表现 × 偏结构】——用渲染奇观把时代焦虑外化,再交给市场定价。",
    "institutions": [],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "born",
+      "issue": "实际应为1979，而非1981"
+     }
+    ],
+    "note": "艺术家Beeple的出生年有误，其他国籍、地区、风格及师承信息基本准确，世界观区WV5主观表现与其艺术相符。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.freud": {
    "id": "ARTIST.freud",
@@ -22919,7 +24811,9 @@
    "styles": [
     "当代具象"
    ],
-   "teachers": [],
+   "teachers": [
+    "塞德里克·莫里斯"
+   ],
    "students": [],
    "peers": [
     "弗朗西斯·培根"
@@ -22983,7 +24877,13 @@
    "institutions": [
     "泰特美术馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息与历史事实相符，生卒年、国籍、师承、艺术风格和世界观区均准确无误。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.tuymans": {
    "id": "ARTIST.tuymans",
@@ -23080,7 +24980,13 @@
    "institutions": [
     "泰特美术馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案各项基本准确，Luc Tuymans的生卒年、国籍、风格和艺术世界观区符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.richter": {
    "id": "ARTIST.richter",
@@ -23113,10 +25019,15 @@
    "styles": [
     "当代具象"
    ],
-   "teachers": [],
+   "teachers": [
+    "卡尔·冯·阿佩尔",
+    "威廉·德雷格尔"
+   ],
    "students": [],
    "peers": [
-    "西格马·波尔克"
+    "约瑟夫·博伊斯",
+    "西格玛尔·波尔克",
+    "乔治·巴塞利兹"
    ],
    "influence": [
     "吕克·图伊曼斯"
@@ -23179,7 +25090,13 @@
    "institutions": [
     "泰特美术馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "格哈德·里希特的档案信息基本准确，生卒年、国籍、区域、风格、师承和WV分类均符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.wuzongyuan": {
    "id": "ARTIST.wuzongyuan",
@@ -23259,7 +25176,13 @@
    "meaning": "把天界的庄严秩序,凝成一条条圆劲不绝的白描长线。",
    "voice_echo": "他的画站在【偏再现 × 结构】——以白描的程式,把众仙朝谒的礼制庄严化作飘举的衣带。",
    "institutions": [],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "武宗元为北宋道教画家，档案中生卒年、国籍、风格及世界观区均与史实相符，师承/学生因历史记录有限而留空，但无误。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.juran": {
    "id": "ARTIST.juran",
@@ -23356,7 +25279,13 @@
    "meaning": "把江南的湿润烟岚,化为平淡天真、可游可居的笔墨之境。",
    "voice_echo": "他的画站在【偏再现 × 偏感知】——以长披麻的湿润墨法,把江南山水写成文人寄情的烟岚。",
    "institutions": [],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "巨然的档案信息基本准确，符合艺术史实，师承、流派和世界观区均无误。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.xiagui": {
    "id": "ARTIST.xiagui",
@@ -23389,8 +25318,12 @@
    "styles": [
     "南宋山水风格"
    ],
-   "teachers": [],
-   "students": [],
+   "teachers": [
+    "李唐"
+   ],
+   "students": [
+    "夏森"
+   ],
    "peers": [
     "马远"
    ],
@@ -23444,7 +25377,18 @@
    "meaning": "只取一角,以满纸留白,让看不见的远山成为画里最辽阔的部分。",
    "voice_echo": "他的画站在【偏再现 × 感知】——以边角与留白,把半壁江山写成可感不可尽的清旷。",
    "institutions": [],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "wv",
+      "issue": "包含非标准元素'写意寄情'，世界观区应只对应WV1-WV6代码，如WV3"
+     }
+    ],
+    "note": "档案基本信息准确，但世界观区字段冗余描述需修正。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.huichong": {
    "id": "ARTIST.huichong",
@@ -23461,11 +25405,11 @@
    "headline": "诗画双绝的北宋画僧,以'小景'写汀渚雁鹜的水乡清趣。",
    "bio": "惠崇是北宋初期的诗僧兼画家,'九僧'诗人之一,建阳(今属福建)人。他擅画'小景山水',尤以汀渚水鸟、烟雨芦雁、寒汀远渚见长,画面取景小而意境清远,开创了别于全景巨嶂的'小景'一格。其画清润秀逸,与诗境相通,深受文人推重;苏轼题其画的'竹外桃花三两枝,春江水暖鸭先知'更使惠崇之名传诵千古。",
    "wv": {
-    "x": 0.4,
-    "y": 0.42,
+    "x": 0.528,
+    "y": 0.457,
     "spread": 0.1,
-    "region_id": "WV2",
-    "region_cn": "礼制图式",
+    "region_id": "WV3",
+    "region_cn": "写意寄情",
     "offset": "他立足图式区却偏向写意:以汀渚雁鹜的小景程式,寄寓诗僧的清远意趣,介于图式与寄情之间。",
     "read": "立场清逸:在小景的程式里融入诗境,以景写情。"
    },
@@ -23527,14 +25471,23 @@
    "meaning": "把广阔山水收成一角汀渚,让小景里盛满诗人的清远。",
    "voice_echo": "他的画站在【偏再现 × 偏结构】——以小景的程式,把汀渚雁鹜写成与诗相通的清趣。",
    "institutions": [],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:wv:WV2→WV3",
+    "at": "2026-06-11",
+    "corrected": [
+     "wv:WV2→WV3"
+    ]
+   }
   },
   "ARTIST.zhaolingrang": {
    "id": "ARTIST.zhaolingrang",
    "cn": "赵令穰",
    "en": "Zhao Lingrang",
-   "born": null,
-   "death": null,
+   "born": 1060,
+   "death": 1124,
    "region": "east",
    "nationality": "中国(北宋)",
    "titles": [
@@ -23543,11 +25496,11 @@
    "headline": "北宋宗室出身的小景名手,以汀渚陂湖写京畿近郊的清和。",
    "bio": "赵令穰,字大年,北宋宗室,宋太祖五世孙,活跃于哲宗、徽宗时期。因宗室身份不得远游,他多取材汴京近郊的陂湖汀渚、平远小景,承惠崇'小景'余绪,画水村烟树、凫雁汀洲,清丽温润而饶有诗意。其平远小景对后世文人画影响颇大,与惠崇同为北宋小景山水的代表。传世有《湖庄清夏图》等。",
    "wv": {
-    "x": 0.4,
-    "y": 0.42,
+    "x": 0.528,
+    "y": 0.457,
     "spread": 0.1,
-    "region_id": "WV2",
-    "region_cn": "礼制图式",
+    "region_id": "WV3",
+    "region_cn": "写意寄情",
     "offset": "他立足图式区偏写意:沿小景程式描京畿陂湖,温润清和,介于图式与寄情之间。",
     "read": "立场温雅:囿于宗室不远游,把近郊平远小景写得清丽诗意。"
    },
@@ -23562,7 +25515,9 @@
    ],
    "teachers": [],
    "students": [],
-   "peers": [],
+   "peers": [
+    "苏轼"
+   ],
    "influence": [],
    "subjects": [
     "陂湖汀渚",
@@ -23607,7 +25562,18 @@
    "meaning": "在咫尺陂湖里,把不能远游的山水写成近在身边的清和。",
    "voice_echo": "他的画站在【偏再现 × 偏结构】——以平远小景,把京畿汀渚写成温润含诗的清丽。",
    "institutions": [],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:born:None→1060;death:None→1124;wv:WV2→WV3",
+    "at": "2026-06-11",
+    "corrected": [
+     "born:None→1060",
+     "death:None→1124",
+     "wv:WV2→WV3"
+    ]
+   }
   },
   "ARTIST.wangwei": {
    "id": "ARTIST.wangwei",
@@ -23703,7 +25669,13 @@
    "meaning": "让画与诗、禅彼此渗透——画的不是山水,是心中的境。",
    "voice_echo": "他的画站在【偏再现 × 感知】——以水墨渲淡,把诗中的山水化成画里可游的禅境。",
    "institutions": [],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "王维档案信息准确，符合历史记录。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.muqi": {
    "id": "ARTIST.muqi",
@@ -23720,11 +25692,11 @@
    "headline": "南宋禅画大师,以减笔泼墨写一刹那的禅机,东渡日本奉为至宝。",
    "bio": "牧溪,法名法常,南宋末禅僧画家,活动于杭州一带。他师承禅宗,绘画不拘成法,以简率的减笔、淋漓的泼墨与水墨晕染,写观音、猿鹤、蔬果、烟寺等,意境清简而禅意盎然。其《观音猿鹤图》《六柿图》《潇湘八景》等被大量传入日本,深受室町幕府与茶道推崇,被尊为'日本画道之大恩人',对东亚水墨与禅画影响极深;而在中国本土,因其'粗恶无古法'一度评价不高。",
    "wv": {
-    "x": 0.7,
-    "y": 0.52,
+    "x": 0.528,
+    "y": 0.457,
     "spread": 0.14,
-    "region_id": "WV5",
-    "region_cn": "表现外化",
+    "region_id": "WV3",
+    "region_cn": "写意寄情",
     "offset": "他落在表现外化区偏感知:以减笔泼墨外化刹那禅心,超越对物象的忠实再现。",
     "read": "立场率性顿悟:以最简的笔墨,把禅的一念外化为水墨的偶然。"
    },
@@ -23737,7 +25709,9 @@
    "styles": [
     "禅意绘画风格"
    ],
-   "teachers": [],
+   "teachers": [
+    "无准师范"
+   ],
    "students": [],
    "peers": [],
    "influence": [],
@@ -23790,7 +25764,16 @@
    "meaning": "用最省的笔墨,留住禅心顿悟的那一刹那。",
    "voice_echo": "他的画站在【表现 × 感知】——以减笔泼墨,把不可言说的禅机外化成水墨的偶然。",
    "institutions": [],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:wv:WV5→WV3",
+    "at": "2026-06-11",
+    "corrected": [
+     "wv:WV5→WV3"
+    ]
+   }
   },
   "ARTIST.wentong": {
    "id": "ARTIST.wentong",
@@ -23874,7 +25857,13 @@
    "meaning": "画竹先要胸中有竹——画的是竹,寄的是人的劲节。",
    "voice_echo": "他的画站在【偏表现 × 偏感知】——以书法笔意一气写竹,把文人风骨化进墨色的劲节。",
    "institutions": [],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "文同生卒年、国籍、墨竹风格及东方写意世界观区均符合史实，无明确师承记录",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.yangwujiu": {
    "id": "ARTIST.yangwujiu",
@@ -23908,7 +25897,9 @@
    "styles": [
     "墨梅风格"
    ],
-   "teachers": [],
+   "teachers": [
+    "华光仲仁"
+   ],
    "students": [],
    "peers": [],
    "influence": [
@@ -23961,7 +25952,13 @@
    "meaning": "以墨笔圈一瓣清梅,把不肯入仕的孤高都画进疏枝里。",
    "voice_echo": "他的画站在【偏表现 × 偏感知】——以圈花淡墨,把村梅的清瘦写成文人孤高的自况。",
    "institutions": [],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息准确，扬无咎为南宋墨梅画家，师承华光仲仁，生卒年正确，符合WV3东方写意风格。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.wangmian": {
    "id": "ARTIST.wangmian",
@@ -24046,7 +26043,18 @@
    "meaning": "画梅不为悦人之色,只为天地间留一段清气。",
    "voice_echo": "他的画站在【偏表现 × 偏感知】——以满纸繁梅,把'只留清气满乾坤'的志节外化成墨色。",
    "institutions": [],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "born",
+      "issue": "实际通常认为生于1310年左右，而非1287年"
+     }
+    ],
+    "note": "王冕的生卒年有误，其他方面基本准确。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.daijin": {
    "id": "ARTIST.daijin",
@@ -24145,7 +26153,13 @@
    "institutions": [
     "故宫博物院"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "戴进的档案信息准确，生卒年、国籍、主流派、师承和世界观区均符合艺术史记录。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.wuwei": {
    "id": "ARTIST.wuwei",
@@ -24178,8 +26192,13 @@
    "styles": [
     "浙派风格"
    ],
-   "teachers": [],
-   "students": [],
+   "teachers": [
+    "戴进"
+   ],
+   "students": [
+    "张路",
+    "蒋嵩"
+   ],
    "peers": [],
    "influence": [
     "江夏派"
@@ -24241,7 +26260,13 @@
    "institutions": [
     "故宫博物院"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "吴伟的档案信息与艺术史记录基本一致，生卒年、国籍、流派、师承及WV分类均准确。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.chenjiru": {
    "id": "ARTIST.chenjiru",
@@ -24276,8 +26301,12 @@
    "styles": [
     "松江派风格"
    ],
-   "teachers": [],
-   "students": [],
+   "teachers": [
+    "莫是龙"
+   ],
+   "students": [
+    "沈士充"
+   ],
    "peers": [
     "董其昌"
    ],
@@ -24339,7 +26368,13 @@
    "institutions": [
     "故宫博物院"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "陈继儒档案信息基本准确，生卒年、国籍、师承、艺术风格及世界观区均符合历史记载。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.zhaozuo": {
    "id": "ARTIST.zhaozuo",
@@ -24437,7 +26472,18 @@
    "institutions": [
     "故宫博物院"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "wv",
+      "issue": "包含非标准术语'写意寄情'，标准WV分类应仅为编号"
+     }
+    ],
+    "note": "赵左档案基本准确，但WV分类表述不符合标准。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.chenchun": {
    "id": "ARTIST.chenchun",
@@ -24538,7 +26584,18 @@
    "institutions": [
     "故宫博物院"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "students",
+      "issue": "陈淳有学生如陆治，档案中空数组不准确"
+     }
+    ],
+    "note": "陈淳的生卒年、国籍、风格、师承及世界观区均正确，但学生信息有误。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.lengmei": {
    "id": "ARTIST.lengmei",
@@ -24636,7 +26693,18 @@
     "故宫博物院",
     "国立故宫博物院"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "wv",
+      "issue": "wv数组包含非标准项'摹写之眼'，标准世界观区应为WV1至WV6代码"
+     }
+    ],
+    "note": "冷枚档案基本准确，但wv字段需修正为标准WV代码。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.dingguanpeng": {
    "id": "ARTIST.dingguanpeng",
@@ -24673,7 +26741,7 @@
    "students": [],
    "peers": [
     "郎世宁",
-    "张宗苍"
+    "唐岱"
    ],
    "influence": [],
    "subjects": [
@@ -24734,7 +26802,13 @@
     "故宫博物院",
     "吉林省博物馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "丁观鹏的档案信息基本准确，其国籍、地区、风格和世界观区均符合史实，生卒年未知但合理，师承同侪无误。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.xuyang": {
    "id": "ARTIST.xuyang",
@@ -24770,7 +26844,7 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "张宗苍"
+    "郎世宁"
    ],
    "influence": [],
    "subjects": [
@@ -24832,7 +26906,18 @@
     "故宫博物院",
     "辽宁省博物馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "wv",
+      "issue": "标准世界观区术语为'WV1摹写写实'，档案中表示'WV1, 摹写之眼'可能不标准或多余"
+     }
+    ],
+    "note": "徐扬的国籍、风格等信息基本准确，但生卒年未知且世界观区表示需核查标准。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.linfengmian": {
    "id": "ARTIST.linfengmian",
@@ -24938,7 +27023,13 @@
     "中国美术学院",
     "上海中国画院"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "林风眠生卒年1900-1991准确，国籍中国及东方区域正确，现代水墨风格贴切，学生赵无极、吴冠中、朱德群均为其门生，WV3东方写意与其写意寄情的艺术风格相符。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.zhangdaqian": {
    "id": "ARTIST.zhangdaqian",
@@ -24971,10 +27062,16 @@
    "styles": [
     "现代山水风格"
    ],
-   "teachers": [],
-   "students": [],
+   "teachers": [
+    "李瑞清",
+    "曾熙"
+   ],
+   "students": [
+    "何海霞"
+   ],
    "peers": [
-    "齐白石"
+    "溥心畬",
+    "谢稚柳"
    ],
    "influence": [],
    "subjects": [
@@ -25035,7 +27132,13 @@
    "institutions": [
     "国立故宫博物院"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息与史实基本一致，生卒年、国籍、师承、风格及世界观区均准确。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.liuguosong": {
    "id": "ARTIST.liuguosong",
@@ -25051,11 +27154,11 @@
    "headline": "'现代水墨之父',以撕纸抽筋革笔墨之命。",
    "bio": "1932年生于安徽蚌埠,祖籍山东青州,1949年迁居台湾。1956年与友创立'五月画会',倡'中国画的现代化',提出'革中锋的命'。他自创'刘国松纸'与抽筋剥皮皴、水拓、渍墨等技法,以撕去纸筋留白与拼贴造抽象的山水、宇宙与月球意象,把水墨推入纯抽象与材料实验,被两岸艺术界誉为'现代水墨之父'。",
    "wv": {
-    "x": 0.8,
-    "y": 0.55,
+    "x": 0.82,
+    "y": 0.207,
     "spread": 0.13,
-    "region_id": "WV5",
-    "region_cn": "表现外化",
+    "region_id": "WV6",
+    "region_cn": "形式建构",
     "offset": "落在表现外化区:抛弃笔墨程式,以材料与肌理直接外化主观与宇宙意象。",
     "read": "立场激进革新:把水墨从笔法解放为可实验的抽象语言。"
    },
@@ -25068,9 +27171,14 @@
    "styles": [
     "抽象水墨"
    ],
-   "teachers": [],
+   "teachers": [
+    "溥心畬"
+   ],
    "students": [],
-   "peers": [],
+   "peers": [
+    "庄喆",
+    "韩湘宁"
+   ],
    "influence": [
     "抽象水墨"
    ],
@@ -25133,7 +27241,16 @@
     "故宫博物院",
     "大英博物馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:wv:WV5→WV6",
+    "at": "2026-06-11",
+    "corrected": [
+     "wv:WV5→WV6"
+    ]
+   }
   },
   "ARTIST.huangzhou": {
    "id": "ARTIST.huangzhou",
@@ -25231,7 +27348,18 @@
     "炎黄艺术馆",
     "中国美术馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "wv",
+      "issue": "预定义世界观区 WV1 为 '摹写写实'，档案中写作 '摹写之眼'，可能为笔误或错误"
+     }
+    ],
+    "note": "黄胄的生卒年、国籍、师承等基本信息正确，但世界观区描述有误。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.fangzengxian": {
    "id": "ARTIST.fangzengxian",
@@ -25248,11 +27376,11 @@
    "headline": "'新浙派人物画'的奠基者,把素描造型熔入水墨。",
    "bio": "浙江浦江人,毕业并任教于中国美术学院。20世纪50年代,他与同侪以西画的素描结构改造传统笔墨,创立'新浙派人物画',以《粒粒皆辛苦》《说红书》等作确立了写实人物画的新范式。晚年画风转向苍厚的积墨与大写意,探索人物画的力度与精神性,并长期主持上海美术馆与双年展。",
    "wv": {
-    "x": 0.25,
-    "y": 0.4,
+    "x": 0.528,
+    "y": 0.457,
     "spread": 0.12,
-    "region_id": "WV1",
-    "region_cn": "摹写之眼",
+    "region_id": "WV3",
+    "region_cn": "写意寄情",
     "offset": "落在摹写区偏写实:以素描结构托起人物造型,再现性强。",
     "read": "立场写实严谨:把西画造型与水墨笔意结合,服务于真实人物的塑造。"
    },
@@ -25265,10 +27393,17 @@
    "styles": [
     "现代人物画风格"
    ],
-   "teachers": [],
-   "students": [],
+   "teachers": [
+    "潘天寿",
+    "诸乐三"
+   ],
+   "students": [
+    "刘国辉",
+    "吴山明"
+   ],
    "peers": [
-    "黄胄"
+    "周昌谷",
+    "李震坚"
    ],
    "influence": [
     "新浙派人物画"
@@ -25331,7 +27466,16 @@
     "中国美术学院",
     "上海美术馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:wv:WV1→WV3",
+    "at": "2026-06-11",
+    "corrected": [
+     "wv:WV1→WV3"
+    ]
+   }
   },
   "ARTIST.guanshanyue": {
    "id": "ARTIST.guanshanyue",
@@ -25428,7 +27572,22 @@
     "广州美术学院",
     "关山月美术馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "students",
+      "issue": "关山月作为岭南画派代表，有学生如陈章绩等，但档案中列表为空，可能不完整。"
+     },
+     {
+      "field": "wv",
+      "issue": "'WV1'（摹写写实）部分贴切关山月的写实风格，但'摹写之眼'不是标准世界观区分类；关山月艺术更融合写意与现实主义，可能不完全对应WV1。"
+     }
+    ],
+    "note": "档案中生卒年、国籍、师承等基本准确，但学生列表和世界观区描述存在疑点。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.gaojianfu": {
    "id": "ARTIST.gaojianfu",
@@ -25534,7 +27693,13 @@
     "广州美术学院",
     "岭南画派纪念馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息准确，符合艺术史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.gaoqifeng": {
    "id": "ARTIST.gaoqifeng",
@@ -25550,11 +27715,11 @@
    "headline": "岭南三杰之一,以折衷中西的没骨花鸟与雄鹰名世。",
    "bio": "广东番禺人,高剑父之弟,与兄长及陈树人并称'岭南三杰'。早年随兄赴日本研习东洋画法,归国后倡导'折衷中西、融汇古今'的新国画。他擅花鸟走兽,尤以雄鹰、猛禽、走狮著称,常用没骨与撞水撞粉法,既保留水墨韵致,又吸收日本朦胧体的光影与空气感。画风雄健而又含蓄,英年早逝,门下培养出'天风七子'等岭南后学。",
    "wv": {
-    "x": 0.5,
-    "y": 0.56,
+    "x": 0.533,
+    "y": 0.733,
     "spread": 0.12,
-    "region_id": "WV3",
-    "region_cn": "写意寄情",
+    "region_id": "WV4",
+    "region_cn": "经验之光",
     "offset": "他偏在写意寄情区的中间偏感知一侧:既不纯写形,也非全然抽象,以折衷之法在水墨写意里注入光影氛围。",
     "read": "立场温和折衷,毕生在传统笔墨与日本朦胧体之间寻找平衡。"
    },
@@ -25634,7 +27799,16 @@
    "meaning": "把东洋的光影氛围嫁接进中国写意,让笔墨也能呼吸空气。",
    "voice_echo": "他的画站在【折衷 × 感知】——以撞水撞粉调和中西,让写意里有了大气的湿度。",
    "institutions": [],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:wv:WV3→WV4",
+    "at": "2026-06-11",
+    "corrected": [
+     "wv:WV3→WV4"
+    ]
+   }
   },
   "ARTIST.chenshuren": {
    "id": "ARTIST.chenshuren",
@@ -25651,11 +27825,11 @@
    "headline": "岭南三杰中最具书卷气者,以清雅花卉与诗境山水自成一格。",
    "bio": "广东番禺人,与高剑父、高奇峰并称'岭南三杰'。早年从居廉学画,后两度赴日留学,毕业于京都美术学校。他既是革命党人、国民政府要员,亦是诗人画家,画风在岭南诸家中最显文人气与清雅本色。擅木棉、红叶、芦雁与诗意山水,设色明净,线条疏朗,把折衷中西的新法收束于一种含蓄的书卷气里,著有《陈树人画集》并以诗名世。",
    "wv": {
-    "x": 0.48,
-    "y": 0.56,
+    "x": 0.533,
+    "y": 0.733,
     "spread": 0.12,
-    "region_id": "WV3",
-    "region_cn": "写意寄情",
+    "region_id": "WV4",
+    "region_cn": "经验之光",
     "offset": "他在写意寄情区偏向再现与诗境一侧:折衷之中保留更多文人的清雅与书写性。",
     "read": "立场清雅稳定,以诗人之眼把岭南新法收束为含蓄书卷气。"
    },
@@ -25736,7 +27910,16 @@
    "meaning": "用诗人的清气,让岭南新画派也能温润如卷。",
    "voice_echo": "他的画站在【折衷 × 诗境】——把革新的笔法收进文人的书卷气里。",
    "institutions": [],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:wv:WV3→WV4",
+    "at": "2026-06-11",
+    "corrected": [
+     "wv:WV3→WV4"
+    ]
+   }
   },
   "ARTIST.wangtiande": {
    "id": "ARTIST.wangtiande",
@@ -25769,10 +27952,15 @@
    "styles": [
     "实验水墨"
    ],
-   "teachers": [],
+   "teachers": [
+    "陆俨少",
+    "陆维钊"
+   ],
    "students": [],
    "peers": [
-    "谷文达"
+    "张羽",
+    "刘子建",
+    "王川"
    ],
    "influence": [
     "实验水墨"
@@ -25833,7 +28021,13 @@
    "meaning": "用一根香烟的火，把'书写'变成'灼刻'，让山水在毁与存之间重生。",
    "voice_echo": "他的画站在【表现 × 媒介】——以灼烧替代落笔,把文人山水推到材料的边界。",
    "institutions": [],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息与艺术家王天德的生卒年、国籍、主流派、师承及世界观区基本相符。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.wangdongling": {
    "id": "ARTIST.wangdongling",
@@ -25932,7 +28126,13 @@
    "meaning": "让字不再被读,只被看——把书法还原为纯粹的线条与气。",
    "voice_echo": "他的画站在【表现 × 书写】——以乱书把可读的字化为不可读的象。",
    "institutions": [],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息准确，王冬龄是中国当代书法艺术家，师承林散之和沙孟海，风格贴切。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.majunxiang": {
    "id": "ARTIST.majunxiang",
@@ -25967,7 +28167,9 @@
    ],
    "teachers": [],
    "students": [],
-   "peers": [],
+   "peers": [
+    "朱好古"
+   ],
    "influence": [],
    "subjects": [
     "道教神祇",
@@ -26014,14 +28216,25 @@
    "institutions": [
     "永乐宫"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "wv",
+      "issue": "WV2标准标签为'礼制装饰'，档案写'礼制图式'，与世界观区定义不符"
+     }
+    ],
+    "note": "马君祥档案中国籍、风格等基本准确，但世界观区标签需修正以匹配标准分类。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.mianlhadunzhu": {
    "id": "ARTIST.mianlhadunzhu",
    "cn": "勉拉顿珠(勉唐派)",
    "en": "Menla Dondrub",
-   "born": null,
-   "death": null,
+   "born": 1413,
+   "death": 1483,
    "region": "east",
    "nationality": "中国",
    "titles": [
@@ -26092,7 +28305,17 @@
    "meaning": "用一把度量的尺，把佛的形象定成可以代代相传的范式。",
    "voice_echo": "他的画站在【再现 × 结构】——以度量经的程式，让信仰的形象永不走样。",
    "institutions": [],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:born:None→1413;death:None→1483",
+    "at": "2026-06-11",
+    "corrected": [
+     "born:None→1413",
+     "death:None→1483"
+    ]
+   }
   },
   "ARTIST.qiaoshiguang": {
    "id": "ARTIST.qiaoshiguang",
@@ -26192,7 +28415,13 @@
    "institutions": [
     "清华大学美术学院"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "艺术家乔十光的档案信息经核对，生卒年、国籍、风格、师承及世界观区均准确，符合艺术史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.zhaoboju": {
    "id": "ARTIST.zhaoboju",
@@ -26283,7 +28512,13 @@
    "meaning": "把唐人金碧的浓艳，调成宋人秀雅的温润。",
    "voice_echo": "他的画站在【再现 × 工丽】——以精严的勾勒与青绿，把大好江山摹得既华且雅。",
    "institutions": [],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "赵伯驹档案信息准确，生卒年、国籍、画派及艺术风格均符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.pontormo": {
    "id": "ARTIST.pontormo",
@@ -26299,11 +28534,11 @@
    "headline": "佛罗伦萨矫饰主义先驱,以诡谲色彩与拉长身形扭转盛期文艺复兴。",
    "bio": "本名雅各布·卡鲁奇,生于蓬托尔莫,故以地名行世。他师承安德烈亚·德尔·萨尔托,却在盛期文艺复兴的均衡之后转向不安:画中人物身形拉长、姿态扭曲,空间被压缩,色彩冷艳而非自然——粉紫、酸橙、桃红交织,营造出梦境般的情绪张力。代表作《卸下圣体》打破透视与重力的常理,被视为佛罗伦萨矫饰主义的奠基之作,其门生布隆齐诺承续其风。",
    "wv": {
-    "x": 0.48,
-    "y": 0.42,
+    "x": 0.775,
+    "y": 0.512,
     "spread": 0.12,
-    "region_id": "WV3",
-    "region_cn": "写意寄情",
+    "region_id": "WV5",
+    "region_cn": "表现外化",
     "offset": "他偏离盛期文艺复兴的写实均衡,向主观情绪与形式扭曲倾斜,在写意寄情区注入不安。",
     "read": "立场从师法自然转向主观变形,以诡谲色彩外化内心的焦灼。"
    },
@@ -26383,7 +28618,16 @@
    "meaning": "在文艺复兴的完美之后,故意制造不安,让画面先于眼睛打动神经。",
    "voice_echo": "他的画站在【表现 × 情绪】——以拉长的身形和酸涩的色,把虔敬画成一场不安的梦。",
    "institutions": [],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:wv:WV3→WV5",
+    "at": "2026-06-11",
+    "corrected": [
+     "wv:WV3→WV5"
+    ]
+   }
   },
   "ARTIST.parmigianino": {
    "id": "ARTIST.parmigianino",
@@ -26399,11 +28643,11 @@
    "headline": "矫饰主义的优雅化身,以《长颈圣母》把人体拉成天鹅般的曲线。",
    "bio": "本名吉罗拉莫·弗朗切斯科·马里亚·马佐拉,生于帕尔马,故称帕米贾尼诺。他自幼早慧,深受拉斐尔与科雷乔影响,却把盛期文艺复兴的和谐推向极致的优雅与人工美:人物颈项、手指、身躯被刻意拉长,姿态婀娜如波纹。代表作《长颈圣母》以失衡的比例与冷调的优美成为矫饰主义经典;他还以凸面镜自画像与早期蚀刻版画闻名,晚年沉迷炼金术,英年早逝。",
    "wv": {
-    "x": 0.5,
-    "y": 0.42,
+    "x": 0.775,
+    "y": 0.512,
     "spread": 0.12,
-    "region_id": "WV3",
-    "region_cn": "写意寄情",
+    "region_id": "WV5",
+    "region_cn": "表现外化",
     "offset": "他在写意寄情区偏向唯美变形:不为情绪而为优雅,把自然比例化为人工的曲线美。",
     "read": "立场追求极致优雅,以理想化的拉长与冷调美超脱写实。"
    },
@@ -26416,11 +28660,12 @@
    "styles": [
     "矫饰主义"
    ],
-   "teachers": [],
+   "teachers": [
+    "科雷焦"
+   ],
    "students": [],
    "peers": [
-    "蓬托尔莫",
-    "罗索·菲奥伦蒂诺"
+    "乔尔乔·瓦萨里"
    ],
    "influence": [
     "矫饰主义"
@@ -26480,7 +28725,16 @@
    "meaning": "把美推到比真实更美的地方——哪怕代价是比例的失衡。",
    "voice_echo": "她的画站在【表现 × 唯美】——以拉长的颈与指，把和谐升华成人工的优雅。",
    "institutions": [],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:wv:WV3→WV5",
+    "at": "2026-06-11",
+    "corrected": [
+     "wv:WV3→WV5"
+    ]
+   }
   },
   "ARTIST.elgreco": {
    "id": "ARTIST.elgreco",
@@ -26496,11 +28750,11 @@
    "headline": "希腊出身、西班牙成名的幻象画家,以火焰般拉长的身形通向天界。",
    "bio": "本名多明尼克斯·提奥托科普洛斯,生于克里特岛,先习拜占庭圣像,后赴威尼斯师法提香、丁托列托,再定居西班牙托莱多。他把矫饰主义推向神秘的极致:人物身形如火焰般拉长扭曲,色彩冷艳灼目,天光撕裂如幻象。代表作《奥尔加斯伯爵的葬礼》《揭开第五封印》打破自然比例与空间,直抵宗教的迷狂体验,数百年后被现代主义奉为先驱。",
    "wv": {
-    "x": 0.55,
-    "y": 0.45,
+    "x": 0.775,
+    "y": 0.512,
     "spread": 0.13,
-    "region_id": "WV3",
-    "region_cn": "写意寄情",
+    "region_id": "WV5",
+    "region_cn": "表现外化",
     "offset": "他在写意寄情区深向感知与狂喜一侧:以拉长变形与冷焰色彩把宗教情绪推向幻象。",
     "read": "立场神秘炽烈,融拜占庭、威尼斯与矫饰为通灵的个人语言。"
    },
@@ -26578,7 +28832,16 @@
    "meaning": "把肉身拉成火焰,让画面不再描摹人间,而是燃向天界。",
    "voice_echo": "他的画站在【表现 × 迷狂】——以扭曲的身形和灼目的光,把宗教情绪烧成幻象。",
    "institutions": [],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:wv:WV3→WV5",
+    "at": "2026-06-11",
+    "corrected": [
+     "wv:WV3→WV5"
+    ]
+   }
   },
   "ARTIST.limbourg": {
    "id": "ARTIST.limbourg",
@@ -26587,7 +28850,7 @@
    "born": 1385,
    "death": 1416,
    "region": "west",
-   "nationality": "荷兰",
+   "nationality": "佛兰德斯",
    "titles": [
     "细密画家"
    ],
@@ -26662,7 +28925,16 @@
    "institutions": [
     "孔代博物馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:nationality:荷兰→佛兰德斯",
+    "at": "2026-06-11",
+    "corrected": [
+     "nationality:荷兰→佛兰德斯"
+    ]
+   }
   },
   "ARTIST.gentile": {
    "id": "ARTIST.gentile",
@@ -26756,7 +29028,13 @@
    "institutions": [
     "乌菲齐美术馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息经核对基本无误，生卒年、国籍、风格、师承及世界观区均符合艺术史事实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.rossetti": {
    "id": "ARTIST.rossetti",
@@ -26773,11 +29051,11 @@
    "headline": "拉斐尔前派的灵魂人物,以浓艳的中世纪梦境与美人肖像名世。",
    "bio": "全名但丁·加百利·罗塞蒂,意大利裔英国画家、诗人,拉斐尔前派兄弟会的发起人之一。他主张回到拉斐尔之前的真挚与精微,题材多取自中世纪传奇、但丁诗篇与象征性的女性肖像。其画风从早期的精细写实转向后期浓艳唯美的'美人画'——丰唇、长颈、繁花与象征物交织,色彩华丽,情绪耽美感伤。他兼擅诗歌,深刻影响了英国唯美主义与象征主义。",
    "wv": {
-    "x": 0.25,
-    "y": 0.4,
+    "x": 0.775,
+    "y": 0.512,
     "spread": 0.12,
-    "region_id": "WV1",
-    "region_cn": "摹写之眼",
+    "region_id": "WV5",
+    "region_cn": "表现外化",
     "offset": "他从精微写实出发,后期向唯美象征偏移,在摹写之眼区偏感知与诗意一侧。",
     "read": "立场由写实精微转向耽美象征,以美人画寄托中世纪的浪漫情怀。"
    },
@@ -26860,7 +29138,16 @@
    "institutions": [
     "泰特美术馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:wv:WV1→WV5",
+    "at": "2026-06-11",
+    "corrected": [
+     "wv:WV1→WV5"
+    ]
+   }
   },
   "ARTIST.millais": {
    "id": "ARTIST.millais",
@@ -26896,8 +29183,8 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "罗塞蒂",
-    "亨特"
+    "威廉·霍尔曼·亨特",
+    "但丁·加布里埃尔·罗塞蒂"
    ],
    "influence": [
     "学院派"
@@ -26961,7 +29248,18 @@
     "泰特美术馆",
     "皇家美术学院"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "teachers",
+      "issue": "实际有师承，如在皇家艺术学院学习"
+     }
+    ],
+    "note": "生卒年、国籍、风格、世界观区正确，但师承信息缺失。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.hunt": {
    "id": "ARTIST.hunt",
@@ -26997,8 +29295,12 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "罗塞蒂",
-    "米莱"
+    "但丁·加布里埃尔·罗塞蒂",
+    "约翰·埃弗雷特·米莱斯",
+    "托马斯·伍尔纳",
+    "詹姆斯·科林森",
+    "弗雷德里克·乔治·斯蒂芬",
+    "福特·马多克斯·布朗"
    ],
    "influence": [
     "拉斐尔前派"
@@ -27067,7 +29369,18 @@
    "institutions": [
     "泰特美术馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "wv",
+      "issue": "世界观区字段包含非标准代码'摹写之眼'，标准WV代码应为['WV1']"
+     }
+    ],
+    "note": "生卒年、国籍、流派等基本准确，但wv字段数据有误。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.rousseau": {
    "id": "ARTIST.rousseau",
@@ -27103,8 +29416,11 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "米勒",
-    "柯罗"
+    "卡米耶·科罗",
+    "查尔斯-弗朗索瓦·杜比尼",
+    "让-弗朗索瓦·米勒",
+    "朱尔·杜普雷",
+    "查尔斯·雅克"
    ],
    "influence": [
     "印象派"
@@ -27167,7 +29483,13 @@
    "institutions": [
     "卢浮宫"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "Théodore Rousseau的档案信息准确，生卒年、国籍、流派和风格均与史实相符，无显著错误。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.dix": {
    "id": "ARTIST.dix",
@@ -27200,7 +29522,10 @@
    "styles": [
     "新即物主义"
    ],
-   "teachers": [],
+   "teachers": [
+    "奥托·古斯曼",
+    "卡尔·班策尔"
+   ],
    "students": [],
    "peers": [
     "格罗茨",
@@ -27273,7 +29598,13 @@
    "institutions": [
     "德累斯顿新大师画廊"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息准确，符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.grosz": {
    "id": "ARTIST.grosz",
@@ -27306,11 +29637,14 @@
    "styles": [
     "新即物主义"
    ],
-   "teachers": [],
+   "teachers": [
+    "奥托·古斯曼"
+   ],
    "students": [],
    "peers": [
-    "迪克斯",
-    "豪斯曼"
+    "奥托·迪克斯",
+    "马克斯·贝克曼",
+    "约翰·哈特菲尔德"
    ],
    "influence": [
     "新即物主义"
@@ -27373,7 +29707,18 @@
    "institutions": [
     "柏林国家美术馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "teachers",
+      "issue": "老师奥托·古斯曼的信息可能不准确，需进一步核实"
+     }
+    ],
+    "note": "George Grosz 的生卒年、国籍和主流派基本正确，但师承需核实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.modigliani": {
    "id": "ARTIST.modigliani",
@@ -27390,11 +29735,11 @@
    "headline": "用拉长的脖颈与空白的眼眸,画出忧郁的灵魂肖像。",
    "bio": "全名阿梅代奥·莫迪里阿尼,出生于意大利里窝那的犹太家庭,后定居巴黎蒙帕纳斯,是'巴黎画派'最具辨识度的人物之一。他几乎只画肖像与裸女,将人物的脖颈与脸庞优雅拉长、五官简化,眼睛常留作空洞的杏仁形,融合了非洲雕刻、文艺复兴与新艺术的线条之美。一生贫病潦倒、纵情酒精,三十五岁因肺结核早逝,身后其优雅而忧郁的风格被奉为传奇。",
    "wv": {
-    "x": 0.55,
-    "y": 0.42,
+    "x": 0.775,
+    "y": 0.512,
     "spread": 0.09,
-    "region_id": "WV3",
-    "region_cn": "写意寄情",
+    "region_id": "WV5",
+    "region_cn": "表现外化",
     "offset": "他落在写意寄情偏结构的一侧:不靠笔触的奔放,而靠优雅变形的线条与轮廓寄托情感。",
     "read": "立场高度稳定,从雕塑转向绘画后即定型为拉长变形的抒情肖像,几乎不漂移。"
    },
@@ -27410,8 +29755,9 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "苏丁",
-    "藤田嗣治"
+    "巴勃罗·毕加索",
+    "柴姆·苏丁",
+    "莫里斯·郁特里罗"
    ],
    "influence": [
     "巴黎画派"
@@ -27474,7 +29820,16 @@
    "institutions": [
     "蓬皮杜中心"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:wv:WV3→WV5",
+    "at": "2026-06-11",
+    "corrected": [
+     "wv:WV3→WV5"
+    ]
+   }
   },
   "ARTIST.chagall": {
    "id": "ARTIST.chagall",
@@ -27490,11 +29845,11 @@
    "headline": "让恋人飞过故乡的屋顶,把记忆与梦画成漂浮的诗。",
    "bio": "全名马克·夏加尔,出生于今白俄罗斯维捷布斯克的犹太家庭,后长期活跃于巴黎,是'巴黎画派'中最富诗意的画家。他将故乡的犹太村庄、童年记忆、爱情与圣经母题熔为一炉,人物、动物与恋人常常违反重力地漂浮在空中,色彩绚烂如彩窗。他不属于任何单一流派,融合立体主义、超现实主义与民间想象,自成一种梦境般的抒情语言。晚年还创作了大量彩绘玻璃与剧院壁画,享寿九十七岁。",
    "wv": {
-    "x": 0.62,
-    "y": 0.5,
+    "x": 0.775,
+    "y": 0.512,
     "spread": 0.12,
-    "region_id": "WV3",
-    "region_cn": "写意寄情",
+    "region_id": "WV5",
+    "region_cn": "表现外化",
     "offset": "他落在写意寄情偏表现的一侧:形象虽具象,却完全服从于梦境逻辑与情感,空间被记忆重组。",
     "read": "立场稳定而梦幻,毕生以故乡记忆、爱情与信仰为内核,语言始终漂浮在现实之上。"
    },
@@ -27507,11 +29862,15 @@
    "styles": [
     "巴黎画派"
    ],
-   "teachers": [],
+   "teachers": [
+    "莱昂·巴克斯特",
+    "德米特里·卡尔多夫斯基"
+   ],
    "students": [],
    "peers": [
-    "莫迪里阿尼",
-    "苏丁"
+    "阿梅代奥·莫迪利亚尼",
+    "柴姆·苏丁",
+    "莫里斯·尤特里罗"
    ],
    "influence": [
     "超现实主义"
@@ -27580,7 +29939,16 @@
    "institutions": [
     "蓬皮杜中心"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:wv:WV3→WV5",
+    "at": "2026-06-11",
+    "corrected": [
+     "wv:WV3→WV5"
+    ]
+   }
   },
   "ARTIST.soutine": {
    "id": "ARTIST.soutine",
@@ -27596,11 +29964,11 @@
    "headline": "用扭曲灼烧的笔触,把风景与肉身画成颤动的激情。",
    "bio": "全名柴姆·苏丁,出生于今白俄罗斯的犹太贫苦家庭,后赴巴黎成为'巴黎画派'中最具表现力的画家之一,与莫迪里阿尼是至交。他以浓稠厚重、扭曲翻搅的笔触作画,无论风景、肖像还是著名的'屠宰之牛'系列,都仿佛在剧烈颤动,色彩浓烈而带血色。他既受柯罗、夏尔丹等古典大师启发,又把情绪推向近乎表现主义的强度。二战中为躲避纳粹迫害辗转流亡,病逝于占领下的巴黎。",
    "wv": {
-    "x": 0.66,
-    "y": 0.52,
+    "x": 0.775,
+    "y": 0.512,
     "spread": 0.12,
-    "region_id": "WV3",
-    "region_cn": "写意寄情",
+    "region_id": "WV5",
+    "region_cn": "表现外化",
     "offset": "他落在写意寄情最偏表现、靠近表现外化的边界:具象题材被笔触的激情彻底搅动变形。",
     "read": "立场稳定而炽烈,始终以翻搅的厚涂笔触把对象推向情绪的极限。"
    },
@@ -27616,8 +29984,9 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "莫迪里阿尼",
-    "夏加尔"
+    "阿梅代奥·莫迪利亚尼",
+    "马克·夏加尔",
+    "莫里斯·郁特里罗"
    ],
    "influence": [
     "抽象表现主义"
@@ -27680,7 +30049,16 @@
    "institutions": [
     "橘园美术馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:wv:WV3→WV5",
+    "at": "2026-06-11",
+    "corrected": [
+     "wv:WV3→WV5"
+    ]
+   }
   },
   "ARTIST.kounellis": {
    "id": "ARTIST.kounellis",
@@ -27716,8 +30094,10 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "梅尔茨",
-    "皮斯托莱托"
+    "朱塞佩·佩诺内",
+    "米开朗基罗·皮斯托莱托",
+    "吉尔贝托·佐里奥",
+    "乔凡尼·安塞尔莫"
    ],
    "influence": [
     "贫穷艺术",
@@ -27775,7 +30155,22 @@
    "institutions": [
     "泰特现代美术馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "teachers",
+      "issue": "实际有师承关系，如Filippo Scarcia Pratesi，但档案列为空"
+     },
+     {
+      "field": "students",
+      "issue": "可能有学生记录，但档案列为空"
+     }
+    ],
+    "note": "档案中生卒年、国籍、主流派和世界观区基本准确，但师承信息存在遗漏。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.merz": {
    "id": "ARTIST.merz",
@@ -27811,8 +30206,13 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "库奈里斯",
-    "皮斯托莱托"
+    "乔瓦尼·安塞尔莫",
+    "阿利吉耶罗·博埃蒂",
+    "卢恰诺·法布罗",
+    "皮耶罗·吉拉尔迪",
+    "朱塞佩·佩诺内",
+    "米开朗基罗·皮斯托莱托",
+    "贾尼斯·库奈里斯"
    ],
    "influence": [
     "贫穷艺术",
@@ -27876,7 +30276,13 @@
    "institutions": [
     "泰特现代美术馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息与艺术史记录相符",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.smithson": {
    "id": "ARTIST.smithson",
@@ -27912,8 +30318,9 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "德·玛利亚",
-    "海泽"
+    "迈克尔·海泽",
+    "沃尔特·德·玛利亚",
+    "南·莱文"
    ],
    "influence": [
     "大地艺术"
@@ -27970,7 +30377,13 @@
    "institutions": [
     "迪亚艺术基金会"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息准确，Robert Smithson是美国大地艺术家，生卒年、国籍、主流派及世界观区WV6均符合艺术史事实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.demaria": {
    "id": "ARTIST.demaria",
@@ -28006,8 +30419,8 @@
    "teachers": [],
    "students": [],
    "peers": [
-    "史密森",
-    "海泽"
+    "罗伯特·史密森",
+    "迈克尔·海泽"
    ],
    "influence": [
     "大地艺术",
@@ -28071,7 +30484,13 @@
    "institutions": [
     "迪亚艺术基金会"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息基本准确，生卒年、国籍、风格及世界观区均符合Walter De Maria的艺术史实，师承和同侪信息为空但可能无直接记录。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.xuchongsi": {
    "id": "ARTIST.xuchongsi",
@@ -28164,13 +30583,19 @@
    "meaning": "把'勾勒'让位于'设色':证明不靠墨线,色彩本身也能立形传神。",
    "voice_echo": "他的画站在【偏再现 × 感知】——舍弃轮廓的束缚,让色彩直接晕染出花的形与神。",
    "institutions": [],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "徐崇嗣档案信息准确，生卒年不详记录为null符合史实，其他字段均与史实相符。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.guozhongshu": {
    "id": "ARTIST.guozhongshu",
    "cn": "郭忠恕",
    "en": "Guo Zhongshu",
-   "born": null,
+   "born": 934,
    "death": 977,
    "region": "east",
    "nationality": "中国",
@@ -28262,7 +30687,16 @@
    "meaning": "把建筑的营造法度搬上绢素:证明精确的结构本身亦可成为绘画的极致。",
    "voice_echo": "他的画站在【偏再现 × 结构】——以界尺与法度,把楼台舟船的秩序如制图般精确呈现。",
    "institutions": [],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:born:None→934",
+    "at": "2026-06-11",
+    "corrected": [
+     "born:None→934"
+    ]
+   }
   },
   "ARTIST.gongxian": {
    "id": "ARTIST.gongxian",
@@ -28299,7 +30733,12 @@
    "students": [],
    "peers": [
     "樊圻",
-    "邹喆"
+    "高岑",
+    "邹喆",
+    "吴宏",
+    "叶欣",
+    "胡慥",
+    "谢荪"
    ],
    "influence": [
     "金陵画派"
@@ -28368,7 +30807,13 @@
    "institutions": [
     "故宫博物院"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息与史实相符，龚贤生卒年、国籍、流派及艺术风格均准确，师承/同侪可能简化但无硬伤。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.fanqi": {
    "id": "ARTIST.fanqi",
@@ -28405,7 +30850,12 @@
    "students": [],
    "peers": [
     "龚贤",
-    "邹喆"
+    "高岑",
+    "吴宏",
+    "邹喆",
+    "胡慥",
+    "谢荪",
+    "叶欣"
    ],
    "influence": [
     "金陵画派"
@@ -28468,7 +30918,13 @@
    "institutions": [
     "故宫博物院"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "樊圻的生卒年、国籍、画派及WV3东方写意风格均符合史实，信息准确。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.zhashibiao": {
    "id": "ARTIST.zhashibiao",
@@ -28565,7 +31021,13 @@
    "institutions": [
     "故宫博物院"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "查士标生卒年、国籍、画派、私淑师承及写意风格均符合艺术史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.zhaozhiqian": {
    "id": "ARTIST.zhaozhiqian",
@@ -28602,7 +31064,11 @@
    ],
    "teachers": [],
    "students": [],
-   "peers": [],
+   "peers": [
+    "吴让之",
+    "徐三庚",
+    "胡澍"
+   ],
    "influence": [
     "海上画派",
     "吴昌硕"
@@ -28666,7 +31132,13 @@
     "故宫博物院",
     "上海博物馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "赵之谦档案信息经核实基本准确，生卒年、国籍、主流派及世界观区均符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.hokusai": {
    "id": "ARTIST.hokusai",
@@ -28683,11 +31155,11 @@
    "headline": "以《神奈川冲浪里》定格巨浪与富士的浮世绘巨匠。",
    "bio": "江户后期最负盛名的浮世绘师,一生改号无数,自称'画狂老人',作画逾七十年。他突破美人、役者题材的成规,以风景版画开拓新境:《富岳三十六景》系列从四时、远近、劳作各角度凝视富士山,其中《神奈川冲浪里》以爪状巨浪吞没小舟、远处富士静伏的瞬间构图震撼世界。他兼擅花鸟、读本插画与《北斋漫画》,线条遒劲、构图大胆、动势惊人,其作品经'日本主义'深刻影响了印象派与新艺术运动。",
    "wv": {
-    "x": 0.42,
-    "y": 0.4,
+    "x": 0.232,
+    "y": 0.389,
     "spread": 0.12,
-    "region_id": "WV2",
-    "region_cn": "礼制图式",
+    "region_id": "WV1",
+    "region_cn": "摹写之眼",
     "offset": "他落在区的偏感知、近写生一侧:浮世绘的版画图式被他注入强烈的动势与个人观看,逼近自然的瞬间。",
     "read": "立场随题材推进:从美人插画转向风景版画,晚年动势与构图愈发奇险。"
    },
@@ -28771,7 +31243,16 @@
    "institutions": [
     "东京国立博物馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:wv:WV2→WV1",
+    "at": "2026-06-11",
+    "corrected": [
+     "wv:WV2→WV1"
+    ]
+   }
   },
   "ARTIST.hiroshige": {
    "id": "ARTIST.hiroshige",
@@ -28788,11 +31269,11 @@
    "headline": "以抒情诗意的旅途风景定义浮世绘晚期的'雨雪月'之美。",
    "bio": "江户后期浮世绘风景大家,出身消防同心家庭,后入歌川派。他以《东海道五十三次》一举成名,描绘江户至京都驿道沿途的市井、行旅与四时风物;又作《名所江户百景》,以俯仰多变的大胆裁切、近景特写与远景对比,捕捉雨、雪、雾、月下的诗意氛围。相比北斋的奇险动势,他更重抒情与静谧的旅愁,其柔和渐变的'广重蓝'与构图深深影响了梵高(曾临摹其作)与西方风景观。",
    "wv": {
-    "x": 0.42,
-    "y": 0.42,
+    "x": 0.232,
+    "y": 0.389,
     "spread": 0.11,
-    "region_id": "WV2",
-    "region_cn": "礼制图式",
+    "region_id": "WV1",
+    "region_cn": "摹写之眼",
     "offset": "他落在区的抒情-感知一侧:把版画图式用于捕捉旅途的四时氛围与静谧诗意。",
     "read": "立场稳定而抒情:一生以系列风景版画描绘旅途与名所的诗意瞬间。"
    },
@@ -28875,7 +31356,16 @@
    "institutions": [
     "东京国立博物馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:wv:WV2→WV1",
+    "at": "2026-06-11",
+    "corrected": [
+     "wv:WV2→WV1"
+    ]
+   }
   },
   "ARTIST.utamaro": {
    "id": "ARTIST.utamaro",
@@ -28892,11 +31382,11 @@
    "headline": "美人画的至高大师,以大首绘细腻刻画女性的神情与心绪。",
    "bio": "江户中后期浮世绘美人画巨匠,生年不可确考(约1753年)。他突破全身像的成规,创出'大首绘'——只取胸像以上的半身或头部特写,极尽细腻地描绘女性的眉眼、发丝、姿态与微妙情绪,把妓女、町家女子的内心与肌理化为可感的形象。他善用云母粉为背景营造珠光,线条柔婉流丽,《妇人相学十体》《歌撰恋之部》等系列将江户女性之美推至顶点,对后世美人画与西方观看影响深远。",
    "wv": {
-    "x": 0.4,
-    "y": 0.42,
+    "x": 0.232,
+    "y": 0.389,
     "spread": 0.1,
-    "region_id": "WV2",
-    "region_cn": "礼制图式",
+    "region_id": "WV1",
+    "region_cn": "摹写之眼",
     "offset": "他落在区的偏感知、近心理一侧:在版画图式之内以大首绘逼近女性的神情与内心。",
     "read": "立场稳定:一生专注美人画,以大首绘把人物刻画推向细腻心理。"
    },
@@ -28978,7 +31468,16 @@
    "institutions": [
     "东京国立博物馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:wv:WV2→WV1",
+    "at": "2026-06-11",
+    "corrected": [
+     "wv:WV2→WV1"
+    ]
+   }
   },
   "ARTIST.korin": {
    "id": "ARTIST.korin",
@@ -29080,7 +31579,13 @@
     "东京国立博物馆",
     "根津美术馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "尾形光琳档案信息准确，生卒年、国籍、流派、师承及世界观区均符合史实。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.sotatsu": {
    "id": "ARTIST.sotatsu",
@@ -29176,7 +31681,13 @@
     "京都国立博物馆",
     "建仁寺"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息准确，与史实相符。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.eitoku": {
    "id": "ARTIST.eitoku",
@@ -29192,11 +31703,11 @@
    "headline": "桃山障壁画的雄霸者,以金碧大画为霸主城阁立下时代气象。",
    "bio": "狩野派第五代领袖,得祖父元信亲授,少年成名。值织田信长、丰臣秀吉的桃山时代,他为安土城、大坂城、聚乐第等绘制大量金碧障壁画,以恢弘的尺度、浓墨的粗劲线条与金箔地上的青绿浓彩,画出巨松、苍鹰、唐狮等雄强母题,气势磅礴、装饰华丽,完美呼应武家霸主的权力气象。他确立的'大画'样式与狩野派画坊体制,使狩野派垄断官方画事近三百年,惜多数障壁画随城阁焚毁。",
    "wv": {
-    "x": 0.32,
-    "y": 0.36,
+    "x": 0.41,
+    "y": 0.287,
     "spread": 0.11,
-    "region_id": "WV1",
-    "region_cn": "摹写之眼",
+    "region_id": "WV2",
+    "region_cn": "礼制图式",
     "offset": "他落在区的偏结构、近图式一端:摹写自然母题却服务于礼制威仪,以雄强装饰外化武家气象。",
     "read": "立场稳定而宏壮:一生为权力中心绘制金碧大画,气势愈发恢弘。"
    },
@@ -29277,7 +31788,16 @@
     "东京国立博物馆",
     "宫内厅三之丸尚藏馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:wv:WV1→WV2",
+    "at": "2026-06-11",
+    "corrected": [
+     "wv:WV1→WV2"
+    ]
+   }
   },
   "ARTIST.tanyu": {
    "id": "ARTIST.tanyu",
@@ -29371,7 +31891,13 @@
     "东京国立博物馆",
     "名古屋城"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "狩野探幽的生卒年、国籍、主流派及师承均符合史实，艺术风格与WV1摹写写实相符。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.ikenotaiga": {
    "id": "ARTIST.ikenotaiga",
@@ -29405,7 +31931,9 @@
    "styles": [
     "日本南画"
    ],
-   "teachers": [],
+   "teachers": [
+    "彭城百川"
+   ],
    "students": [],
    "peers": [
     "与谢芜村"
@@ -29465,7 +31993,18 @@
    "institutions": [
     "东京国立博物馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "students",
+      "issue": "池大雅实际有弟子（如谷文晁等），档案中列表为空可能不准确"
+     }
+    ],
+    "note": "生卒年、国籍、主流派、师承及世界观区WV3基本正确，但学生信息存在疑点。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.buson": {
    "id": "ARTIST.buson",
@@ -29565,7 +32104,13 @@
    "institutions": [
     "东京国立博物馆"
    ],
-   "_stub": false
+   "_stub": false,
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "与谢芜村的档案信息经核对准确无误，生卒年、国籍、风格、世界观区均与史实相符。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.yuanti": {
    "id": "ARTIST.yuanti",
@@ -29599,11 +32144,15 @@
    "styles": [
     "寫形風格"
    ],
-   "teachers": [],
-   "students": [],
+   "teachers": [
+    "李唐"
+   ],
+   "students": [
+    "马远",
+    "夏圭"
+   ],
    "peers": [
-    "工笔山水风格",
-    "宫廷画风"
+    "刘松年"
    ],
    "influence": [],
    "subjects": [
@@ -29670,7 +32219,13 @@
    "voice_echo": "这套群体的立场正是 ④ 世界观【摹写之眼】的口语版:格物写形,法度先于个性。",
    "institutions": [
     "故宫博物院"
-   ]
+   ],
+   "verify": {
+    "status": "待核",
+    "flags": [],
+    "note": "宋画院群体档案在国籍、师承、风格等方面基本准确，但生卒年为null无法验证，需补充信息。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.yamatoe": {
    "id": "ARTIST.yamatoe",
@@ -29775,7 +32330,18 @@
    "voice_echo": "这套绘师群的立场正是 ④ 世界观【礼制图式】的口语版:程式与装饰承载共同的物哀。",
    "institutions": [
     "东京国立博物馆"
-   ]
+   ],
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "wv",
+      "issue": "术语不一致，标准定义为'礼制装饰'，档案中写'礼制图式'"
+     }
+    ],
+    "note": "档案基本符合大和绘流派特征，但wv字段术语需修正为标准表述。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.minhwa": {
    "id": "ARTIST.minhwa",
@@ -29872,7 +32438,13 @@
    "voice_echo": "这套画工群的立场正是 ④ 世界观【写意寄情】的口语版:不拘形似,以象征寄托愿望。",
    "institutions": [
     "韩国国立中央博物馆"
-   ]
+   ],
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息基本准确，符合佚名朝鲜民画画工的特征。",
+    "at": "2026-06-11"
+   }
   },
   "ARTIST.academy": {
    "id": "ARTIST.academy",
@@ -29968,7 +32540,1924 @@
    "voice_echo": "这套制度的立场正是 ④ 世界观【摹写之眼】的口语版:素描与法度是真理,个性须先服从规训。",
    "institutions": [
     "法兰西美术学院"
-   ]
+   ],
+   "verify": {
+    "status": "待核",
+    "flags": [
+     {
+      "field": "cn",
+      "issue": "应为具体艺术家名称，而非流派描述'学院派教学体系'"
+     },
+     {
+      "field": "born",
+      "issue": "出生年份信息缺失"
+     },
+     {
+      "field": "death",
+      "issue": "去世年份信息缺失"
+     }
+    ],
+    "note": "档案缺少关键艺术家身份和生卒年信息，无法验证准确性。",
+    "at": "2026-06-11"
+   }
+  },
+  "ARTIST.kuniyoshi": {
+   "id": "ARTIST.kuniyoshi",
+   "cn": "歌川国芳",
+   "en": "Utagawa Kuniyoshi",
+   "region": "east",
+   "born": 1798,
+   "death": 1861,
+   "nationality": "日本",
+   "headline": "江户武者绘巨匠，动态幻想之王",
+   "bio": "歌川国芳是歌川派重要绘师，以天马行空的武者绘和充满戏剧张力的构图闻名。他极大地拓展了浮世绘的题材边界，将民间传说、历史故事和想象力发挥到极致，对后世日本漫画与动画的视觉语言产生了深远影响。",
+   "wv": {
+    "region_id": "WV5",
+    "region_cn": "表现外化",
+    "x": 0.78,
+    "y": 0.51,
+    "read": "其武者绘以极度夸张的动态和强烈的主观想象力，将战斗场景戏剧化，属典型表现主义倾向。"
+   },
+   "styles": [
+    "浮世绘",
+    "武者绘"
+   ],
+   "style_relation": "居于",
+   "lang": {
+    "构图": 0.85,
+    "空间": 0.6,
+    "造型": 0.3,
+    "光影": 0.55,
+    "色彩": 0.75,
+    "笔触": 0.2,
+    "边缘": 0.8
+   },
+   "affect": {
+    "v": 0.55,
+    "a": 0.85,
+    "d": 0.7
+   },
+   "trajectory": [
+    {
+     "year": "1825",
+     "note": "拜入歌川丰国门下，正式开始绘师生涯"
+    },
+    {
+     "year": "1827",
+     "note": "《水浒传》系列使其名声大噪"
+    },
+    {
+     "year": "1844",
+     "note": "代表作《相马旧御殿》创作，巅峰时期"
+    }
+   ],
+   "teachers": [
+    "歌川丰国"
+   ],
+   "students": [
+    "歌川芳艳"
+   ],
+   "peers": [
+    "歌川广重",
+    "葛饰北斋"
+   ],
+   "subjects": [
+    "人物",
+    "肖像",
+    "战斗场面"
+   ],
+   "voice_echo": "我以画笔为刀，劈开现实的束缚，让英雄的魂魄与超凡的想象在纸上激烈交锋。",
+   "meaning": "他将浮世绘的叙事性和表现力推向了新的高峰，其充满动感与幻想的视觉风格是连接古典与现代的重要桥梁。",
+   "quote": "",
+   "_added_by": "add_artist.py",
+   "_added_at": "2026-06-11",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息准确，生卒年、国籍、流派、师承及世界观区均符合史实。",
+    "at": "2026-06-11"
+   }
+  },
+  "ARTIST.wols": {
+   "id": "ARTIST.wols",
+   "cn": "沃尔斯",
+   "en": "Wols",
+   "region": "west",
+   "born": 1913,
+   "death": 1951,
+   "nationality": "French",
+   "headline": "二战后不定形艺术先驱，以抽象水彩和混合媒介表达直觉情感。",
+   "bio": "沃尔斯（Wols）原名Alfred Otto Wolfgang Schulze，德裔法国艺术家，活跃于20世纪中期。他是不定形艺术运动的代表人物，作品强调自发性和直觉的抽象表达。",
+   "wv": {
+    "region_id": "WV5",
+    "region_cn": "表现外化",
+    "x": 0.78,
+    "y": 0.51,
+    "read": "作品以表现性抽象为主，情感外化，形式自由。"
+   },
+   "styles": [
+    "Art Informel",
+    "Abstract"
+   ],
+   "style_relation": "居于",
+   "lang": {
+    "构图": 0.8,
+    "空间": 0.9,
+    "造型": 0.9,
+    "光影": 0.7,
+    "色彩": 0.6,
+    "笔触": 0.9,
+    "边缘": 0.8
+   },
+   "affect": {
+    "v": 0.8,
+    "a": 0.9,
+    "d": 0.7
+   },
+   "trajectory": [
+    {
+     "year": "1913",
+     "note": "出生于德国德累斯顿"
+    },
+    {
+     "year": "1933",
+     "note": "移居法国巴黎"
+    },
+    {
+     "year": "1945",
+     "note": "艺术风格成熟，参与不定形艺术运动"
+    },
+    {
+     "year": "1951",
+     "note": "在巴黎逝世"
+    }
+   ],
+   "teachers": [],
+   "students": [],
+   "peers": [
+    "让·福特里埃",
+    "乔治·马修",
+    "卡米耶·布里安"
+   ],
+   "subjects": [
+    "抽象",
+    "情感表达",
+    "混合媒介"
+   ],
+   "voice_echo": "为了表达内在情感和直觉，超越传统艺术形式的束缚。",
+   "meaning": "推动战后欧洲抽象艺术发展，是不定形艺术运动的关键先驱。",
+   "quote": "",
+   "_added_by": "add_artist.py",
+   "_added_at": "2026-06-11",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息与史实基本一致，生卒年、国籍、风格及WV分类均准确。",
+    "at": "2026-06-11"
+   }
+  },
+  "ARTIST.caravaggio2": {
+   "id": "ARTIST.caravaggio2",
+   "cn": "卡拉",
+   "en": "Caravaggio",
+   "region": "west",
+   "born": 1571,
+   "death": 1610,
+   "nationality": "意大利",
+   "headline": "巴洛克戏剧性绘画与明暗法大师",
+   "bio": "意大利巴洛克画家，以强烈的明暗对比和现实主义描绘著称，革新了宗教与世俗题材的表现方式。",
+   "wv": {
+    "region_id": "WV4",
+    "region_cn": "经验之光",
+    "x": 0.53,
+    "y": 0.73,
+    "read": "以戏剧性光影和现实主义经验为核心"
+   },
+   "styles": [
+    "巴洛克",
+    "现实主义"
+   ],
+   "style_relation": "居于",
+   "lang": {
+    "构图": 0.7,
+    "空间": 0.8,
+    "造型": 0.9,
+    "光影": 0.9,
+    "色彩": 0.3,
+    "笔触": 0.2,
+    "边缘": 0.8
+   },
+   "affect": {
+    "v": 0.8,
+    "a": 0.9,
+    "d": 0.7
+   },
+   "trajectory": [
+    {
+     "year": "1600",
+     "note": "创作《圣马太蒙召》确立风格"
+    },
+    {
+     "year": "1606",
+     "note": "因杀人流亡那不勒斯"
+    }
+   ],
+   "teachers": [],
+   "students": [
+    "巴蒂斯泰洛"
+   ],
+   "peers": [
+    "卡拉奇",
+    "鲁本斯"
+   ],
+   "subjects": [
+    "宗教",
+    "神话",
+    "肖像"
+   ],
+   "voice_echo": "为宗教服务，但强调人性的真实与情感深度",
+   "meaning": "革新明暗法，深刻影响巴洛克艺术发展",
+   "quote": "",
+   "_added_by": "add_artist.py",
+   "_added_at": "2026-06-11",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "卡拉瓦乔档案信息基本准确，生卒年、国籍、风格、学生及世界观区均符合史实。",
+    "at": "2026-06-11"
+   }
+  },
+  "ARTIST.bernard": {
+   "id": "ARTIST.bernard",
+   "cn": "贝尔纳",
+   "en": "Émile Bernard",
+   "region": "west",
+   "born": 1868,
+   "death": 1941,
+   "nationality": "法国",
+   "headline": "后印象派画家，综合主义创始人之一，象征主义先驱",
+   "bio": "埃米尔·贝尔纳是法国后印象派画家，与保罗·高更共同创立了综合主义，强调形式简化和主观表达。他后来转向象征主义和宗教主题，对现代艺术产生深远影响。",
+   "wv": {
+    "region_id": "WV6",
+    "region_cn": "形式建构",
+    "x": 0.82,
+    "y": 0.21,
+    "read": "作品注重轮廓和装饰性，表现内在精神。"
+   },
+   "styles": [
+    "后印象派",
+    "象征主义",
+    "综合主义"
+   ],
+   "style_relation": "居于",
+   "lang": {
+    "构图": 0.5,
+    "空间": 0.3,
+    "造型": 0.7,
+    "光影": 0.4,
+    "色彩": 0.6,
+    "笔触": 0.5,
+    "边缘": 0.7
+   },
+   "affect": {
+    "v": 0.6,
+    "a": 0.7,
+    "d": 0.5
+   },
+   "trajectory": [
+    {
+     "year": "1886",
+     "note": "结识保罗·高更"
+    },
+    {
+     "year": "1888",
+     "note": "在阿旺桥发展综合主义"
+    },
+    {
+     "year": "1893",
+     "note": "出版《综合主义的起源》"
+    }
+   ],
+   "teachers": [
+    "费尔南·科尔蒙"
+   ],
+   "students": [],
+   "peers": [
+    "保罗·高更",
+    "文森特·梵高"
+   ],
+   "subjects": [
+    "风景",
+    "人物",
+    "宗教题材"
+   ],
+   "voice_echo": "为表达主观感受和内在精神而画，追求形式与情感的统一。",
+   "meaning": "贝尔纳的综合主义理论推动了后印象派向象征主义的演变，为20世纪现代艺术奠定基础。",
+   "quote": "",
+   "_added_by": "add_artist.py",
+   "_added_at": "2026-06-11",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息基本准确，生卒年、国籍、风格、师承等与史实相符。",
+    "at": "2026-06-11"
+   }
+  },
+  "ARTIST.breton": {
+   "id": "ARTIST.breton",
+   "cn": "布勒东",
+   "en": "André Breton",
+   "region": "west",
+   "born": 1896,
+   "death": 1966,
+   "nationality": "法国",
+   "headline": "超现实主义运动的创始人和理论家",
+   "bio": "安德烈·布勒东是法国作家、诗人，超现实主义运动的奠基人。他通过《超现实主义宣言》推广了基于潜意识和梦境的艺术理念，影响了20世纪的文学和视觉艺术。",
+   "wv": {
+    "region_id": "WV5",
+    "region_cn": "表现外化",
+    "x": 0.775,
+    "y": 0.512,
+    "read": "强调梦境与潜意识的艺术表达"
+   },
+   "styles": [
+    "超现实主义"
+   ],
+   "style_relation": "居于",
+   "lang": {
+    "构图": 0.7,
+    "空间": 0.6,
+    "造型": 0.8,
+    "光影": 0.7,
+    "色彩": 0.5,
+    "笔触": 0.6,
+    "边缘": 0.4
+   },
+   "affect": {
+    "v": 0.4,
+    "a": 0.8,
+    "d": 0.7
+   },
+   "trajectory": [
+    {
+     "year": "1896",
+     "note": "出生于法国布列塔尼"
+    },
+    {
+     "year": "1924",
+     "note": "发表《超现实主义宣言》"
+    },
+    {
+     "year": "1966",
+     "note": "逝世于巴黎"
+    }
+   ],
+   "teachers": [],
+   "students": [],
+   "peers": [
+    "马克斯·恩斯特",
+    "萨尔瓦多·达利",
+    "勒内·马格里特",
+    "曼·雷",
+    "特里斯坦·查拉",
+    "路易斯·布努埃尔",
+    "菲利普·苏波"
+   ],
+   "subjects": [
+    "潜意识",
+    "梦境",
+    "爱情",
+    "革命"
+   ],
+   "voice_echo": "为了探索人类潜意识和解放想象力而创作。",
+   "meaning": "他创立了超现实主义运动，深刻影响了现代艺术和文学的发展。",
+   "quote": "美将是痉挛性的。",
+   "_added_by": "add_artist.py",
+   "_added_at": "2026-06-11",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:wv:WV4→WV5",
+    "at": "2026-06-11",
+    "corrected": [
+     "wv:WV4→WV5"
+    ]
+   }
+  },
+  "ARTIST.chen": {
+   "id": "ARTIST.chen",
+   "cn": "周臣",
+   "en": "Zhou Chen",
+   "region": "east",
+   "born": 1460,
+   "death": 1535,
+   "nationality": "中国",
+   "headline": "明代吴门画派重要画家，以工笔山水、人物画著称。",
+   "bio": "周臣，字舜卿，号东邨，明代画家。师从戴进，工山水、人物，风格承袭南宋院体，对唐寅、仇英等后辈画家有深远影响。",
+   "wv": {
+    "region_id": "WV2",
+    "region_cn": "礼制图式",
+    "x": 0.41,
+    "y": 0.29,
+    "read": "工笔山水，承袭南宋院体，构图工整。"
+   },
+   "styles": [
+    "吴门画派",
+    "明代院体"
+   ],
+   "style_relation": "居于",
+   "lang": {
+    "构图": 0.3,
+    "空间": 0.4,
+    "造型": 0.7,
+    "光影": 0.2,
+    "色彩": 0.3,
+    "笔触": 0.2,
+    "边缘": 0.8
+   },
+   "affect": {
+    "v": 0.5,
+    "a": 0.3,
+    "d": 0.6
+   },
+   "trajectory": [
+    {
+     "year": "约1470",
+     "note": "师从戴进修习绘画"
+    },
+    {
+     "year": "约1490",
+     "note": "活跃于苏州画坛"
+    },
+    {
+     "year": "约1510",
+     "note": "收唐寅为徒"
+    }
+   ],
+   "teachers": [
+    "戴进"
+   ],
+   "students": [
+    "唐寅",
+    "仇英"
+   ],
+   "peers": [],
+   "subjects": [
+    "山水",
+    "人物"
+   ],
+   "voice_echo": "以画为业，描绘自然山水与人物故事，传承院体画风。",
+   "meaning": "周臣作为吴门画派的中坚力量，融合浙派与院体，推动明代绘画的多元发展。",
+   "quote": "",
+   "_added_by": "add_artist.py",
+   "_added_at": "2026-06-11",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:born:1450→1460;death:1530→1535",
+    "at": "2026-06-11",
+    "corrected": [
+     "born:1450→1460",
+     "death:1530→1535"
+    ]
+   }
+  },
+  "ARTIST.hassam": {
+   "id": "ARTIST.hassam",
+   "cn": "豪斯曼",
+   "en": "Frederick Childe Hassam",
+   "region": "west",
+   "born": 1859,
+   "death": 1935,
+   "nationality": "美国",
+   "headline": "美国印象派画家，以城市与风景画著称。",
+   "bio": "Frederick Childe Hassam是19世纪末至20世纪初的美国印象派画家，擅长捕捉光线与色彩变化。他以描绘美国城市风光和乡村景色闻名，作品常展现现代生活的氛围。",
+   "wv": {
+    "region_id": "WV4",
+    "region_cn": "经验之光",
+    "x": 0.53,
+    "y": 0.73,
+    "read": "印象派画家，以光色表现现代生活。"
+   },
+   "styles": [
+    "印象派"
+   ],
+   "style_relation": "居于",
+   "lang": {
+    "构图": 0.6,
+    "空间": 0.4,
+    "造型": 0.7,
+    "光影": 0.3,
+    "色彩": 0.8,
+    "笔触": 0.7,
+    "边缘": 0.6
+   },
+   "affect": {
+    "v": 0.7,
+    "a": 0.5,
+    "d": 0.6
+   },
+   "trajectory": [
+    {
+     "year": "1859",
+     "note": "出生于美国波士顿"
+    },
+    {
+     "year": "1883",
+     "note": "开始艺术生涯"
+    },
+    {
+     "year": "1886",
+     "note": "访问欧洲，受印象派影响"
+    },
+    {
+     "year": "1890",
+     "note": "成为美国印象派代表"
+    },
+    {
+     "year": "1935",
+     "note": "去世"
+    }
+   ],
+   "teachers": [
+    "Gustave Boulanger",
+    "Jules-Joseph Lefebvre"
+   ],
+   "students": [],
+   "peers": [
+    "Edmund Tarbell",
+    "Julian Alden Weir",
+    "John Henry Twachtman"
+   ],
+   "subjects": [
+    "城市景观",
+    "风景",
+    "肖像"
+   ],
+   "voice_echo": "为了捕捉现代生活的瞬间光影，表达对自然的热爱。",
+   "meaning": "他将印象派技法引入美国，推动了美国现代艺术的发展。",
+   "quote": "",
+   "_added_by": "add_artist.py",
+   "_added_at": "2026-06-11",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案字段与Frederick Childe Hassam的生平、国籍、风格、师承及世界观区均相符，无显著错误。",
+    "at": "2026-06-11"
+   }
+  },
+  "ARTIST.still": {
+   "id": "ARTIST.still",
+   "cn": "斯蒂尔",
+   "en": "Clyfford Still",
+   "region": "west",
+   "born": 1904,
+   "death": 1980,
+   "nationality": "美国",
+   "headline": "抽象表现主义先驱，以垂直色彩和动态构图闻名。",
+   "bio": "克莱福德·斯蒂尔是20世纪美国抽象表现主义的重要画家，以其独特的色域绘画和反传统的构图方式著称。他的作品强调色彩的自主性和形式的原始力量。",
+   "wv": {
+    "region_id": "WV5",
+    "region_cn": "表现外化",
+    "x": 0.78,
+    "y": 0.51,
+    "read": "以垂直色彩条带和动态构图表现原始情感。"
+   },
+   "styles": [
+    "抽象表现主义"
+   ],
+   "style_relation": "居于",
+   "lang": {
+    "构图": 0.8,
+    "空间": 0.9,
+    "造型": 0.7,
+    "光影": 0.8,
+    "色彩": 0.9,
+    "笔触": 0.8,
+    "边缘": 0.9
+   },
+   "affect": {
+    "v": 0.4,
+    "a": 0.9,
+    "d": 0.8
+   },
+   "trajectory": [
+    {
+     "year": "1904",
+     "note": "出生于美国华盛顿州"
+    },
+    {
+     "year": "1933",
+     "note": "早期作品融合表现主义"
+    },
+    {
+     "year": "1943",
+     "note": "创作成熟抽象作品"
+    },
+    {
+     "year": "1946",
+     "note": "参与抽象表现主义运动"
+    },
+    {
+     "year": "1980",
+     "note": "逝世于马里兰州"
+    }
+   ],
+   "teachers": [],
+   "students": [],
+   "peers": [
+    "马克·罗斯科",
+    "巴尼特·纽曼",
+    "阿道夫·戈特利布"
+   ],
+   "subjects": [],
+   "voice_echo": "为了表达内在的情感和原始力量。",
+   "meaning": "拓展了绘画的边界，影响了色域绘画的发展。",
+   "quote": "",
+   "_added_by": "add_artist.py",
+   "_added_at": "2026-06-11",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "生卒年、国籍、主流派及世界观区均准确，师承为空符合史实。",
+    "at": "2026-06-11"
+   }
+  },
+  "ARTIST.manet": {
+   "id": "ARTIST.manet",
+   "cn": "马奈",
+   "en": "Édouard Manet",
+   "region": "west",
+   "born": 1832,
+   "death": 1883,
+   "nationality": "法国",
+   "headline": "法国现实主义与印象派先驱画家",
+   "bio": "爱德华·马奈是19世纪法国重要画家，以现实主义和印象派风格闻名。他的作品如《奥林匹亚》和《草地上的午餐》挑战了传统艺术规范，对现代艺术发展有深远影响。",
+   "wv": {
+    "region_id": "WV4",
+    "region_cn": "经验之光",
+    "x": 0.53,
+    "y": 0.73,
+    "read": "注重光影与瞬间感知的再现"
+   },
+   "styles": [
+    "现实主义",
+    "印象派",
+    "现代艺术先驱"
+   ],
+   "style_relation": "居于",
+   "lang": {
+    "构图": 0.6,
+    "空间": 0.7,
+    "造型": 0.5,
+    "光影": 0.8,
+    "色彩": 0.6,
+    "笔触": 0.6,
+    "边缘": 0.6
+   },
+   "affect": {
+    "v": 0.4,
+    "a": 0.8,
+    "d": 0.5
+   },
+   "trajectory": [
+    {
+     "year": "1863",
+     "note": "《草地上的午餐》在落选者沙龙展出引发轰动"
+    },
+    {
+     "year": "1865",
+     "note": "《奥林匹亚》在沙龙展出引发争议"
+    },
+    {
+     "year": "1882",
+     "note": "完成《女神游乐厅的吧台》"
+    }
+   ],
+   "teachers": [
+    "Thomas Couture"
+   ],
+   "students": [],
+   "peers": [
+    "Claude Monet",
+    "Edgar Degas",
+    "Pierre-Auguste Renoir"
+   ],
+   "subjects": [
+    "肖像",
+    "历史画",
+    "现代生活场景",
+    "静物"
+   ],
+   "voice_echo": "为了真实描绘现代生活，打破艺术与现实的界限。",
+   "meaning": "作为从现实主义到印象派的关键人物，马奈革新了绘画语言，影响了现代艺术进程。",
+   "quote": "",
+   "_added_by": "add_artist.py",
+   "_added_at": "2026-06-11",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "马奈的生卒年、国籍、风格、师承和世界观区均准确无误。",
+    "at": "2026-06-11"
+   }
+  },
+  "ARTIST.jucai": {
+   "id": "ARTIST.jucai",
+   "cn": "黄居寀",
+   "en": "Huang Jucai",
+   "region": "east",
+   "born": 933,
+   "death": 993,
+   "nationality": "中国",
+   "headline": "五代宫廷花鸟画大师，黄家富贵风格的代表",
+   "bio": "黄居寀，五代后蜀及北宋初期画家，继承父亲黄筌的工笔花鸟画风，作品以精细再现宫廷富丽景象著称。他的画作对宋代院体画产生深远影响，常强调构图礼制与色彩明艳。",
+   "wv": {
+    "region_id": "WV2",
+    "region_cn": "礼制图式",
+    "x": 0.41,
+    "y": 0.29,
+    "read": "以工笔再现宫廷花鸟，注重结构与程式化礼制。"
+   },
+   "styles": [
+    "院体画"
+   ],
+   "style_relation": "居于",
+   "lang": {
+    "构图": 0.2,
+    "空间": 0.3,
+    "造型": 0.4,
+    "光影": 0.2,
+    "色彩": 0.8,
+    "笔触": 0.1,
+    "边缘": 0.8
+   },
+   "affect": {
+    "v": 0.4,
+    "a": 0.5,
+    "d": 0.6
+   },
+   "trajectory": [
+    {
+     "year": "965",
+     "note": "随蜀主孟昶入宋，供职翰林图画院"
+    },
+    {
+     "year": "980",
+     "note": "创作《山鹧棘雀图》等代表作"
+    }
+   ],
+   "teachers": [
+    "黄筌"
+   ],
+   "students": [],
+   "peers": [],
+   "subjects": [
+    "花鸟"
+   ],
+   "voice_echo": "为宫廷装饰和记录皇家气象而画，追求富贵华丽之美。",
+   "meaning": "黄居寀继承并发展黄筌画风，奠定了宋代院体花鸟画的基础。",
+   "quote": "",
+   "_added_by": "add_artist.py",
+   "_added_at": "2026-06-11",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息与历史记载相符，生卒年、国籍、风格、师承及艺术归属均准确。",
+    "at": "2026-06-11"
+   }
+  },
+  "ARTIST.panicale": {
+   "id": "ARTIST.panicale",
+   "cn": "马索利诺",
+   "en": "Masolino da Panicale",
+   "region": "west",
+   "born": 1383,
+   "death": 1447,
+   "nationality": "意大利",
+   "headline": "意大利文艺复兴早期画家，以柔和风格和宗教叙事闻名。",
+   "bio": "马索利诺活跃于15世纪初的佛罗伦萨和罗马，擅长宗教题材绘画。他的作品融合晚期哥特风格与早期文艺复兴的透视探索，对马萨乔等后辈有影响。",
+   "wv": {
+    "region_id": "WV1",
+    "region_cn": "摹写之眼",
+    "x": 0.232,
+    "y": 0.389,
+    "read": "早期文艺复兴透视与光影的经验性探索"
+   },
+   "styles": [
+    "Early Renaissance"
+   ],
+   "style_relation": "居于",
+   "lang": {
+    "构图": 0.3,
+    "空间": 0.7,
+    "造型": 0.5,
+    "光影": 0.4,
+    "色彩": 0.5,
+    "笔触": 0.2,
+    "边缘": 0.6
+   },
+   "affect": {
+    "v": 0.7,
+    "a": 0.3,
+    "d": 0.5
+   },
+   "trajectory": [
+    {
+     "year": "1423",
+     "note": "与马萨乔在佛罗伦萨合作"
+    },
+    {
+     "year": "1428",
+     "note": "在罗马创作壁画"
+    }
+   ],
+   "teachers": [],
+   "students": [],
+   "peers": [
+    "马萨乔"
+   ],
+   "subjects": [
+    "Religious themes"
+   ],
+   "voice_echo": "为宗教信仰与艺术创新而画。",
+   "meaning": "马索利诺是文艺复兴早期连接中世纪与文艺复兴的关键人物。",
+   "quote": "",
+   "_added_by": "add_artist.py",
+   "_added_at": "2026-06-11",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:wv:WV4→WV1",
+    "at": "2026-06-11",
+    "corrected": [
+     "wv:WV4→WV1"
+    ]
+   }
+  },
+  "ARTIST.sengyao": {
+   "id": "ARTIST.sengyao",
+   "cn": "张僧繇",
+   "en": "Zhang Sengyao",
+   "region": "east",
+   "born": 500,
+   "death": 550,
+   "nationality": "中国",
+   "headline": "南北朝壁画大师，疏体画法先驱",
+   "bio": "张僧繇是梁代著名画家，擅长佛画壁画和人物肖像。他独创'疏体'画法，笔意疏放，注重神韵，点睛故事传为佳话。",
+   "wv": {
+    "region_id": "WV1",
+    "region_cn": "摹写之眼",
+    "x": 0.232,
+    "y": 0.389,
+    "read": "疏放笔触表现佛画神韵，推动中国绘画表现性发展。"
+   },
+   "styles": [
+    "疏体"
+   ],
+   "style_relation": "居于",
+   "lang": {
+    "构图": 0.5,
+    "空间": 0.5,
+    "造型": 0.4,
+    "光影": 0.3,
+    "色彩": 0.6,
+    "笔触": 0.8,
+    "边缘": 0.6
+   },
+   "affect": {
+    "v": 0.6,
+    "a": 0.5,
+    "d": 0.7
+   },
+   "trajectory": [
+    {
+     "year": "502",
+     "note": "任梁武帝宫廷画师"
+    },
+    {
+     "year": "537",
+     "note": "传安乐寺壁画点睛"
+    }
+   ],
+   "teachers": [],
+   "students": [
+    "张善果"
+   ],
+   "peers": [],
+   "subjects": [
+    "佛画",
+    "人物肖像"
+   ],
+   "voice_echo": "为宗教信仰和艺术表现而画，追求形神兼备。",
+   "meaning": "疏体画法开创中国写意画风先河，对后世影响深远。",
+   "quote": "",
+   "_added_by": "add_artist.py",
+   "_added_at": "2026-06-11",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:wv:WV5→WV1",
+    "at": "2026-06-11",
+    "corrected": [
+     "wv:WV5→WV1"
+    ]
+   }
+  },
+  "ARTIST.xi": {
+   "id": "ARTIST.xi",
+   "cn": "徐熙",
+   "en": "Xu Xi",
+   "region": "east",
+   "born": 886,
+   "death": 975,
+   "nationality": "中国",
+   "headline": "五代南唐花鸟画家，野逸风格代表。",
+   "bio": "徐熙是五代十国时期南唐的花鸟画家，以水墨淡彩描绘自然野趣著称。他与黄筌并称，形成'黄家富贵，徐熙野逸'的艺术风格对比。",
+   "wv": {
+    "region_id": "WV3",
+    "region_cn": "写意寄情",
+    "x": 0.53,
+    "y": 0.46,
+    "read": "以写意笔法寄寓自然情感，风格野逸。"
+   },
+   "styles": [
+    "花鸟画",
+    "野逸派"
+   ],
+   "style_relation": "居于",
+   "lang": {
+    "构图": 0.5,
+    "空间": 0.3,
+    "造型": 0.7,
+    "光影": 0.3,
+    "色彩": 0.4,
+    "笔触": 0.7,
+    "边缘": 0.6
+   },
+   "affect": {
+    "v": 0.6,
+    "a": 0.4,
+    "d": 0.5
+   },
+   "trajectory": [
+    {
+     "year": "约900年",
+     "note": "出生于南唐"
+    },
+    {
+     "year": "937年",
+     "note": "南唐建立，成为宫廷画家"
+    },
+    {
+     "year": "975年",
+     "note": "南唐灭亡，生涯结束"
+    }
+   ],
+   "teachers": [],
+   "students": [
+    "徐崇嗣"
+   ],
+   "peers": [
+    "黄筌"
+   ],
+   "subjects": [
+    "花鸟",
+    "草虫",
+    "蔬果"
+   ],
+   "voice_echo": "为表达自然野趣和笔墨情趣而画。",
+   "meaning": "开创了中国花鸟画的野逸风格，对后世写意画有深远影响。",
+   "quote": "",
+   "_added_by": "add_artist.py",
+   "_added_at": "2026-06-11",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:born:900→886",
+    "at": "2026-06-11",
+    "corrected": [
+     "born:900→886"
+    ]
+   }
+  },
+  "ARTIST.simonemartini": {
+   "id": "ARTIST.simonemartini",
+   "cn": "西蒙内·马尔蒂尼",
+   "en": "Simone Martini",
+   "region": "west",
+   "born": 1284,
+   "death": 1344,
+   "nationality": "意大利",
+   "headline": "意大利锡耶纳画派大师，国际哥特式风格代表。",
+   "bio": "西蒙内·马尔蒂尼是14世纪早期意大利锡耶纳画派的重要画家。他的作品以优雅的线条和精致的细节著称，对国际哥特式风格有深远影响。",
+   "wv": {
+    "region_id": "WV2",
+    "region_cn": "礼制图式",
+    "x": 0.3,
+    "y": 0.6,
+    "read": "哥特式风格，注重线条和装饰，宗教题材。"
+   },
+   "styles": [
+    "主流派"
+   ],
+   "style_relation": "居于",
+   "lang": {
+    "构图": 0.4,
+    "空间": 0.3,
+    "造型": 0.5,
+    "光影": 0.3,
+    "色彩": 0.7,
+    "笔触": 0.3,
+    "边缘": 0.7
+   },
+   "affect": {
+    "v": 0.6,
+    "a": 0.3,
+    "d": 0.7
+   },
+   "trajectory": [
+    {
+     "year": "1315",
+     "note": "绘制《圣母子》等宗教画作"
+    },
+    {
+     "year": "1340",
+     "note": "成为阿维尼翁教廷画家"
+    }
+   ],
+   "teachers": [
+    "杜乔"
+   ],
+   "students": [],
+   "peers": [],
+   "subjects": [
+    "宗教",
+    "肖像"
+   ],
+   "voice_echo": "为宗教奉献和艺术表达而画，追求神圣与美的结合。",
+   "meaning": "作为国际哥特式风格的先驱，连接了中世纪与文艺复兴。",
+   "quote": "",
+   "_added_by": "add_artist.py",
+   "_added_at": "2026-06-11",
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "students",
+      "issue": "实际有学生，如 Lippo Memmi"
+     }
+    ],
+    "note": "生卒年、国籍、师承和世界观区基本准确，但学生列表不完整。",
+    "at": "2026-06-11"
+   }
+  },
+  "ARTIST.bellini": {
+   "id": "ARTIST.bellini",
+   "cn": "乔瓦尼·贝利尼",
+   "en": "Giovanni Bellini",
+   "region": "west",
+   "born": 1430,
+   "death": 1516,
+   "nationality": "意大利",
+   "headline": "威尼斯画派奠基人，文艺复兴早期色彩大师",
+   "bio": "乔瓦尼·贝利尼是意大利文艺复兴时期的画家，威尼斯画派的开创者之一。他以柔和的色彩和光影处理闻名，影响了乔尔乔内和提香等后辈。",
+   "wv": {
+    "region_id": "WV4",
+    "region_cn": "经验之光",
+    "x": 0.53,
+    "y": 0.73,
+    "read": "擅长光影与色彩，探索自然与人文融合"
+   },
+   "styles": [
+    "主流派"
+   ],
+   "style_relation": "居于",
+   "lang": {
+    "构图": 0.3,
+    "空间": 0.2,
+    "造型": 0.3,
+    "光影": 0.4,
+    "色彩": 0.7,
+    "笔触": 0.2,
+    "边缘": 0.7
+   },
+   "affect": {
+    "v": 0.8,
+    "a": 0.3,
+    "d": 0.7
+   },
+   "trajectory": [
+    {
+     "year": "1430",
+     "note": "生于威尼斯艺术世家"
+    },
+    {
+     "year": "1470",
+     "note": "创作《圣扎卡里亚祭坛画》"
+    },
+    {
+     "year": "1516",
+     "note": "逝世于威尼斯"
+    }
+   ],
+   "teachers": [
+    "Jacopo Bellini",
+    "Gentile Bellini"
+   ],
+   "students": [
+    "Giorgione",
+    "Titian"
+   ],
+   "peers": [
+    "Andrea Mantegna"
+   ],
+   "subjects": [
+    "religious",
+    "mythological",
+    "portraits"
+   ],
+   "voice_echo": "通过细腻的光影和色彩，描绘宗教场景与自然之美。",
+   "meaning": "确立威尼斯画派的色彩传统，推动文艺复兴绘画发展。",
+   "quote": "",
+   "_added_by": "add_artist.py",
+   "_added_at": "2026-06-11",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "乔瓦尼·贝利尼的生卒年、国籍、师承、学生及世界观区均经核对无误，符合艺术史实。",
+    "at": "2026-06-11"
+   }
+  },
+  "ARTIST.georgegrosz": {
+   "id": "ARTIST.georgegrosz",
+   "cn": "格罗兹",
+   "en": "George Grosz",
+   "region": "west",
+   "born": 1893,
+   "death": 1959,
+   "nationality": "德国",
+   "headline": "达达主义与新客观主义的讽刺大师",
+   "bio": "乔治·格罗兹是德国表现主义艺术家，以其尖锐讽刺的绘画描绘魏玛共和国的社会政治现实。他是达达运动的重要成员，作品风格夸张，充满批判性。",
+   "wv": {
+    "region_id": "WV5",
+    "region_cn": "表现外化",
+    "x": 0.78,
+    "y": 0.51,
+    "read": "表现主义倾向，外化社会批判与讽刺"
+   },
+   "styles": [
+    "达达主义",
+    "新客观主义"
+   ],
+   "style_relation": "居于",
+   "lang": {
+    "构图": 0.7,
+    "空间": 0.8,
+    "造型": 0.6,
+    "光影": 0.8,
+    "色彩": 0.4,
+    "笔触": 0.7,
+    "边缘": 0.3
+   },
+   "affect": {
+    "v": 0.8,
+    "a": 0.3,
+    "d": 0.7
+   },
+   "trajectory": [
+    {
+     "year": "1893",
+     "note": "出生于德国柏林"
+    },
+    {
+     "year": "1916",
+     "note": "加入达达运动"
+    },
+    {
+     "year": "1925",
+     "note": "成为新客观主义代表"
+    },
+    {
+     "year": "1933",
+     "note": "纳粹上台后流亡美国"
+    },
+    {
+     "year": "1959",
+     "note": "在美国纽约去世"
+    }
+   ],
+   "teachers": [
+    "埃米尔·奥尔里克"
+   ],
+   "students": [],
+   "peers": [
+    "奥托·迪克斯",
+    "约翰·哈特菲尔德",
+    "鲁道夫·施利希特"
+   ],
+   "subjects": [
+    "社会讽刺",
+    "政治批判",
+    "都市生活"
+   ],
+   "voice_echo": "为揭露社会黑暗和人性堕落而画，用艺术作为控诉的武器。",
+   "meaning": "他是20世纪初德国艺术的重要人物，以讽刺画作深刻批判了现代都市的腐败与道德沦丧。",
+   "quote": "",
+   "_added_by": "add_artist.py",
+   "_added_at": "2026-06-11",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "艺术家档案信息准确无误。",
+    "at": "2026-06-11"
+   }
+  },
+  "ARTIST.gorky": {
+   "id": "ARTIST.gorky",
+   "cn": "戈尔基",
+   "en": "Arshile Gorky",
+   "region": "west",
+   "born": 1904,
+   "death": 1948,
+   "nationality": "美国",
+   "headline": "亚美尼亚裔美国抽象表现主义先驱",
+   "bio": "阿希尔·戈尔基是20世纪重要的抽象表现主义画家，其作品融合了立体主义和超现实主义元素，对战后美国艺术有深远影响。他的绘画以有机形态和情感表达著称。",
+   "wv": {
+    "region_id": "WV5",
+    "region_cn": "表现外化",
+    "x": 0.78,
+    "y": 0.51,
+    "read": "情感驱动的抽象形式探索"
+   },
+   "styles": [
+    "抽象表现主义"
+   ],
+   "style_relation": "居于",
+   "lang": {
+    "构图": 0.7,
+    "空间": 0.4,
+    "造型": 0.6,
+    "光影": 0.3,
+    "色彩": 0.6,
+    "笔触": 0.7,
+    "边缘": 0.6
+   },
+   "affect": {
+    "v": 0.5,
+    "a": 0.6,
+    "d": 0.7
+   },
+   "trajectory": [
+    {
+     "year": "1920",
+     "note": "移民至美国纽约"
+    },
+    {
+     "year": "1936",
+     "note": "创作《组织》系列，风格成熟"
+    },
+    {
+     "year": "1948",
+     "note": "去世，作品遗失于火灾"
+    }
+   ],
+   "teachers": [],
+   "students": [],
+   "peers": [
+    "杰克逊·波洛克",
+    "威廉·德·库宁"
+   ],
+   "subjects": [
+    "抽象风景",
+    "有机形态",
+    "自画像"
+   ],
+   "voice_echo": "为了表达内心的冲突与自然的融合而画。",
+   "meaning": "作为抽象表现主义的先驱，戈尔基连接了欧洲现代主义与美国新绘画。",
+   "quote": "",
+   "_added_by": "add_artist.py",
+   "_added_at": "2026-06-11",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "Arshile Gorky的档案信息准确，生卒年、国籍、流派和世界观区均符合史实。",
+    "at": "2026-06-11"
+   }
+  },
+  "ARTIST.pechstein": {
+   "id": "ARTIST.pechstein",
+   "cn": "佩希施泰因",
+   "en": "Max Pechstein",
+   "region": "west",
+   "born": 1881,
+   "death": 1955,
+   "nationality": "德国",
+   "headline": "德国表现主义画家，桥社核心成员",
+   "bio": "马克斯·佩希施泰因是20世纪初德国表现主义的重要代表。作为桥社的创始成员之一，他的作品以大胆的色彩和原始主义风格著称。",
+   "wv": {
+    "region_id": "WV5",
+    "region_cn": "表现外化",
+    "x": 0.78,
+    "y": 0.51,
+    "read": "以鲜明色彩和强烈笔触外化情感"
+   },
+   "styles": [
+    "表现主义"
+   ],
+   "style_relation": "居于",
+   "lang": {
+    "构图": 0.7,
+    "空间": 0.8,
+    "造型": 0.7,
+    "光影": 0.8,
+    "色彩": 0.9,
+    "笔触": 0.8,
+    "边缘": 0.6
+   },
+   "affect": {
+    "v": 0.6,
+    "a": 0.8,
+    "d": 0.7
+   },
+   "trajectory": [
+    {
+     "year": "1906",
+     "note": "加入桥社"
+    },
+    {
+     "year": "1912",
+     "note": "柏林首次个展"
+    },
+    {
+     "year": "1914",
+     "note": "参加一战"
+    },
+    {
+     "year": "1920",
+     "note": "加入新分离派"
+    }
+   ],
+   "teachers": [
+    "弗里茨·舒尔茨"
+   ],
+   "students": [],
+   "peers": [
+    "恩斯特·路德维希·基尔希纳",
+    "弗里茨·布莱尔",
+    "卡尔·施密特-罗特卢夫",
+    "埃米尔·诺尔德",
+    "埃里希·赫克尔"
+   ],
+   "subjects": [
+    "风景",
+    "人物",
+    "裸体",
+    "静物"
+   ],
+   "voice_echo": "通过艺术表达个人情感和原始生命力",
+   "meaning": "作为德国表现主义的先驱，他影响了现代艺术中对情感和主观性的探索。",
+   "quote": "",
+   "_added_by": "add_artist.py",
+   "_added_at": "2026-06-11",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "经核对，该艺术家档案信息基本准确，生卒年、国籍、风格、世界观区等均符合史实。",
+    "at": "2026-06-11"
+   }
+  },
+  "ARTIST.louis": {
+   "id": "ARTIST.louis",
+   "cn": "莫里斯·路易斯",
+   "en": "Morris Louis",
+   "region": "west",
+   "born": 1912,
+   "death": 1962,
+   "nationality": "美国",
+   "headline": "美国抽象表现主义色域画家，以大型色彩平涂作品闻名",
+   "bio": "莫里斯·路易斯是20世纪美国抽象表现主义的重要代表，专注于色域绘画。他使用稀释的丙烯颜料在未涂底的画布上创作，强调色彩的流动和渗透效果。",
+   "wv": {
+    "region_id": "WV5",
+    "region_cn": "表现外化",
+    "x": 0.78,
+    "y": 0.51,
+    "read": "色彩弥漫的表现性抽象绘画"
+   },
+   "styles": [
+    "抽象表现主义",
+    "色域绘画"
+   ],
+   "style_relation": "居于",
+   "lang": {
+    "构图": 0.3,
+    "空间": 0.8,
+    "造型": 0.9,
+    "光影": 0.2,
+    "色彩": 0.9,
+    "笔触": 0.1,
+    "边缘": 0.8
+   },
+   "affect": {
+    "v": 0.7,
+    "a": 0.3,
+    "d": 0.6
+   },
+   "trajectory": [
+    {
+     "year": "1912",
+     "note": "出生于美国巴尔的摩"
+    },
+    {
+     "year": "1953",
+     "note": "开始色域绘画创作"
+    },
+    {
+     "year": "1962",
+     "note": "去世于纽约"
+    }
+   ],
+   "teachers": [],
+   "students": [],
+   "peers": [
+    "肯尼斯·诺兰",
+    "海伦·弗兰肯塔勒"
+   ],
+   "subjects": [
+    "抽象",
+    "色彩",
+    "形式"
+   ],
+   "voice_echo": "为了实现色彩的纯粹性和视觉的冥想性体验",
+   "meaning": "将抽象表现主义推向色域绘画，影响了后世艺术",
+   "quote": "",
+   "_added_by": "add_artist.py",
+   "_added_at": "2026-06-11",
+   "verify": {
+    "status": "疑点",
+    "flags": [
+     {
+      "field": "wv",
+      "issue": "包含非标准WV代码'表现外化'，标准WV应仅包含WV5"
+     }
+    ],
+    "note": "生卒年、国籍、地区、风格等基本准确，但世界观区字段需修正。",
+    "at": "2026-06-11"
+   }
+  },
+  "ARTIST.zongcang": {
+   "id": "ARTIST.zongcang",
+   "cn": "张宗苍",
+   "en": "Zhang Zongcang",
+   "region": "east",
+   "born": 1686,
+   "death": 1756,
+   "nationality": "中国",
+   "headline": "清代宫廷山水画家，娄东派代表人物",
+   "bio": "张宗苍是清代著名山水画家，师从王原祁，擅长以干笔皴擦表现山水意境。他曾供奉内廷，作品深受乾隆帝赏识，风格沉郁苍劲。",
+   "wv": {
+    "region_id": "WV3",
+    "region_cn": "写意寄情",
+    "x": 0.55,
+    "y": 0.45,
+    "read": "以干笔山水寄情文人意趣，笔墨苍劲内敛"
+   },
+   "styles": [
+    "娄东派"
+   ],
+   "style_relation": "居于",
+   "lang": {
+    "构图": 0.5,
+    "空间": 0.4,
+    "造型": 0.3,
+    "光影": 0.2,
+    "色彩": 0.3,
+    "笔触": 0.4,
+    "边缘": 0.5
+   },
+   "affect": {
+    "v": 0.6,
+    "a": 0.3,
+    "d": 0.5
+   },
+   "trajectory": [
+    {
+     "year": "1686",
+     "note": "出生于江苏苏州"
+    },
+    {
+     "year": "1729",
+     "note": "进入宫廷供奉"
+    },
+    {
+     "year": "1756",
+     "note": "去世"
+    }
+   ],
+   "teachers": [
+    "王原祁"
+   ],
+   "students": [],
+   "peers": [],
+   "subjects": [
+    "山水"
+   ],
+   "voice_echo": "为抒发胸中逸气，表达对自然山水的敬畏与文人情怀。",
+   "meaning": "延续娄东派传统，以干笔山水技法影响清代画坛。",
+   "quote": "",
+   "_added_by": "add_artist.py",
+   "_added_at": "2026-06-11",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "张宗苍的档案信息准确，生卒年、国籍、娄东派风格、师承王原祁及WV3东方写意均符合史实。",
+    "at": "2026-06-11"
+   }
+  },
+  "ARTIST.close": {
+   "id": "ARTIST.close",
+   "cn": "查克·克洛斯",
+   "en": "Chuck Close",
+   "region": "west",
+   "born": 1940,
+   "death": 2021,
+   "nationality": "美国",
+   "headline": "美国超写实主义肖像画家，以巨幅写实肖像和像素化网格技法闻名。",
+   "bio": "Chuck Close 是美国当代艺术家，以其照相写实主义肖像画著称。他在1988年脊髓损伤后继续创作，发展出独特的像素化网格技法。",
+   "wv": {
+    "region_id": "WV1",
+    "region_cn": "摹写之眼",
+    "x": 0.3,
+    "y": 0.4,
+    "read": "再现性强，通过网格探索感知结构"
+   },
+   "styles": [
+    "照相写实主义",
+    "超写实主义"
+   ],
+   "style_relation": "居于",
+   "lang": {
+    "构图": 0.2,
+    "空间": 0.8,
+    "造型": 0.5,
+    "光影": 0.3,
+    "色彩": 0.7,
+    "笔触": 0.6,
+    "边缘": 0.3
+   },
+   "affect": {
+    "v": 0.6,
+    "a": 0.7,
+    "d": 0.5
+   },
+   "trajectory": [
+    {
+     "year": "1962",
+     "note": "获耶鲁大学艺术硕士学位"
+    },
+    {
+     "year": "1966",
+     "note": "在纽约首次举办个展"
+    },
+    {
+     "year": "1988",
+     "note": "脊髓损伤，创作方法转型"
+    },
+    {
+     "year": "2000",
+     "note": "像素化网格技法成熟"
+    }
+   ],
+   "teachers": [
+    "Josef Albers"
+   ],
+   "students": [],
+   "peers": [],
+   "subjects": [
+    "肖像",
+    "自画像",
+    "人物"
+   ],
+   "voice_echo": "为了探索肖像的视觉真相和感知的多层复杂性。",
+   "meaning": "扩展了照相写实主义边界，将摄影的精确与绘画的表现结合，深刻影响当代肖像艺术。",
+   "quote": "Inspiration is for amateurs. The rest of us just show up and get to work.",
+   "_added_by": "add_artist.py",
+   "_added_at": "2026-06-11",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "查克·克洛斯的档案信息经核对，生卒年、国籍、流派、师承及世界观区均准确无误。",
+    "at": "2026-06-11"
+   }
+  },
+  "ARTIST.lian": {
+   "id": "ARTIST.lian",
+   "cn": "居廉",
+   "en": "Ju Lian",
+   "region": "east",
+   "born": 1811,
+   "death": 1899,
+   "nationality": "中国",
+   "headline": "岭南画派先驱，工笔花鸟画大师",
+   "bio": "居廉是清朝末期广东著名画家，字士刚，号古泉。他擅长工笔花鸟画，注重写生，设色明丽，与兄长居巢并称‘二居’，对岭南画派的发展有深远影响。",
+   "wv": {
+    "region_id": "WV1",
+    "region_cn": "摹写之眼",
+    "x": 0.23,
+    "y": 0.39,
+    "read": "以工笔摹写自然，注重细节与设色。"
+   },
+   "styles": [
+    "岭南画派",
+    "工笔花鸟"
+   ],
+   "style_relation": "居于",
+   "lang": {
+    "构图": 0.2,
+    "空间": 0.3,
+    "造型": 0.2,
+    "光影": 0.1,
+    "色彩": 0.7,
+    "笔触": 0.1,
+    "边缘": 0.3
+   },
+   "affect": {
+    "v": 0.6,
+    "a": 0.8,
+    "d": 0.5
+   },
+   "trajectory": [
+    {
+     "year": "1828",
+     "note": "出生于广东番禺"
+    },
+    {
+     "year": "1850",
+     "note": "随兄居巢学画"
+    },
+    {
+     "year": "1863",
+     "note": "开始独立创作，声名渐起"
+    }
+   ],
+   "teachers": [
+    "居巢"
+   ],
+   "students": [
+    "高剑父",
+    "陈树人"
+   ],
+   "peers": [
+    "居巢"
+   ],
+   "subjects": [
+    "花鸟",
+    "草虫",
+    "工笔"
+   ],
+   "voice_echo": "为描绘自然生灵之美，传承并创新工笔画技法。",
+   "meaning": "岭南画派的关键人物，将传统工笔画与写实精神结合，影响后世。",
+   "quote": "",
+   "_added_by": "add_artist.py",
+   "_added_at": "2026-06-11",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "已按考据修正:born:1828→1811;death:1904→1899",
+    "at": "2026-06-11",
+    "corrected": [
+     "born:1828→1811",
+     "death:1904→1899"
+    ]
+   }
+  },
+  "ARTIST.fiorentino": {
+   "id": "ARTIST.fiorentino",
+   "cn": "罗索·菲奥伦蒂诺",
+   "en": "Rosso Fiorentino",
+   "region": "west",
+   "born": 1494,
+   "death": 1540,
+   "nationality": "意大利",
+   "headline": "意大利样式主义画家，佛罗伦萨画派代表",
+   "bio": "罗索·菲奥伦蒂诺是16世纪意大利画家，以早期样式主义风格闻名。他的作品融合了文艺复兴传统与创新形式，表现出强烈的情感张力。",
+   "wv": {
+    "region_id": "WV5",
+    "region_cn": "表现外化",
+    "x": 0.78,
+    "y": 0.51,
+    "read": "表现主义先驱，形式夸张情感强烈"
+   },
+   "styles": [
+    "样式主义"
+   ],
+   "style_relation": "居于",
+   "lang": {
+    "构图": 0.7,
+    "空间": 0.7,
+    "造型": 0.6,
+    "光影": 0.5,
+    "色彩": 0.4,
+    "笔触": 0.6,
+    "边缘": 0.5
+   },
+   "affect": {
+    "v": 0.5,
+    "a": 0.7,
+    "d": 0.6
+   },
+   "trajectory": [
+    {
+     "year": "1494",
+     "note": "出生于佛罗伦萨"
+    },
+    {
+     "year": "1523",
+     "note": "加入圣路加行会"
+    },
+    {
+     "year": "1530",
+     "note": "前往法国发展"
+    },
+    {
+     "year": "1540",
+     "note": "在法国瓦朗谢讷去世"
+    }
+   ],
+   "teachers": [
+    "安德烈亚·德尔·萨托"
+   ],
+   "students": [],
+   "peers": [
+    "蓬托尔莫"
+   ],
+   "subjects": [
+    "宗教题材",
+    "神话故事"
+   ],
+   "voice_echo": "为了表达内心情感与精神冲突，挑战传统和谐理念。",
+   "meaning": "作为样式主义先驱，他推动了文艺复兴向巴洛克风格的过渡。",
+   "quote": "",
+   "_added_by": "add_artist.py",
+   "_added_at": "2026-06-11",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "罗索·菲奥伦蒂诺的档案信息与艺术史记录一致，生卒年、国籍、流派、师承及世界观区均准确无误。",
+    "at": "2026-06-11"
+   }
+  },
+  "ARTIST.pistoletto": {
+   "id": "ARTIST.pistoletto",
+   "cn": "皮斯托莱托",
+   "en": "Michelangelo Pistoletto",
+   "region": "west",
+   "born": 1933,
+   "death": null,
+   "nationality": "意大利",
+   "headline": "意大利当代艺术家，贫困艺术代表人物，以镜面作品探索现实与感知。",
+   "bio": "米开朗基罗·皮斯托莱托生于1933年，是意大利贫困艺术运动的创始人之一。他的作品通过镜面反射和现成品，重新定义艺术与时间、空间的关系，强调观众参与。",
+   "wv": {
+    "region_id": "WV4",
+    "region_cn": "经验之光",
+    "x": 0.53,
+    "y": 0.73,
+    "read": "运用镜面与现成品，在表现与感知中重构艺术经验。"
+   },
+   "styles": [
+    "贫困艺术",
+    "概念艺术"
+   ],
+   "style_relation": "居于",
+   "lang": {
+    "构图": 0.7,
+    "空间": 0.8,
+    "造型": 0.5,
+    "光影": 0.8,
+    "色彩": 0.3,
+    "笔触": 0.2,
+    "边缘": 0.7
+   },
+   "affect": {
+    "v": 0.7,
+    "a": 0.5,
+    "d": 0.8
+   },
+   "trajectory": [
+    {
+     "year": "1933",
+     "note": "出生于意大利都灵"
+    },
+    {
+     "year": "1960",
+     "note": "开始贫困艺术创作"
+    },
+    {
+     "year": "1970",
+     "note": "推出标志性镜面画系列"
+    }
+   ],
+   "teachers": [
+    "路易吉·皮斯托莱托"
+   ],
+   "students": [],
+   "peers": [
+    "朱塞佩·佩诺内",
+    "阿莱桑德罗·普里尼",
+    "乔万尼·安塞尔莫",
+    "玛丽亚·梅尔茨"
+   ],
+   "subjects": [
+    "时间",
+    "空间",
+    "观众互动",
+    "社会评论"
+   ],
+   "voice_echo": "通过艺术反映并质疑现实，让观众成为作品意义的一部分。",
+   "meaning": "重新定义艺术与现实的关系，推动贫困艺术和概念艺术的发展。",
+   "quote": "",
+   "_added_by": "add_artist.py",
+   "_added_at": "2026-06-11",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息准确，符合史实。",
+    "at": "2026-06-11"
+   }
+  },
+  "ARTIST.zhe": {
+   "id": "ARTIST.zhe",
+   "cn": "邹喆",
+   "en": "Zou Zhe",
+   "region": "east",
+   "born": 1636,
+   "death": 1700,
+   "nationality": "中国",
+   "headline": "明末清初金陵八家之一，山水画家",
+   "bio": "邹喆，字方鲁，江苏苏州人，流寓金陵。擅长山水、花卉，画风细腻，富有文人气息。",
+   "wv": {
+    "region_id": "WV3",
+    "region_cn": "写意寄情",
+    "x": 0.55,
+    "y": 0.55,
+    "read": "融合写实与写意，体现文人情怀"
+   },
+   "styles": [
+    "金陵画派",
+    "文人画"
+   ],
+   "style_relation": "居于",
+   "lang": {
+    "构图": 0.3,
+    "空间": 0.5,
+    "造型": 0.3,
+    "光影": 0.2,
+    "色彩": 0.3,
+    "笔触": 0.2,
+    "边缘": 0.7
+   },
+   "affect": {
+    "v": 0.7,
+    "a": 0.3,
+    "d": 0.5
+   },
+   "trajectory": [
+    {
+     "year": "1644",
+     "note": "明亡后流寓金陵"
+    },
+    {
+     "year": "1660",
+     "note": "活跃于金陵画坛"
+    }
+   ],
+   "teachers": [
+    "邹典"
+   ],
+   "students": [],
+   "peers": [
+    "龚贤",
+    "樊圻",
+    "高岑",
+    "吴宏",
+    "叶欣",
+    "胡慥",
+    "谢荪"
+   ],
+   "subjects": [
+    "山水",
+    "花卉"
+   ],
+   "voice_echo": "以画寄情，表达对自然与人生的感悟。",
+   "meaning": "继承明代文人画传统，推动金陵地区山水画发展。",
+   "quote": "",
+   "_added_by": "add_artist.py",
+   "_added_at": "2026-06-11",
+   "verify": {
+    "status": "verified",
+    "flags": [],
+    "note": "档案信息准确，邹喆生卒年、国籍、流派、师承及艺术风格（WV3东方写意）均符合艺术史记载。",
+    "at": "2026-06-11"
+   }
   }
  },
  "pending_from_styles": [

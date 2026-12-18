@@ -1,0 +1,25 @@
+{
+  "name": "人类美术馆 · aha",
+  "short_name": "aha",
+  "description": "aha 人类美术馆——选一间展厅,同一批真迹可切沙龙墙/长廊/平面;看一幅画有节奏地读它、推开三扇门续走;越逛越懂你。",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "start_url": "/museum.html",
+  "scope": "/",
+  "id": "/museum.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f3eee2",
+  "theme_color": "#b0673a",
+  "categories": ["art", "education", "lifestyle"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "为你生成", "short_name": "为你", "url": "/kg-foryou.html", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "策一个展", "short_name": "策展", "url": "/curate.html", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "我的", "short_name": "我的", "url": "/me.html", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

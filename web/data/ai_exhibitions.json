@@ -1,0 +1,22 @@
+{
+ "exhibitions": [
+  {
+   "id": "jiangnan",
+   "title": "印象江南",
+   "subtitle": "人工智能辅助创作(AIAC)油画展",
+   "dates": "2026.5.9 – 8.8",
+   "status": "展出中",
+   "cover": "img/jiangnan/recHERF43k.webp",
+   "data": "data/ai_jiangnan.json",
+   "page": "exhibition.html?ex=jiangnan",
+   "count": 136
+  },
+  {
+   "id": "_soon",
+   "title": "敬请期待",
+   "subtitle": "下一个人机共创特展正在策划",
+   "status": "即将",
+   "placeholder": true
+  }
+ ]
+}

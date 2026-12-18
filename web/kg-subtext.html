@@ -1,8 +1,9 @@
 <!doctype html>
 <html lang="zh-CN"><head>
+<script src="/js/imgguard.js"></script>
 <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
 <title>aha · 画外音 + 感知效应层(V2 · 398 原子)</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600&family=Noto+Sans+SC:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600&family=Noto+Sans+SC:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
 <style>
   :root{--paper:#f4f1ea;--paper-2:#ece7db;--ink:#1d1b18;--ink-soft:#4b463e;--ink-mute:#857d6f;--ink-faint:#a89f8f;--line:#ddd5c6;--accent:#b0673a;--accent-soft:#f0e4d8;--green:#5a7d6f;--green-soft:#eef3f0;--purple:#7a6a9a;--purple-soft:#efebf5;--serif:"Noto Serif SC",serif;--sans:"Noto Sans SC",system-ui,sans-serif;--mono:"JetBrains Mono",monospace}
   *{box-sizing:border-box;margin:0;padding:0}
@@ -90,13 +91,13 @@
   .scard .sv{font-family:var(--mono);font-size:10px;color:var(--ink-faint);margin-top:4px}
 </style>
 </head><body>
-<a class="home-fab" href="museum.html" title="返回首页"><i data-ic="home"></i> 首页</a>
+<a class="home-fab" href="home.html" title="返回首页">🏠 首页</a>
 <div class="top-fab" onclick="scrollTo(0,0)">↑ 顶部</div>
 <div class="wrap">
   <div class="kick">aha · 知识图谱 V3 · 画外音 · Motive</div>
   <h1>画外音层 · 为什么画 · Subtext & Motive</h1>
   <p class="lead">「效应组」的孪生之一。<b>感知效应</b>答「<b>什么感受</b>」(VAD,可像素测),<b>画外音</b>答「<b>为什么画</b>」(动机,正交于 VAD,不可像素测)。本页:① <b>VAD × 动机</b> 正交叉乘——同一情绪坐标下不同创作意图;② <b>119 幅真迹</b>的画外音语料;③ 画外音 <b>→ 风格的边</b>;④ 398 原子词典(意义/心理/关联风格)。</p>
-  <div class="breadcrumb"><a style="color:var(--accent);text-decoration:none" href="museum.html"><i data-ic="home"></i> 首页</a> › <a style="color:var(--accent);text-decoration:none" href="kg-v2.html"><i data-ic="compass"></i> 艺术图谱</a> › <a style="color:var(--accent);text-decoration:none" href="kg-v2.html#g-effect">效应·感知+画外音</a> › <b style="color:var(--ink-soft)">画外音层</b></div>
+  <div class="breadcrumb"><a style="color:var(--accent);text-decoration:none" href="home.html">🏠 首页</a> › <a style="color:var(--accent);text-decoration:none" href="kg-v2.html">🧭 艺术图谱</a> › <a style="color:var(--accent);text-decoration:none" href="kg-v2.html#g-effect">效应·感知+画外音</a> › <b style="color:var(--ink-soft)">画外音层</b></div>
   <div class="chain" id="chain"></div>
 
   <div class="twin">🪞 <div><b>孪生层:</b>感知效应(<b>VAD · 什么感受</b> · 可像素测)已迁往专页 → <a href="kg-affect.html">感知效应 · 像素实测 →</a>。本页专注画外音(<b>Motive · 为什么画</b>),两轴正交,合起来才是完整的"意义读出"。</div></div>
@@ -11024,7 +11025,7 @@ function renderOrtho(AD,MO,AE,ML){
   const classified=tids.reduce((s,t)=>s+cnt[t],0);
   const llmN=Object.keys(llm).length;
   document.getElementById('orthoNote').innerHTML=`🧭 <b>正交的证据:</b>已归出动机型的 <b>${classified}/${arts.length}</b> 位艺术家(${llmN?'VLM 逐位读「创作意图」考据 '+llmN+' 位、带证据链,':''}低可信者<b>如实留作存疑</b>,不硬塞),其颜色<b>散布在整片 VAD 空间、不按情绪区聚拢</b>——上表里有 <b>${multi.length}/${topAnc.length}</b> 个情绪锚点同时被 ≥3 种动机型占据。`+
-    `这说明<b>「什么感受」(VAD)与「为什么画」(动机)是两根独立的轴</b>:同样的"沉思/神秘",可以出自存在感知、情绪表达、也可以出自感知实验。缺了画外音这根轴,情绪坐标相同的画会被误当成同一种画。<br><i data-ic="telescope"></i> 这根"动机轴"有多重要,已被量化:技法只能解释情绪的 ~20%,<b>剩下 ~80% 的残差正流向语义与动机</b> → <a href="kg-validate.html" style="color:var(--purple);font-weight:600">投影问责账本 §⑤ →</a>`;
+    `这说明<b>「什么感受」(VAD)与「为什么画」(动机)是两根独立的轴</b>:同样的"沉思/神秘",可以出自存在感知、情绪表达、也可以出自感知实验。缺了画外音这根轴,情绪坐标相同的画会被误当成同一种画。<br>🔭 这根"动机轴"有多重要,已被量化:技法只能解释情绪的 ~20%,<b>剩下 ~80% 的残差正流向语义与动机</b> → <a href="kg-validate.html" style="color:var(--purple);font-weight:600">投影问责账本 §⑤ →</a>`;
 }
 
 // ---- ② 真迹画外音语料 119 ----
@@ -11035,7 +11036,7 @@ function renderVoice(WD){
   const ancs=Object.keys(cnt).sort((a,b)=>cnt[b]-cnt[a]);
   let active='全部';
   const card=w=>{const artist=(w.artist||'').replace(/\(.*?\)/,'').trim();const anc=(w.affect&&w.affect.primary_anchor)||'';const tags=(w.subject_tags||[]).slice(0,4).join(' · ');
-    return `<div class="vcard"><img src="img/${w.slug}.jpg" loading="lazy" decoding="async" alt=""/><div class="vb">`+
+    return `<div class="vcard"><img src="img/${w.slug}.jpg" loading="lazy" alt=""/><div class="vb">`+
       `<div class="vt2">${artist||w.title||'—'}</div>`+
       `<div class="vo">“${w.voiceover}”</div>`+
       `<div class="vm">${anc?`<span class="an2">${anc}</span>`:''}${tags}</div></div></div>`;};
@@ -11060,5 +11061,4 @@ function renderStyleEdges(SE){
   render3();
 }
 </script>
-<script src="js/aha-icons.js"></script>
 </body></html>
