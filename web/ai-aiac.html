@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<script src="/js/imgguard.js"></script>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+<title>什么是 AIAC · 人机共创 · AIAC 美术馆 · aha</title>
+<meta name="description" content="白话讲清:不是 AIGC,而是 AIAC——人在 AI 帮助下如何更好地创作。AI 是笔,握笔的是人。人和 AI 怎么一起画一幅江南。"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link href="css/aha-frames.css" rel="stylesheet"/>
+<style>
+  :root{--wall:#d9d6cf;--wall2:#c7c6c2;--ink:#22232a;--ink-soft:#54565f;--ink-mute:#86878f;--mat:#f1f1ee;--gold:#b0673a;--mach:#5b6b96;--mach2:#46527a;--serif:"Noto Serif SC",serif;--sans:"Noto Sans SC",system-ui,sans-serif;--mono:"JetBrains Mono",monospace}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:radial-gradient(120% 78% at 50% -12%,#eef0f5 0%,#ece7dd 42%,#e6e0d2 100%);background-attachment:fixed;color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased;line-height:1.75}
+  a{color:inherit}
+  .wrap{max-width:760px;margin:0 auto;padding:18px 20px 100px}
+  .back{font-family:var(--mono);font-size:12px;color:var(--ink-soft);text-decoration:none}.back:hover{color:var(--mach2)}
+  .kick{font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--mach2);text-align:center;margin-top:24px}
+  h1{font-family:var(--serif);font-size:clamp(25px,5.4vw,38px);font-weight:700;text-align:center;margin:10px 0 6px;line-height:1.25}
+  .lead{text-align:center;color:var(--ink-soft);font-size:15px;max-width:600px;margin:10px auto 0;line-height:1.7}
+  .sec{margin-top:46px}
+  .sec .st{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mach2)}
+  .sec h2{font-family:var(--serif);font-size:clamp(19px,3.4vw,24px);font-weight:600;margin:5px 0 10px;line-height:1.35}
+  .sec p{font-size:14.5px;color:var(--ink-soft);margin-top:10px}.sec p b{color:var(--ink)}
+  .vs{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}@media(max-width:560px){.vs{grid-template-columns:1fr}}
+  .vc{border-radius:14px;padding:17px 18px}
+  .vc.a{background:#ecebe7;border:1px solid #d8d7d2}.vc.b{background:#e9edf4;border:1px solid #cfdaeb}
+  .vc .h{font-family:var(--serif);font-size:17px;font-weight:700}.vc.a .h{color:var(--ink-mute)}.vc.b .h{color:var(--mach2)}
+  .vc .x{font-size:13px;color:var(--ink-soft);margin-top:7px;line-height:1.7}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:11px;margin-top:18px}@media(max-width:640px){.steps{grid-template-columns:1fr 1fr}}
+  .step{background:rgba(255,255,255,.7);border:1px solid rgba(40,40,50,.1);border-radius:12px;padding:14px}
+  .step .n{font-family:var(--mono);font-size:12px;color:var(--mach)}.step .t{font-family:var(--serif);font-size:15px;font-weight:700;margin:5px 0}.step .d{font-size:12.5px;color:var(--ink-soft);line-height:1.65}
+  .big{font-family:var(--serif);font-size:clamp(17px,3vw,20px);color:var(--ink);line-height:1.7;background:#e9edf4;border:1px solid #cfdaeb;border-radius:14px;padding:18px 22px;margin-top:16px}.big b{color:var(--mach2)}
+  .gen{display:grid;grid-template-columns:repeat(3,1fr);gap:11px;margin-top:14px}@media(max-width:560px){.gen{grid-template-columns:1fr}}
+  .gc{background:rgba(255,255,255,.66);border:1px solid rgba(40,40,50,.1);border-radius:12px;padding:13px 14px}
+  .gc .v{font-family:var(--mono);font-size:11px;color:var(--mach2)}.gc .h{font-family:var(--serif);font-size:15px;font-weight:700;margin:4px 0}.gc .x{font-size:12px;color:var(--ink-mute);line-height:1.6}
+  .quote{font-family:var(--serif);font-style:italic;font-size:clamp(16px,2.6vw,19px);color:var(--ink);line-height:1.7;margin:22px 0 6px;padding-left:16px;border-left:2px solid var(--mach)}.quote .s{display:block;font-style:normal;font-family:var(--mono);font-size:11px;color:var(--ink-mute);margin-top:8px}
+  .cta{text-align:center;margin-top:48px}.cta a{display:inline-block;font-size:14px;border-radius:999px;padding:11px 24px;text-decoration:none;margin:5px}
+  .cta .p{background:var(--mach2);color:#fff;font-weight:600}.cta .g{background:none;color:var(--mach2);border:1px solid rgba(70,82,122,.4)}
+  .foot{text-align:center;font-size:12px;color:var(--ink-mute);margin-top:30px;line-height:1.8}.foot a{color:var(--mach2)}
+  /* 回路对比:人在不在回路里 */
+  .loopcmp{margin-top:18px;display:grid;gap:13px}
+  .track{border-radius:14px;padding:16px 17px}
+  .track.ai{background:#ecebe7;border:1px solid #d8d7d2}.track.ac{background:#e9edf4;border:1px solid #cfdaeb}
+  .track .tl{font-family:var(--serif);font-size:16px;font-weight:700;margin-bottom:11px}.track.ai .tl{color:var(--ink-mute)}.track.ac .tl{color:var(--mach2)}
+  .flow{display:flex;align-items:center;flex-wrap:wrap;gap:6px}
+  .nd{font-family:var(--mono);font-size:11px;border-radius:9px;padding:7px 10px;line-height:1.3;text-align:center;border:1px solid transparent}
+  .nd i{display:block;font-style:normal;font-size:9px;opacity:.72;margin-top:2px}
+  .nd.hum{background:rgba(176,103,58,.16);border-color:rgba(176,103,58,.4);color:var(--gold)}
+  .nd.mac{background:rgba(91,107,150,.18);border-color:rgba(70,82,122,.35);color:var(--mach2)}
+  .nd.box{background:#2a2b33;border-color:#15161b;color:#cfd3df}
+  .nd.out{background:rgba(255,255,255,.7);border-color:rgba(40,40,50,.16);color:var(--ink)}
+  .ar{color:var(--ink-mute);font-size:13px}
+  .tp{font-size:12.5px;color:var(--ink-soft);line-height:1.65;margin-top:11px}.tp b{color:var(--gold)}.track.ai .tp b{color:var(--ink)}
+  /* 真画走一遍 */
+  .sample{margin-top:18px;background:rgba(255,255,255,.5);border:1px solid rgba(70,82,122,.18);border-radius:14px;padding:16px}
+  .smh{font-family:var(--serif);font-size:15px;font-weight:600;color:var(--mach2);margin-bottom:13px}.smh b{color:var(--gold)}
+  .swalk{display:grid;grid-template-columns:auto 1fr;gap:15px;align-items:start}@media(max-width:560px){.swalk{grid-template-columns:1fr}}
+  .sart{flex:none}.sart .af{width:148px}.sart img{width:100%;display:block}@media(max-width:560px){.sart .af{width:130px;margin:0 auto}}
+  .sart .scap{font-family:var(--serif);font-size:13px;font-weight:600;text-align:center;margin-top:7px}
+  .ssteps{display:grid;gap:7px}
+  .sst{display:flex;gap:9px;align-items:baseline;font-size:12.5px;color:var(--ink-soft);line-height:1.55}
+  .sst .si{font-family:var(--mono);font-size:9.5px;color:#fff;background:var(--mach);border-radius:5px;padding:2px 6px;flex:none}
+  .sst.h .si{background:var(--gold)}.sst.h{color:var(--ink)}.sst b{color:var(--ink)}
+  .schain{display:flex;flex-wrap:wrap;gap:5px;margin-top:2px}
+  .sg{font-family:var(--mono);font-size:9px;color:#8a7f72;background:rgba(0,0,0,.04);border:1px solid rgba(0,0,0,.1);border-radius:999px;padding:2px 7px}
+  .sg.on{color:var(--mach2);background:rgba(91,107,150,.14);border-color:rgba(70,82,122,.3)}
+  .sg.gold.on{color:var(--gold);background:rgba(176,103,58,.16);border-color:rgba(176,103,58,.42)}
+  .smount{margin-top:11px;display:flex;gap:11px;align-items:center;border-top:1px dashed rgba(70,82,122,.25);padding-top:11px}
+  .smount img{width:96px;border-radius:7px;display:block;cursor:zoom-in;box-shadow:0 8px 18px -10px rgba(20,24,40,.5)}
+  .smount .mx{font-size:12px;color:var(--ink-soft);line-height:1.6}.smount .mx b{color:var(--gold)}
+  .swap{margin-top:13px;font-family:var(--mono);font-size:11.5px;color:var(--mach2);background:none;border:1px solid rgba(70,82,122,.35);border-radius:999px;padding:7px 15px;cursor:pointer}.swap:hover{background:rgba(91,107,150,.1)}
+  /* Artist 1.0 三层堆叠 */
+  .stack{margin-top:16px;display:grid;gap:7px}
+  .sl{border-radius:11px;padding:13px 15px;border:1px solid}
+  .sl .sln{font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.04em}
+  .sl .sld{font-size:12.5px;color:var(--ink-soft);line-height:1.6;margin-top:4px}
+  .s-cap{background:rgba(176,103,58,.1);border-color:rgba(176,103,58,.3)}.s-cap .sln{color:var(--gold)}
+  .s-kno{background:rgba(91,107,150,.13);border-color:rgba(70,82,122,.3)}.s-kno .sln{color:var(--mach2)}
+  .s-dat{background:rgba(80,100,90,.1);border-color:rgba(80,110,95,.3)}.s-dat .sln{color:#4d7a63}
+  .stackcap{font-family:var(--mono);font-size:11px;color:var(--ink-mute);text-align:center;margin-top:4px;line-height:1.6}
+  /* 三代时间轴 */
+  .gens{display:flex;align-items:stretch;gap:0;margin-top:16px}
+  .g{flex:1;background:rgba(255,255,255,.66);border:1px solid rgba(40,40,50,.1);border-radius:12px;padding:13px 12px;text-align:center}
+  .g.soon{border-style:dashed;border-color:rgba(176,103,58,.4);background:rgba(176,103,58,.05)}
+  .g .gv{font-family:var(--mono);font-size:13px;font-weight:600;color:var(--mach)}.g.soon .gv{color:var(--gold)}
+  .g .gh{font-family:var(--serif);font-size:13.5px;font-weight:700;margin:3px 0}
+  .g .gx{font-size:11px;color:var(--ink-mute);line-height:1.5}
+  .gline{align-self:center;width:18px;height:2px;background:var(--mach);opacity:.5;flex:none}.gline.dash{background:repeating-linear-gradient(90deg,var(--gold) 0 4px,transparent 4px 8px)}
+  @media(max-width:560px){.gens{flex-direction:column}.gline{width:2px;height:14px;margin:0 auto}}
+  /* —— 升级:编辑式版面 —— */
+  .hero-thesis{text-align:center;font-family:var(--serif);font-size:clamp(16px,3vw,19px);color:var(--mach2);font-weight:600;line-height:1.65;max-width:24ch;margin:20px auto 0}
+  .hr-dot{width:5px;height:5px;border-radius:50%;background:var(--gold);margin:28px auto 4px;box-shadow:0 0 0 4px rgba(176,103,58,.12)}
+  .sec .no{font-family:var(--serif);font-size:clamp(36px,7vw,52px);font-weight:700;line-height:.9;color:rgba(70,82,122,.16);letter-spacing:.02em}
+  /* 升级版引言金句 */
+  .big{position:relative;text-align:center;font-family:var(--serif);font-size:clamp(18px,3.3vw,23px);color:var(--ink);line-height:1.6;background:linear-gradient(135deg,#e9edf4,#eef1f8);border:1px solid #cfdaeb;border-radius:16px;padding:28px 26px 24px;margin-top:18px;box-shadow:0 18px 40px -30px rgba(40,55,95,.5)}
+  /* 形 vs 意 */
+  .fy{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-top:18px}@media(max-width:560px){.fy{grid-template-columns:1fr}}
+  .fc{border-radius:14px;padding:18px}
+  .fc.xing{background:rgba(91,107,150,.1);border:1px solid rgba(70,82,122,.26)}
+  .fc.yi{background:rgba(176,103,58,.1);border:1px solid rgba(176,103,58,.32)}
+  .fc .fh{font-family:var(--serif);font-size:19px;font-weight:700}.fc.xing .fh{color:var(--mach2)}.fc.yi .fh{color:var(--gold)}
+  .fc .fh small{font-family:var(--mono);font-size:9.5px;font-weight:400;letter-spacing:.04em;opacity:.7;display:block;margin-top:3px}
+  .fc .fl{margin-top:12px;display:flex;flex-wrap:wrap;gap:6px}
+  .fc .ft{font-family:var(--mono);font-size:11px;border-radius:999px;padding:4px 10px}
+  .fc.xing .ft{color:var(--mach2);background:rgba(91,107,150,.15);border:1px solid rgba(70,82,122,.24)}
+  .fc.yi .ft{color:var(--gold);background:rgba(176,103,58,.14);border:1px solid rgba(176,103,58,.32)}
+  .fc .fn{font-size:12px;color:var(--ink-soft);line-height:1.65;margin-top:12px}
+  .fybridge{text-align:center;font-family:var(--serif);font-size:clamp(16px,3vw,20px);color:var(--ink);line-height:1.7;margin-top:18px}.fybridge b{color:var(--gold)}.fybridge .m{color:var(--mach2)}
+  .fynote{font-family:var(--mono);font-size:11.5px;color:var(--ink-mute);line-height:1.85;margin-top:14px;background:rgba(255,255,255,.5);border:1px solid rgba(40,40,50,.1);border-radius:10px;padding:13px 15px}.fynote b{color:var(--ink-soft)}
+  /* 结语 */
+  .close{margin-top:54px;text-align:center;background:linear-gradient(135deg,rgba(91,107,150,.12),rgba(176,103,58,.09));border:1px solid rgba(70,82,122,.2);border-radius:18px;padding:clamp(28px,5vw,44px)}
+  .close .ck{font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--mach2)}
+  .close h2{font-family:var(--serif);font-size:clamp(21px,4.2vw,29px);font-weight:700;margin:12px auto;line-height:1.4;border:none;max-width:20ch}
+  .close h2 b{color:var(--gold)}
+  .close p{font-size:14px;color:var(--ink-soft);line-height:1.85;max-width:40ch;margin:0 auto}.close p b{color:var(--mach2)}
+</style>
+<script src="/js/aha-app.js" defer></script></head><body data-noshell>
+<div class="wrap">
+  <a class="back" href="aiac-museum.html">← AIAC 美术馆</a>
+  <div class="kick">AIAC 美术馆 · 馆志白话版</div>
+  <h1>人和 AI,<br>怎么一起画一幅画?</h1>
+  <p class="lead">这座馆里的画,不是“机器自己画的”,也不是“人独自画的”——是<b>两个一起画的</b>。下面用大白话讲讲,它和你常听的“AI 画画”差在哪。</p>
+  <div class="hero-thesis">AI 越来越会画,<br>但“画什么、为什么画”,始终是人的事。</div>
+  <div class="hr-dot"></div>
+
+  <div class="sec">
+    <div class="no">01</div>
+    <div class="st">一字之差</div>
+    <h2>不是 AIGC,而是 AIAC</h2>
+    <p>你常听的是 <b>AIGC</b>——人工智能<b>生成</b>内容,重点在“AI 生成了什么”。我们做的是 <b>AIAC</b>——人工智能<b>辅助创作</b>,重点在“<b>人在 AI 帮助下,如何更好地创作</b>”。</p>
+    <p style="margin-top:6px">差别不在“用没用 AI”,而在<b>人站在哪里</b>——在回路外面按个按钮,还是在回路里一路握着方向。</p>
+    <div class="loopcmp">
+      <div class="track ai">
+        <div class="tl">AIGC · 一键生成</div>
+        <div class="flow">
+          <span class="nd hum">你<i>一句话</i></span><span class="ar">→</span>
+          <span class="nd box">AI 黑箱<i>全自动</i></span><span class="ar">→</span>
+          <span class="nd out">出图</span>
+        </div>
+        <div class="tp">人的触点 <b>×1</b>——按下按钮就走开,像开盲盒。结果可能惊喜,也可能失控,人不在过程里。</div>
+      </div>
+      <div class="track ac">
+        <div class="tl">AIAC · 一起创作</div>
+        <div class="flow">
+          <span class="nd hum">人<i>立意</i></span><span class="ar">→</span>
+          <span class="nd mac">机<i>生成</i></span><span class="ar">⇄</span>
+          <span class="nd hum">人机<i>编辑</i></span><span class="ar">→</span>
+          <span class="nd hum">人<i>补笔</i></span><span class="ar">→</span>
+          <span class="nd out">成画</span>
+        </div>
+        <div class="tp">人的触点 <b>×3+</b>,且握<b>最终裁决权</b>——每个转折点人都在场,AI 是放大器,方向始终在人手里。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="no">02</div>
+    <div class="st">谁说了算</div>
+    <h2>AI 是“笔”,握笔的是人</h2>
+    <p>AI 能模拟不同画种、记住历代名画、按指令生成——但它<b>依然是一支笔</b>。一幅画为何动人、意蕴为何深长、值不值得留下,最终取决于<b>人的审美判断、文化理解与精神经验</b>,不是算力大小。技术越强,越需要人来定方向。</p>
+    <div class="big">“Artist 1.0 永远是‘笔’,而非‘画家’——<b>审美的最终裁决权,永远属于人</b>。”</div>
+  </div>
+
+  <div class="sec">
+    <div class="no">03</div>
+    <div class="st">形 与 意</div>
+    <h2>AI 给得了“形”,给不了“意”</h2>
+    <p>一幅画里,有<b>能看见、能学、能生成</b>的一层,也有<b>看不见、测不到、生不出</b>的一层。AIAC 把这两层分得很清楚——</p>
+    <div class="fy">
+      <div class="fc xing">
+        <div class="fh">形<small>可见 · 可测 · 机器能给</small></div>
+        <div class="fl"><span class="ft">构图</span><span class="ft">色彩</span><span class="ft">笔触</span><span class="ft">光影</span><span class="ft">流派语言</span><span class="ft">肌理</span></div>
+        <div class="fn">技法与视觉规律——这些 Artist 1.0 见过十万幅画,学得会、调得动、给得出。</div>
+      </div>
+      <div class="fc yi">
+        <div class="fh">意<small>不可见 · 不可测 · 只能来自人</small></div>
+        <div class="fl"><span class="ft">立意</span><span class="ft">画外音</span><span class="ft">为什么是这一幅</span><span class="ft">文化记忆</span><span class="ft">此刻的心境</span></div>
+        <div class="fn">一幅画“想说什么、为何此时此地画它”——机器没有动机,这层只能由人注入。</div>
+      </div>
+    </div>
+    <div class="fybridge">所以 AIAC 的意思是:<br>让机器把 <span class="m">“形”</span> 做到极致,好把 <b>“意”</b> 留给人。</div>
+    <div class="fynote">这不是修辞。在本馆的<b>知识图谱</b>里,“形”是能测量的技法层,“意”是测不到的<b>画外音</b>——我们做过验证:技法只能解释一幅画情绪的一小部分,剩下的大半,是人的“为什么”。AI 越强,这个“为什么”越金贵。</div>
+  </div>
+
+  <div class="sec">
+    <div class="no">04</div>
+    <div class="st">怎么一起画</div>
+    <h2>四步:立意 → 生成 → 联合编辑 → 补笔</h2>
+    <div class="steps">
+      <div class="step"><div class="n">01 · 人</div><div class="t">立意</div><div class="d">人结构化地说出想要什么:题材、构图、意境、审美约束。</div></div>
+      <div class="step"><div class="n">02 · 机</div><div class="t">生成</div><div class="d">Artist 1.0 依意图先给方案——它记得名画与流派语言。</div></div>
+      <div class="step"><div class="n">03 · 人机</div><div class="t">联合编辑</div><div class="d">多图层重绘、视角微调、构图重组,在画布上反复推敲。</div></div>
+      <div class="step"><div class="n">04 · 人</div><div class="t">补笔成画</div><div class="d">高清肌理打印后,<b>真人手绘覆盖</b>——颜料与手的痕迹,落回人身上。</div></div>
+    </div>
+    <div class="sample" id="sample">
+      <div class="smh">不只是说——拿馆里一幅<b>真画</b>,看它怎么走完这四步 ↓</div>
+      <div id="swrap"><div class="sst">载入样本…</div></div>
+      <button class="swap" id="swap" hidden>换一幅真画 →</button>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="no">05</div>
+    <div class="st">这台“笔”是什么</div>
+    <h2>Artist 1.0 · 浙大 IDI 自研</h2>
+    <p>它不是通用文生图大模型,而是专为油画创作做的辅助系统。三层叠起来,才从“能生成”走到“能创作”:</p>
+    <div class="stack">
+      <div class="sl s-cap"><div class="sln">算法层 · 可控地改 + Agent 编排</div><div class="sld">把结构化意图<b>编译</b>成可控方案,再精细编辑:视角变换 · 多图层局部重绘 · 构图重组——改一处其余重算。正向 <b>Agent 编排</b>进化:AI 自己规划、串联这些动作,把意图落到画上。</div></div>
+      <div class="sl s-kno"><div class="sln">知识层 · 懂画的语言</div><div class="sld">一套<b>能生成的油画语法</b>:世界观坐标 + 七大绘画语言 + 题材 + 情绪 + <b>画外音</b>——风格是层层叠加后<b>涌现</b>的投影,不是硬贴的标签。200 余风格 · 280 余艺术家 · 上千关系。</div></div>
+      <div class="sl s-dat"><div class="sln">数据层 · 仅油画即逾 20 万幅</div><div class="sld">目前以 <b>20 万+ 幅油画</b> 为主体,覆盖文艺复兴到当代的主要流派;国画 / 版画 / 连环画 / 高清摄影等多源数据正陆续入库。</div></div>
+      <div class="stackcap">↑ 数据打底 → 知识赋义 → 能力可控</div>
+    </div>
+    <p style="margin-top:18px">而它本身也在长大,三代演进——</p>
+    <div class="gens">
+      <div class="g on"><div class="gv">V1</div><div class="gh">生成工具</div><div class="gx">先把图生出来</div></div>
+      <div class="gline"></div>
+      <div class="g on"><div class="gv">V2</div><div class="gh">画布辅助系统</div><div class="gx">以画布为中心,反复推敲</div></div>
+      <div class="gline dash"></div>
+      <div class="g soon"><div class="gv">V3</div><div class="gh">引入 Agent</div><div class="gx">从“工具”变“协作者”·研发中</div></div>
+    </div>
+    <p style="margin-top:18px">而这条路,并非今天才开始:从潘云鹤院士上世纪<b>七八十年代</b>的计算机美术研究,到今天浙大围绕 AIAC 的系统实践——它是中国学者数十年<b>科学与艺术交叉</b>里,一点点长出来的。AIAC 不是一阵风口,是一场接力。</p>
+  </div>
+
+  <div class="sec">
+    <div class="no">06</div>
+    <div class="st">为什么是江南</div>
+    <h2>让传统不止于符号</h2>
+    <p>江南从来不只是烟雨、粉墙、石桥与碧水,而是中国人关于含蓄、流动、闲远与秩序的<b>审美记忆</b>。AI 进入这个古老题材,不是给传统披层技术外衣,而是打开重新观看、重组与延展它的路径。</p>
+    <div class="quote">“让艺术与科学在杭州这个'天堂'更紧密地合作起来,携手共攀 AIAC 的高峰!”<span class="s">—— 潘云鹤院士 · 印象江南前言</span></div>
+  </div>
+
+  <div class="close">
+    <div class="ck">说到底</div>
+    <h2>AIAC 不是让 AI 替人画画,<br>是让 AI <b>帮人成为更好的创作者</b>。</h2>
+    <p>工具越聪明,越照见人的“为什么”。我们把每一笔是谁画的都<b>摊开给你看</b>——机器尽其所能于形,人始终守着意。这,就是人机共创。</p>
+  </div>
+
+  <div class="cta">
+    <a class="p" href="exhibition.html?ex=jiangnan">→ 去看《印象江南》</a>
+    <a class="g" href="ai-cocreate.html">亲手共创一幅</a>
+    <a class="g" href="aiac-museum.html">回到 AIAC 美术馆</a>
+  </div>
+  <div class="foot">AIAC 美术馆 · 出品 <a href="https://idi.zju.edu.cn/" target="_blank" rel="noopener">浙江大学国际设计研究院</a></div>
+</div>
+<script>
+// 真画走一遍:从馆藏里挑“真人手绘补笔 + 有上墙图”的作品,展示它实际走过的四步
+(function(){
+  const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const swrap=document.getElementById('swrap'),swap=document.getElementById('swap');
+  let pool=[],i=0;
+  fetch('data/ai_jiangnan.json?_='+Date.now()).then(r=>r.json()).then(d=>{
+    const items=d.items||[];
+    pool=items.filter(w=>w.proc&&w.proc.handpaint&&w.proc.mount);
+    if(!pool.length)pool=items.filter(w=>w.proc&&w.proc.mount);
+    if(!pool.length){document.getElementById('sample').style.display='none';return;}
+    i=Math.floor(Math.random()*pool.length);
+    render(pool[i]);swap.hidden=pool.length<2;
+    swap.onclick=()=>{i=(i+1)%pool.length;render(pool[i]);};
+  }).catch(()=>{document.getElementById('sample').style.display='none';});
+  function render(w){
+    const p=w.proc||{};
+    const styleTxt=(w.style||[]).slice(0,3).join(' · ')||'多种流派语言';
+    const cap=(w.caption||'').replace(/\s+/g,'').slice(0,42);
+    swrap.innerHTML=`<div class="swalk">
+      <div class="sart"><div class="af aha-frame f-wood"><div class="aha-mat"><img src="${esc(w.img)}" alt="${esc(w.name)}"></div></div><div class="scap">《${esc(w.name)}》</div></div>
+      <div class="ssteps">
+        <div class="sst"><span class="si">01 人</span><div>立意:人想要一幅这样的江南——“${esc(cap)}…”</div></div>
+        <div class="sst"><span class="si">02 机</span><div>生成:Artist 1.0 调用 <b>${esc(styleTxt)}</b> 的语言,先在画布上给出方案。</div></div>
+        <div class="sst"><span class="si">03 人机</span><div>联合编辑:多图层局部重绘、视角微调、构图重组——由人反复推敲取舍。</div></div>
+        <div class="sst h"><span class="si">04 人</span><div>补笔成画 · 这幅真实走过的<b>物化链</b>:
+          <div class="schain">
+            <span class="sg on">数字生成</span>
+            <span class="sg${p.flat?' on':''}">平面打印</span>
+            <span class="sg${p.texture?' on':''}">肌理打印</span>
+            <span class="sg gold${p.handpaint?' on':''}">肌理+手绘补笔</span>
+          </div></div></div>
+      </div></div>
+      ${p.mount?`<div class="smount"><a href="${esc(p.mount)}" target="_blank" rel="noopener"><img src="${esc(p.mount)}" alt="上墙效果"></a><div class="mx">→ 装裱成<b>实物</b>挂上展墙。屏幕里的像素,最终落回颜料、画框与一面真实的墙。</div></div>`:''}`;
+  }
+})();
+</script>
+</body></html>

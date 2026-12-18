@@ -1,0 +1,8 @@
+ARG AHA_PYTHON_IMAGE
+FROM ${AHA_PYTHON_IMAGE}
+# prepare-node.py fetches the pinned official release and verifies SHA-256 first.
+COPY node-runtime/node /usr/local/bin/node
+COPY node-runtime/LICENSE /opt/node-LICENSE
+RUN node --version
+COPY backend/ /opt/aha-catalog-v2/
+ENV PYTHONPATH=/opt/aha-catalog-v2

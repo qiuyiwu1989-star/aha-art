@@ -1,8 +1,9 @@
 <!doctype html>
 <html lang="zh-CN"><head>
+<script src="/js/imgguard.js"></script>
 <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
 <title>人类美术馆 · 展厅之馆</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
 <style>
   :root{--wall:#ddd4c2;--wall2:#d0c6b1;--ink:#2a2620;--ink-soft:#5c554a;--ink-mute:#8a8170;--mat:#f3eee2;--frame:#2c2620;--gold:#b0673a;--serif:"Noto Serif SC",serif;--sans:"Noto Sans SC",system-ui,sans-serif;--mono:"JetBrains Mono",monospace}
   *{box-sizing:border-box;margin:0;padding:0}
@@ -51,8 +52,8 @@
 </head><body>
 <div class="modes" id="modes"></div>
 <div class="wrap" id="wrap"></div>
-<div class="lb" id="lb"><span class="x" onclick="closeLb()"><i data-ic="close"></i></span><div class="box" id="lbbox"></div></div>
-<a class="home-fab" href="museum.html"><i data-ic="museum"></i> 入口</a>
+<div class="lb" id="lb"><span class="x" onclick="closeLb()">✕</span><div class="box" id="lbbox"></div></div>
+<a class="home-fab" href="museum.html">🏛️ 入口</a>
 <script>
 const MODES=[['museum-salon.html','沙龙墙'],['museum-corridor.html','无限长廊'],['museum-halls.html','展厅之馆'],['museum-floor.html','馆即平面']];
 const mc=document.getElementById('modes');MODES.forEach(([h,n])=>{const a=document.createElement('a');a.href=h;a.textContent=n;if(location.pathname.endsWith(h))a.className='on';mc.appendChild(a);});
@@ -72,7 +73,7 @@ function route(){
   if(h.startsWith('emo=')) return room('emo',h.slice(4));
   entrance();
 }
-function peekImgs(list){return list.slice(0,3).map(w=>`<img loading="lazy" decoding="async" src="${w.file}">`).join('');}
+function peekImgs(list){return list.slice(0,3).map(w=>`<img loading="lazy" src="${w.file}">`).join('');}
 function entrance(){
   const emoTop=Object.entries(byEmo).sort((a,b)=>b[1].length-a[1].length).slice(0,6);
   let h=`<div class="brand">人类美术馆<span class="d">.</span></div><div class="sub">HALLS · 展厅之馆</div>
@@ -92,7 +93,7 @@ function room(kind,key){
   let h=`<span class="back2" onclick="location.hash=''">← 回到入口大厅</span>
    <div class="room-h"><span class="rn">${esc(key)}</span><span class="rm">${kind==='wv'?'世界观主厅':'情绪展厅'} · ${list.length} 幅</span>${wvLink}</div>
    <div class="roomnav">${nav}</div><div class="wall">`;
-  list.forEach(w=>{h+=`<div class="art" data-f="${esc(w.file)}"><div class="frame"><img loading="lazy" decoding="async" src="${w.file}"></div><div class="plate"><div class="t">${esc(w.title||'无题')}</div><div class="m">${esc(w.artist)}</div></div></div>`;});
+  list.forEach(w=>{h+=`<div class="art" data-f="${esc(w.file)}"><div class="frame"><img loading="lazy" src="${w.file}"></div><div class="plate"><div class="t">${esc(w.title||'无题')}</div><div class="m">${esc(w.artist)}</div></div></div>`;});
   h+=`</div>`;wrap.innerHTML=h;scrollTo(0,0);
   [...wrap.querySelectorAll('.art')].forEach(el=>{const w=list.find(x=>x.file===el.dataset.f);el.onclick=()=>openLb(w);});
 }
@@ -101,5 +102,4 @@ function closeLb(){document.getElementById('lb').classList.remove('on');document
 document.getElementById('lb').onclick=e=>{if(e.target.id==='lb')closeLb();};
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLb();});
 </script>
-<script src="js/aha-icons.js"></script>
 </body></html>

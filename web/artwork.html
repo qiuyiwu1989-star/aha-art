@@ -1,8 +1,9 @@
 <!doctype html>
 <html lang="zh-CN"><head>
+<script src="/js/imgguard.js"></script>
 <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
 <title>aha · 画作页</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600&family=Noto+Sans+SC:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600&family=Noto+Sans+SC:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
 <style>
   :root{--paper:#f4f1ea;--paper-2:#ece7db;--ink:#1d1b18;--ink-soft:#4b463e;--ink-mute:#857d6f;--ink-faint:#a89f8f;--line:#ddd5c6;--accent:#b0673a;--green:#5a7d6f;--serif:"Noto Serif SC",serif;--sans:"Noto Sans SC",system-ui,sans-serif;--mono:"JetBrains Mono",monospace}
   *{box-sizing:border-box;margin:0;padding:0}
@@ -40,7 +41,7 @@
   .msg{text-align:center;color:var(--ink-mute);padding:80px 20px;font-size:14px}
 </style>
 </head><body>
-<a class="home-fab" href="kg-catalog.html" title="返回画廊"><i data-ic="works"></i> 画廊</a>
+<a class="home-fab" href="kg-catalog.html" title="返回画廊">🖼 画廊</a>
 <div class="wrap" id="wrap"><div class="msg" id="msg">载入中…</div></div>
 <script>
 const API='/cat/';
@@ -78,10 +79,10 @@ async function render(id){
     return `<div class="frow"><span class="fk">${sk}</span><span class="fl">${lo}</span><span class="ft"><span class="fd" style="left:${o.v*100}%"${o.desc?` title="${esc(o.desc)}"`:''}></span></span><span class="fr">${hi}</span><span class="fv">${(+o.v).toFixed(2)}</span></div>`;}).join('');
   const tags=(v.subject_tags||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join('');
   const st=v.style||{};
-  const relcards=(rel.items||[]).map(r=>`<a class="rc" href="artwork.html?id=${r.id}"><img loading="lazy" decoding="async" src="${r.thumb}" alt=""/><div class="rb"><div class="rt">${esc(r.title||'无题')}</div><span class="rr">${esc(r.rel||'')}</span><div class="ra">${esc(r.artist||'')}</div></div></a>`).join('');
+  const relcards=(rel.items||[]).map(r=>`<a class="rc" href="artwork.html?id=${r.id}"><img loading="lazy" src="${r.thumb}" alt=""/><div class="rb"><div class="rt">${esc(r.title||'无题')}</div><span class="rr">${esc(r.rel||'')}</span><div class="ra">${esc(r.artist||'')}</div></div></a>`).join('');
   document.title='aha · '+(a.title||'画作页');
   document.getElementById('wrap').innerHTML=`
-    <div class="crumb"><a href="kg-catalog.html"><i data-ic="works"></i> 核心资产画廊</a> › <b style="color:var(--ink-soft)">${esc(a.title||'无题')}</b></div>
+    <div class="crumb"><a href="kg-catalog.html">🖼 核心资产画廊</a> › <b style="color:var(--ink-soft)">${esc(a.title||'无题')}</b></div>
     <div class="art">
       <div class="imgwrap"><img src="${a.image.full}" alt="${esc(a.title||'')}"/></div>
       <div class="info">
@@ -105,5 +106,4 @@ const id=qs.get('id');
 if(id) render(id);
 else document.getElementById('msg').innerHTML='缺少 ?id= 参数。<a href="kg-catalog.html" style="color:var(--accent)">去画廊 →</a>';
 </script>
-<script src="js/aha-icons.js"></script>
 </body></html>

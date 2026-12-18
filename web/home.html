@@ -1,8 +1,9 @@
 <!doctype html>
 <html lang="zh-CN"><head>
+<script src="/js/imgguard.js"></script>
 <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
 <title>aha · 全部体验导航</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600&family=Noto+Sans+SC:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600&family=Noto+Sans+SC:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
 <link rel="stylesheet" href="css/aha.css?v=3"/>
 <style>
   body{background:var(--paper);overflow-y:auto}
@@ -123,7 +124,7 @@
 
   <div class="sec" id="graph">
     <div class="sec-h"><span class="t">🧬 图谱 · 艺术家</span><span class="d">知识图谱:艺术家那一侧</span></div>
-    <div class="bh-note" style="background:var(--accent-soft,#f0e4d8);border:1px solid #e0c4a8;border-radius:10px;padding:11px 14px;margin-bottom:10px;font-size:13px;line-height:1.7">👉 <b>不知从哪进?</b> 想一眼看懂整套体系、且能转发给别人 → 看 <a href="kg-system.html" style="color:var(--accent);font-weight:700;text-decoration:none">🌐 知识体系全图(对外传播版)</a>。要逐层深挖 → 先看 <a href="kg-tour.html" style="color:var(--accent);font-weight:600;text-decoration:none">🧭 一条线导览</a>(第一次来)→ 进 <a href="kg-v2.html" style="color:var(--accent);font-weight:600;text-decoration:none">🧬 艺术图谱·导航中枢</a>(一切从这里展开,每页面包屑都会带你回来)→ 找具体节点用 <a href="kg-search.html" style="color:var(--accent);font-weight:600;text-decoration:none">🔍 全局搜索</a>。下面是全部子页。</div>
+    <div class="bh-note" style="background:var(--accent-soft,#f0e4d8);border:1px solid #e0c4a8;border-radius:10px;padding:11px 14px;margin-bottom:10px;font-size:13px;line-height:1.7">👉 <b>不知从哪进?这一簇有统一入口与层级</b>:先看 <a href="kg-tour.html" style="color:var(--accent);font-weight:600;text-decoration:none">🧭 一条线导览</a>(第一次来)→ 进 <a href="kg-v2.html" style="color:var(--accent);font-weight:600;text-decoration:none">🧬 艺术图谱·导航中枢</a>(一切从这里展开,每页面包屑都会带你回来)→ 找具体节点用 <a href="kg-search.html" style="color:var(--accent);font-weight:600;text-decoration:none">🔍 全局搜索</a>。下面是全部子页。</div>
     <a class="row" href="kg-artist-framework.html"><span class="ic">👤</span><div class="body"><div class="nm">★ 艺术家页面 · 第一性原理架构 V3<span class="en">Artist · V3</span></div><div class="ds">从公理重推:艺术家=<b>作者</b>那一方,一个在生成链上持续产出作品的人格源,作品铺成<b>有重心·离散·轨迹</b>的点云。弃 V2 的 4 轴向量与 10 段并列,改为沿 V3 生成链的<b>三组 12 维</b>(人源→链上签名→艺术家独有)。与风格不再是 belongs_to,而是<b>居于/跨越/立区</b>三态。新增轨迹/点云/感知效应。范本:列宾(居于写实)、莫奈(立区印象)。</div><div class="tags"><span class="tg m">第一性原理</span><span class="tg">链上点云</span><span class="tg">居于/跨越/立区</span></div></div><span class="go">→</span></a>
     <a class="row" href="kg-artists.html"><span class="ic">📋</span><div class="body"><div class="nm">★ 艺术家全量索引<span class="en">Artists</span></div><div class="ds">从全部风格的代表人物<b>自动抽取去重</b>,按 6 世界观区或时间分组、东西/搜索筛选(<b>实时计数见页内</b>)。<b>已逐个考究的</b>有完整主页(达芬奇/毕加索/八大山人/范宽…),其余为<b>继承自所属风格</b>的待考究节点(向量=风格向量,点开可见所属风格)。另有按区×流派的建设清单(见下条)。</div><div class="tags"><span class="tg m">全量索引</span><span class="tg">已考究 ✓</span><span class="tg">区 · 时间分组</span></div></div><span class="go">→</span></a>
     <a class="row" href="kg-artist-roster.html"><span class="ic">🗂️</span><div class="body"><div class="nm">艺术家名单 · 区 × 流派(建设清单)<span class="en">Roster</span></div><div class="ds">按 6 世界观区 × 代表流派、东西方并置罗列代表艺术家;已建可点进、未建灰显、带建设进度条。风格(涌现的区)→ 挂代表艺术家 → 逐步建主页。</div><div class="tags"><span class="tg m">建设清单</span><span class="tg">区×流派</span><span class="tg">进度</span></div></div><span class="go">→</span></a>

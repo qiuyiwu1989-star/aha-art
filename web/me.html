@@ -1,8 +1,9 @@
 <!doctype html>
 <html lang="zh"><head>
+<script src="/js/imgguard.js"></script>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>我的美术馆 · aha</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600&family=Noto+Sans+SC:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600&family=Noto+Sans+SC:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/aha-kit.css">
 <script src="js/cloud.js"></script>
 <script src="js/aha-icons.js"></script>
@@ -38,8 +39,32 @@
 .maintop .acts{margin-left:auto;display:flex;gap:var(--s2);flex-wrap:wrap}
 /* 统一纵向节奏:所有区块由 .body 的 gap 决定间距,各块不再各自带外边距 */
 .body{padding:var(--s6);max-width:1160px;display:flex;flex-direction:column;gap:var(--s5)}
-.body>.sec{margin-top:0}
+.body>.sec{margin-top:0;display:flex;flex-direction:column;gap:var(--s3)}
 .body>:empty{display:none}
+/* 通用 idline(不限 hero) */
+.idline{font-family:var(--mono);font-size:10.5px;color:var(--ink-faint);word-break:break-all}
+.idline b{color:var(--accent)}
+/* 三盏灯:三联小面板(比平铺进度条更有构图) */
+.lamps{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s3)}
+@media(max-width:540px){.lamps{grid-template-columns:1fr;gap:var(--s2)}}
+.lamp{background:var(--paper-2);border:1px solid var(--line);border-radius:var(--r);padding:var(--s3) var(--s4);position:relative;overflow:hidden}
+.lamp::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--lamp-c,var(--accent));opacity:.9}
+.lamp-h{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+.lamp-nm{font-size:13px;color:var(--ink-soft);font-weight:500}
+.lamp-v{font-family:var(--serif);font-weight:600;font-size:32px;line-height:1;color:var(--lamp-c,var(--accent))}
+.lamp-v .u{font-family:var(--mono);font-size:11px;color:var(--ink-faint);margin-left:1px}
+.lamp-bar{height:5px;border-radius:999px;background:var(--card);overflow:hidden;margin:10px 0 8px}
+.lamp-bar i{display:block;height:100%;border-radius:999px;background:var(--lamp-c,var(--accent));transition:width .7s var(--ease)}
+.lamp-dc{font-size:11px;color:var(--ink-mute);line-height:1.45}
+/* 三盏灯「心跳图」:仪表监护仪式的三条 ECG 描线,各自放大到自身波动范围 */
+.ekg{display:flex;flex-direction:column;gap:2px}
+.ekg-row{display:grid;grid-template-columns:78px 1fr;align-items:center;gap:var(--s3);padding:5px 0;border-bottom:1px solid var(--line)}
+.ekg-row:last-of-type{border-bottom:none}
+.ekg-side{display:flex;flex-direction:column;line-height:1.05}
+.ekg-nm{font-size:11.5px;color:var(--ink-soft)}
+.ekg-v{font-family:var(--serif);font-weight:600;font-size:23px;color:var(--lamp-c,var(--accent))}
+.ekg-line{min-width:0}
+.ekg-foot{font-family:var(--mono);font-size:9.5px;color:var(--ink-faint);margin-top:5px}
 @media(max-width:560px){.maintop{padding:var(--s3) var(--s4)}.body{padding:var(--s4);gap:var(--s4)}
   .stats{gap:var(--s4) var(--s5)}.stat .num{font-size:23px}
   .hero{padding:var(--s4)}.maintop h1{font-size:var(--fz-h3)}
@@ -58,9 +83,14 @@
 .creed-q::before{content:"\201C";position:absolute;left:-4px;top:-10px;font-size:46px;line-height:1;opacity:.28;font-family:Georgia,"Noto Serif SC",serif}
 .hero .desc{font-size:13.5px;color:var(--ink-soft);line-height:1.7;max-width:48ch}
 .hero-chips{margin-top:var(--s4);display:flex;gap:6px;flex-wrap:wrap}
-.soul-mini{flex-shrink:0;width:104px;text-align:center;text-decoration:none;display:block}
-.soul-mini .pic{width:104px;height:130px;border-radius:10px;background:var(--paper-2) center/cover no-repeat;border:1px solid var(--line);box-shadow:var(--sh-1);transition:transform var(--dur) var(--ease)}
+.soul-mini{flex-shrink:0;width:120px;text-align:center;text-decoration:none;display:block}
+.soul-mini .pic{position:relative;width:120px;height:148px;border-radius:12px;background:var(--accent-soft);border:1px solid var(--accent-line);box-shadow:var(--sh-1);overflow:hidden;transition:transform var(--dur) var(--ease)}
+.soul-mini .pic .pini{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:54px;font-weight:600;opacity:.7}
+.soul-mini .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .soul-mini:hover .pic{transform:translateY(-2px);box-shadow:var(--sh-card)}
+/* 成熟度细线(hero 底部,不抢标题) */
+.mat-foot{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:var(--s4);padding-top:var(--s3);border-top:1px solid var(--accent-line);font-family:var(--mono);font-size:10.5px;color:var(--ink-mute)}
+.mat-foot .md{letter-spacing:2px;color:var(--accent)}
 .soul-mini .lb{font-family:var(--mono);font-size:9px;color:var(--ink-faint);letter-spacing:.12em;text-transform:uppercase;margin-top:8px}
 .soul-mini .nm{font-family:var(--serif);font-size:15px;font-weight:600;color:var(--ink);margin-top:2px;line-height:1.2}
 .soul-mini .af{font-family:var(--mono);font-size:11px;color:var(--accent);margin-top:2px}
@@ -179,7 +209,7 @@ const EXPLAIN={
   plane:`世界观平面:<code>再现↔表现</code> ⊥ <code>结构↔感知</code>。<b>实心=长期口味</b>,<b>空心=此刻心情</b>,虚线=<b>漂移轨迹</b>,赭环=<b>惊奇带 d*</b>,★=本命画家。背景淡点=282 位大师。`,
   traits:`四条大白话性格,由行为算出:探索欲(d*)、口味广度(σ)、情绪偏好(唤起)、风格倾向(再现-表现)。`,
   radar:`<b>12 维审美指纹</b>:世界观2+语言7+情绪3。与每位大师同维,所以能直接算相似度——本命画家就是这么找的。`,
-  meters:`衡量整段旅程质量:<b>顿悟密度</b>=心动落在"新异"上的比例 · <b>审美成长</b>=区覆盖熵+确定度 · <b>安静感</b>=低唤醒且平顺。`
+  meters:`<b>近期看画状态</b>(最近约 50 次参与的滑动窗,相对你稳定的审美重心 μ / 惊奇带 d*,所以会随近况自然起伏):<b>顿悟密度</b>=近期强心动落在你"惊奇甜点 d*"附近的程度(倒U) · <b>审美成长</b>=近期重心偏离 μ 的漂移 + 触及世界观区的开阔度 · <b>安静感</b>=近期看画的低唤醒 + 平顺。`
 };
 window.togInfo=(id)=>{const e=document.getElementById(id);if(e)e.hidden=!e.hidden;};
 
@@ -262,6 +292,30 @@ async function downloadCard(btn){if(!ARCH)return;const o=btn.textContent;btn.tex
   try{const cv=await buildCard(ARCH);cv.toBlob(b=>{const u=URL.createObjectURL(b);const a=document.createElement('a');a.href=u;a.download='我的审美DNA-aha.png';a.click();setTimeout(()=>URL.revokeObjectURL(u),5000);btn.textContent='已保存 ✓';setTimeout(()=>btn.textContent=o,1800);},'image/png');}
   catch(e){btn.textContent='生成失败';setTimeout(()=>btn.textContent=o,1800);}}
 function copyTxt(btn,txt,ok){(navigator.clipboard?navigator.clipboard.writeText(txt):Promise.reject()).then(()=>{const o=btn.textContent;btn.textContent=ok||'已复制 ✓';setTimeout(()=>btn.textContent=o,1800);}).catch(()=>{btn.textContent='复制失败';});}
+// 服务端合成「审美档案海报」(可分享),三款形式:本命画家 / 身份金句 / 完整档案
+const POSTER_STYLES=[['soul','本命画家'],['creed','身份金句'],['full','完整档案']];
+function posterProfile(st){
+  if(!ARCH)return;st=st||'soul';const A=ARCH,L=A.lights||{};
+  const lb=document.getElementById('plb'),box=document.getElementById('pbox');lb.classList.add('on');
+  const chips=POSTER_STYLES.map(s=>`<button class="pchip${s[0]===st?' on':''}" onclick="posterProfile('${s[0]}')">${s[1]}</button>`).join('');
+  box.innerHTML=`<div class="ptabs">${chips}</div><div class="ph">正在合成你的审美海报…<br>(首次约十几秒,要取本命画家的画)</div>`;
+  const qs=new URLSearchParams();
+  const put=(k,v)=>{if(v!=null&&v!=='')qs.set(k,v);};
+  put('st',st);put('uid',WHO.uid||luid()||'');put('rn',A.rName);put('sb',A.sub);put('sd',A.subDesc);
+  put('cr',A.creed);put('ds',A.desc);put('co',A.color);put('sh',A.share);put('rl',A.rlab);
+  put('bc',A.ben&&A.ben.cn);put('bf',A.ben&&A.ben.file);put('bid',A.ben&&A.ben.id);put('ba',A.benAff);put('id',A.idCode);
+  put('nk',userName&&userName()!=='你'?userName():'');put('ci',(A.circle||[]).slice(0,4).join(','));
+  put('v',(A.vec||[]).join(','));put('le',L.epiphany||0);put('lg',L.growth||0);put('lc',L.calm||0);
+  put('u',shareUrl(A));
+  const close=()=>lb.classList.remove('on');
+  fetch('api/me/profile_poster?'+qs.toString()).then(r=>r.json()).then(d=>{
+    if(d&&d.url){const src='/'+d.url+'?t='+Date.now();
+      box.innerHTML=`<div class="ptabs">${chips}</div><img src="${src}" alt="我的审美档案海报"><div class="ph">长按图片保存 · 或下载分享给朋友 · 换一种形式 ↑</div>
+        <div class="pacts"><a href="${src}" download="我的审美档案-aha.png">下载这张</a><button class="gh" id="plbX">关闭</button></div>`;
+    }else{box.innerHTML=`<div class="ptabs">${chips}</div><div class="ph">生成失败:${(d&&d.error)||'稍后再试'}</div><div class="pacts"><button class="gh" id="plbX">关闭</button></div>`;}
+    const x=box.querySelector('#plbX');if(x)x.onclick=close;
+  }).catch(()=>{box.innerHTML=`<div class="ptabs">${chips}</div><div class="ph">生成失败,请重试</div><div class="pacts"><button class="gh" id="plbX">关闭</button></div>`;const x=box.querySelector('#plbX');if(x)x.onclick=close;});
+}
 
 // ============ 图表 SVG ============
 function plSvg(A){const X=x=>22+x*196,Y=y=>22+(1-y)*196,c=A.color;
@@ -270,7 +324,7 @@ function plSvg(A){const X=x=>22+x*196,Y=y=>22+(1-y)*196,c=A.color;
   const L=A.self.wv,S=A.sess,ring=`<circle cx="${X(L.x)}" cy="${Y(L.y)}" r="${Math.min(190,A.dstar*196)}" fill="none" stroke="${c}" stroke-opacity=".4" stroke-width="1.2" stroke-dasharray="2 5"/>`;
   const halo=`<circle cx="${X(L.x)}" cy="${Y(L.y)}" r="${Math.max(10,A.sig*196)}" fill="${c}" fill-opacity=".07" stroke="${c}" stroke-opacity=".22" stroke-dasharray="3 3"/>`;
   let traj='',sdot='';if(S){traj=`<line x1="${X(L.x)}" y1="${Y(L.y)}" x2="${X(S.x)}" y2="${Y(S.y)}" stroke="#857d6f" stroke-opacity=".5" stroke-dasharray="2 3"/>`;sdot=`<circle cx="${X(S.x)}" cy="${Y(S.y)}" r="6" fill="#fff" stroke="#857d6f" stroke-width="2"/><text x="${X(S.x)}" y="${Y(S.y)+17}" font-size="9.5" fill="#857d6f" text-anchor="middle" font-family="'Noto Serif SC',serif">此刻</text>`;}
-  let bd='';if(A.ben){const m=ARTISTS.find(a=>a.id===A.ben.id||a.cn===A.ben.cn);if(m){bd=`<line x1="${X(L.x)}" y1="${Y(L.y)}" x2="${X(m.wv.x)}" y2="${Y(m.wv.y)}" stroke="#23201b" stroke-opacity=".25"/><circle cx="${X(m.wv.x)}" cy="${Y(m.wv.y)}" r="6" fill="none" stroke="#23201b" stroke-width="1.8"/><text x="${X(m.wv.x)}" y="${Y(m.wv.y)-9}" font-size="10" fill="#23201b" text-anchor="middle" font-family="'Noto Serif SC',serif"><i data-ic="star"></i>${esc(A.ben.cn)}</text>`;}}
+  let bd='';if(A.ben){const m=ARTISTS.find(a=>a.id===A.ben.id||a.cn===A.ben.cn);if(m){bd=`<line x1="${X(L.x)}" y1="${Y(L.y)}" x2="${X(m.wv.x)}" y2="${Y(m.wv.y)}" stroke="#23201b" stroke-opacity=".25"/><circle cx="${X(m.wv.x)}" cy="${Y(m.wv.y)}" r="6" fill="none" stroke="#23201b" stroke-width="1.8"/><text x="${X(m.wv.x)}" y="${Y(m.wv.y)-9}" font-size="10" fill="#23201b" text-anchor="middle" font-family="'Noto Serif SC',serif">★${esc(A.ben.cn)}</text>`;}}
   const ld=`<circle cx="${X(L.x)}" cy="${Y(L.y)}" r="20" fill="${c}" fill-opacity=".08"/><circle cx="${X(L.x)}" cy="${Y(L.y)}" r="8" fill="${c}" stroke="#fff" stroke-width="2.5"/><text x="${X(L.x)}" y="${Y(L.y)-13}" font-size="10.5" fill="${c}" text-anchor="middle" font-weight="700" font-family="'Noto Serif SC',serif">长期</text>`;
   return `<svg class="pl" viewBox="0 0 240 240" style="max-width:340px"><rect x="22" y="22" width="196" height="196" fill="#fcfaf5" stroke="#e8e0d0"/><line x1="120" y1="22" x2="120" y2="218" stroke="#eadfca"/><line x1="22" y1="120" x2="218" y2="120" stroke="#eadfca"/>${bg}${rg}${ring}${halo}${traj}${bd}${sdot}${ld}<text x="26" y="124" font-size="9" fill="#5a7d6f">再现</text><text x="214" y="124" font-size="9" fill="#b0673a" text-anchor="end">表现</text><text x="120" y="32" font-size="9" fill="#b0673a" text-anchor="middle">感知</text><text x="120" y="214" font-size="9" fill="#5a7d6f" text-anchor="middle">结构</text></svg>`;
 }
@@ -286,6 +340,11 @@ function radarSvg(A){const v=A.vec,cx=130,cy=130,R=98,N=12,c=A.color;
   return `<svg class="pl" viewBox="0 0 260 260" style="max-width:330px"><g>${rg}${sp}<polygon points="${pts}" fill="${c}33" stroke="${c}" stroke-width="1.5"/></g></svg>`;
 }
 function meterBar(name,v,cls){return `<div class="bar ${cls}"><span class="lb" style="width:auto;flex-shrink:0;color:var(--ink-soft)">${name}</span><span class="track"><span class="fill" style="width:${Math.round((v||0)*100)}%"></span></span><span class="val">${Math.round((v||0)*100)}</span></div>`;}
+// 三盏灯三联面板(比平铺进度条更有构图);三色与「随时间」图例一致
+const LAMPS=[['epiphany','顿悟密度','心动里多少“原来如此”','#b0673a'],['growth','审美成长','口味的开阔度 + 确定度','#c98a1a'],['calm','安静感','低唤醒 · 情绪平顺','#5a7d6f']];
+function lampPanel(L){return `<div class="lamps">${LAMPS.map(o=>{const v=Math.round(((L&&L[o[0]])||0)*100);
+  return `<div class="lamp" style="--lamp-c:${o[3]}"><div class="lamp-h"><span class="lamp-nm">${o[1]}</span><span class="lamp-v">${v}<span class="u">/100</span></span></div>
+    <div class="lamp-bar"><i style="width:${v}%"></i></div><div class="lamp-dc">${o[2]}</div></div>`;}).join('')}</div>`;}
 // 推荐口味权重(持久化,喂给 /me/foryou)
 // 探索度默认随成熟度:冷启动偏「熟悉」(相似),成熟才偏「惊喜」(倒U)——与后端一致
 function fyExDefault(){const m=(ARCH&&ARCH.maturity!=null)?ARCH.maturity:0.4;return Math.max(0.2,Math.min(0.7,0.25+0.45*m));}
@@ -300,22 +359,73 @@ function journeyPlane(it){const X=x=>22+x*196,Y=y=>22+(1-y)*196;
   const dots=pts.map((p,i)=>{const last=i===pts.length-1;return `<circle cx="${X(p.x)}" cy="${Y(p.y)}" r="${last?6:3}" fill="${last?'var(--accent)':'#cb9a7a'}" ${last?'stroke="#fff" stroke-width="2"':''}/>`;}).join('');
   return `<svg class="pl" viewBox="0 0 240 240" style="max-width:340px"><rect x="22" y="22" width="196" height="196" fill="#fcfaf5" stroke="#e8e0d0"/><line x1="120" y1="22" x2="120" y2="218" stroke="#eadfca"/><line x1="22" y1="120" x2="218" y2="120" stroke="#eadfca"/>${rg}<path d="${path}" fill="none" stroke="var(--accent)" stroke-width="1.6" stroke-dasharray="3 3" stroke-opacity=".6"/>${dots}<text x="26" y="124" font-size="9" fill="#5a7d6f">再现</text><text x="214" y="124" font-size="9" fill="#b0673a" text-anchor="end">表现</text><text x="120" y="32" font-size="9" fill="#b0673a" text-anchor="middle">感知</text><text x="120" y="214" font-size="9" fill="#5a7d6f" text-anchor="middle">结构</text></svg>`;
 }
-function journeyLights(it){const W=300,H=130,p=22,xs=i=>p+(it.length<2?0:i/(it.length-1)*(W-2*p)),ys=v=>H-p-(v||0)*(H-2*p);
-  const grid=[0,.5,1].map(g=>`<line x1="${p}" y1="${ys(g).toFixed(1)}" x2="${W-p}" y2="${ys(g).toFixed(1)}" stroke="#efe7d6"/>`).join('');
+function journeyLights(it){const W=320,H=140,p=26;
   const ser=[['epiphany','#b0673a','顿悟'],['growth','#c98a1a','成长'],['calm','#5a7d6f','安静']];
-  const lines=ser.map(s=>{const d=it.map((j,i)=>`${i?'L':'M'}${xs(i).toFixed(1)} ${ys((j.lights||{})[s[0]]).toFixed(1)}`).join(' ');return `<path d="${d}" fill="none" stroke="${s[1]}" stroke-width="1.8"/>`;}).join('');
+  // 自动把纵轴缩放到数据真实范围 —— 否则 0.7~1.0 的值全挤在顶部,看不出随时间的变化
+  const vals=[];it.forEach(j=>ser.forEach(s=>{const v=(j.lights||{})[s[0]];if(typeof v==='number')vals.push(v);}));
+  let lo=vals.length?Math.min(...vals):0, hi=vals.length?Math.max(...vals):1;
+  let pad=(hi-lo)*0.25; if(pad<0.04)pad=0.04; lo=Math.max(0,lo-pad); hi=Math.min(1,hi+pad);
+  if(hi-lo<0.1){const m=(hi+lo)/2; lo=Math.max(0,m-0.05); hi=Math.min(1,m+0.05);}
+  const xs=i=>p+(it.length<2?0:i/(it.length-1)*(W-2*p));
+  const ys=v=>{const t=(((v||0)-lo)/((hi-lo)||1)); return H-p-Math.max(0,Math.min(1,t))*(H-2*p);};
+  const grid=[lo,(lo+hi)/2,hi].map(g=>`<line x1="${p}" y1="${ys(g).toFixed(1)}" x2="${W-p}" y2="${ys(g).toFixed(1)}" stroke="#ece3d2"/><text x="${p-5}" y="${(ys(g)+3).toFixed(1)}" font-size="8" fill="#bcb3a2" text-anchor="end">${Math.round(g*100)}</text>`).join('');
+  const lines=ser.map(s=>{const pts=it.map((j,i)=>[xs(i),ys((j.lights||{})[s[0]])]);
+    const d=pts.map((pt,i)=>`${i?'L':'M'}${pt[0].toFixed(1)} ${pt[1].toFixed(1)}`).join(' ');const last=pts[pts.length-1];
+    return `<path d="${d}" fill="none" stroke="${s[1]}" stroke-width="2"/><circle cx="${last[0].toFixed(1)}" cy="${last[1].toFixed(1)}" r="2.8" fill="${s[1]}"/>`;}).join('');
   const lg=ser.map(s=>`<span style="color:${s[1]};font-family:var(--mono);font-size:10px">● ${s[2]}</span>`).join('　');
-  return `<svg viewBox="0 0 ${W} ${H}" style="width:100%;max-width:340px">${grid}${lines}<text x="${p}" y="${H-5}" font-size="8" fill="#8a8170">早 → 近(${it.length} 个快照)</text></svg><div style="text-align:center;margin-top:4px">${lg}</div>`;
+  return `<svg viewBox="0 0 ${W} ${H}" style="width:100%;max-width:360px">${grid}${lines}<text x="${p}" y="${H-6}" font-size="8" fill="#8a8170">早 → 近(${it.length} 个快照)· 纵轴放大到 ${Math.round(lo*100)}–${Math.round(hi*100)}</text></svg><div style="text-align:center;margin-top:4px">${lg}</div>`;
 }
+// 单条 ECG 心跳描线:自动放大到自身波动范围 + 面积填充 + 末端脉冲点
+function lampSpark(vals,color){const W=320,H=46,pl=2,pr=12,pt=8,pb=8;
+  if(!vals.length)return '';
+  let lo=Math.min(...vals),hi=Math.max(...vals);let pad=(hi-lo)*0.18;if(pad<0.02)pad=0.02;
+  lo=Math.max(0,lo-pad);hi=Math.min(1,hi+pad);if(hi-lo<0.04){const m=(hi+lo)/2;lo=Math.max(0,m-0.02);hi=Math.min(1,m+0.02);}
+  const xs=i=>pl+(vals.length<2?0:i/(vals.length-1)*(W-pl-pr));
+  const ys=v=>pt+(1-((v-lo)/((hi-lo)||1)))*(H-pt-pb);
+  const P=vals.map((v,i)=>[xs(i),ys(v)]);
+  const dl=P.map((q,i)=>`${i?'L':'M'}${q[0].toFixed(1)} ${q[1].toFixed(1)}`).join(' ');
+  const da=`M${P[0][0].toFixed(1)} ${(H-pb).toFixed(1)} `+P.map(q=>`L${q[0].toFixed(1)} ${q[1].toFixed(1)}`).join(' ')+` L${P[P.length-1][0].toFixed(1)} ${(H-pb).toFixed(1)} Z`;
+  const L=P[P.length-1],mid=(pt+(H-pb))/2;
+  return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" style="width:100%;height:46px;display:block">
+    <line x1="${pl}" y1="${mid.toFixed(1)}" x2="${W-pr}" y2="${mid.toFixed(1)}" stroke="${color}" stroke-opacity=".12"/>
+    <path d="${da}" fill="${color}" fill-opacity=".07"/>
+    <path d="${dl}" fill="none" stroke="${color}" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="${L[0].toFixed(1)}" cy="${L[1].toFixed(1)}" r="5.5" fill="${color}" fill-opacity=".2"/>
+    <circle cx="${L[0].toFixed(1)}" cy="${L[1].toFixed(1)}" r="2.6" fill="${color}"/></svg>`;
+}
+// 三盏灯心跳面板:三条独立 ECG(各自纵轴放大),像监护仪
+function lampTrace(trace,curL){if(!trace||!trace.length)return '';
+  const rows=LAMPS.map(o=>{const vals=trace.map(p=>p[o[0]]||0);
+    const cur=Math.round(((curL&&curL[o[0]]!=null?curL[o[0]]:vals[vals.length-1])||0)*100);
+    return `<div class="ekg-row" style="--lamp-c:${o[3]}"><div class="ekg-side"><span class="ekg-nm">${o[1]}</span><span class="ekg-v">${cur}</span></div><div class="ekg-line">${lampSpark(vals,o[3])}</div></div>`;}).join('');
+  return `<div class="ekg">${rows}</div><div class="ekg-foot">早 → 近 · ${trace.length} 个采样点 · 每条已各自放大到自身波动范围</div>`;
+}
+// 档案页里「审美历史轨迹」卡的预览:取回看最多的几幅缩略图,点任意一张进星图
+function loadTrailPreview(){const el=document.getElementById('trailPrev');if(!el)return;
+  jget('me/trail?uid='+encodeURIComponent(WHO.uid)).then(d=>{const its=(d.items||[]);
+    if(!its.length){el.innerHTML='<div class="empty">还没有轨迹——去<a href="art.html">展厅</a>看几幅,星图就会一颗颗亮起来。</div>';return;}
+    const top=its.slice().sort((a,b)=>(b.n*3000+b.dwell)-(a.n*3000+a.dwell)).slice(0,10);
+    const th=f=>/myqcloud\.com/i.test(f)&&!/imageMogr2/.test(f)?f+'?imageMogr2/thumbnail/160x':f;
+    el.innerHTML=top.map(it=>`<a class="h" href="trail.html" title="${esc((it.n||1)>1?'回看 '+it.n+' 次':'')}"><img loading="lazy" src="${th(it.file)}" onerror="this.onerror=null;this.src=PLACE"></a>`).join('');
+  }).catch(()=>{el.innerHTML='<div class="card-note">轨迹预览暂不可用,可直接<a href="trail.html">打开星图</a>。</div>';});}
 async function loadJourney(){const el=document.getElementById('journeyBody');if(!el)return;
   const d=await jget('me/journey').catch(()=>({items:[]}));const it=(d.items||[]).filter(j=>j.vec&&j.vec.length);
   if(it.length<2){el.innerHTML='<div class="empty">继续逛、心动几次,你的审美成长曲线就会在这画出来(目前 '+it.length+' 个快照)。</div>';return;}
-  el.innerHTML=`<div class="planes"><div><div class="psub">审美轨迹 · 重心怎么移动的</div>${journeyPlane(it)}</div><div><div class="psub">三盏灯 · 随时间</div>${journeyLights(it)}</div></div>`;
+  const tr=d.trace||[];
+  const lampViz=tr.length?lampTrace(tr,ARCH&&ARCH.lights):journeyLights(it);
+  el.innerHTML=`<div class="planes"><div><div class="psub">审美轨迹 · 重心怎么移动的</div>${journeyPlane(it)}</div><div><div class="psub">三盏灯 · 心跳(近期看画状态)</div>${lampViz}</div></div>`;
 }
 
 // ============ 控制台 ============
 let WHO=null, PROF=null, GEN=null, curView='overview';
-const ICO=(n,o)=>(window.AHAIcons?AHAIcons.svg(n,o):'');
+// 健壮图标:线上 aha-icons.js 词表会变,名字对不上就别名→兜底,绝不渲染空白
+const ICO_ALIAS={create:'palette',grid:'cards',galaxy:'sparkles',door:'logout',sliders:'settings',cards:'cards',settings:'settings',network:'share'};
+const ICO=(n,o)=>{
+  if(!window.AHAIcons)return '';
+  const P=AHAIcons.paths||{};let k=n;
+  if(!P[k]&&ICO_ALIAS[k]&&P[ICO_ALIAS[k]])k=ICO_ALIAS[k];
+  return AHAIcons.svg(k,o)||AHAIcons.svg('more',o)||'';
+};
 const NAV=[['overview','dashboard','概览'],['profile','compass','审美档案'],['collections','heart','我的收藏'],['exhibitions','gallery','我策的展'],['gen','palette','我的创作'],['foryou','sparkles','为你推荐'],['settings','settings','设置']];
 // 头像:有上传图→显示图;否则用「名字」首字(衬线手写感),绝不取门派字
 function userName(){return (WHO&&(WHO.nickname||(WHO.email||'').split('@')[0]))||'你';}
@@ -352,8 +462,8 @@ async function logout(){await jpost('me/logout',{}).catch(()=>{});location.reloa
 function go(v){curView=v;location.hash=v;
   document.querySelectorAll('#nav a[data-v]').forEach(a=>a.classList.toggle('on',a.dataset.v===v));
   const t=(NAV.find(n=>n[0]===v)||[])[2]||'我的';document.getElementById('vtitle').textContent=t;
-  const acts=document.getElementById('vacts');acts.innerHTML=(ARCH&&(v==='overview'||v==='profile'))?`<button class="btn ghost" id="aShare">${ICO('share')} 分享</button><button class="btn ghost" id="aDna">${ICO('download')} DNA 卡片</button>`:'';
-  if(ARCH){const s=document.getElementById('aShare');if(s)s.onclick=()=>copyTxt(s,shareUrl(ARCH),'已复制链接 ✓');const d=document.getElementById('aDna');if(d)d.onclick=()=>downloadCard(d);}
+  const acts=document.getElementById('vacts');acts.innerHTML=(ARCH&&(v==='overview'||v==='profile'))?`<button class="btn ghost" id="aShare">${ICO('share')} 复制链接</button><button class="btn ghost" id="aPoster">${ICO('frame')} 审美海报</button><button class="btn ghost" id="aDna">${ICO('download')} DNA 卡片</button>`:'';
+  if(ARCH){const s=document.getElementById('aShare');if(s)s.onclick=()=>copyTxt(s,shareUrl(ARCH),'已复制链接 ✓');const d=document.getElementById('aDna');if(d)d.onclick=()=>downloadCard(d);const pp=document.getElementById('aPoster');if(pp)pp.onclick=()=>posterProfile();}
   const b=document.getElementById('view');b.classList.remove('fade-in');void b.offsetWidth;b.classList.add('fade-in');
   ({overview:vOverview,profile:vProfile,collections:vCollections,exhibitions:vExhibitions,gen:vGen,foryou:vForyou,settings:vSettings}[v]||vOverview)(b);
 }
@@ -365,14 +475,14 @@ async function vOverview(b){
   const kpi=`<div class="card"><div class="stats"><div class="stat"><div class="num">${(st.collections||[]).length}</div><div class="lab">收藏</div></div><div class="stat"><div class="num">${c.events||0}</div><div class="lab">浏览行为</div></div><div class="stat"><div class="num" id="kGen">·</div><div class="lab">创作</div></div>${A?`<div class="stat"><div class="num" style="font-family:var(--serif);color:${A.color}">${esc(A.rName)}</div><div class="lab">门派</div></div><div class="stat"><div class="num">${A.share}<span class="u">%</span></div><div class="lab">稀有度</div></div>`:''}</div></div>`;
   let hero='';
   if(A){hero=heroBlock(A,false)+
-    `<div class="card"><div class="card-h"><span class="nm">三盏灯 · 看画状态</span><span class="en">整段旅程的质量</span></div>${meterBar('顿悟密度',A.lights.epiphany,'')}${meterBar('审美成长',A.lights.growth,'gold')}${meterBar('安静感',A.lights.calm,'green')}<div class="card-note" style="margin-top:8px"><a href="#profile" onclick="go('profile')">看完整审美档案 →</a> · <a href="kg-me-algo-lite.html">这是怎么算出来的?🎈</a></div></div>`;}
+    `<div class="card"><div class="card-h"><span class="nm">三盏灯 · 看画状态</span><span class="en">整段旅程的质量</span></div>${lampPanel(A.lights)}<div class="card-note" style="margin-top:10px"><a href="#profile" onclick="go('profile')">看完整审美档案 →</a> · <a href="kg-me-algo-lite.html">这是怎么算出来的?</a></div></div>`;}
   else hero=`<div class="note accent"><span class="k">档案生长中</span>你的审美档案由"看过、心动的画"算出。去<a href="art.html">展厅</a>多看几幅、点几个 ❤,门派/本命/三盏灯就会长出来。</div>`;
   b.innerHTML=kpi+hero+`
     <div class="sec"><div class="sec-h"><span class="t">快捷</span></div><div class="qa">
       <a href="art.html"><div class="qi">${ICO('museum')}</div><div class="qt">去展厅看画</div><div class="qd">逛得越多越懂你</div></a>
       <a href="kg-compile-v2.html"><div class="qi">${ICO('palette')}</div><div class="qt">生成一幅</div><div class="qd">意图编译器</div></a>
       <a href="frame.html"><div class="qi">${ICO('frame')}</div><div class="qt">相框模式</div><div class="qd">全屏轮播·双击收藏·越看越懂你</div></a>
-      <a href="trail.html"><div class="qi">${ICO('sparkles')}</div><div class="qt">阅读星图</div><div class="qd">读过的画连成你的美学轨迹·可分享</div></a>
+      <a href="reading.html"><div class="qi">${ICO('sound')}</div><div class="qt">阅读记录</div><div class="qd">读过的画·听过的讲解员</div></a>
       <a href="kg-me-types.html"><div class="qi">${ICO('cards')}</div><div class="qt">全部门派</div><div class="qd">48 种审美原型</div></a>
     </div></div>
     <div class="sec"><div class="sec-h"><span class="t">最近看过</span><span class="d"><a href="#collections" onclick="go('collections')">我的收藏 →</a></span></div><div id="ovHist" class="strip"><div class="skel" style="height:60px"></div></div></div>
@@ -381,11 +491,11 @@ async function vOverview(b){
   jget('me/history').then(d=>{const h=(d.items||[]).slice(0,12),el=document.getElementById('ovHist');if(!el)return;
     // 归一:http 原样;前导斜杠/相对路径 → 站内;含中文的 cos key 走 COS 并百分号编码;数字 id 无法前端解析→占位
     const hi=t=>{if(!t)return '';t=t.trim();if(t.startsWith('http'))return t;if(/^\d+$/.test(t))return '';t=t.replace(/^\/+/,'');if(t.startsWith('img/'))return '/'+t;return 'https://aha-1254041526.cos.ap-shanghai.myqcloud.com/'+t.split('/').map(encodeURIComponent).join('/')+'?imageMogr2/thumbnail/360x';};
-    el.innerHTML=h.length?h.map(x=>{const u=hi(x.target),km={open:'看',like:'❤',dwell:'驻足'}[x.kind]||x.kind;return `<div class="h">${u?`<img loading="lazy" decoding="async" src="${u}" onerror="this.onerror=null;this.src=PLACE">`:'<div style="height:58px;background:var(--paper-2)"></div>'}<div class="c">${km}</div></div>`;}).join(''):'<div class="empty">还没有记录,去逛逛。</div>';}).catch(()=>{});
+    el.innerHTML=h.length?h.map(x=>{const u=hi(x.target),km={open:'看',like:'❤',dwell:'驻足'}[x.kind]||x.kind;return `<div class="h">${u?`<img loading="lazy" src="${u}" onerror="this.onerror=null;this.src=PLACE">`:'<div style="height:58px;background:var(--paper-2)"></div>'}<div class="c">${km}</div></div>`;}).join(''):'<div class="empty">还没有记录,去逛逛。</div>';}).catch(()=>{});
   jget('me/foryou?limit=6').then(d=>{const el=document.getElementById('ovFy');if(!el)return;const it=(d.ready&&d.items)||[];
     el.innerHTML=it.length?it.map(workCard).join(''):'<div class="empty">逛几幅,这里就为你长出推荐。</div>';}).catch(()=>{document.getElementById('ovFy').innerHTML='<div class="empty">暂不可用</div>';});
 }
-function workCard(i){return `<div class="gc" onclick="location.href='work.html?id=${i.work_id}'"><img loading="lazy" decoding="async" src="${i.thumb}" onerror="this.onerror=null;this.src=PLACE"><div class="cb"><div class="ct">${esc(i.title||'无题')}</div><div class="ca"><span>${esc(i.artist||'佚名')}</span>${i.score!=null?`<span class="sc">${Math.round(i.score*100)}</span>`:''}</div></div></div>`;}
+function workCard(i){return `<div class="gc" onclick="location.href='work.html?id=${i.work_id}'"><img loading="lazy" src="${i.thumb}" onerror="this.onerror=null;this.src=PLACE"><div class="cb"><div class="ct">${esc(i.title||'无题')}</div><div class="ca"><span>${esc(i.artist||'佚名')}</span>${i.score!=null?`<span class="sc">${Math.round(i.score*100)}</span>`:''}</div></div></div>`;}
 // 成熟度带:按数据量诚实表达档案可信度(冷启动不当定论)
 function matRibbon(A){const f=Math.max(0,Math.min(5,Math.round(A.maturity*5)));const dots='●'.repeat(f)+'○'.repeat(5-f);
   const msg=A.matLevel==='清晰'?'数据已足,这份画像可信度较高。'
@@ -396,24 +506,29 @@ function matRibbon(A){const f=Math.max(0,Math.min(5,Math.round(A.maturity*5)));c
 function menpaiLabel(A){return `${A.matLevel==='初识'?'<span style="font-size:.6em;color:var(--ink-mute);font-weight:400">初步看 · </span>':''}${esc(A.rName)}派 · 「${A.sub}」型`;}
 // 门派封面:概览(full=false)与档案(full=true)共用的精致构图
 function heroBlock(A,full){
-  const soul=A.ben?`<a class="soul-mini" href="artist.html?id=${encodeURIComponent(A.ben.id||'')}">
-      <div class="pic" style="${A.ben.file?`background-image:url('${A.ben.file}')`:''}"></div>
-      <div class="lb">本命画家</div><div class="nm">${esc(A.ben.cn||'—')}</div><div class="af">契合 ${A.benAff||0}%</div></a>`:'';
+  const ini=esc(([...(A.ben&&A.ben.cn||'?')][0])||'?');
+  const fileOk=A.ben&&A.ben.file;
+  const soul=A.ben?`<a class="soul-mini" href="artist.html?id=${encodeURIComponent(A.ben.id||'')}" title="本命画家 · ${esc(A.ben.cn||'')}">
+      <div class="pic"><span class="pini" style="color:${A.color}">${ini}</span>${fileOk?`<img src="${esc(A.ben.file)}" alt="" loading="lazy" onerror="this.remove()">`:''}</div>
+      <div class="lb">本命画家</div><div class="nm">${esc(A.ben.cn||'—')}</div>
+      <div class="af">契合 ${A.benAff||0}%</div></a>`:'';
   const prelim=A.matLevel==='初识'?'<span class="prelim">初步看 · </span>':'';
   const acts=full?`<div class="hero-acts"><button class="ig" onclick="togInfo('ip-a')">ⓘ 怎么算的</button><a class="btn ghost" href="kg-me-types.html">${ICO('cards')} 全部门派</a><button class="btn ghost" id="cpBtn">复制摘要</button></div>`:'';
+  const fillN=Math.max(0,Math.min(5,Math.round((A.maturity||0)*5)));
+  const matFoot=`<div class="mat-foot"><span class="md">${'●'.repeat(fillN)+'○'.repeat(5-fillN)}</span><span>档案成熟度 · ${A.matLevel} · 基于 ${A.n} 个行为${A.needMore?` · 再看约 ${A.needMore} 幅更准`:''}</span></div>`;
   return `<div class="hero">
     <div class="hero-top"><span class="kicker">你的审美门派</span>${acts}</div>
-    ${matRibbon(A)}
     ${full?`<div class="ipop" id="ip-a" hidden>${EXPLAIN.arch}</div>`:''}
     <div class="hero-grid">
       <div>
         <div class="region-name" style="color:${A.color}">${prelim}${esc(A.rName)}<span class="sub">「${esc(A.sub)}」型 · ${esc(A.subDesc||'')}</span></div>
         <div class="creed-q" style="color:${A.color}">${esc(A.creed)}</div>
         <div class="desc">${esc(A.desc)}</div>
-        <div class="hero-chips"><span class="chip">稀有度 ${A.share}% · ${A.rlab}</span><span class="chip muted">离散 σ ${A.sig.toFixed(2)}</span><span class="chip muted">惊奇带 d* ${A.dstar.toFixed(2)}</span>${full?`<span class="chip muted">审美ID ${A.idCode}</span>`:''}</div>
+        <div class="hero-chips"><span class="chip">稀有度 ${A.share}% · ${A.rlab}</span>${full?`<span class="chip muted">离散 σ ${A.sig.toFixed(2)}</span><span class="chip muted">惊奇带 d* ${A.dstar.toFixed(2)}</span><span class="chip muted">审美 ID ${A.idCode}</span>`:'<span class="chip muted">每 100 人约 '+A.share+' 人同派</span>'}</div>
       </div>
       ${soul}
     </div>
+    ${matFoot}
   </div>`;
 }
 
@@ -421,29 +536,48 @@ function heroBlock(A,full){
 function vProfile(b){
   if(!PROF||!PROF.ready){b.innerHTML=`<div class="note accent"><span class="k">档案生长中</span>现在数据还不够(${(PROF&&PROF.n)||0} 个有效行为)。去<a href="art.html">展厅</a>多看几幅、点几个心动。<div style="margin-top:10px"><a class="btn" href="art.html">${ICO('museum')} 去展厅</a> <a class="btn ghost" href="kg-me.html">${ICO('sparkles')} 实验室版试玩</a></div></div>`;return;}
   const A=ARCH,L=A.lights;
+  const traitRow=A.traits.map(t=>`<div class="trait"><span class="lo">${t.lo}</span><span class="tk"><i style="left:${(t.v*100).toFixed(0)}%"></i></span><span class="hi">${t.hi}</span><span class="tv">${Math.round(t.v*100)}</span></div>`).join('');
   b.innerHTML=`
     ${heroBlock(A,true)}
-    <div class="card"><div class="card-h"><span class="nm">同温层 · 与你审美相近的大师</span><span class="en">向量最近</span></div>
-      <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center"><span class="mono" style="font-size:10px;color:var(--ink-mute)">同派近邻:</span>${A.circle.slice(0,6).map(n=>`<span class="chip">${esc(n)}</span>`).join('')}</div>
-      <div class="idline">审美 ID <b>${A.idCode}</b> · 向量 ⟨${A.vec.join(' ')}⟩</div></div>
 
-    <div class="card"><div class="card-h"><span class="nm">你在坐标系里的点云</span><button class="ig" onclick="togInfo('ip-p')">ⓘ 怎么算的</button></div>
-      <div class="ipop" id="ip-p" hidden>${EXPLAIN.plane}</div>
-      <div class="planes"><div><div class="psub">世界观 · 长期 vs 此刻 + 漂移轨迹</div>${plSvg(A)}</div><div><div class="psub">情绪 · 愉悦 × 唤起</div>${moodSvg(A)}</div></div></div>
+    <section class="sec">
+      <div class="sec-h"><span class="t">你的审美坐标</span><span class="n">12D</span><span class="d">你是高维审美空间里的一个点——和每位大师同维,所以能直接比较</span></div>
+      <div class="grid cols-2">
+        <div class="card"><div class="card-h"><span class="nm">12 维审美指纹</span><button class="ig" onclick="togInfo('ip-r')">ⓘ</button></div><div class="ipop" id="ip-r" hidden>${EXPLAIN.radar}</div>${radarSvg(A)}</div>
+        <div class="card"><div class="card-h"><span class="nm">审美性格</span><button class="ig" onclick="togInfo('ip-t')">ⓘ</button></div><div class="ipop" id="ip-t" hidden>${EXPLAIN.traits}</div>${traitRow}</div>
+      </div>
+      <div class="card"><div class="card-h"><span class="nm">你在坐标系里的点云</span><button class="ig" onclick="togInfo('ip-p')">ⓘ</button></div>
+        <div class="ipop" id="ip-p" hidden>${EXPLAIN.plane}</div>
+        <div class="planes"><div><div class="psub">世界观 · 长期 vs 此刻 + 漂移轨迹</div>${plSvg(A)}</div><div><div class="psub">情绪 · 愉悦 × 唤起</div>${moodSvg(A)}</div></div></div>
+    </section>
 
-    <div class="card"><div class="card-h"><span class="nm">审美旅程 · 成长曲线</span><span class="en">每隔几次心动记一帧</span></div><div id="journeyBody"><div class="skel" style="height:120px"></div></div></div>
+    <section class="sec">
+      <div class="sec-h"><span class="t">和你相像的大师</span><span class="n">NEIGHBORS</span><span class="d">向量空间里离你最近的人,就是你的"同温层"</span></div>
+      <div class="card">
+        <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center">${A.circle.slice(0,8).map(n=>`<span class="chip">${esc(n)}</span>`).join('')}</div>
+        <div class="idline" style="margin-top:var(--s3);border-top:1px dashed var(--line);padding-top:var(--s2)">你的 12 维向量 ⟨${A.vec.join(' ')}⟩ — 与每位艺术家同维,可直接算距离</div></div>
+    </section>
 
-    <div class="grid cols-2">
-      <div class="card"><div class="card-h"><span class="nm">审美性格</span><button class="ig" onclick="togInfo('ip-t')">ⓘ</button></div><div class="ipop" id="ip-t" hidden>${EXPLAIN.traits}</div>
-        ${A.traits.map(t=>`<div class="trait"><span class="lo">${t.lo}</span><span class="tk"><i style="left:${(t.v*100).toFixed(0)}%"></i></span><span class="hi">${t.hi}</span><span class="tv">${Math.round(t.v*100)}</span></div>`).join('')}</div>
-      <div class="card"><div class="card-h"><span class="nm">12 维审美指纹</span><button class="ig" onclick="togInfo('ip-r')">ⓘ</button></div><div class="ipop" id="ip-r" hidden>${EXPLAIN.radar}</div>${radarSvg(A)}</div>
-    </div>
+    <section class="sec">
+      <div class="sec-h"><span class="t">你怎么看画</span><span class="n">BEHAVIOR</span><span class="d">从你的浏览、停留、心动里读出来的状态与轨迹</span></div>
+      <div class="card"><div class="card-h"><span class="nm">三盏灯 · 看画状态</span><button class="ig" onclick="togInfo('ip-m')">ⓘ</button></div><div class="ipop" id="ip-m" hidden>${EXPLAIN.meters}</div>
+        ${lampPanel(L)}</div>
+      <div class="grid cols-2">
+        <div class="card"><div class="card-h"><span class="nm">审美旅程 · 成长曲线</span><span class="en">每隔几次心动记一帧</span></div><div id="journeyBody"><div class="skel" style="height:120px"></div></div></div>
+        <div class="card"><div class="card-h"><span class="nm">审美历史轨迹</span><span class="en">Your Trail</span><a class="ig" href="trail.html">打开 →</a></div>
+          <div class="card-note">你看过、回看过的每一幅画沿时间连成一条只属于你的轨迹——星大=回看多,虚线弧=回看过的,还能生成海报分享。</div>
+          <div id="trailPrev" class="strip" style="margin-top:var(--s3)"><div class="skel" style="height:58px"></div></div>
+          <div style="margin-top:var(--s3)"><a class="btn ghost" href="trail.html">${ICO('sparkles')} 打开我的审美星图 →</a></div></div>
+      </div>
+    </section>
 
-    <div class="card"><div class="card-h"><span class="nm">三盏灯 · 你看画的状态</span><button class="ig" onclick="togInfo('ip-m')">ⓘ</button></div><div class="ipop" id="ip-m" hidden>${EXPLAIN.meters}</div>
-      ${meterBar('顿悟密度 · 心动里多少"原来如此"',L.epiphany,'')}${meterBar('审美成长 · 口味开阔度+确定度',L.growth,'gold')}${meterBar('安静感 · 低唤醒+情绪平顺',L.calm,'green')}
-      <div class="note accent" style="margin-top:10px"><span class="k">想懂它</span>这份画像,是 aha 的「美学推荐算法」算出来的。可以两种深度了解它的逻辑:<br><a href="kg-me-algo-lite.html"><b>🎈 科普版</b> · 三分钟大白话看懂</a> &nbsp;·&nbsp; <a href="kg-me-algo.html"><b><i data-ic="science"></i> 专业版</b> · 公式 / 参数 / 可证伪验证</a> &nbsp;·&nbsp; <a href="kg-me.html">实验室完整内核 →</a></div></div>`;
+    <div class="note accent"><span class="k">想懂它</span>这份画像由 aha 的「美学推荐算法」算出来。可以两种深度了解它的逻辑:
+      <div style="display:flex;gap:var(--s2);flex-wrap:wrap;margin-top:var(--s3)">
+        <a class="btn ghost" href="kg-me-algo-lite.html">科普版 · 三分钟大白话</a>
+        <a class="btn ghost" href="kg-me-algo.html">专业版 · 公式与可证伪验证</a>
+        <a class="btn ghost" href="kg-me.html">实验室完整内核 →</a></div></div>`;
   const cp=document.getElementById('cpBtn');if(cp)cp.onclick=()=>copyTxt(cp,`我的审美门派:${A.rName}派 ·「${A.sub}」型\n${A.desc}\n本命:${A.ben?A.ben.cn+'('+A.benAff+'%)':'—'} · 每100人约${A.share}人同派\n测你的 → aha.yishujia.art`);
-  loadJourney();
+  loadJourney();loadTrailPreview();
 }
 // —— 我的收藏 ——
 function vCollections(b){
@@ -453,14 +587,7 @@ function vCollections(b){
     items=(st.collections||[]).map(f=>{const s=(f||'').trim();const u=s.startsWith('http')?s:(s.startsWith('/')?s:(/^\d+$/.test(s)?'':'/'+s));return {thumb:u,full:u,broken:!u};});
   }
   items=(items||[]).filter(x=>x&&!x.broken&&x.thumb);
-  const isGen=i=>/_generated/.test((i.raw||'')+'');
-  const gen=items.filter(isGen), rest=items.filter(i=>!isGen(i));
-  const card=i=>`<div class="gc" data-raw="${esc((i.raw||i.work_id||'')+'')}"><button class="uncol" title="取消收藏">×</button><img loading="lazy" decoding="async" src="${i.thumb}" onerror="this.onerror=null;this.src=PLACE" ${i.work_id?`onclick="location.href='work.html?id=${i.work_id}'"`:''}>${i.title?`<div class="cb"><div class="ct">${esc(i.title)}</div><div class="ca"><span>${esc(i.artist||'佚名')}</span></div></div>`:''}</div>`;
-  const grid=arr=>`<div class="gal">${arr.slice(0,120).map(card).join('')}</div>`;
-  let blocks='';
-  if(gen.length)blocks+=`<div class="sec-h" style="margin-top:var(--s3)"><span class="t">竞技场 · 生成图收藏</span><span class="n">${gen.length}</span><span class="d">在<a href="arena.html">美学竞技场</a>对决时收的图</span></div>${grid(gen)}`;
-  if(rest.length)blocks+=`<div class="sec-h" style="margin-top:${gen.length?'var(--s5)':'var(--s3)'}"><span class="t">名画收藏</span><span class="n">${rest.length}</span></div>${grid(rest)}`;
-  b.innerHTML=items.length?`<div class="card-note" style="margin-bottom:var(--s2)">${items.length} 件收藏 · 悬停卡片可<b>取消收藏</b>,或<button class="btn pill" id="cToEx">把它们存成一个展 →</button></div>${blocks}`:'<div class="empty">还没有收藏。在<a href="art.html">展厅</a>收藏喜欢的画,或去<a href="arena.html">美学竞技场</a>对决时收图。</div>';
+  b.innerHTML=items.length?`<div class="card-note" style="margin-bottom:var(--s2)">${items.length} 件收藏 · 悬停卡片可<b>取消收藏</b>,或<button class="btn pill" id="cToEx">把它们存成一个展 →</button></div><div class="gal" id="colGal">${items.slice(0,120).map(i=>`<div class="gc" data-raw="${esc((i.raw||i.work_id||'')+'')}"><button class="uncol" title="取消收藏">×</button><img loading="lazy" src="${i.thumb}" onerror="this.onerror=null;this.src=PLACE" ${i.work_id?`onclick="location.href='work.html?id=${i.work_id}'"`:''}>${i.title?`<div class="cb"><div class="ct">${esc(i.title)}</div><div class="ca"><span>${esc(i.artist||'佚名')}</span></div></div>`:''}</div>`).join('')}</div>`:'<div class="empty">还没有收藏。在<a href="art.html">展厅</a>点 ❤ 收藏喜欢的画。</div>';
   b.querySelectorAll('.uncol').forEach(btn=>btn.onclick=async e=>{e.stopPropagation();const card=btn.closest('.gc'),raw=card.dataset.raw;
     btn.disabled=true;await jpost('me/collect',{uid:WHO.uid,work_id:raw,on:false}).catch(()=>{});
     if(WHO.state){WHO.state.collections=(WHO.state.collections||[]).filter(x=>(x+'')!==raw);if(Array.isArray(WHO.state.collections_view))WHO.state.collections_view=WHO.state.collections_view.filter(x=>((x.raw||x.work_id)+'')!==raw);}
@@ -498,7 +625,7 @@ function exCard(e){return `<div class="card ex-card" data-id="${esc(e.id)}"><div
 async function vGen(b){
   b.innerHTML='<div class="skel" style="height:150px"></div>';
   const d=await jget('me/gen').catch(()=>({items:[]}));const it=d.items||[];
-  b.innerHTML=it.length?`<div class="card-note">你在<a href="kg-compile-v2.html">意图编译器</a>里生成并保存的图,连同结构化数据。</div><div class="gal">${it.map(i=>`<div class="gc" onclick="window.open('${i.file}','_blank')"><img loading="lazy" decoding="async" src="${i.file}" onerror="this.onerror=null;this.src=PLACE"><div class="cb"><div class="ct">${esc(i.style_cn||i.query||'生成图')}</div><div class="ca"><span>${esc(i.model_label||'')}</span><span>${(i.ts||'').slice(5,10)}</span></div></div></div>`).join('')}</div>`:'<div class="empty">还没有创作。去<a href="kg-compile-v2.html">意图编译器</a>输入灵感生成第一幅。</div>';
+  b.innerHTML=it.length?`<div class="card-note">你在<a href="kg-compile-v2.html">意图编译器</a>里生成并保存的图,连同结构化数据。</div><div class="gal">${it.map(i=>`<div class="gc" onclick="window.open('${i.file}','_blank')"><img loading="lazy" src="${i.file}" onerror="this.onerror=null;this.src=PLACE"><div class="cb"><div class="ct">${esc(i.style_cn||i.query||'生成图')}</div><div class="ca"><span>${esc(i.model_label||'')}</span><span>${(i.ts||'').slice(5,10)}</span></div></div></div>`).join('')}</div>`:'<div class="empty">还没有创作。去<a href="kg-compile-v2.html">意图编译器</a>输入灵感生成第一幅。</div>';
 }
 // —— 为你推荐 ——
 async function vForyou(b){
@@ -587,7 +714,7 @@ function renderAuth(){
     {s:'corot/3',x:4,y:58,w:198},{s:'degas/2',x:37,y:5,w:150},{s:'shenzhou/3',x:58,y:71,w:236},
     {s:'wuzhen/0',x:23,y:77,w:150},{s:'pissarro/2',x:89,y:28,w:158},{s:'fragonard/2',x:45,y:80,w:158},
     {s:'delacroix/2',x:29,y:36,w:178},{s:'watteau/0',x:66,y:41,w:150},{s:'renbonian/0',x:13,y:30,w:140}];
-  const arts=ART.map(a=>`<img class="art" src="/img/artists/${a.s}.jpg" loading="lazy" decoding="async" style="left:${a.x}%;top:${a.y}%;width:${a.w}px" onerror="this.style.display='none'">`).join('');
+  const arts=ART.map(a=>`<img class="art" src="/img/artists/${a.s}.jpg" loading="lazy" style="left:${a.x}%;top:${a.y}%;width:${a.w}px" onerror="this.style.display='none'">`).join('');
   const lan=`<svg class="lan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2h4M11 2v2.4M13 2v2.4"/><path d="M7.5 8a4.5 4.5 0 0 1 9 0v8a2 2 0 0 1-2 2h-5a2 2 0 0 1-2-2Z"/><path d="M12 18.5v2.5"/></svg>`;
   document.getElementById('app').innerHTML=`<div class="lantern" id="lantern">${arts}
     <div class="halo"></div><div class="veil"></div>
@@ -622,4 +749,18 @@ function renderAuth(){
 }
 load();
 </script>
+<style>
+#plb{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(28,24,18,.74);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+#plb.on{display:flex}
+#pbox{max-width:430px;width:100%;max-height:94vh;overflow:auto;background:var(--paper,#f4f1ea);border-radius:16px;box-shadow:0 24px 70px -20px rgba(20,14,6,.7);padding:14px;text-align:center}
+#pbox img{width:100%;border-radius:10px;display:block}
+#pbox .ph{font-size:13px;color:var(--ink-soft,#6a6256);margin:12px 4px;line-height:1.6}
+#pbox .pacts{display:flex;gap:10px;justify-content:center;margin:4px 0 6px}
+#pbox .pacts a,#pbox .pacts .gh{flex:1;max-width:160px;padding:11px 0;border-radius:10px;font-size:14px;text-decoration:none;cursor:pointer;border:1px solid var(--accent,#b0673a);background:var(--accent,#b0673a);color:#fff;text-align:center}
+#pbox .pacts .gh{background:transparent;color:var(--accent,#b0673a)}
+#pbox .ptabs{display:flex;gap:8px;justify-content:center;margin:2px 0 12px}
+#pbox .pchip{padding:8px 16px;border-radius:999px;font-size:13px;cursor:pointer;border:1px solid var(--line,#e0d8c8);background:var(--paper-2,#ece4d4);color:var(--ink-soft,#6a6256);transition:all .15s}
+#pbox .pchip.on{background:var(--accent,#b0673a);color:#fff;border-color:var(--accent,#b0673a)}
+</style>
+<div id="plb" onclick="if(event.target.id==='plb')this.classList.remove('on')"><div id="pbox"></div></div>
 </body></html>

@@ -1,8 +1,9 @@
 <!doctype html>
 <html lang="zh-CN"><head>
+<script src="/js/imgguard.js"></script>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>原型 · 色谱长河 · aha</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root{--serif:"Noto Serif SC",serif;--sans:"Noto Sans SC",system-ui,sans-serif;--mono:"JetBrains Mono",monospace}
   *{box-sizing:border-box;margin:0;padding:0}
@@ -51,8 +52,8 @@
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
 function mTitle(t){if(!t)return '无题';t=String(t).replace(/\.(jpe?g|png|webp|gif|tiff?|bmp|jfif)$/i,'').replace(/[_]+/g,' ').trim();return t||'无题';}
 function imgT(w,px){const f=(w&&w.file)||'';px=px||300;
-  if(/myqcloud\.com/i.test(f))return f+'?imageMogr2/thumbnail/'+px+'x/format/webp/quality/82';
-  if(/(^|\/)img\/[^?]*\.(jpe?g|png)$/i.test(f))return f.replace(/\.(jpe?g|png)$/i,'.t720.webp');
+  if(/myqcloud\.com/i.test(f))return f+'?imageMogr2/thumbnail/'+px+'x/quality/82';
+  if(/(^|\/)img\/[^?]*\.(jpe?g|png)$/i.test(f))return f+'?imageMogr2/thumbnail/'+px+'x/quality/82';
   return (w&&w.thumb)||f;}
 function hexOf(c){if(c&&c.hex)return c.hex;if(c&&typeof c.h==='number')return 'hsl('+c.h+','+Math.round((c.s||.4)*70)+'%,'+Math.round((c.v||.5)*60+18)+'%)';return '#8a8170';}
 const HUEN=[[0,'红'],[35,'橙'],[60,'黄'],[110,'绿'],[175,'青'],[225,'蓝'],[280,'紫'],[330,'品红']];
@@ -65,14 +66,15 @@ Promise.all([
    W.forEach(w=>{const c=COL[w.work_id];if(c)w.color=c;});          // 服务端预算的主色
    W=W.filter(w=>w.color&&typeof w.color.h==='number');
    W.sort((a,b)=>a.color.h-b.color.h);
-   if(W.length>700)W=W.filter((_,i)=>i%Math.ceil(W.length/700)===0);
+   const CAP=innerWidth<600?320:460;   // 少而精,加载更快(沿色相均匀抽样,谱系不断)
+   if(W.length>CAP)W=W.filter((_,i)=>i%Math.ceil(W.length/CAP)===0);
    build(W);
  }).catch(e=>{document.getElementById('loading').textContent='需服务器:'+e;});
 
 let FIELD_W=0;
 function build(W){
-  const field=document.getElementById('field');const H=innerHeight;
-  const PER=190; FIELD_W=Math.max(innerWidth, 360*PER/40 + 600); // 色相 0–360 铺开
+  const field=document.getElementById('field');const H=innerHeight;const MOB=innerWidth<600;
+  const PER=MOB?72:120; FIELD_W=Math.max(innerWidth, 360*PER/40 + (MOB?280:600)); // 色相铺开,移动端更紧凑=更密
   const X=h=>120+(h/360)*(FIELD_W-360);
   // 衬底光谱
   const spec=document.createElement('div');spec.className='spectrum';
@@ -80,17 +82,18 @@ function build(W){
   spec.style.background='linear-gradient(90deg,'+Array.from({length:13},(_, i)=>`hsl(${i*30},45%,42%)`).join(',')+')';
   field.appendChild(spec);
   let html='';
-  W.forEach((w,i)=>{const c=w.color;const sz=Math.round(78+ (c.v||.5)*54);
-    const x=X(c.h)+(((i*2654435761)>>>0)%80-40);
-    const y=H*0.18+(1-(c.v||.5))*H*0.5 + Math.sin(c.h*0.13+i)*26;
-    html+=`<div class="pa" style="left:${x}px;top:${Math.max(60,Math.min(H-150,y))}px;width:${sz}px" onclick="location.href='art.html?w=${encodeURIComponent(w.file)}'">
-      <div class="fr" style="background:${hexOf(c)}"><img loading="lazy" decoding="async" src="${imgT(w,260)}"></div>
+  W.forEach((w,i)=>{const c=w.color;const sz=Math.round((MOB?50:78)+ (c.v||.5)*(MOB?40:54));
+    const x=X(c.h)+(((i*2654435761)>>>0)%(MOB?52:80)-(MOB?26:40));
+    const y=H*0.15+(1-(c.v||.5))*H*0.54 + Math.sin(c.h*0.13+i)*(MOB?20:26);
+    html+=`<div class="pa" style="left:${x}px;top:${Math.max(52,Math.min(H-120,y))}px;width:${sz}px" onclick="location.href='art.html?w=${encodeURIComponent(w.file)}'">
+      <div class="fr" style="background:${hexOf(c)}"><img loading="lazy" decoding="async" src="${imgT(w,190)}"></div>
       <div class="cap">${esc(mTitle(w.title))}</div></div>`;});
   field.insertAdjacentHTML('beforeend',html);
   field.style.width=FIELD_W+'px';
-  document.getElementById('loading').remove();
-  // 起点漂到红橙一带
-  river.scrollLeft=FIELD_W*0.04;
+  const _ld=document.getElementById('loading');if(_ld)_ld.remove();
+  // 纯红/纯紫很少,别停在空荡的最左——起点漂到"画最多"的暖色一带(约 28 百分位 hue)
+  const sh=W.length?W[Math.floor(W.length*0.28)].color.h:30;
+  river.scrollLeft=Math.max(0, X(sh)-innerWidth/2);
   updateRuler();
 }
 const river=document.getElementById('river');

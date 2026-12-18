@@ -11,7 +11,7 @@ aha 把整部美术史结构化成一个**坐标系**:每幅画、每位艺术�
 
 ```
 aha-art/
-  web/         前端 —— 90+ 静态页面 + 数据 + 样式
+  web/         前端 —— 静态页面 + 数据 + 样式
     *.html       体验页(逛法)与知识图谱页(kg-*)
     data/        知识图谱 JSON(艺术家/作品/谱系/向量)
     js/ css/     脚本与样式
@@ -49,19 +49,23 @@ python3 -m http.server 8080
 - [`docs/PERSON-MODEL.md`](docs/PERSON-MODEL.md) — 人端数据模型 `N(μ,Σ)`
 - [`docs/ARCHITECTURE-standalone.md`](docs/ARCHITECTURE-standalone.md) — **独立化蓝图**(Postgres + pgvector + FastAPI + COS)
 
-## 部署
+## 生产代码与本地预览
 
-**现状(静态)**:任意静态托管即可。
-- 推荐 **Cloudflare Pages**:连本仓自动部署,自带全球 CDN + 免费 HTTPS,绑 `aha.art`。
-- 或自有服务器:nginx 指向 `web/` + certbot 签证书。
-- 图片:`web/img/` 不进 git,生产从 **COS + CDN** 提供。
+2026-12-18 从正在运行的 AHA 同步页面、静态依赖、目录读取适配器和用户及生成服务。生产首页为 `web/museum.html`，静态预览仅能验证无需后端的页面。
 
-**目标(后端)**:见 `docs/ARCHITECTURE-standalone.md` —— Postgres(知识图谱)+ pgvector(审美向量,召回即 SQL)+ FastAPI(把推荐大脑搬到服务端)。
+- `pipeline/catalog_api.py` 提供原有目录与管理接口。`ops/catalog/backend/release_app.py` 在原 FastAPI 应用上注册 14 条读取接口。
+- `pipeline/ark_gen_server.py` 对应线上实际运行的用户、策展、生成、作品解读和语音服务。它与 `pipeline/_profile_aha.py` 共用审美档案逻辑。
+- `serve.py` 与 `backend/remote_read.py` 供隔离的只读预览使用。生产接入方式和外部依赖见 [运行说明](ops/README.md)。
 
----
+## 本地核验
 
-*aha 是一个独立产品。核心论点:美可以被结构化、被定位、被生成——而每个人,都是这空间里独一无二的一个点。*
+在仓库根目录执行以下离线检查。
 
-## 性能优化候选
+```sh
+node --test tests/*.cjs
+python3 -m unittest discover -s tests -p '*_test.py'
+python3 scripts/check_frontend.py
+python3 scripts/performance_gate.py
+```
 
-本轮优化与验收见 [性能预览说明](docs/performance-preview.md) 和 [第三批验收](docs/batch-3-verification.md)。新增读取接口仍需接入正式后端，不能直接发布前端或把 SSH 预览适配器用于生产。
+历史性能验证见 [性能预览说明](docs/performance-preview.md) 和 [第三批验收](docs/batch-3-verification.md)。

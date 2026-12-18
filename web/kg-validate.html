@@ -1,8 +1,9 @@
 <!doctype html>
 <html lang="zh-CN"><head>
+<script src="/js/imgguard.js"></script>
 <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
 <title>aha · 生成链 · 可证伪验证</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
 <style>
   :root{--paper:#f4f1ea;--paper-2:#ece7db;--ink:#1d1b18;--ink-soft:#4b463e;--ink-mute:#857d6f;--ink-faint:#a89f8f;--line:#ddd5c6;--accent:#b0673a;--accent-soft:#f0e4d8;--green:#5a7d6f;--red:#a8443a;--gold:#c98a1a;--serif:"Noto Serif SC",serif;--sans:"Noto Sans SC",system-ui,sans-serif;--mono:"JetBrains Mono",monospace}
   *{box-sizing:border-box;margin:0;padding:0}
@@ -51,14 +52,14 @@
   .home-fab{position:fixed;left:14px;bottom:14px;z-index:9999;display:inline-flex;align-items:center;gap:6px;font-family:var(--mono);font-size:12px;text-decoration:none;color:var(--ink);background:rgba(255,255,255,.9);border:1px solid rgba(0,0,0,.12);border-radius:999px;padding:8px 13px;box-shadow:0 4px 14px rgba(0,0,0,.2)}
 </style>
 </head><body>
-<a class="home-fab" href="museum.html" title="返回首页"><i data-ic="home"></i> 首页</a>
+<a class="home-fab" href="home.html" title="返回首页">🏠 首页</a>
 <div class="wrap">
   <div class="kick">aha · 知识图谱 V3 · 经得起推敲</div>
   <h1>生成链 · 可证伪验证</h1>
   <p class="lead">世界观层已自检过(<a href="kg-worldview-science.html" style="color:var(--accent)">科学性自检</a>)。这一页把追问推到整条链:<b>风格的坐标,能预测画面被像素测到的样子吗?</b> 用 <b id="n">…</b> 件作品的<b>实测色彩/情绪</b>正面检验,并<b>如实分级</b>——哪段成立、哪段还不成立。<b>⑤ 是拱顶石</b>:成立的"技法→情绪"那条,到底<b>投了多少</b>?把情绪方差<b>按层问责</b>——技法 ~20%,余下 ~80% 漏给语义与动机。</p>
-  <div class="breadcrumb"><a style="color:var(--accent);text-decoration:none" href="museum.html"><i data-ic="home"></i> 首页</a> › <a style="color:var(--accent);text-decoration:none" href="kg-v2.html"><i data-ic="compass"></i> 艺术图谱</a> › <a style="color:var(--accent);text-decoration:none" href="kg-v2.html#g-apply">应用·工具</a> › <b style="color:var(--ink-soft)">链路验证</b></div>
+  <div class="breadcrumb"><a style="color:var(--accent);text-decoration:none" href="home.html">🏠 首页</a> › <a style="color:var(--accent);text-decoration:none" href="kg-v2.html">🧭 艺术图谱</a> › <a style="color:var(--accent);text-decoration:none" href="kg-v2.html#g-apply">应用·工具</a> › <b style="color:var(--ink-soft)">链路验证</b></div>
 
-  <div class="caveat"><i data-ic="warn"></i> <b>前提</b>:样本=语料里挂了作品的 <b id="ns">…</b> 个风格 × 其 <b id="n2">…</b> 件作品;风格向量为本系统编码,而<b>颜色/情绪是从像素实测的</b>(独立于编码)。所以这是一次<b>真·跨来源</b>的检验——但样本偏小、偏西方,结论按强度诚实标注。</div>
+  <div class="caveat">⚠️ <b>前提</b>:样本=语料里挂了作品的 <b id="ns">…</b> 个风格 × 其 <b id="n2">…</b> 件作品;风格向量为本系统编码,而<b>颜色/情绪是从像素实测的</b>(独立于编码)。所以这是一次<b>真·跨来源</b>的检验——但样本偏小、偏西方,结论按强度诚实标注。</div>
 
   <div class="sec">
     <div class="sec-h">① 链条末端:感知效应可由像素测吗?<span style="font-family:var(--mono);font-size:11px;color:var(--green);margin-left:8px">作品层</span></div>
@@ -88,7 +89,7 @@
       <span class="arrow">→</span>
       <div class="cn" style="background:var(--green)">位置→画面<span class="s">中等 ✓ · 再现-表现轴</span></div>
       <span class="arrow">→</span>
-      <div class="cn" style="background:#9a6a62">饱和=情绪<span class="s"><i data-ic="close"></i> 循环 · 已撤</span></div>
+      <div class="cn" style="background:#9a6a62">饱和=情绪<span class="s">✗ 循环 · 已撤</span></div>
       <span class="arrow">→</span>
       <div class="cn" style="background:var(--gold)">技法→情绪<span class="s">~20% · 部分投影(见 ⑤)</span></div>
       <span class="arrow">→</span>
@@ -170,7 +171,7 @@ fetch('data/kg_xlayer.json').then(r=>r.json()).then(D=>{
   // 奇点卡
   document.getElementById('sings').innerHTML=D.singularities.map(s=>{
     const artist=(s.artist||'').replace(/\(.*?\)/,'').trim();
-    return `<div class="sing"><img src="img/${s.slug}.jpg" loading="lazy" decoding="async" alt=""/><div class="sb">`+
+    return `<div class="sing"><img src="img/${s.slug}.jpg" loading="lazy" alt=""/><div class="sb">`+
       `<div class="st">${artist||s.title}<span class="an">${s.anchor}</span></div>`+
       `<div class="sg">技法预测唤起 <b>${s.pred.arousal}</b> → 实际 <b>${s.labeled.arousal}</b> · 残差 ${s.resid}</div>`+
       `<div class="sr"><b>语义在扛:</b>${s.ch_subject||s.voiceover}</div></div></div>`;}).join('');
@@ -178,5 +179,4 @@ fetch('data/kg_xlayer.json').then(r=>r.json()).then(D=>{
   document.getElementById('vX').innerHTML=`<b>诚实判定:情绪是"部分投影"。</b>技法能解释约 <b>${langPct}%</b> 的情绪方位(非零、可复现=真投影),但<b>大头(~${residPct}%)漏给了语义与动机</b>。残差最大的几幅(德拉克洛瓦《暴风雨中沉睡的基督》、戈雅《战争的灾难》)无一例外:<b>张力来自题材叙事,不在笔触里</b>。这不是失败——<b>它精确量出了"情绪能被画面投射多少、又有多少必须靠'为什么画'来补"</b>,正是这套图谱该有的诚实刻度。`;
 }).catch(e=>{document.getElementById('ladNote').innerHTML='<span style="color:var(--ink-faint)">需服务器加载 kg_xlayer.json</span>';});
 </script>
-<script src="js/aha-icons.js"></script>
 </body></html>

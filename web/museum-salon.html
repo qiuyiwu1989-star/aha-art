@@ -1,8 +1,9 @@
 <!doctype html>
 <html lang="zh-CN"><head>
+<script src="/js/imgguard.js"></script>
 <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
 <title>人类美术馆 · 沙龙墙</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
 <style>
   :root{--wall:#ddd4c2;--wall2:#d2c8b3;--ink:#2a2620;--ink-soft:#5c554a;--ink-mute:#8a8170;--mat:#f3eee2;--frame:#2c2620;--gold:#b0673a;--serif:"Noto Serif SC",serif;--sans:"Noto Sans SC",system-ui,sans-serif;--mono:"JetBrains Mono",monospace}
   *{box-sizing:border-box;margin:0;padding:0}
@@ -47,8 +48,8 @@
 <div class="intro">一面无尽的沙龙墙——画作错落挂置,悬停见铭牌,点开走近。滚动到底,墙自会延伸。</div>
 <div class="wall" id="wall"></div>
 <div class="sentinel" id="sentinel"></div>
-<div class="lb" id="lb"><span class="x" onclick="closeLb()"><i data-ic="close"></i></span><div class="box" id="lbbox"></div></div>
-<a class="home-fab" href="museum.html"><i data-ic="museum"></i> 美术馆入口</a>
+<div class="lb" id="lb"><span class="x" onclick="closeLb()">✕</span><div class="box" id="lbbox"></div></div>
+<a class="home-fab" href="museum.html">🏛️ 美术馆入口</a>
 <script>
 const MODES=[['museum-salon.html','沙龙墙'],['museum-corridor.html','无限长廊'],['museum-halls.html','展厅之馆'],['museum-floor.html','馆即平面']];
 const mc=document.getElementById('modes');MODES.forEach(([h,n])=>{const a=document.createElement('a');a.href=h;a.textContent=n;if(location.pathname.endsWith(h))a.className='on';mc.appendChild(a);});
@@ -56,7 +57,7 @@ let WORKS=[],i=0;
 const wall=document.getElementById('wall');
 function card(w){
   const el=document.createElement('div');el.className='art';
-  el.innerHTML=`<div class="frame"><img loading="lazy" decoding="async" src="${w.file}" alt=""></div><div class="plate"><div class="t">${esc(w.title||'无题')}</div><div class="m">${esc(w.artist)}${w.year?' · '+esc(w.year):''}</div></div>`;
+  el.innerHTML=`<div class="frame"><img loading="lazy" src="${w.file}" alt=""></div><div class="plate"><div class="t">${esc(w.title||'无题')}</div><div class="m">${esc(w.artist)}${w.year?' · '+esc(w.year):''}</div></div>`;
   el.onclick=()=>openLb(w);return el;
 }
 function esc(s){return (s==null?'':String(s)).replace(/[&<>]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[m]));}
@@ -73,5 +74,4 @@ fetch('data/gallery_works.json').then(r=>r.json()).then(d=>{
   new IntersectionObserver(es=>{if(es[0].isIntersecting)batch(24);}).observe(document.getElementById('sentinel'));
 }).catch(e=>{wall.innerHTML='<div style="text-align:center;color:#8a8170;padding:40px">需服务器加载:'+e+'</div>';});
 </script>
-<script src="js/aha-icons.js"></script>
 </body></html>

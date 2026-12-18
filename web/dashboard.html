@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="zh">
 <head>
+<script src="js/aha-request.js"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>aha 资产后台 · Dashboard</title>
@@ -183,7 +184,7 @@ function showMod(m){if(MODS.indexOf(m)<0)m='cos';
 document.querySelectorAll('.navi[data-m]').forEach(a=>a.onclick=e=>{e.preventDefault();
   if(location.hash.slice(1)===a.dataset.m)showMod(a.dataset.m);else location.hash=a.dataset.m;});
 addEventListener('hashchange',()=>showMod(decodeURIComponent(location.hash.slice(1))));
-showMod(decodeURIComponent(location.hash.slice(1))||'cos');
+addEventListener('DOMContentLoaded',()=>showMod(decodeURIComponent(location.hash.slice(1))||'cos'),{once:true});
 async function load(){
   const d=await (await fetch(API+'stats')).json();
   const t=d.totals,g=d.gating;
@@ -895,8 +896,8 @@ async function loadFrame(append=false){
  const version=++FRAME_VERSION;FRAME_BUSY=true;
  const p=new URLSearchParams({limit:40,q:FQ});if(FREVIEW)p.set('review','1');if(FHUMAN)p.set('filter','human');if(append&&FRAME_CURSOR)p.set('cursor',FRAME_CURSOR);
  try{const [d,styles]=await Promise.all([
- fetch('/cat/frame-catalog?'+p).then(r=>{if(!r.ok)throw Error('读取失败');return r.json();}),
- Promise.all([fetch('/api/frame_styles').then(r=>{if(!r.ok)throw Error();return r.json();}),AHAFrames.loadStyles(),AHAFrames.loadCanonical()])]);
+ AHARequest.get('/cat/frame-catalog?'+p,{timeout:20000}),
+ Promise.all([AHARequest.get('api/frame_styles'),AHAFrames.loadStyles(),AHAFrames.loadCanonical()])]);
  if(version!==FRAME_VERSION)return;FRAME_DATA=d;if(d.pagination_reset)append=false;FCANON=append?Object.assign({},FCANON,d.canonical||{}):d.canonical||{};FWORKS=append?FWORKS.concat(d.items||[]):d.items||[];FRAME_CURSOR=d.has_more?d.next_cursor:null;FSTYLES=styles[0].styles||[];renderFRM();
  }catch(e){if(version===FRAME_VERSION){const wrap=document.getElementById('frmwrap');const error=document.createElement('div');error.textContent='画框数据加载失败，点击重试';error.style.cursor='pointer';error.onclick=()=>{error.remove();loadFrame(append);};wrap.prepend(error);}}
  finally{if(version===FRAME_VERSION){FRAME_BUSY=false;const more=document.getElementById('frmMore');if(more)more.disabled=false;}}

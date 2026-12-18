@@ -1,8 +1,9 @@
 <!doctype html>
 <html lang="zh-CN"><head>
+<script src="/js/imgguard.js"></script>
 <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
 <title>aha · 艺术家页面 · 第一性原理架构 V3</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
 <style>
   :root{--paper:#f4f1ea;--paper-2:#ece7db;--ink:#1d1b18;--ink-soft:#4b463e;--ink-mute:#857d6f;--ink-faint:#a89f8f;--line:#ddd5c6;--accent:#b0673a;--accent-soft:#f0e4d8;--green:#5a7d6f;--red:#a8443a;--blue:#5b7596;--gold:#c98a1a;--serif:"Noto Serif SC",serif;--sans:"Noto Sans SC",system-ui,sans-serif;--mono:"JetBrains Mono",monospace}
   *{box-sizing:border-box;margin:0;padding:0}
@@ -91,12 +92,12 @@
   .home-fab:hover{color:var(--accent)}
 </style>
 </head><body>
-<a class="home-fab" href="museum.html" title="返回首页"><i data-ic="home"></i> 首页</a>
+<a class="home-fab" href="home.html" title="返回首页">🏠 首页</a>
 <div class="wrap">
   <div class="kick">aha · 知识图谱 V3 · 艺术家页面架构(第一性原理)</div>
   <h1>艺术家是什么 —— 链上的一片点云</h1>
   <p class="lead">旧框架把艺术家当成「<b>风格类下的一个条目</b>」,套一个 4 轴向量、10 段并列。但 V3 已证明:风格不是类、是<b>涌现的区</b>;那两条多余的轴也被下放了。这一页从公理重推:艺术家就是<b>作者</b>那一方 —— 一个在生成链上持续产出作品的人格源,他的作品在世界观平面上铺成一片<b>有重心、有离散、会漂移</b>的点云。</p>
-  <div class="breadcrumb"><a style="color:var(--accent);text-decoration:none" href="museum.html"><i data-ic="home"></i> 首页</a> › <a style="color:var(--accent);text-decoration:none" href="kg-v2.html"><i data-ic="compass"></i> 艺术图谱</a> › <a style="color:var(--accent);text-decoration:none" href="kg-v2.html#g-artist">实例·艺术家</a> › <b style="color:var(--ink-soft)">艺术家标准</b></div>
+  <div class="breadcrumb"><a style="color:var(--accent);text-decoration:none" href="home.html">🏠 首页</a> › <a style="color:var(--accent);text-decoration:none" href="kg-v2.html">🧭 艺术图谱</a> › <a style="color:var(--accent);text-decoration:none" href="kg-v2.html#g-artist">实例·艺术家</a> › <b style="color:var(--ink-soft)">艺术家标准</b></div>
 
   <!-- 公理 -->
   <div class="sec">
@@ -194,7 +195,7 @@
         <tr><td class="kk">新增维度</td><td class="old">—</td><td class="new"><b>轨迹</b>(生涯漂移)· <b>代表作=点云</b> · <b>感知效应</b>(VAD,可测)</td></tr>
       </tbody>
     </table>
-    <span class="pill"><i data-ic="check"></i> 艺术家 = 链上的会动的点云 · 从风格降下的 31 画家(倪瓒/董其昌/齐白石…)均按此架构落地</span>
+    <span class="pill">✅ 艺术家 = 链上的会动的点云 · 从风格降下的 31 画家(倪瓒/董其昌/齐白石…)均按此架构落地</span>
   </div>
 
   <!-- 范本 -->
@@ -235,7 +236,7 @@
       </tbody>
     </table>
     <div class="sec-d" style="margin-top:14px"><b>升级清单(派生 → 深度)</b>:① 查实 born/death/nationality;② 写 bio(成因式);③ 定个人重心 wv.x/y(带符号偏移)+ spread;④ 给 2–3 点 trajectory;⑤ 列 3–4 件 works 并定坐标;⑥ 打 7 极 lang + VAD;⑦ 引一句 quote、写 meaning;⑧ 删 <code>_stub</code>、roster 标 authored。<b>质量底线</b>:坐标须能自圆其说(读法成立)、works 为真迹、quote 为信而有据。schema 范本见 <a href="kg-artist.html?id=ARTIST.monet" style="color:var(--accent)">莫奈</a> / <a href="kg-artist.html?id=ARTIST.repin" style="color:var(--accent)">列宾</a>。</div>
-    <span class="pill"><i data-ic="clipboard"></i> 慢车道:每批 8–10 位、优先 ≥2 风格的核心;当前深度 49 / 276</span>
+    <span class="pill">📋 慢车道:每批 8–10 位、优先 ≥2 风格的核心;当前深度 49 / 276</span>
   </div>
 
   <a class="back" href="kg-v2.html">← 返回 艺术图谱</a>
@@ -324,5 +325,4 @@ Promise.all([
     lg.appendChild($(`<div class="lgi"><span class="dt" style="background:${s.col}"></span><a href="kg-artist.html?id=${s.a.id}">${s.a.cn}</a><span class="mo" style="background:${mc}">${m}</span><span style="color:var(--ink-faint);font-size:10.5px">${(s.a.wv||{}).region_cn||''}</span></div>`));});
 }).catch(e=>{document.getElementById('groups').innerHTML='加载失败:'+e;});
 </script>
-<script src="js/aha-icons.js"></script>
 </body></html>

@@ -1,0 +1,32 @@
+<!doctype html><html lang="zh-CN"><head>
+<script src="/js/imgguard.js"></script>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+<title>离线 · 人类美术馆</title>
+<meta name="theme-color" content="#b0673a"/>
+<style>
+  :root{--gold:#b0673a;--ink:#2a2620;--mute:#8a8170;--wall:#ddd4c2;--mat:#f3eee2}
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;
+    background:radial-gradient(120% 120% at 50% 0%,var(--mat),var(--wall));
+    font-family:"Noto Serif SC",serif;color:var(--ink);padding:28px}
+  .card{max-width:380px;text-align:center}
+  .logo{width:84px;height:84px;border-radius:22px;background:var(--gold);color:var(--mat);
+    display:flex;align-items:center;justify-content:center;font-size:38px;font-weight:700;
+    margin:0 auto 22px;box-shadow:0 18px 36px -18px rgba(40,30,15,.6)}
+  .logo b{color:var(--ink)}
+  h1{font-size:21px;margin:0 0 10px}
+  p{color:var(--mute);font-size:14px;line-height:1.7;margin:0 0 24px}
+  button{font-family:inherit;font-size:14px;color:var(--mat);background:var(--gold);
+    border:none;border-radius:999px;padding:11px 26px;cursor:pointer;
+    box-shadow:0 12px 24px -14px rgba(176,103,58,.9)}
+  button:active{transform:translateY(1px)}
+</style></head><body>
+  <div class="card">
+    <div class="logo">aha<b>.</b></div>
+    <h1>暂时离线了</h1>
+    <p>网络断开。已逛过的展厅仍可打开;<br/>恢复连接后,新的画作会重新流进来。</p>
+    <button onclick="location.reload()">重试连接</button>
+  </div>
+  <script>addEventListener('online',function(){location.reload();});</script>
+</body></html>

@@ -1438,5 +1438,419 @@
   "score": 2,
   "w": 290,
   "h": 400
+ },
+ "ARTIST.dali": {
+  "file": "img/portraits/dali.jpg",
+  "source": "WikiArt",
+  "title": "WikiArt 艺术家头像",
+  "by": "",
+  "score": 2,
+  "w": 313,
+  "h": 400
+ },
+ "ARTIST.miro": {
+  "file": "img/portraits/miro.jpg",
+  "source": "WikiArt",
+  "title": "WikiArt 艺术家头像",
+  "by": "",
+  "score": 2,
+  "w": 400,
+  "h": 369
+ },
+ "ARTIST.leger": {
+  "file": "img/portraits/leger.jpg",
+  "source": "WikiArt",
+  "title": "WikiArt 艺术家头像",
+  "by": "",
+  "score": 2,
+  "w": 276,
+  "h": 400
+ },
+ "ARTIST.hoch": {
+  "file": "img/portraits/hoch.jpg",
+  "source": "WikiArt",
+  "title": "WikiArt 艺术家头像",
+  "by": "",
+  "score": 2,
+  "w": 400,
+  "h": 309
+ },
+ "ARTIST.tapies": {
+  "file": "img/portraits/tapies.jpg",
+  "source": "WikiArt",
+  "title": "WikiArt 艺术家头像",
+  "by": "",
+  "score": 2,
+  "w": 274,
+  "h": 400
+ },
+ "ARTIST.giotto": {
+  "file": "img/portraits/giotto.jpg",
+  "source": "WikiArt",
+  "title": "WikiArt 艺术家头像",
+  "by": "",
+  "score": 2,
+  "w": 269,
+  "h": 400
+ },
+ "ARTIST.duccio": {
+  "file": "img/portraits/duccio.jpg",
+  "source": "WikiArt",
+  "title": "WikiArt 艺术家头像",
+  "by": "",
+  "score": 2,
+  "w": 271,
+  "h": 400
+ },
+ "ARTIST.xubeihong": {
+  "file": "img/portraits/xubeihong.jpg",
+  "source": "百度·未核验",
+  "title": "网络检索头像(参考)",
+  "by": "",
+  "score": 1,
+  "w": 500,
+  "h": 500
+ },
+ "ARTIST.badashanren": {
+  "file": "img/portraits/badashanren.jpg",
+  "source": "百度·未核验",
+  "title": "网络检索头像(参考)",
+  "by": "",
+  "score": 1,
+  "w": 500,
+  "h": 659
+ },
+ "ARTIST.fankuan": {
+  "file": "img/portraits/fankuan.jpg",
+  "source": "百度·未核验",
+  "title": "网络检索头像(参考)",
+  "by": "",
+  "score": 1,
+  "w": 500,
+  "h": 889
+ },
+ "ARTIST.qiuying": {
+  "file": "img/portraits/qiuying.jpg",
+  "source": "百度·未核验",
+  "title": "网络检索头像(参考)",
+  "by": "",
+  "score": 1,
+  "w": 500,
+  "h": 775
+ },
+ "ARTIST.huanggongwang": {
+  "file": "img/portraits/huanggongwang.jpg",
+  "source": "百度·未核验",
+  "title": "网络检索头像(参考)",
+  "by": "",
+  "score": 1,
+  "w": 808,
+  "h": 800
+ },
+ "ARTIST.wangmeng": {
+  "file": "img/portraits/wangmeng.jpg",
+  "source": "百度·未核验",
+  "title": "网络检索头像(参考)",
+  "by": "",
+  "score": 1,
+  "w": 353,
+  "h": 500
+ },
+ "ARTIST.wenzhengming": {
+  "file": "img/portraits/wenzhengming.jpg",
+  "source": "百度·未核验",
+  "title": "网络检索头像(参考)",
+  "by": "",
+  "score": 1,
+  "w": 743,
+  "h": 1285
+ },
+ "ARTIST.huangbinhong": {
+  "file": "img/portraits/huangbinhong.jpg",
+  "source": "百度·未核验",
+  "title": "网络检索头像(参考)",
+  "by": "",
+  "score": 1,
+  "w": 800,
+  "h": 1536
+ },
+ "ARTIST.wuchangshuo": {
+  "file": "img/portraits/wuchangshuo.jpg",
+  "source": "百度·未核验",
+  "title": "网络检索头像(参考)",
+  "by": "",
+  "score": 1,
+  "w": 800,
+  "h": 1539
+ },
+ "ARTIST.sushi": {
+  "file": "img/portraits/sushi.jpg",
+  "source": "百度·未核验",
+  "title": "网络检索头像(参考)",
+  "by": "",
+  "score": 1,
+  "w": 500,
+  "h": 1382
+ },
+ "ARTIST.dongqichang": {
+  "file": "img/portraits/dongqichang.jpg",
+  "source": "百度·未核验",
+  "title": "网络检索头像(参考)",
+  "by": "",
+  "score": 1,
+  "w": 800,
+  "h": 825
+ },
+ "ARTIST.gukaizhi": {
+  "file": "img/portraits/gukaizhi.jpg",
+  "source": "百度·未核验",
+  "title": "网络检索头像(参考)",
+  "by": "",
+  "score": 1,
+  "w": 500,
+  "h": 666
+ },
+ "ARTIST.ligonglin": {
+  "file": "img/portraits/ligonglin.jpg",
+  "source": "百度·未核验",
+  "title": "网络检索头像(参考)",
+  "by": "",
+  "score": 1,
+  "w": 500,
+  "h": 666
+ },
+ "ARTIST.renbonian": {
+  "file": "img/portraits/renbonian.jpg",
+  "source": "百度·未核验",
+  "title": "网络检索头像(参考)",
+  "by": "",
+  "score": 1,
+  "w": 760,
+  "h": 949
+ },
+ "ARTIST.likeran": {
+  "file": "img/portraits/likeran.jpg",
+  "source": "百度·未核验",
+  "title": "网络检索头像(参考)",
+  "by": "",
+  "score": 1,
+  "w": 500,
+  "h": 825
+ },
+ "ARTIST.zhengxie": {
+  "file": "img/portraits/zhengxie.jpg",
+  "source": "百度·未核验",
+  "title": "网络检索头像(参考)",
+  "by": "",
+  "score": 1,
+  "w": 500,
+  "h": 970
+ },
+ "ARTIST.dingguanpeng": {
+  "file": "img/portraits/dingguanpeng.jpg",
+  "source": "百度·未核验",
+  "title": "网络检索头像(参考)",
+  "by": "",
+  "score": 1,
+  "w": 800,
+  "h": 1067
+ },
+ "ARTIST.yufeian": {
+  "file": "img/portraits/yufeian.jpg",
+  "source": "百度·未核验",
+  "title": "网络检索头像(参考)",
+  "by": "",
+  "score": 1,
+  "w": 292,
+  "h": 414
+ },
+ "ARTIST.hejiaying": {
+  "file": "img/portraits/hejiaying.jpg",
+  "source": "百度·未核验",
+  "title": "网络检索头像(参考)",
+  "by": "",
+  "score": 1,
+  "w": 800,
+  "h": 1041
+ },
+ "ARTIST.fubaoshi": {
+  "file": "img/portraits/fubaoshi.jpg",
+  "source": "百度·未核验",
+  "title": "网络检索头像(参考)",
+  "by": "",
+  "score": 1,
+  "w": 500,
+  "h": 725
+ },
+ "ARTIST.pantianshou": {
+  "file": "img/portraits/pantianshou.jpg",
+  "source": "百度·未核验",
+  "title": "网络检索头像(参考)",
+  "by": "",
+  "score": 1,
+  "w": 500,
+  "h": 674
+ },
+ "ARTIST.riley": {
+  "file": "img/portraits/riley.jpg",
+  "source": "百度·未核验",
+  "title": "网络检索头像(参考)",
+  "by": "",
+  "score": 1,
+  "w": 664,
+  "h": 442
+ },
+ "ARTIST.jiangzhaohe": {
+  "file": "img/portraits/jiangzhaohe.jpg",
+  "source": "百度·未核验",
+  "title": "网络检索头像(参考)",
+  "by": "",
+  "score": 1,
+  "w": 332,
+  "h": 500
+ },
+ "ARTIST.guwenda": {
+  "file": "img/portraits/guwenda.jpg",
+  "source": "百度·未核验",
+  "title": "网络检索头像(参考)",
+  "by": "",
+  "score": 1,
+  "w": 500,
+  "h": 757
+ },
+ "ARTIST.zhangyu": {
+  "file": "img/portraits/zhangyu.jpg",
+  "source": "百度·未核验",
+  "title": "网络检索头像(参考)",
+  "by": "",
+  "score": 1,
+  "w": 800,
+  "h": 1163
+ },
+ "ARTIST.likuchan": {
+  "file": "img/portraits/likuchan.jpg",
+  "source": "百度·未核验",
+  "title": "网络检索头像(参考)",
+  "by": "",
+  "score": 1,
+  "w": 475,
+  "h": 594
+ },
+ "ARTIST.jiangcaiping": {
+  "file": "img/portraits/jiangcaiping.jpg",
+  "source": "百度·未核验",
+  "title": "网络检索头像(参考)",
+  "by": "",
+  "score": 1,
+  "w": 500,
+  "h": 501
+ },
+ "ARTIST.zaowuji": {
+  "file": "img/portraits/zaowuji.jpg",
+  "source": "百度·未核验",
+  "title": "网络检索头像(参考)",
+  "by": "",
+  "score": 1,
+  "w": 500,
+  "h": 937
+ },
+ "ARTIST.chudehchun": {
+  "file": "img/portraits/chudehchun.jpg",
+  "source": "百度·未核验",
+  "title": "网络检索头像(参考)",
+  "by": "",
+  "score": 1,
+  "w": 800,
+  "h": 1110
+ },
+ "ARTIST.munter": {
+  "file": "img/portraits/munter.jpg",
+  "source": "百度·未核验",
+  "title": "网络检索头像(参考)",
+  "by": "",
+  "score": 1,
+  "w": 300,
+  "h": 405
+ },
+ "ARTIST.tzara": {
+  "file": "img/portraits/tzara.jpg",
+  "source": "百度·未核验",
+  "title": "网络检索头像(参考)",
+  "by": "",
+  "score": 1,
+  "w": 500,
+  "h": 625
+ },
+ "ARTIST.kramskoi": {
+  "file": "img/portraits/kramskoi.jpg",
+  "source": "百度·未核验",
+  "title": "网络检索头像(参考)",
+  "by": "",
+  "score": 1,
+  "w": 500,
+  "h": 631
+ },
+ "ARTIST.masson": {
+  "file": "img/portraits/masson.jpg",
+  "source": "百度·未核验",
+  "title": "网络检索头像(参考)",
+  "by": "",
+  "score": 1,
+  "w": 500,
+  "h": 794
+ },
+ "ARTIST.dekooning": {
+  "file": "img/portraits/dekooning.jpg",
+  "source": "百度·未核验",
+  "title": "网络检索头像(参考)",
+  "by": "",
+  "score": 1,
+  "w": 500,
+  "h": 666
+ },
+ "ARTIST.arcangel": {
+  "file": "img/portraits/arcangel.jpg",
+  "source": "百度·未核验",
+  "title": "网络检索头像(参考)",
+  "by": "",
+  "score": 1,
+  "w": 500,
+  "h": 457
+ },
+ "ARTIST.beeple": {
+  "file": "img/portraits/beeple.jpg",
+  "source": "百度·未核验",
+  "title": "网络检索头像(参考)",
+  "by": "",
+  "score": 1,
+  "w": 800,
+  "h": 658
+ },
+ "ARTIST.zhangdaqian": {
+  "file": "img/portraits/zhangdaqian.jpg",
+  "source": "百度·未核验",
+  "title": "网络检索头像(参考)",
+  "by": "",
+  "score": 1,
+  "w": 500,
+  "h": 579
+ },
+ "ARTIST.liuguosong": {
+  "file": "img/portraits/liuguosong.jpg",
+  "source": "百度·未核验",
+  "title": "网络检索头像(参考)",
+  "by": "",
+  "score": 1,
+  "w": 447,
+  "h": 645
+ },
+ "ARTIST.huangzhou": {
+  "file": "img/portraits/huangzhou.jpg",
+  "source": "百度·未核验",
+  "title": "网络检索头像(参考)",
+  "by": "",
+  "score": 1,
+  "w": 500,
+  "h": 977
  }
 }

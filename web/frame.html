@@ -1,8 +1,9 @@
 <!doctype html>
 <html lang="zh"><head>
+<script src="/js/imgguard.js"></script>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
 <title>aha 相框 · 让美来找你</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
 html,body{height:100%;overflow:hidden;background:#16140f;font-family:"Noto Serif SC",serif;color:#e8e0d0;user-select:none}
@@ -59,19 +60,19 @@ body.full .art{max-width:100vw!important;max-height:100vh!important;width:auto;h
 <div class="plate" id="plate"><div class="t" id="pt"></div><div class="a" id="pa"></div></div>
 <div class="brand"><span><b>aha</b><span class="d">.</span> 相框</span><span class="lk" id="lk"></span></div>
 <div class="ring"><svg width="26" height="26"><circle class="bg" cx="13" cy="13" r="11"/><circle class="fg" id="ringfg" cx="13" cy="13" r="11"/></svg></div>
-<div class="heart" id="heart"><i data-ic="heart"></i></div>
-<div class="toast" id="toast"><i data-ic="heart"></i> 已收藏</div>
+<div class="heart" id="heart">❤</div>
+<div class="toast" id="toast">❤ 已收藏</div>
 <div class="mic" id="mic"><div class="dot">🎤</div><div id="micMain">在听… 说说此刻想看什么</div><div class="sub">如:安静的山水 · 明亮温暖 · 抽象一点 · 有力量的</div></div>
 <div class="hint" id="hint">双击收藏 · 下滑/✕ 不喜欢 · 长按说话松手识别 · 越看越懂你<br>单击进全屏 / 唤出控制</div>
 <div class="ctrl" id="ctrl">
   <div class="stations" id="stations"></div>
   <div class="cbtns">
-    <button class="love" id="cLove"><i data-ic="heart"></i> 收藏</button>
-    <button id="cDis"><i data-ic="close"></i> 少看这类</button>
+    <button class="love" id="cLove">❤ 收藏</button>
+    <button id="cDis">✕ 少看这类</button>
     <button id="cNext">下一幅 →</button>
     <button id="cPause">⏸ 暂停</button>
-    <button id="cFit"><i data-ic="fullscreen"></i> 铺满</button>
-    <button id="cFull"><i data-ic="fullscreen"></i> 全屏</button>
+    <button id="cFit">⛶ 铺满</button>
+    <button id="cFull">⛶ 全屏</button>
     <a href="me.html">我的档案</a>
     <a href="museum.html">退出</a>
   </div>
@@ -196,5 +197,4 @@ document.addEventListener('keydown',e=>{if(e.key===' '){e.preventDefault();$('cP
 setTimeout(()=>$('hint').style.display='none',9000);
 (async()=>{reqWake();renderStations();applyFit();await fill();$('load').remove();const it=QUEUE.shift();if(it){show(it);startTimer();}else $('stage').innerHTML='<div class="loading">暂时没有片源,稍后再来</div>';})();
 </script>
-<script src="js/aha-icons.js"></script>
 </body></html>

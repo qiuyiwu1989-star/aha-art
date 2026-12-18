@@ -5,7 +5,7 @@
   "artworks_classified": 111,
   "nodes_with_works": 22,
   "membership_edges": 302,
-  "cooccur_edges": 70,
+  "cooccur_edges": 54,
   "method": "风格=artist映射;题材/语言/画外音=themes映射;共现=同一作品内两节点同现计数(w≥2)。边由语料派生,非手画。",
   "cross_layer_affect_edges": 16,
   "note": "V3新增:风格↔画外音(情绪)边,由作品实测mood→最近情绪锚点派生"

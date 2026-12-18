@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Artist 首图 × Slogan 联调 · AIAC 印象江南</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700;900&family=Noto+Sans+SC:wght@300;400;500&family=JetBrains+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;1,8..60,400&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --paper:#f4f1ea; --ink:#1d1b18; --accent:#b0673a; --accent-deep:#9a5530;
+  --serif:"Noto Serif SC","Source Serif 4",Georgia,serif;
+  --latin:"Source Serif 4",Georgia,serif;
+  --sans:"Noto Sans SC",system-ui,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,monospace;
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#0d0c0a;color:#f4f1ea;font-family:var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;width:100%;height:100%;object-fit:cover}
+
+/* 控制条 */
+#ctl{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(13,12,10,.74);backdrop-filter:blur(12px);
+  border-bottom:1px solid rgba(255,255,255,.08);padding:9px 16px;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+#ctl .grp{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+#ctl .lab{font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;color:#8a8273;text-transform:uppercase;margin-right:4px}
+#ctl button{font-family:var(--sans);font-size:12px;color:#cbc3b4;background:transparent;border:1px solid rgba(255,255,255,.14);
+  border-radius:999px;padding:6px 12px;cursor:pointer;transition:.16s;white-space:nowrap}
+#ctl button:hover{border-color:var(--accent);color:#fff}
+#ctl button.on{background:var(--accent);border-color:var(--accent);color:#fff8f1}
+
+/* hero */
+.hero{position:relative;width:100vw;height:100svh;min-height:580px;overflow:hidden}
+.hero .bg{position:absolute;inset:0;z-index:0}
+.hero .bg img{transform:scale(1.05);transition:opacity .6s var(--ease)}
+.scrim{position:absolute;inset:0;z-index:1;background:
+  linear-gradient(90deg,rgba(11,9,6,.82) 0%,rgba(11,9,6,.5) 40%,rgba(11,9,6,.08) 72%,rgba(11,9,6,.28) 100%),
+  linear-gradient(0deg,rgba(11,9,6,.78),transparent 46%)}
+.content{position:relative;z-index:3;height:100%;max-width:1180px;margin:0 auto;padding:0 44px;
+  display:flex;flex-direction:column;justify-content:center}
+.eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#e9b98e;
+  display:flex;align-items:center;gap:10px;margin-bottom:24px;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+.eyebrow::before{content:"";width:30px;height:1px;background:var(--accent)}
+h1{font-family:var(--serif);font-weight:600;line-height:1.13;letter-spacing:.01em;
+  font-size:clamp(40px,7.2vw,84px);text-shadow:0 2px 30px rgba(0,0,0,.5)}
+h1 em{font-style:normal;color:#f0c79c}
+.latin{font-family:var(--latin);font-style:italic;margin-top:18px;font-size:clamp(15px,1.9vw,22px);
+  color:#e8ddcd;text-shadow:0 1px 16px rgba(0,0,0,.5)}
+.cta{display:flex;gap:14px;margin-top:36px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;font-family:var(--sans);font-size:14.5px;
+  font-weight:500;padding:13px 28px;cursor:pointer;transition:.2s var(--ease);border:1px solid transparent}
+.btn-pri{background:var(--accent);color:#fff8f1}
+.btn-pri:hover{background:var(--accent-deep);transform:translateY(-1px)}
+.btn-ghost{border:1px solid rgba(255,255,255,.55);color:#fff;background:rgba(255,255,255,.06);backdrop-filter:blur(4px)}
+.btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.14)}
+
+/* 作品署名条 */
+.credit{position:absolute;right:32px;bottom:26px;z-index:4;text-align:right;font-size:11.5px;color:rgba(255,255,255,.82);
+  line-height:1.55;text-shadow:0 1px 10px rgba(0,0,0,.6)}
+.credit .nm{font-family:var(--serif);font-size:14px;color:#fff}
+.credit .src{font-family:var(--mono);font-size:10px;letter-spacing:.06em;color:rgba(255,255,255,.62)}
+.credit a{border-bottom:1px solid rgba(224,150,100,.7);padding-bottom:1px}
+.credit a:hover{color:#f0c79c}
+@media(max-width:680px){.content{padding:0 26px}.credit{left:26px;right:26px;text-align:left}}
+
+/* slogan 切入动画 */
+.fade{animation:rise .5s var(--ease)}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<div id="ctl">
+  <div class="grp"><span class="lab">底图</span>
+    <button class="on" data-bg="0">水上光之歌</button>
+    <button data-bg="1">金色高塔的沉思</button>
+    <button data-bg="2">更深处的水乡</button>
+  </div>
+  <div class="grp"><span class="lab">Slogan · 人机共创</span>
+    <button class="on" data-sl="0">① 眼睛 / 手</button>
+    <button data-sl="1">② 看尽名作·与AI共绘</button>
+    <button data-sl="2">③ 你出意图·AI出画</button>
+    <button data-sl="3">④ 与AI共笔</button>
+    <button data-sl="4">⑤ 一半你·一半AI</button>
+    <button data-sl="5">⑥ 共同落款</button>
+  </div>
+</div>
+
+<section class="hero">
+  <div class="bg"><img id="bgimg" src="img/jiangnan/recveGVJdKohvt.webp" alt=""></div>
+  <div class="scrim"></div>
+  <div class="content">
+    <div class="eyebrow">artist.art · 人与 AI 的艺术家空间</div>
+    <div id="slot">
+      <h1 id="h1"></h1>
+      <div class="latin" id="lat"></div>
+    </div>
+    <div class="cta">
+      <a class="btn btn-pri" href="museum.html">进美术馆 →</a>
+      <a class="btn btn-ghost" href="/studio">开始创作</a>
+    </div>
+  </div>
+  <div class="credit">
+    <div class="nm" id="cnm">水上光之歌</div>
+    <div class="src"><a href="aiac-museum.html">AIAC 印象江南</a> · Artist 1.0 生成</div>
+  </div>
+</section>
+
+<script>
+const BG=[
+  {img:'img/jiangnan/recveGVJdKohvt.webp', nm:'水上光之歌'},
+  {img:'img/jiangnan/recveGVJdK52RW.webp', nm:'金色高塔的沉思'},
+  {img:'img/jiangnan/recGFn6YE3.webp',     nm:'更深处的水乡'},
+];
+const SL=[
+  {h:'人类的<em>眼睛</em>，<br>AI 的<em>手</em>。', l:'The human eye, the AI hand. Made together.'},
+  {h:'看尽人类名作，<br>再与 <em>AI</em> 共绘下一幅。', l:'See every human masterpiece — then paint the next with AI.'},
+  {h:'你出<em>意图</em>，<br>AI 出<em>画</em>。', l:'You bring the intent. AI brings the painting.'},
+  {h:'与 <em>AI</em> 共笔，<br>画出下一幅名作。', l:'Co-create with AI — the next masterpiece.'},
+  {h:'一半是<em>你</em>，<br>一半是 <em>AI</em>。', l:'Half you, half AI. Wholly yours.'},
+  {h:'你和 <em>AI</em>，<br>共同<em>落款</em>。', l:'Co-signed — by you and AI.'},
+];
+const h1=document.getElementById('h1'),lat=document.getElementById('lat'),slot=document.getElementById('slot');
+const bgimg=document.getElementById('bgimg'),cnm=document.getElementById('cnm');
+function setSL(i){h1.innerHTML=SL[i].h;lat.textContent=SL[i].l;slot.classList.remove('fade');void slot.offsetWidth;slot.classList.add('fade');}
+function setBG(i){bgimg.style.opacity=0;setTimeout(()=>{bgimg.src=BG[i].img;cnm.textContent=BG[i].nm;bgimg.style.opacity=1;},250);}
+setSL(0);
+document.querySelectorAll('[data-sl]').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('[data-sl]').forEach(x=>x.classList.toggle('on',x===b));setSL(+b.dataset.sl);});
+document.querySelectorAll('[data-bg]').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('[data-bg]').forEach(x=>x.classList.toggle('on',x===b));setBG(+b.dataset.bg);});
+</script>
+</body>
+</html>

@@ -1,8 +1,9 @@
 <!doctype html><html lang="zh"><head>
+<script src="/js/imgguard.js"></script>
 <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
 <title>aha · 装裱预览 / 下单 demo</title>
 <meta name="description" content="aha 装裱系统预览:为每幅画自动配框(AI 逐画策展)、八框任意切换、按画幅算尺寸并下单。"/>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
 <link href="css/aha-frames.css" rel="stylesheet"/>
 <script src="js/frames.js"></script>
 <style>
@@ -48,7 +49,7 @@
 </style></head>
 <body>
 <div class="wrap">
-  <div class="top"><a class="home" href="frames.html">‹ 框样式库</a><a class="home" href="museum.html"><i data-ic="museum"></i> 美术馆</a><a class="home" href="dashboard.html"><i data-ic="tools"></i> 后台(订单/统计)</a></div>
+  <div class="top"><a class="home" href="frames.html">‹ 框样式库</a><a class="home" href="museum.html">🏛️ 美术馆</a><a class="home" href="dashboard.html">🛠 后台(订单/统计)</a></div>
   <h1>装裱预览 · 下单 demo</h1>
   <p class="lede">每幅画由 AI 逐画读内容自动配框,你也可以八框任意切换试效果;选好尺寸即按真实画幅算出成品尺寸与示例报价,可直接下单。<b style="color:var(--gold)">报价为估算占位,接入供应链后以实际为准。</b></p>
   <div class="picker" id="picker"></div>
@@ -107,7 +108,7 @@ function render(){
     +'<div class="sect">① 试框(八种)</div><div class="chips">'+chips+'</div>'
     +ordHtml+'</div></div>';
 }
-function doneHtml(c){return '<div class="ord" style="text-align:center"><div style="font-size:40px"><i data-ic="check"></i></div><div style="font-family:var(--serif);font-size:18px;font-weight:600;margin:4px 0">下单成功</div><div style="font-family:var(--mono);font-size:15px;color:var(--gold)">'+esc(window._ordNo||'')+'</div><div style="font-size:13px;color:var(--ink-soft);margin-top:6px">'+esc(title(CUR.title))+' · '+esc((AHAFrames.BY[FKEY]||{}).name)+'<br>成品 '+c.ow+'×'+c.oh+'cm · ×'+QTY+' · ¥'+c.price+'</div><button class="sub" onclick="DONE=false;render()">再下一单</button></div>';}
+function doneHtml(c){return '<div class="ord" style="text-align:center"><div style="font-size:40px">✅</div><div style="font-family:var(--serif);font-size:18px;font-weight:600;margin:4px 0">下单成功</div><div style="font-family:var(--mono);font-size:15px;color:var(--gold)">'+esc(window._ordNo||'')+'</div><div style="font-size:13px;color:var(--ink-soft);margin-top:6px">'+esc(title(CUR.title))+' · '+esc((AHAFrames.BY[FKEY]||{}).name)+'<br>成品 '+c.ow+'×'+c.oh+'cm · ×'+QTY+' · ¥'+c.price+'</div><button class="sub" onclick="DONE=false;render()">再下一单</button></div>';}
 function submitOrder(){
   var name=(document.getElementById('oName').value||'').trim(), contact=(document.getElementById('oContact').value||'').trim(), note=(document.getElementById('oNote').value||'').trim();
   if(!name||!contact){alert('请填姓名和联系方式');return;}
@@ -131,5 +132,4 @@ Promise.all([AHAFrames.loadStyles(), AHAFrames.loadCanonical(),
   selectWork(WORKS[0]);
 }).catch(function(e){document.getElementById('stageWrap').innerHTML='<div class="loading">载入失败:'+esc(e)+'</div>';});
 </script>
-<script src="js/aha-icons.js"></script>
 </body></html>

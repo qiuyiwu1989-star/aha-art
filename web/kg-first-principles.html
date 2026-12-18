@@ -1,8 +1,9 @@
 <!doctype html>
 <html lang="zh-CN"><head>
+<script src="/js/imgguard.js"></script>
 <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
 <title>aha · 艺术绘画知识图谱 · 第一性原理重构</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
 <style>
   :root{--paper:#f4f1ea;--paper-2:#ece7db;--ink:#1d1b18;--ink-soft:#4b463e;--ink-mute:#857d6f;--ink-faint:#a89f8f;--line:#ddd5c6;--accent:#b0673a;--accent-soft:#f0e4d8;--green:#5a7d6f;--red:#a8443a;--blue:#5b7596;--gold:#c98a1a;--serif:"Noto Serif SC",serif;--sans:"Noto Sans SC",system-ui,sans-serif;--mono:"JetBrains Mono",monospace}
   *{box-sizing:border-box;margin:0;padding:0}
@@ -75,12 +76,12 @@
   .home-fab:hover{color:var(--accent)}
 </style>
 </head><body>
-<a class="home-fab" href="museum.html" title="返回首页"><i data-ic="home"></i> 首页</a>
+<a class="home-fab" href="home.html" title="返回首页">🏠 首页</a>
 <div class="wrap">
-  <div class="kick">aha · 知识图谱 V3 · 第一性原理(方法论正式版)</div>
+  <div class="kick">aha · 知识图谱 · 第一性原理 v0.5(方法论正式版)</div>
   <h1>从「画是什么」重新结构整个体系</h1>
-  <p class="lead">旧 V2 把五层当作<b>并列的兄弟</b>来堆,而世界观层的轴又经不起推敲(实测冗余、镜像证伪)。这一页推倒重来:从<b>「一幅画到底是什么」</b>这个公理出发,推导出哪一层是<b>因</b>、哪些是<b>果</b>——<b>世界观先立,其余皆由它生</b>,而「风格」根本不是一层,是这条因果链上涌现出的签名。</p>
-  <div class="breadcrumb"><a style="color:var(--accent);text-decoration:none" href="museum.html"><i data-ic="home"></i> 首页</a> › <a style="color:var(--accent);text-decoration:none" href="kg-v2.html"><i data-ic="compass"></i> 艺术图谱</a> › <a style="color:var(--accent);text-decoration:none" href="kg-v2.html#g-root">根·世界观</a> › <b style="color:var(--ink-soft)">第一性原理</b></div>
+  <p class="lead">旧 V2 把五层当作<b>并列的兄弟</b>来堆,而世界观层的轴又经不起推敲(实测冗余、镜像证伪)。这一页推倒重来:从<b>「一幅画到底是什么」</b>这个公理出发,推导出哪一层是<b>因</b>、哪些是<b>果</b>——<b>世界观先立,其余皆由它生</b>,而「风格」根本不是一层,是这条因果链上涌现出的签名。<br>这一版又往前走了一步:用真画逐环检验,并给每个判断标上出处——<b>测出来的,还是猜的</b>。</p>
+  <div class="breadcrumb"><a style="color:var(--accent);text-decoration:none" href="home.html">🏠 首页</a> › <a style="color:var(--accent);text-decoration:none" href="kg-v2.html">🧭 艺术图谱</a> › <a style="color:var(--accent);text-decoration:none" href="kg-v2.html#g-root">根·世界观</a> › <b style="color:var(--ink-soft)">第一性原理</b></div>
 
   <!-- 公理 -->
   <div class="sec">
@@ -131,7 +132,7 @@
   <div class="sec">
     <div class="sec-h"><span class="nx">关键</span>「风格」不是一层,是涌现的签名</div>
     <div class="sec-d">注意:上面七个问题里<b>没有「风格」</b>。因为风格不是画要回答的问题,而是<b>我们给"一组反复出现的回答"起的名字</b>。印象派 = (再现偏表现 × 感知极 × 某组光色笔触)这块区域反复出现、被命名。所以——</div>
-    <div class="emerge"><i data-ic="target"></i> <b>风格 = 世界观坐标 × 题材倾向 × 语言参数,这条链上反复出现、被历史命名的一个区域。</b><br>它是投影、是坐标,<b>不是原子节点</b>。这正是 V2 最初的判断,现在被第一性原理与数据双重坐实。</div>
+    <div class="emerge">🎯 <b>风格 = 世界观坐标 × 题材倾向 × 语言参数,这条链上反复出现、被历史命名的一个区域。</b><br>它是投影、是坐标,<b>不是原子节点</b>。这正是 V2 最初的判断,现在被第一性原理与数据双重坐实。</div>
   </div>
 
   <!-- 生成链 -->
@@ -150,6 +151,63 @@
       </div>
       <div class="emerge" style="margin-top:16px">风格 = 在 <b>世界观 × 题材 × 语言</b> 这段链上反复出现的被命名签名(投影,非独立层)</div>
     </div>
+  </div>
+
+  <!-- 效应组:两条正交 + 解释鸿沟 -->
+  <div class="sec">
+    <div class="sec-h"><span class="nx">深化</span>链尾不是一条管子:效应有两条,且大半解释不掉</div>
+    <div class="sec-d">原链把「感知效应 → 意义」画成一条顺流。用真画验证后发现:链尾其实是<b>两条正交的效应轴</b>,而且可观测的技法<b>解释不了大部分</b>——这道鸿沟,正是「人」留在画里的地方。</div>
+    <div class="ax2">
+      <div class="axc" style="border-top-color:var(--blue)">
+        <div class="ah"><span class="lp" style="color:var(--blue)">感知 · 什么感受</span><span class="rp" style="color:var(--blue)">VAD · 可测</span></div>
+        <div class="abar" style="background:var(--blue)"></div>
+        <div class="aq">效价 / 唤起 / 支配三维。可由像素 + VLM 测量。回答「它让人<b>感到</b>什么」。</div>
+        <div class="as">VLM 唤起 ~ 人工 r≈0.33 &gt; 纯像素 r≈0.20 —— 机器读到的是语义,不只是颜色</div>
+      </div>
+      <div class="axc" style="border-top-color:var(--gold)">
+        <div class="ah"><span class="lp" style="color:var(--gold)">动机 · 为什么画</span><span class="rp" style="color:var(--gold)">画外音 · 不可测</span></div>
+        <div class="abar" style="background:var(--gold)"></div>
+        <div class="aq">记录 / 颂扬 / 抒情 / 质询 / 观念 五型。<b>无法由像素测</b>,需考据与推理。回答「作者<b>为何</b>这样画」。</div>
+        <div class="as">282 位艺术家动机已 LLM 全考据;与感知正交——同一种情绪可出于不同动机</div>
+      </div>
+    </div>
+    <div class="emerge" style="margin-top:14px;text-align:left"><b>解释鸿沟:</b>可观测的技法(L2 语言)对情绪的解释力只有约 <b>20%</b>,剩下约 <b>80% 的残差落在语义与动机</b>上。这不是模型没调好——是画的意义<b>本就不在像素里</b>。AI 能把可观测的那 20% 做到极致,而那 80% 永远要人来给。这正是 AIAC「AI 是笔、握笔的是人」的第一性依据。</div>
+  </div>
+
+  <!-- 测量 vs 断言 · 诚实账本 -->
+  <div class="sec">
+    <div class="sec-h"><span class="nx">元原则</span>测量,还是断言?——给每个判断标出处</div>
+    <div class="sec-d">「如何看一幅画」还有一层更根本的追问:<b>我凭什么这么说?</b> 图谱里的每个数值,要么是从真画里<b>测</b>出来的,要么是从风格散文里<b>断言</b>出来的。把两者混着用,体系看着很满、其实空心。新进展是给整套体系装上<b>诚实账本</b>。</div>
+    <div class="ax2">
+      <div class="axc" style="border-top-color:var(--red)">
+        <div class="ah"><span class="lp" style="color:var(--red)">● 断言 / 派生</span></div>
+        <div class="abar" style="background:var(--red)"></div>
+        <div class="aq">从风格的文字描述派生出的数值。看着精确,<b>背后 0 幅真画支撑</b>。旧图谱的量化(风格指纹、情绪)几乎全属此类。</div>
+      </div>
+      <div class="axc" style="border-top-color:var(--green)">
+        <div class="ah"><span class="lp" style="color:var(--green)">● 测量 / 实测</span></div>
+        <div class="abar" style="background:var(--green)"></div>
+        <div class="aq">用 VLM 逐张看真迹、或用像素直接量出来的数值,<b>每个都能追到具体是哪些画</b>,且能被新数据修正。</div>
+      </div>
+    </div>
+    <div class="emerge" style="margin-top:14px;text-align:left">新数据像一道涟漪,穿过整条投影链,把<b>断言校准成测量</b>:<br>· <b>纠偏</b> —— 印象派的「边缘」派生值 0.05(断言锐利),真画实测 <b>0.65</b>(其实柔融),被纠正。<br>· <b>证伪</b> —— 「饱和度↑→唤起↑ r≈0.78」曾被当作发现,像素复核后<b>撤回</b>:那是「颜色派生情绪」的循环论证,不是因果。<br>账本的规矩:<span style="color:var(--green)">● 实测</span>可叠在 <span style="color:var(--red)">● 断言</span> 之上对照,但<b>不许偷偷替换、也不许假装测过</b>。</div>
+  </div>
+
+  <!-- 哪几环已被真画验证 -->
+  <div class="sec">
+    <div class="sec-h"><span class="nx">验证</span>这条链,哪几环已被真画检验</div>
+    <div class="sec-d">把方法论摆上台面后,逐环用真迹检验。<b>能验的标绿,验出问题的诚实标 ⚠️,测不到的就说测不到</b>——不硬凑通过。</div>
+    <table>
+      <thead><tr><th style="width:26%">环节</th><th style="width:28%">检验方式</th><th style="width:46%">结论</th></tr></thead>
+      <tbody>
+        <tr><td>L0 再现-表现轴</td><td class="new">像素特征可分</td><td class="new"><b style="color:var(--green)">成立</b> · 真信号,6 区在平面上可分</td></tr>
+        <tr><td>L2 语言 · 造型/光影/色彩/笔触/构图</td><td class="new">艺术家侧实测相关</td><td class="new"><b style="color:var(--green)">5/7 维验证</b>(r≈0.33–0.60)</td></tr>
+        <tr><td>L2 语言 · 空间/边缘</td><td class="old">同上</td><td class="new"><b style="color:var(--gold)">⚠️ 数据不自洽,标注待核</b>(不假装通过)</td></tr>
+        <tr><td>L3 感知 · VAD</td><td class="new">VLM vs 人工 vs 像素</td><td class="new">VLM 唤起 r≈0.33 &gt; 像素 0.20 · <b style="color:var(--green)">读到的是语义</b></td></tr>
+        <tr><td>旧结论「饱和→唤起」</td><td class="old">像素实测复核</td><td class="new"><b style="color:var(--red)">已撤回</b>(循环论证)</td></tr>
+        <tr><td>L4 画外音 · 动机</td><td class="old">不可像素测</td><td class="new">282 位 LLM 考据全覆盖;<b>承认其不可测</b>,只考据不量化</td></tr>
+      </tbody>
+    </table>
   </div>
 
   <!-- 公式对齐 -->
@@ -174,9 +232,20 @@
         <tr><td>风格</td><td class="old">当作一层 / 原子节点</td><td class="new"><b>涌现的投影签名</b>(不是层)</td></tr>
         <tr><td>秩序-张力 / 节制-强度</td><td class="old">当作世界观轴</td><td class="new">下放为<b>语言参数 / 感知效应</b>(可由像素测)</td></tr>
         <tr><td>东 / 西</td><td class="old">结构性的对称两套</td><td class="new">共享空间上的<b>密度属性</b>(文化标签)</td></tr>
+        <tr><td>量化的出处</td><td class="old">实测与断言混在一起,看着满</td><td class="new"><b>诚实账本</b>:<span style="color:var(--green)">实测 ●</span> 与 <span style="color:var(--red)">断言 ●</span> 分离、可对照、不偷换</td></tr>
+        <tr><td>链尾 · 效应</td><td class="old">感知 → 意义 一条顺流</td><td class="new">感知(可测)⊥ 动机(不可测)<b>两条正交</b> + 约 80% 解释鸿沟</td></tr>
+        <tr><td>是否被真画检验</td><td class="old">未逐环检验</td><td class="new"><b>逐环检验</b>:5/7 维通过 · 2 维 ⚠️待核 · 1 旧结论撤回</td></tr>
+        <tr><td>用途</td><td class="old">只用于「理解 / 看画」</td><td class="new">读 ⇄ 生成<b>双向</b>:Artist 1.0 用同一骨架造画</td></tr>
       </tbody>
     </table>
-    <div class="pill"><i data-ic="check"></i> V3 已确立为方法论正式版 · 世界观层已迁移(2 轴 + 6 区、202 风格全归区)· 余项(3D 轴换正交基、风格按新基重投影、detail/stats 同步)逐步展开</div>
+    <div class="pill">✅ 方法论 v0.5 · 在 V3(2 轴 + 6 区)之上新增:诚实账本(实测 vs 断言)· 效应组双轴(感知 ⊥ 动机)· 真画逐环验证 · 读⇄生成闭环(AIAC)</div>
+  </div>
+
+  <!-- 读 ⇄ 生成:同一套骨架 -->
+  <div class="sec">
+    <div class="sec-h"><span class="nx">闭环</span>同一套骨架:既能「读」,也能「生成」</div>
+    <div class="sec-d">第一性原理不只是看画的框架——它已经<b>反过来用于造画</b>。浙大 IDI 的 <b>Artist 1.0</b> 用的正是同一套六层(类型 / 题材 / 流派 / 画面 / 语言 / <b>画外音</b>),在「<a href="aiac-museum.html" style="color:var(--accent);text-decoration:none">人工智能美术馆</a>」里和创作者一起画《印象江南》。</div>
+    <div class="emerge"><b>读(VLM 测)⇄ 生成(Artist 1.0 造)互为印证:</b>能把一幅画拆成这六层、又能从这六层拼回一幅画,才说明这套结构是真的「懂画」,而不是事后贴标签。</div>
   </div>
 
   <a class="back" href="kg-v2.html">← 返回 艺术图谱</a>
@@ -230,5 +299,4 @@ fetch('data/kg_worldview_v3.json').then(r=>r.json()).then(D=>{
   });
 }).catch(e=>{document.getElementById('map').innerHTML='';});
 </script>
-<script src="js/aha-icons.js"></script>
 </body></html>

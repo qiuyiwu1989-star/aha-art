@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<script src="/js/imgguard.js"></script>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+<title>如何看一幅画 · 第一性原理 — aha 方法论</title>
+<meta name="description" content="aha 的方法论:从第一性原理重新理解一幅艺术作品。画是一个人面对世界的一次立场表态,其余皆由它生;风格是涌现的签名;并永远分清——哪些是测出来的,哪些是猜的。出品 浙江大学国际设计研究院。"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700;900&family=Noto+Sans+SC:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<style>
+  :root{--paper:#f4f1ea;--paper-2:#ece7db;--card:#fffdf8;--ink:#1a1814;--ink-soft:#4b463e;--ink-mute:#857d6f;--ink-faint:#a89f8f;--line:#ddd5c6;--accent:#b0673a;--accent-deep:#8f4f2a;--accent-soft:#f1e6da;--green:#5a7d6f;--blue:#5b7596;--gold:#c0892a;--red:#a8443a;--serif:"Noto Serif SC",serif;--sans:"Noto Sans SC",system-ui,sans-serif;--mono:"JetBrains Mono",monospace}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased;line-height:1.85}
+  ::selection{background:var(--accent-soft)}
+  a{color:inherit}
+  .wrap{max-width:760px;margin:0 auto;padding:0 22px 120px}
+  /* —— 顶部细带 —— */
+  .topbar{max-width:760px;margin:0 auto;padding:18px 22px 0;display:flex;justify-content:space-between;align-items:center;font-family:var(--mono);font-size:11px;color:var(--ink-faint);letter-spacing:.04em}
+  .topbar a{text-decoration:none;color:var(--ink-mute)}.topbar a:hover{color:var(--accent)}
+  /* —— 题眼 hero —— */
+  .hero{text-align:center;padding:64px 0 8px;border-bottom:1px solid var(--line)}
+  .hero .ord{font-family:var(--mono);font-size:11.5px;letter-spacing:.34em;text-transform:uppercase;color:var(--accent)}
+  .hero h1{font-family:var(--serif);font-weight:900;font-size:clamp(34px,8vw,68px);line-height:1.04;letter-spacing:.01em;margin:20px 0 0}
+  .hero .sub{font-family:var(--serif);font-size:clamp(15px,3vw,19px);color:var(--ink-soft);margin-top:20px;line-height:1.7}
+  .hero .by{font-family:var(--mono);font-size:11px;color:var(--ink-faint);letter-spacing:.1em;margin-top:30px}
+  /* —— 核心主张(可被主页摘录) —— */
+  .creed{margin:42px 0;padding:34px 30px;background:var(--ink);color:#f3ece0;border-radius:18px;text-align:center;box-shadow:0 30px 60px -34px rgba(26,24,20,.7)}
+  .creed .ck{font-family:var(--mono);font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);opacity:.9}
+  .creed p{font-family:var(--serif);font-size:clamp(19px,4vw,27px);font-weight:600;line-height:1.6;margin-top:16px}
+  .creed p .hl{color:#e8a86e}
+  .creed .cn{font-family:var(--mono);font-size:11px;color:#b8ad9c;margin-top:18px;line-height:1.8}
+  /* —— 章节 —— */
+  .chapter{margin-top:74px}
+  .chapter > .ch-h{display:flex;align-items:baseline;gap:14px;border-bottom:2px solid var(--ink);padding-bottom:12px}
+  .chapter > .ch-h .rn{font-family:var(--serif);font-weight:700;font-size:15px;color:var(--accent);flex:none}
+  .chapter > .ch-h .ct{font-family:var(--serif);font-weight:700;font-size:clamp(20px,4vw,27px);line-height:1.25}
+  .lede{font-size:15.5px;color:var(--ink-soft);margin-top:20px}.lede b{color:var(--ink);font-weight:600}
+  p.body{font-size:15px;color:var(--ink-soft);margin-top:15px}p.body b{color:var(--ink);font-weight:600}
+  .pull{font-family:var(--serif);font-size:clamp(17px,3.4vw,21px);font-weight:600;color:var(--accent-deep);line-height:1.6;margin:26px 0;padding-left:20px;border-left:3px solid var(--accent)}
+  /* 四方 */
+  .parties{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:24px}@media(max-width:620px){.parties{grid-template-columns:1fr 1fr}}
+  .party{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px 13px;text-align:center}
+  .party .pn{font-family:var(--serif);font-size:16px;font-weight:700;color:var(--accent)}
+  .party .pd{font-size:11.5px;color:var(--ink-mute);margin-top:6px;line-height:1.55}.party .pd b{color:var(--ink-soft)}
+  /* 七问阶梯 */
+  .ladder{margin-top:24px;display:grid;gap:8px}
+  .rung{display:flex;gap:13px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;border-left:4px solid var(--tag)}
+  .rung .qn{font-family:var(--mono);font-size:11px;font-weight:600;color:#fff;background:var(--tag);border-radius:6px;padding:3px 8px;flex:none;margin-top:1px}
+  .rung .qx{font-size:14.5px;color:var(--ink);line-height:1.6}.rung .qx b{font-family:var(--serif);font-weight:700}
+  .rung .ql{font-family:var(--mono);font-size:10.5px;color:var(--ink-faint);margin-top:4px}
+  .rung .tg{font-family:var(--mono);font-size:9.5px;color:#fff;background:var(--tag);border-radius:4px;padding:1px 7px;margin-left:7px;white-space:nowrap}
+  .L0{--tag:var(--accent)}.L1{--tag:var(--green)}.L3{--tag:var(--blue)}.L4{--tag:var(--gold)}
+  /* 世界观双轴 */
+  .axes{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}@media(max-width:620px){.axes{grid-template-columns:1fr}}
+  .axc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:17px 18px;border-top:3px solid var(--accent)}
+  .axc .ah{display:flex;justify-content:space-between;font-family:var(--serif);font-size:17px;font-weight:700}
+  .axc .ah .lp{color:var(--green)}.axc .ah .rp{color:var(--accent)}
+  .axc .abar{height:5px;background:linear-gradient(90deg,var(--green),var(--accent));border-radius:3px;margin:9px 0}
+  .axc .aq{font-size:13.5px;color:var(--ink-soft);line-height:1.65}
+  .axc .as{font-family:var(--mono);font-size:10px;color:var(--ink-faint);margin-top:9px;border-top:1px dashed var(--line);padding-top:7px;line-height:1.6}
+  /* 平面图 */
+  .plane{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;margin-top:22px}
+  .reglist{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}@media(max-width:620px){.reglist{grid-template-columns:1fr}}
+  .reg{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;border-left:4px solid var(--accent)}
+  .reg .rh{display:flex;align-items:baseline;gap:8px}
+  .reg .rn{font-family:var(--serif);font-size:15px;font-weight:700}
+  .reg .rc{font-family:var(--mono);font-size:9.5px;color:var(--ink-faint);margin-left:auto}
+  .reg .rmix{font-family:var(--mono);font-size:10.5px;margin-top:5px}.reg .rmix .w{color:var(--accent)}.reg .rmix .e{color:var(--green)}
+  .reg .rm{font-size:11.5px;color:var(--ink-mute);margin-top:6px;line-height:1.55}
+  /* 生成链 */
+  .chain{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 18px;margin-top:22px}
+  .flow{display:flex;align-items:stretch;gap:6px;flex-wrap:wrap;justify-content:center}
+  .node{border-radius:12px;padding:12px 14px;text-align:center;min-width:104px;color:#fff}
+  .node .nn{font-family:var(--serif);font-size:14.5px;font-weight:700}
+  .node .nd{font-family:var(--mono);font-size:9.5px;margin-top:4px;opacity:.9}
+  .node.n0{background:var(--accent)}.node.n1{background:var(--green)}.node.n3{background:var(--blue)}.node.n4{background:var(--gold)}
+  .arrow{display:flex;align-items:center;font-size:19px;color:var(--ink-faint)}
+  .twoeff{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}@media(max-width:620px){.twoeff{grid-template-columns:1fr}}
+  /* 强调框 */
+  .note{margin-top:22px;background:var(--accent-soft);border:1px solid #e3cdb6;border-radius:14px;padding:18px 20px;font-size:14.5px;color:var(--ink-soft);line-height:1.8}.note b{color:var(--accent-deep)}
+  .note.dark{background:#22201b;border-color:#3a352c;color:#ddd3c4}.note.dark b{color:#e8a86e}
+  /* 公式 */
+  .formula{background:#fbf8f2;border:1px solid var(--line);border-radius:14px;padding:20px 16px;margin-top:22px;text-align:center}
+  .formula .ft{font-family:var(--serif);font-size:clamp(15px,3vw,20px);font-weight:700;line-height:2}
+  .formula .ft .v{color:var(--accent)}
+  .formula .fm{font-family:var(--mono);font-size:10.5px;color:var(--ink-mute);margin-top:12px;line-height:1.9}
+  /* 诚实账本 */
+  .ledger{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}@media(max-width:620px){.ledger{grid-template-columns:1fr}}
+  .lc{border-radius:14px;padding:16px 17px;border:1px solid}
+  .lc.assert{background:#f7ece9;border-color:#e6cdc6}.lc.measure{background:#eaf1ed;border-color:#cfe0d7}
+  .lc .lh{font-family:var(--serif);font-size:15px;font-weight:700;display:flex;align-items:center;gap:8px}
+  .lc.assert .lh{color:var(--red)}.lc.measure .lh{color:var(--green)}
+  .lc .dot{width:11px;height:11px;border-radius:50%;flex:none}.lc.assert .dot{background:var(--red)}.lc.measure .dot{background:var(--green)}
+  .lc .lx{font-size:13px;color:var(--ink-soft);margin-top:8px;line-height:1.7}.lc .lx b{color:var(--ink)}
+  .cases{margin-top:16px;display:grid;gap:8px}
+  .case{display:flex;gap:11px;background:var(--card);border:1px solid var(--line);border-radius:11px;padding:12px 15px;font-size:13.5px;color:var(--ink-soft);line-height:1.65}
+  .case .ck{font-family:var(--mono);font-size:10px;font-weight:600;border-radius:5px;padding:3px 8px;flex:none;height:max-content;color:#fff}
+  .case.fix .ck{background:var(--gold)}.case.kill .ck{background:var(--red)}
+  .case b{color:var(--ink)}
+  /* 验证表 */
+  table{width:100%;border-collapse:collapse;margin-top:20px;font-size:13.5px}
+  th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top;line-height:1.6}
+  th{background:var(--paper-2);font-family:var(--mono);font-size:11px;color:var(--ink-soft);font-weight:500}
+  td b.ok{color:var(--green)}td b.warn{color:var(--gold)}td b.no{color:var(--red)}
+  td.k{font-family:var(--serif);font-weight:600;color:var(--ink)}
+  /* 闭环 */
+  .loop{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:22px}
+  .loopnode{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 22px;text-align:center;min-width:150px}
+  .loopnode .ln{font-family:var(--serif);font-size:17px;font-weight:700;color:var(--accent)}
+  .loopnode .ld{font-size:12px;color:var(--ink-mute);margin-top:5px;line-height:1.5}
+  .loop .lk{font-size:22px;color:var(--ink-faint)}
+  /* 落款 / CTA */
+  .colophon{margin-top:80px;border-top:1px solid var(--line);padding-top:30px;text-align:center}
+  .colophon .cq{font-family:var(--serif);font-style:italic;font-size:clamp(16px,3vw,20px);font-weight:600;color:var(--ink);line-height:1.7;max-width:34ch;margin:0 auto}
+  .colophon .org{font-family:var(--mono);font-size:11.5px;color:var(--ink-mute);margin-top:22px;line-height:1.9}.colophon .org a{color:var(--accent);text-decoration:none}
+  .ctarow{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:24px}
+  .ctarow a{font-family:var(--mono);font-size:12.5px;text-decoration:none;border-radius:999px;padding:10px 20px}
+  .ctarow .p{background:var(--accent);color:#fff}.ctarow .g{border:1px solid var(--line);color:var(--ink-soft);background:var(--card)}
+  .ctarow a:hover{transform:translateY(-1px)}
+  .home-fab{position:fixed;left:14px;bottom:14px;z-index:50;font-family:var(--mono);font-size:12px;text-decoration:none;color:var(--ink);background:rgba(255,253,248,.92);border:1px solid var(--line);border-radius:999px;padding:8px 14px;box-shadow:0 6px 18px -8px rgba(0,0,0,.3)}
+  .home-fab:hover{color:var(--accent)}
+</style>
+</head><body>
+<style>
+.chan-switch{display:flex;gap:4px;justify-content:center;width:max-content;margin:14px auto 6px;background:rgba(255,253,248,.7);border:1px solid var(--line,#ddd5c6);border-radius:999px;padding:4px;position:relative;z-index:70}
+.chan-switch a,.chan-switch span{font-family:var(--mono,ui-monospace,monospace);font-size:12.5px;line-height:1;padding:7px 16px;border-radius:999px;text-decoration:none;color:var(--ink-soft,#4b463e);white-space:nowrap}
+.chan-switch .on{background:var(--accent,#b0673a);color:#fff8f1}
+.chan-switch a:hover{color:var(--accent,#b0673a)}
+.back-fab{position:fixed;left:14px;bottom:14px;z-index:80;font-family:var(--mono,ui-monospace,monospace);font-size:12px;text-decoration:none;color:var(--ink,#1a1814);background:rgba(255,253,248,.92);border:1px solid var(--line,#ddd5c6);border-radius:999px;padding:8px 14px;box-shadow:0 6px 18px -8px rgba(0,0,0,.3);cursor:pointer}
+.back-fab:hover{color:var(--accent,#b0673a)}
+.brandmark{display:inline-flex;align-items:baseline;gap:5px;text-decoration:none;line-height:1}
+.brandmark .ben{font-family:var(--serif,Georgia,serif);font-weight:600;font-size:16px;color:var(--ink,#1a1814);letter-spacing:.01em}
+.brandmark .bdot{color:var(--accent,#b0673a)}
+.brandmark .bzh{font-family:var(--serif,serif);font-weight:600;font-size:13px;color:var(--ink-soft,#4b463e);letter-spacing:.12em}
+.brandmark .bver{font-family:var(--mono,ui-monospace,monospace);font-size:9px;border:1px solid currentColor;border-radius:999px;padding:1px 5px;opacity:.6;color:var(--ink-soft,#4b463e)}
+.brandmark:hover .ben{color:var(--accent,#b0673a)}
+</style>
+<div class="chan-switch"><span class="on">第一性原理</span><a href="kg-system.html">知识图谱</a></div>
+<div class="topbar"><a href="artist-home.html" class="brandmark"><span class="ben">Artist<span class="bdot">.</span></span><span class="bzh">艺术家</span><span class="bver">1.0</span></a><span>方法论</span></div>
+<a class="back-fab" href="artist-home.html#research" onclick="if(history.length>1){history.back();return false}">← 返回</a>
+<div class="wrap">
+
+  <!-- 题眼 -->
+  <header class="hero">
+    <div class="ord">方法论 · 正式说明</div>
+    <h1>如何看<br>一幅画</h1>
+    <div class="sub">不是从流派、年代或名气出发,<br>而是从一个更根本的问题开始——<b>一幅画,到底是什么?</b></div>
+    <div class="by">第一性原理 · First Principles　·　出品 浙江大学国际设计研究院</div>
+  </header>
+
+  <!-- 核心主张:可被主页摘录的一句 -->
+  <div class="creed">
+    <div class="ck">我们的第一性原理</div>
+    <p>一幅画,是一个人<span class="hl">面对世界的一次立场表态</span>。<br>画什么、怎么画、让你感到什么、意味着什么——<br>都从这个立场长出来。</p>
+    <div class="cn">看画的第一步,是找回那个立场。　并且永远分清:哪些是<b style="color:#9fd0b8">测出来的</b>,哪些是<b style="color:#e58a7e">猜的</b>。</div>
+  </div>
+
+  <!-- I 公理 -->
+  <section class="chapter">
+    <div class="ch-h"><span class="rn">壹</span><span class="ct">公理 · 画是什么</span></div>
+    <p class="lede">我们不从既有的艺术史词汇出发,而从一个能被反复检验的定义出发:</p>
+    <div class="pull">画 = 一组被刻意安排、供人观看、且对某个世界有所主张的二维痕迹。</div>
+    <p class="body">这个定义里,藏着<b>四个不可再分的参与方</b>。任何一幅画,无论东方西方、古代当代,都必然在它们之间发生关系。后面整套结构,都从这四方关系里推出来,而不是被外部强加的:</p>
+    <div class="parties">
+      <div class="party"><div class="pn">世界</div><div class="pd">被指涉的<b>对象</b><br>(真实或想象)</div></div>
+      <div class="party"><div class="pn">作者</div><div class="pd">持有一种<b>面对世界的立场</b></div></div>
+      <div class="party"><div class="pn">痕迹</div><div class="pd">落在平面上<b>可观测的笔与色</b></div></div>
+      <div class="party"><div class="pn">观者</div><div class="pd">感知痕迹、并<b>推断</b>其意义</div></div>
+    </div>
+  </section>
+
+  <!-- II 七问 -->
+  <section class="chapter">
+    <div class="ch-h"><span class="rn">贰</span><span class="ct">推导 · 任何画都要回答的问题</span></div>
+    <p class="lede">从四方关系里,逼出一组<b>互不重复、缺一不可</b>的问题。它们天然分成四档——而第一档「立场」在因果上<b>先于</b>其余,因为它决定了后面所有选择。这就是「世界观先立」。</p>
+    <div class="ladder">
+      <div class="rung L0"><span class="qn">Q1</span><div><div class="qx"><b>痕迹与世界什么关系?</b>——忠于眼睛所见,还是忠于内心所感?<span class="tg">世界观·根</span></div><div class="ql">再现 ↔ 表现</div></div></div>
+      <div class="rung L0"><span class="qn">Q2</span><div><div class="qx"><b>世界被如何把握?</b>——作为底层的结构与秩序,还是即时的感官经验?<span class="tg">世界观·根</span></div><div class="ql">结构 ↔ 感知</div></div></div>
+      <div class="rung L1"><span class="qn">Q3</span><div><div class="qx"><b>画什么?</b>——对世界的对象选择。<span class="tg">题材·实现</span></div><div class="ql">题材层(开集,关键节点)</div></div></div>
+      <div class="rung L1"><span class="qn">Q4</span><div><div class="qx"><b>怎么落笔?</b>——构图 / 空间 / 造型 / 光影 / 色彩 / 笔触 / 边缘的设定。<span class="tg">语言·实现</span></div><div class="ql">七大构成(可观测,各带连续参数)</div></div></div>
+      <div class="rung L3"><span class="qn">Q5</span><div><div class="qx"><b>它让你感到什么?</b>——唤起的情绪与感官效应。<span class="tg">感知·效应</span></div><div class="ql">VAD 情绪(可由像素+VLM 测)</div></div></div>
+      <div class="rung L4"><span class="qn">Q6</span><div><div class="qx"><b>作者为何这样画?</b>——被推断出的动机与意义。<span class="tg">画外音·意义</span></div><div class="ql">画外音层(涌现,需考据与推理)</div></div></div>
+    </div>
+  </section>
+
+  <!-- III 世界观平面 -->
+  <section class="chapter">
+    <div class="ch-h"><span class="rn">叁</span><span class="ct">根 · 世界观:两条经检验的真轴</span></div>
+    <p class="lede">立场(Q1、Q2)就是<b>世界观</b>。我们没有凭直觉拍三五条轴,而是用数据筛:<b>只保留经检验为正交(r≈0.10)、且最能区分风格的两条 stance 轴</b>,张成一个所有传统共享的连续平面。像「秩序-张力」「节制-强度」这类不是世界观——它们是下游的语言参数或感知效应,被请回它们该在的层。</p>
+    <div class="axes" id="axes"></div>
+    <p class="body" style="margin-top:22px">把 <b id="nstyle">202</b> 个已考究风格落到这两条轴上,让算法<b>自己</b>聚类——浮现的不是人为对称的东西镜像,而是 <b>6 个数据发现的区</b>。最关键的一点:</p>
+    <div class="pull">东方与西方,不是对称的两半,而是同一空间里的两种密度。</div>
+    <p class="body">有的区东西对半(古典再现),有的几乎纯西(感知光色),有的偏东(写意寄情)。这才是经得起推敲的样子——文化是平面上的分布,不是被钉死的两套坐标。</p>
+    <div class="plane"><svg id="map" viewBox="0 0 640 470" style="width:100%;height:auto"></svg></div>
+    <div class="reglist" id="regs"></div>
+  </section>
+
+  <!-- IV 风格是涌现 -->
+  <section class="chapter">
+    <div class="ch-h"><span class="rn">肆</span><span class="ct">关键 · 风格不是一层,是涌现的签名</span></div>
+    <p class="lede">注意:上面六个问题里,<b>没有「风格」</b>。因为风格不是画要回答的问题,而是<b>我们给「一组反复出现的回答」起的名字</b>。</p>
+    <p class="body">印象派 = (再现偏表现 × 感知极 × 某一组光色与笔触)这块区域反复出现、被历史命名。所以风格是投影、是坐标上的一片云,<b>不是一个原子节点</b>。</p>
+    <div class="note"><b>风格 = 世界观坐标 × 题材倾向 × 语言参数</b>,这条链上反复出现、被历史命名的一个区域。<br>把风格当作"层"或"标签"来堆,体系永远长不出来;把它还原成"投影",一切才能既被理解、又被生成。</div>
+  </section>
+
+  <!-- V 生成链 + 双效应 -->
+  <section class="chapter">
+    <div class="ch-h"><span class="rn">伍</span><span class="ct">结构 · 一条生成因果链</span></div>
+    <p class="lede">于是,层与层不是并列的兄弟,而是<b>一条有方向的因果链</b>:世界观(根)生出实现(题材+语言),实现被感知为效应,效应被推断为意义。</p>
+    <div class="chain">
+      <div class="flow">
+        <div class="node n0"><div class="nn">世界观</div><div class="nd">立场 · 根</div></div>
+        <span class="arrow">→</span>
+        <div class="node n1"><div class="nn">题材 + 七大构成</div><div class="nd">实现 · 可观测</div></div>
+        <span class="arrow">→</span>
+        <div class="node n3"><div class="nn">感知效应</div><div class="nd">VAD · 可测</div></div>
+        <span class="arrow">→</span>
+        <div class="node n4"><div class="nn">画外音</div><div class="nd">意义 · 涌现</div></div>
+      </div>
+    </div>
+    <p class="body" style="margin-top:24px">但链的尾巴,经真画验证后,<b>不是一条顺流的管子</b>。「效应」其实是两条正交的轴,而且可观测的技法<b>解释不了大部分</b>——这道缺口,正是「人」留在画里的地方:</p>
+    <div class="twoeff">
+      <div class="axc" style="border-top-color:var(--blue)">
+        <div class="ah"><span class="lp" style="color:var(--blue)">感知 · 什么感受</span><span class="rp" style="color:var(--blue)">可测</span></div>
+        <div class="abar" style="background:var(--blue)"></div>
+        <div class="aq">效价 / 唤起 / 支配三维。可由像素与 VLM 测量。</div>
+        <div class="as">VLM 读出的唤起 ~ 人工 r≈0.33,高于纯像素 r≈0.20——机器读到的是语义,不只是颜色。</div>
+      </div>
+      <div class="axc" style="border-top-color:var(--gold)">
+        <div class="ah"><span class="lp" style="color:var(--gold)">动机 · 为什么画</span><span class="rp" style="color:var(--gold)">不可测</span></div>
+        <div class="abar" style="background:var(--gold)"></div>
+        <div class="aq">记录 / 颂扬 / 抒情 / 质询 / 观念 五型,需考据与推理。</div>
+        <div class="as">与感知正交——同一种情绪,可以出自完全不同的动机。</div>
+      </div>
+    </div>
+    <div class="note dark"><b>解释鸿沟:</b>可观测的技法,对情绪的解释力只有约 <b>20%</b>;剩下约 <b>80% 的残差,落在语义与动机</b>上。这不是模型没调好——是<b>画的意义本就不在像素里</b>。机器能把可观测的那 20% 做到极致,而那 80%,永远要人来给。</div>
+    <div class="formula">
+      <div class="ft">风格 = <span class="v">世界模型</span> × <span class="v">感知策略</span> × <span class="v">造型方法</span> × <span class="v">语言参数</span> × <span class="v">意义指向</span></div>
+      <div class="fm">从左到右读一遍,正好走完整条生成链——从根,到意义。<br>它不是五个并列因子相乘,而是<b>一条因果路径的展开</b>。这也是它能既"理解"又"生成"的原因。</div>
+    </div>
+  </section>
+
+  <!-- VI 诚实账本 -->
+  <section class="chapter">
+    <div class="ch-h"><span class="rn">陆</span><span class="ct">元原则 · 测量,还是断言?</span></div>
+    <p class="lede">「如何看一幅画」还有一层更根本的追问:<b>我凭什么这么说?</b> 一张图谱里的每个数值,要么是从真画里<b>测</b>出来的,要么是从风格散文里<b>断言</b>出来的。把两者混着用,体系看着很满、其实空心。我们给整套体系装上一本<b>诚实账本</b>。</p>
+    <div class="ledger">
+      <div class="lc assert"><div class="lh"><span class="dot"></span>断言 / 派生</div><div class="lx">从风格的文字描述派生出的数值。看着精确,<b>背后 0 幅真画支撑</b>。多数现成图谱的量化,都属此类。</div></div>
+      <div class="lc measure"><div class="lh"><span class="dot"></span>测量 / 实测</div><div class="lx">用 VLM 逐张看真迹、或用像素直接量出来的数值。<b>每一个都能追到具体是哪些画</b>,并能被新数据修正。</div></div>
+    </div>
+    <p class="body" style="margin-top:18px">新数据像一道涟漪,穿过整条投影链,把<b>断言校准成测量</b>。校准既会纠偏,也会证伪:</p>
+    <div class="cases">
+      <div class="case fix"><span class="ck">纠偏</span><div>印象派的「边缘」派生值是 0.05(断言它锐利),真画实测却是 <b>0.65</b>(其实柔融)——被纠正。</div></div>
+      <div class="case kill"><span class="ck">证伪</span><div>「饱和度越高、唤起越强 r≈0.78」曾被当作发现,像素复核后<b>撤回</b>:那是"用颜色派生情绪、再用颜色去验证"的循环论证,不是因果。</div></div>
+    </div>
+    <div class="note">账本的规矩很简单:<b style="color:var(--green)">实测</b>可以叠在 <b style="color:var(--red)">断言</b> 之上对照,但<b>不许偷偷替换,也不许假装测过</b>。说不知道,比假装知道更专业。</div>
+  </section>
+
+  <!-- VII 验证 -->
+  <section class="chapter">
+    <div class="ch-h"><span class="rn">柒</span><span class="ct">验证 · 这条链,哪几环已被真画检验</span></div>
+    <p class="lede">把方法论摆上台面后,我们逐环用真迹检验。<b>能验的标定为成立,验出问题的诚实标注待核,测不到的就说测不到</b>——不硬凑通过。</p>
+    <table>
+      <thead><tr><th style="width:30%">环节</th><th style="width:28%">检验方式</th><th>结论</th></tr></thead>
+      <tbody>
+        <tr><td class="k">L0 再现-表现轴</td><td>像素特征可分</td><td><b class="ok">成立</b> · 6 区在平面上可分,是真信号</td></tr>
+        <tr><td class="k">L2 造型/光影/色彩/笔触/构图</td><td>艺术家侧实测相关</td><td><b class="ok">5/7 维验证</b>(r≈0.33–0.60)</td></tr>
+        <tr><td class="k">L2 空间 / 边缘</td><td>同上</td><td><b class="warn">待核</b> · 数据不自洽,不假装通过</td></tr>
+        <tr><td class="k">L3 感知 VAD</td><td>VLM vs 人工 vs 像素</td><td>VLM 唤起 r≈0.33 &gt; 像素 0.20 · <b class="ok">读到的是语义</b></td></tr>
+        <tr><td class="k">旧结论「饱和→唤起」</td><td>像素实测复核</td><td><b class="no">已撤回</b> · 循环论证</td></tr>
+        <tr><td class="k">L4 画外音 · 动机</td><td>不可像素测</td><td>已 LLM 考据全覆盖;<b>承认其不可测</b>,只考据不量化</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- VIII 闭环 -->
+  <section class="chapter">
+    <div class="ch-h"><span class="rn">捌</span><span class="ct">闭环 · 既能读,也能生成</span></div>
+    <p class="lede">一套方法论是否站得住,终极的检验是:<b>能不能反过来用它造画。</b></p>
+    <div class="loop">
+      <div class="loopnode"><div class="ln">读</div><div class="ld">VLM 把一幅画<br>拆成这六层</div></div>
+      <div class="lk">⇄</div>
+      <div class="loopnode"><div class="ln">生成</div><div class="ld">Artist 1.0 从这六层<br>拼回一幅画</div></div>
+    </div>
+    <p class="body" style="margin-top:20px">浙大 IDI 的 <b>Artist 1.0</b>,用的正是同一套六层(类型 / 题材 / 流派 / 画面 / 语言 / 画外音),在「<a href="aiac-museum.html" style="color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent)">人工智能美术馆</a>」里,和创作者一起画出《印象江南》。</p>
+    <div class="note"><b>读 ⇄ 生成,互为印证:</b>能把一幅画拆成这六层、又能从这六层拼回一幅画,才说明这套结构是真的「懂画」,而不是事后贴标签。这也是 AIAC 的底层逻辑——<b>AI 把可观测那一截做到极致,意义与立场,永远交还给人。</b></p>
+  </section>
+
+  <!-- 落款 -->
+  <div class="colophon">
+    <div class="cq">"看懂一幅画,是逆着作者的立场,把它一层层回溯到底。"</div>
+    <div class="org">aha · 人类名画知识图谱　·　方法论 第一性原理 v0.5<br>出品 <a href="https://idi.zju.edu.cn/" target="_blank" rel="noopener">浙江大学国际设计研究院</a></div>
+    <div class="ctarow">
+      <a class="p" href="aiac-museum.html">看方法论如何生成 · 人工智能美术馆 →</a>
+      <a class="g" href="museum.html">进人类名画美术馆</a>
+      <a class="g" href="kg-first-principles.html">技术推导版</a>
+    </div>
+  </div>
+</div>
+<script>
+const $=(h)=>{const t=document.createElement('template');t.innerHTML=h.trim();return t.content.firstChild;};
+const NS='http://www.w3.org/2000/svg';
+const E=(n,a)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);return e;};
+fetch('data/kg_worldview_v3.json').then(r=>r.json()).then(D=>{
+  const ne=document.getElementById('nstyle'); if(ne&&D.n) ne.textContent=D.n;
+  // 双轴卡
+  const axw=document.getElementById('axes');
+  (D.axes||[]).forEach(a=>{
+    const [l,r]=(a.cn||'↔').split('↔').map(s=>s.trim());
+    axw.appendChild($(`<div class="axc"><div class="ah"><span class="lp">${l}</span><span class="rp">${r}</span></div><div class="abar"></div><div class="aq">${a.q||''}</div><div class="as">${a.stat||''}</div></div>`));
+  });
+  // 区列表
+  const PAL=['#b0673a','#5a7d6f','#c0892a','#5b7596','#8a5a8a','#7a8a4a'];
+  const rw=document.getElementById('regs');
+  (D.regions||[]).forEach((rg,i)=>{
+    rw.appendChild($(`<div class="reg" style="border-left-color:${PAL[i%6]}"><div class="rh"><span class="rn">${rg.label}</span><span class="rc">(${(+rg.cx).toFixed(2)}, ${(+rg.cy).toFixed(2)}) · n=${rg.n}</span></div><div class="rmix"><span class="w">西 ${rg.west}</span> · <span class="e">东 ${rg.east}</span></div><div class="rm">${(rg.members||[]).slice(0,7).join('、')}${rg.n>7?' …':''}</div></div>`));
+  });
+  // 散点平面
+  const svg=document.getElementById('map'), W=640,H=470,pad=48;
+  const sx=v=>pad+v*(W-2*pad), sy=v=>H-pad-v*(H-2*pad);
+  svg.appendChild(E('rect',{x:pad,y:pad,width:W-2*pad,height:H-2*pad,fill:'#fcfaf5',stroke:'#e8e0d0',rx:6}));
+  [0.25,0.5,0.75].forEach(t=>{
+    svg.appendChild(E('line',{x1:sx(t),y1:pad,x2:sx(t),y2:H-pad,stroke:'#efe9dc'}));
+    svg.appendChild(E('line',{x1:pad,y1:sy(t),x2:W-pad,y2:sy(t),stroke:'#efe9dc'}));
+  });
+  const txt=(x,y,s,o={})=>{const t=E('text',{x,y,'font-family':'JetBrains Mono','font-size':o.fs||11,fill:o.fill||'#857d6f','text-anchor':o.a||'middle'});t.textContent=s;if(o.w)t.setAttribute('font-weight',o.w);svg.appendChild(t);};
+  txt(sx(0.02),H-pad+19,'再现',{a:'start',fill:'#5a7d6f',w:600});
+  txt(sx(0.98),H-pad+19,'表现 →',{a:'end',fill:'#b0673a',w:600});
+  txt(pad-10,sy(0.02),'结构',{a:'end',fill:'#5a7d6f',w:600});
+  txt(pad-10,sy(0.97),'感知',{a:'end',fill:'#b0673a',w:600});
+  txt(W/2,pad-15,'世界观平面 · 再现-表现 ⊥ 结构-感知',{fs:12,fill:'#4b463e',w:600});
+  (D.points||[]).forEach(p=>{
+    const c=p.region==='west'?'#b0673a':'#5a7d6f';
+    const ci=E('circle',{cx:sx(p.x),cy:sy(p.y),r:4.2,fill:c,'fill-opacity':0.46,stroke:'#fff','stroke-width':0.6});
+    const ti=E('title',{});ti.textContent=p.cn;ci.appendChild(ti);svg.appendChild(ci);
+  });
+  (D.regions||[]).forEach((rg,i)=>{
+    svg.appendChild(E('circle',{cx:sx(rg.cx),cy:sy(rg.cy),r:9,fill:PAL[i%6],stroke:'#fff','stroke-width':2,'fill-opacity':0.95}));
+    const lb=E('text',{x:sx(rg.cx),y:sy(rg.cy)-13,'font-family':'Noto Serif SC','font-size':12.5,'font-weight':700,fill:'#1a1814','text-anchor':'middle'});
+    lb.textContent=rg.label;lb.setAttribute('paint-order','stroke');lb.setAttribute('stroke','#f4f1ea');lb.setAttribute('stroke-width','3.2');
+    svg.appendChild(lb);
+  });
+}).catch(e=>{const m=document.getElementById('map');if(m)m.closest('.plane').style.display='none';});
+</script>
+</body></html>

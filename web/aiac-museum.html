@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<script src="/js/imgguard.js"></script>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+<title>AIAC 美术馆 · aha</title>
+<meta name="description" content="aha AIAC 美术馆——人机共创、AI 赋能人。这里每一幅都由创作者立意 + 浙大 IDI 自研 Artist 1.0 生成 + 人工补笔。不是 AIGC,而是 AIAC。学术指导潘云鹤院士。首展《印象江南》。"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<style>
+  :root{--wall:#d9d6cf;--wall2:#c7c6c2;--ink:#22232a;--ink-soft:#54565f;--ink-mute:#86878f;--mat:#f1f1ee;--frame:#23242b;--gold:#b0673a;--mach:#5b6b96;--mach2:#46527a;--serif:"Noto Serif SC",serif;--sans:"Noto Sans SC",system-ui,sans-serif;--mono:"JetBrains Mono",monospace}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:radial-gradient(120% 80% at 50% -14%,#eef0f5 0%,#ece7dd 40%,#e6e0d2 100%);background-attachment:fixed;color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased;min-height:100vh}
+  a{color:inherit}
+  .wrap{max-width:1180px;margin:0 auto;padding:18px 20px 96px}
+  .twin{display:flex;gap:4px;justify-content:center;background:rgba(255,255,255,.5);border:1px solid rgba(40,40,50,.12);border-radius:999px;padding:4px;width:max-content;margin:4px auto 0}
+  .twin a,.twin span{font-family:var(--mono);font-size:12.5px;padding:7px 16px;border-radius:999px;text-decoration:none;color:var(--ink-soft);white-space:nowrap}
+  .twin .on{background:var(--frame);color:#eef}.twin a:hover{color:var(--mach2)}
+  .hero{text-align:center;margin-top:30px}
+  .hero .kick{font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--mach2)}
+  .hero h1{font-family:var(--serif);font-size:clamp(30px,6.5vw,56px);font-weight:700;letter-spacing:.02em;line-height:1.06;margin:10px 0 6px}.hero h1 .d{color:var(--mach)}
+  .hero .slogan{font-family:var(--serif);font-size:clamp(15px,3vw,20px);color:var(--ink-soft);margin-top:8px}
+  .hero .stat{font-family:var(--mono);font-size:11.5px;color:var(--ink-mute);margin-top:12px}
+  .ethos{display:flex;gap:7px;flex-wrap:wrap;justify-content:center;margin:16px 0 0}
+  .ethos span{font-family:var(--mono);font-size:11px;color:var(--ink-mute);background:rgba(255,255,255,.5);border:1px solid rgba(40,40,50,.12);border-radius:999px;padding:5px 12px}.ethos b{color:var(--mach2)}
+  .sec{margin-top:46px}
+  .sec-h{display:flex;align-items:baseline;gap:11px;margin-bottom:14px}
+  .sec-h .t{font-family:var(--serif);font-size:20px;font-weight:700}.sec-h .n{font-family:var(--mono);font-size:11px;color:var(--ink-mute)}.sec-h .line{flex:1;height:1px;background:rgba(40,40,50,.14)}
+  /* 当前特展 feature */
+  .feat{position:relative;display:block;border-radius:18px;overflow:hidden;min-height:clamp(300px,52vh,500px);color:#eef;text-decoration:none;box-shadow:0 30px 60px -30px rgba(20,24,40,.6)}
+  .feat img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.03);transition:transform 8s ease,opacity .55s ease}
+  .feat:hover img{transform:scale(1.08)}
+  .feat .nowrap{margin-top:12px}
+  .feat .now{display:inline-block;font-family:var(--mono);font-size:10.5px;color:#dbe2f4;background:rgba(20,24,40,.5);border:1px solid rgba(160,175,220,.32);border-radius:999px;padding:4px 12px}.feat .now i{font-style:normal;color:#aef0c8}
+  .feat .scrim{position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,12,22,.86) 0%,rgba(10,12,22,.42) 26%,transparent 56%)}
+  .feat .c{position:absolute;left:0;right:0;bottom:0;padding:clamp(22px,4vw,40px);z-index:2;text-shadow:0 1px 16px rgba(8,10,18,.55)}
+  .feat .st{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;color:#aef0c8;border:1px solid rgba(174,240,200,.5);border-radius:999px;padding:4px 11px;display:inline-block}
+  .feat h2{font-family:var(--serif);font-size:clamp(26px,5vw,42px);font-weight:700;margin:12px 0 6px}
+  .feat .sub{font-size:13.5px;color:#d6dbe8;line-height:1.7;max-width:40ch}
+  .feat .when{font-family:var(--mono);font-size:11.5px;color:#9aa3bd;margin-top:10px}
+  .feat .go{display:inline-flex;align-items:center;gap:6px;margin-top:16px;font-family:var(--mono);font-size:12.5px;color:#1a1c26;background:#cdd6f0;border-radius:999px;padding:9px 18px}
+  /* 展历 roster */
+  .roster{display:grid;grid-template-columns:repeat(auto-fill,minmax(248px,1fr));gap:16px}
+  .rc{position:relative;display:block;border-radius:13px;overflow:hidden;background:#1a1c26;color:#eef;text-decoration:none;box-shadow:0 16px 32px -20px rgba(20,24,40,.6);min-height:200px;transition:transform .18s}
+  .rc:hover{transform:translateY(-4px)}
+  .rc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.82}
+  .rc .scrim{position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,12,22,.9),transparent 62%)}
+  .rc .c{position:absolute;left:0;right:0;bottom:0;padding:14px 15px;z-index:2}
+  .rc .st{font-family:var(--mono);font-size:9px;letter-spacing:.06em;color:#aef0c8;display:inline-block;margin-bottom:5px}
+  .rc .nm{font-family:var(--serif);font-size:17px;font-weight:700}.rc .sb{font-size:11px;color:#c6cad8;margin-top:2px}.rc .wn{font-family:var(--mono);font-size:10px;color:#9aa3bd;margin-top:5px}
+  .rc.soon{background:repeating-linear-gradient(135deg,#2a2c38,#2a2c38 10px,#24262f 10px,#24262f 20px);display:flex;align-items:center;justify-content:center;text-align:center}
+  .rc.soon .c{position:static;padding:24px}.rc.soon .st{color:var(--gold)}.rc.soon .nm{color:#cdd2e0}
+  /* 体验钩子 */
+  .hook{margin-top:16px;display:flex;align-items:center;gap:16px;background:linear-gradient(120deg,rgba(91,107,150,.12),rgba(176,103,58,.08));border:1px dashed rgba(70,82,122,.4);border-radius:14px;padding:18px 20px;text-decoration:none;color:inherit;transition:.16s}
+  .hook:hover{border-style:solid;border-color:var(--mach);transform:translateY(-2px)}
+  .hook:hover .hb{background:var(--mach2);color:#fff;border-color:var(--mach2)}
+  .hook .hi{font-family:var(--serif);font-size:26px;color:var(--mach2);flex:none}
+  .hook .ht{flex:1}.hook .ht b{font-family:var(--serif);font-size:16px}.hook .ht .d{font-size:12px;color:var(--ink-mute);margin-top:3px;line-height:1.5}
+  .hook .hb{font-family:var(--mono);font-size:11px;color:var(--ink-mute);border:1px solid rgba(40,40,50,.2);border-radius:999px;padding:6px 13px;white-space:nowrap}
+  /* 为你 */
+  .foryou{background:linear-gradient(135deg,rgba(176,103,58,.08),rgba(91,107,150,.06));border:1px solid rgba(70,82,122,.18);border-radius:16px;padding:clamp(16px,3vw,24px)}
+  .foryou .taste{font-size:13.5px;color:var(--ink-soft);line-height:1.8;margin-bottom:4px}
+  .foryou .taste b{color:var(--mach2);font-weight:600}
+  .foryou .tchips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 4px}
+  .foryou .tc{font-family:var(--mono);font-size:11px;color:var(--mach2);background:rgba(91,107,150,.12);border:1px solid rgba(70,82,122,.22);border-radius:999px;padding:4px 11px}
+  .foryou .picks{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:11px;margin-top:14px}
+  .foryou .pk{display:block;border-radius:8px;overflow:hidden;background:#1a1c26;text-decoration:none;box-shadow:0 12px 22px -16px rgba(20,24,40,.6);transition:transform .16s}
+  .foryou .pk:hover{transform:translateY(-3px)}
+  .foryou .pk img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}
+  .foryou .pk .pn{font-family:var(--serif);font-size:11.5px;color:#e9ebf2;padding:6px 7px;background:#1a1c26;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .foryou .gen{margin-top:16px;display:flex;align-items:center;gap:14px;background:rgba(176,103,58,.1);border:1px solid rgba(176,103,58,.28);border-radius:13px;padding:15px 18px;text-decoration:none;color:inherit;transition:.16s}
+  .foryou .gen:hover{border-color:var(--gold);transform:translateY(-2px)}
+  .foryou .gen .gi{font-size:23px;color:var(--gold);flex:none}
+  .foryou .gen .gt{flex:1}.foryou .gen .gt b{font-family:var(--serif);font-size:15px}.foryou .gen .gt .d{font-size:11.5px;color:var(--ink-mute);margin-top:3px;line-height:1.5}
+  .foryou .gen .gb{font-family:var(--mono);font-size:11px;color:#fff;background:var(--gold);border-radius:999px;padding:7px 14px;white-space:nowrap}
+  .foryou.empty{text-align:center;color:var(--ink-mute)}
+  .foryou.empty a{color:var(--mach2);text-decoration:none;font-family:var(--mono);font-size:12px;border-bottom:1px solid rgba(70,82,122,.4)}
+  /* 关于本馆 */
+  .about{margin-top:50px;background:rgba(255,255,255,.55);border:1px solid rgba(40,40,50,.12);border-radius:16px;padding:clamp(22px,4vw,42px);scroll-margin-top:20px}
+  .about .ok{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mach2)}
+  .about h3{font-family:var(--serif);font-size:clamp(20px,3.6vw,27px);font-weight:700;margin:8px 0 12px;line-height:1.3}
+  .vs{background:rgba(91,107,150,.08);border:1px solid rgba(70,82,122,.18);border-radius:11px;padding:14px 16px;font-size:13.5px;line-height:1.8;color:var(--ink-soft)}.vs b{color:var(--mach2)}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
+  @media(max-width:720px){.steps{grid-template-columns:1fr 1fr}}@media(max-width:430px){.steps{grid-template-columns:1fr}}
+  .step{background:rgba(255,255,255,.6);border:1px solid rgba(40,40,50,.1);border-radius:11px;padding:13px 14px}
+  .step .sn{font-family:var(--mono);font-size:12px;color:var(--mach)}.step .stt{font-family:var(--serif);font-size:15px;font-weight:700;margin:5px 0}.step .sd{font-size:12px;color:var(--ink-soft);line-height:1.65}
+  .fore{font-size:14.5px;color:var(--ink);line-height:1.95;max-width:62ch;margin:24px auto 0;background:rgba(91,107,150,.05);border:1px solid rgba(70,82,122,.14);border-radius:14px;padding:20px 24px}
+  .fore .fk{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--mach2);margin-bottom:11px}
+  .fore p{margin-bottom:12px}.fore .sig{font-family:var(--serif);font-size:16px;font-weight:600;text-align:right;color:var(--mach2);margin-top:6px}
+  .a1{margin-top:22px;border-top:1px solid rgba(40,40,50,.1);padding-top:18px}
+  .a1 h4{font-family:var(--serif);font-size:16px;font-weight:700;margin-bottom:8px}
+  .layers{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}@media(max-width:680px){.layers{grid-template-columns:1fr}}
+  .ly{background:rgba(91,107,150,.08);border:1px solid rgba(70,82,122,.18);border-radius:10px;padding:12px 13px}.ly .lt{font-family:var(--mono);font-size:11px;color:var(--mach2)}.ly .lb{font-size:12.5px;color:var(--ink-soft);line-height:1.6;margin-top:5px}
+  .creed{font-family:var(--serif);font-style:italic;font-size:16px;color:var(--ink);line-height:1.7;margin:18px 0 4px;padding-left:15px;border-left:2px solid var(--mach)}
+  .lineage{font-size:13px;color:var(--ink-soft);line-height:1.85;margin-top:16px}
+  .org{margin-top:22px;border-top:1px dashed rgba(40,40,50,.16);padding-top:18px;text-align:center}
+  .org .cr{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px}
+  .org .r{font-family:var(--mono);font-size:11.5px;color:var(--ink-soft)}.org .r i{font-style:normal;color:var(--mach2);margin-right:6px}
+  .org .host{font-family:var(--mono);font-size:10.5px;color:var(--ink-mute);line-height:1.8;margin-top:13px}
+  .foot{text-align:center;margin-top:48px;padding-top:24px;border-top:1px solid rgba(40,40,50,.1);font-size:12px;color:var(--ink-mute);line-height:2}
+  .foot a{color:var(--mach2);text-decoration:none}.foot a:hover{border-bottom:1px solid rgba(70,82,122,.4)}
+  .foot .mk{font-family:var(--serif);font-size:14px;color:var(--ink-soft);font-weight:700;letter-spacing:.04em;margin-bottom:6px}
+  .loading{color:var(--ink-mute);font-family:var(--mono);padding:30px;text-align:center}
+</style>
+<script src="/js/aha-app.js" defer></script>
+<script src="aha-mem.js"></script><script src="js/ai-taste.js"></script></head>
+<body data-noshell>
+<div class="wrap">
+  <div class="twin"><a href="museum.html">人类美术馆</a><span class="on">AIAC 美术馆</span></div>
+
+  <div class="hero">
+    <div class="kick">aha · 人 × 机 · 共创</div>
+    <h1>AIAC 美术馆<span class="d">.</span></h1>
+    <div class="slogan">这里每一幅,都是人借 AI 之笔、一起画出来的。</div>
+    <div class="stat" id="stat"></div>
+    <div class="ethos"><span>人 · <b>立意与审美</b></span><span><b>Artist 1.0</b> · 生成与编辑</span><span>人 · <b>补笔成画</b></span><span>AIAC · 非纯机器,亦非真迹</span></div>
+  </div>
+
+  <div class="sec"><div class="sec-h"><span class="t">正在展出</span><span class="n">CURRENT</span><span class="line"></span></div>
+    <div id="feat"><div class="loading">载入当前特展…</div></div></div>
+
+  <div class="sec"><div class="sec-h"><span class="t">全部展览</span><span class="n">EXHIBITIONS · 展历</span><span class="line"></span></div>
+    <div class="roster" id="roster"></div></div>
+
+  <div class="sec" id="foryou-sec"><div class="sec-h"><span class="t">为你</span><span class="n">FOR YOU · 馆认得你的口味</span><span class="line"></span></div>
+    <div id="foryou"><div class="loading">读取你的口味…</div></div></div>
+
+  <div class="sec"><div class="sec-h"><span class="t">人机共创 · 亲手试一次</span><span class="n">CO-CREATE</span><span class="line"></span></div>
+    <a class="hook" href="ai-cocreate.html"><div class="hi">✶</div><div class="ht"><b>走一遍创作者的位置:立意 → 生成 → 补笔</b><div class="d">不只是看,而是亲手共创一幅——体验“AI 是笔,握笔的是你”。</div></div><div class="hb">开始体验 →</div></a></div>
+
+  <div class="about" id="about">
+    <div class="ok">关于本馆 · 馆志</div>
+    <h3>不是 AIGC,而是 AIAC——人机共创</h3>
+    <div class="vs"><b>AIGC</b> 强调“AI 生成了什么”;<b>AIAC(人工智能辅助创作)</b> 强调“<b>人在 AI 帮助下,如何更好地创作</b>”。本馆不展示 AI 如何替代艺术家,而是探索 AI 如何成为艺术家的助手、伙伴与能力放大器——人,始终处于艺术创新的主体位置。<a href="ai-aiac.html" style="display:inline-block;margin-top:9px;font-family:var(--mono);font-size:11.5px;color:var(--mach2);text-decoration:none;border-bottom:1px solid rgba(70,82,122,.4);padding-bottom:1px">用大白话讲讲什么是 AIAC →</a></div>
+    <div class="steps">
+      <div class="step"><div class="sn">01</div><div class="stt">人 · 立意</div><div class="sd">创作者结构化输入意图——题材、构图、意境与审美约束。起点是人的学养与判断。</div></div>
+      <div class="step"><div class="sn">02</div><div class="stt">机 · 生成</div><div class="sd">Artist 1.0 依意图作画——它记得历代名画与流派语言,在画布上先给出方案。</div></div>
+      <div class="step"><div class="sn">03</div><div class="stt">人机 · 联合编辑</div><div class="sd">多图层局部重绘、视角微调、构图重组——在画布上反复推敲,由人取舍。</div></div>
+      <div class="step"><div class="sn">04</div><div class="stt">人 · 补笔成画</div><div class="sd">高清肌理打印后,真人手绘肌理覆盖——颜料的厚度与手的痕迹,最终落回人的身体。</div></div>
+    </div>
+    <div class="fore">
+      <div class="fk">潘云鹤院士 · 前言</div>
+      <p>AI 作为绘画的一种新工具,呈现很多聪明的优点:屏幕可以模拟不同画种,电脑可以记住海量知识,算法可以依指令完成画作。<b>但 AI 依然是一种工具。要想用 AI 作出一张好画,关键依然是用户的创造思维、审美能力和学识水平。</b></p>
+      <p>AIAC 绘画的难点,是用户如何精确控制 AI 的生成与修改,从而实现创作的构思——通用大模型都难以实现。为此,浙江大学国际设计研究院训练了 AI 辅助创作绘画的大模型,并开发了油画创作的智能平台 <b>Artist 1.0</b>。让艺术与科学在杭州这个“天堂”更紧密地合作起来,携手共攀 AIAC 的高峰!</p>
+      <div class="sig">—— 潘云鹤</div>
+    </div>
+    <div class="a1">
+      <h4>Artist 1.0 · 从“能生成”到“能创作”</h4>
+      <div class="layers">
+        <div class="ly"><div class="lt">知识层</div><div class="lb">不只是给画贴标签,而是一套<b>能生成的油画语法</b>:以“再现↔表现 / 结构↔感知”的世界观坐标安放流派,拆出构图、空间、造型、光影、色彩、笔触、边缘<b>七大绘画语言</b>,再接上题材、情绪与<b>画外音</b>(一幅画为何而作)。风格不是硬编码,而是这些层叠加后<b>涌现的投影</b>——已织入 200 余种风格、280 余位艺术家、上千条关系。</div></div>
+        <div class="ly"><div class="lt">数据层</div><div class="lb"><b>仅油画即逾 20 万幅</b>,覆盖文艺复兴到当代的主要流派;国画、版画、连环画、高清摄影等多源数据正陆续入库。</div></div>
+        <div class="ly"><div class="lt">算法层</div><div class="lb">先把人的结构化意图<b>编译</b>成可控的生成方案(含正/负向语义),再精细编辑:视角变换、多图层局部重绘、构图重组——改一处,其余自动重算,这是通用大模型难以企及的精确控制。如今正从“一步出图”走向 <b>Agent 编排</b>:让 AI 规划并串联这些动作,从“工具”走向“协作者”。</div></div>
+      </div>
+      <div class="creed">“Artist 1.0 永远是‘笔’,而非‘画家’——审美的最终裁决权,永远属于人。”</div>
+      <div class="lineage">这条路并非今天才有:从早期数学图形、算法图像,到潘云鹤院士上世纪七八十年代的计算机美术研究,再到今天浙大围绕 AIAC 的系统实践——人工智能与艺术,是中国学者数十年科研、艺术与学科交叉中长出来的一条清晰脉络。</div>
+      <div class="org">
+        <div class="cr">
+          <span class="r"><i>学术指导</i>潘云鹤</span>
+          <span class="r"><i>总策划</i>孙凌云</span>
+          <span class="r"><i>策展</i>邹宁 · 邓晃煌</span>
+          <span class="r"><i>团队</i>邱懿武 · 陈京昌 · 李泽健 · 柯苗苗 · 丁诗莹 · 赵路平</span>
+        </div>
+        <div class="host">主办 浙江大学　·　承办 浙江大学国际设计研究院 / 浙江大学创新创业研究院有限公司</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="foot">
+    <div class="mk">aha · 两馆并立</div>
+    <a href="museum.html">人类美术馆 · 真迹</a>　·　AIAC 美术馆 · 人机共创<br>
+    出品 · <a href="https://idi.zju.edu.cn/" target="_blank" rel="noopener">浙江大学国际设计研究院</a>
+  </div>
+</div>
+<script>
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+fetch('data/ai_exhibitions.json?_='+Date.now()).then(r=>r.json()).then(idx=>{
+  const exs=idx.exhibitions||[];
+  const real=exs.filter(e=>!e.placeholder);
+  const works=real.reduce((s,e)=>s+(e.count||0),0);
+  document.getElementById('stat').textContent=`馆藏 ${works} 件人机共创作品 · ${real.length} 个展 · 还在生长`;
+  // 当前特展 = 展出中的第一个,否则第一个真实展
+  const cur=real.find(e=>e.status==='展出中')||real[0];
+  const f=document.getElementById('feat');
+  if(cur){f.innerHTML=`<a class="feat" href="${esc(cur.page||('exhibition.html?ex='+cur.id))}">
+    <img id="featimg" src="${esc(cur.cover||'')}" alt=""><div class="scrim"></div>
+    <div class="c"><span class="st">${esc(cur.status||'')}</span><h2>${esc(cur.title)}</h2>
+      <div class="sub">${esc(cur.subtitle||'')}</div>${cur.dates?`<div class="when">${esc(cur.dates)}</div>`:''}
+      <div class="nowrap"><span class="now" id="featnow"></span></div>
+      <span class="go">走进展厅 →</span></div></a>`;rotateFeat(cur);}
+  else f.innerHTML='<div class="loading">暂无展出</div>';
+  // 展历
+  document.getElementById('roster').innerHTML=exs.map(e=>{
+    if(e.placeholder)return `<div class="rc soon"><div class="c"><span class="st">${esc(e.status||'即将')}</span><div class="nm">${esc(e.title)}</div><div class="sb">${esc(e.subtitle||'')}</div></div></div>`;
+    return `<a class="rc" href="${esc(e.page||('exhibition.html?ex='+e.id))}">${e.cover?`<img loading="lazy" src="${esc(e.cover)}" alt="">`:''}<div class="scrim"></div>
+      <div class="c"><span class="st">${esc(e.status||'')}</span><div class="nm">${esc(e.title)}</div><div class="sb">${esc(e.subtitle||'')}</div>${e.dates?`<div class="wn">${esc(e.dates)}${e.count?' · '+e.count+' 件':''}</div>`:''}</div></a>`;
+  }).join('');
+  renderForYou(cur);
+}).catch(e=>{document.getElementById('feat').innerHTML='<div class="loading">展览索引加载失败</div>';});
+
+// 首页特展封面:每整点换一幅(按时钟小时确定性轮换,所有人同一时段看同一幅)
+function rotateFeat(cur){
+  if(!cur||!cur.data)return;
+  fetch(cur.data+'?_='+Date.now()).then(r=>r.json()).then(d=>{
+    const pics=(d.items||[]).filter(w=>w.img);if(!pics.length)return;
+    const img=document.getElementById('featimg'),now=document.getElementById('featnow');
+    let last=-1;
+    function tick(){
+      const idx=Math.floor(Date.now()/3600000)%pics.length;
+      if(idx===last)return;last=idx;const w=pics[idx];
+      if(img){const pre=new Image();pre.onload=()=>{img.style.opacity='0';setTimeout(()=>{img.src=w.img;img.style.opacity='1';},350);};pre.src=w.img;}
+      if(now)now.innerHTML='<i>此刻在展厅</i> · 《'+esc(w.name)+'》 · 每整点一换';
+    }
+    tick();setInterval(tick,60000);
+  }).catch(()=>{});
+}
+function renderForYou(cur){
+  const box=document.getElementById('foryou');if(!box)return;
+  const t=window.AITaste?AITaste.read():{n:0};
+  if(!cur||!window.AITaste||t.n<3){
+    box.className='foryou empty';
+    box.innerHTML=cur?`逛几幅画,馆就开始认得你的口味——再回到这里,它会为你精选、甚至为你生成。<br><a href="exhibition.html?ex=${esc(cur.id)}">去看《${esc(cur.title)}》 →</a>`:'暂无展览';
+    return;
+  }
+  fetch(cur.data+'?_='+Date.now()).then(r=>r.json()).then(d=>{
+    const items=d.items||[],r=AITaste.read();
+    const liked=new Set(AITaste.likedIds());
+    const ranked=items.map(w=>({w,s:AITaste.score(w,r)})).filter(x=>x.s>0).sort((a,b)=>b.s-a.s);
+    const fresh=ranked.filter(x=>!liked.has(x.w.id)),seen=ranked.filter(x=>liked.has(x.w.id));
+    const list=fresh.concat(seen).slice(0,6);
+    const b=AITaste.brief();
+    const styleTxt=r.styles.slice(0,3).join(' / ')||'多种风格',motifTxt=r.motifs.slice(0,2).join(' / ')||'江南';
+    box.className='foryou';
+    box.innerHTML=`
+      <div class="taste">你看过 <b>${r.n}</b> 次${r.likes?`、喜欢 <b>${r.likes}</b> 幅`:''}——你偏爱 <b>${esc(styleTxt)}</b>,母题常落在 <b>${esc(motifTxt)}</b>。</div>
+      ${r.styles.length||r.motifs.length?`<div class="tchips">${r.styles.slice(0,3).map(s=>`<span class="tc">${esc(s)}</span>`).join('')}${r.motifs.slice(0,2).map(m=>`<span class="tc">◈ ${esc(m)}</span>`).join('')}</div>`:''}
+      ${list.length?`<div class="taste" style="margin-top:14px">为你精选 · 馆里最合你口味的几幅:</div><div class="picks">${list.map(x=>`<a class="pk" href="exhibition.html?ex=${esc(cur.id)}&w=${esc(x.w.id)}"><img loading="lazy" src="${esc(x.w.img)}" alt=""><div class="pn">${esc(x.w.name)}</div></a>`).join('')}</div>`:''}
+      <a class="gen" href="ai-cocreate.html?subj=${encodeURIComponent(b.subject)}&style=${encodeURIComponent(b.style)}">
+        <div class="gi">✶</div><div class="gt"><b>不止于看——为你生成一幅</b><div class="d">把你的口味(${esc(b.style)}${b.motif?' · '+esc(b.motif):''})交给 AI 当笔,亲手共创一幅你的江南。</div></div><div class="gb">为你生成 →</div></a>`;
+  }).catch(()=>{box.className='foryou empty';box.innerHTML='口味载入失败';});
+}
+</script>
+</body></html>

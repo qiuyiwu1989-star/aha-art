@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Artist 首图方案对照 · Hero Lab</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700;900&family=Noto+Sans+SC:wght@300;400;500&family=JetBrains+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --paper:#f4f1ea; --paper-2:#ece7db;
+  --ink:#1d1b18; --ink-soft:#4b463e; --ink-mute:#857d6f;
+  --accent:#b0673a; --accent-deep:#9a5530;
+  --dk:#16140f;
+  --serif:"Noto Serif SC","Source Serif 4",Georgia,serif;
+  --latin:"Source Serif 4",Georgia,serif;
+  --sans:"Noto Sans SC",system-ui,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,monospace;
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#0d0c0a;color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;width:100%;height:100%;object-fit:cover}
+
+/* ───── 切换条 ───── */
+#switch{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;gap:4px;
+  padding:10px 16px;background:rgba(13,12,10,.72);backdrop-filter:blur(12px);
+  border-bottom:1px solid rgba(255,255,255,.08);overflow-x:auto}
+#switch .lab{font-family:var(--mono);font-size:11px;letter-spacing:.18em;color:#8a8273;text-transform:uppercase;margin-right:10px;white-space:nowrap}
+#switch button{flex:none;font-family:var(--sans);font-size:12.5px;color:#cbc3b4;background:transparent;
+  border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:7px 14px;cursor:pointer;transition:.18s;white-space:nowrap}
+#switch button:hover{border-color:var(--accent);color:#fff}
+#switch button.on{background:var(--accent);border-color:var(--accent);color:#fff8f1}
+
+/* ───── 通用 hero 容器 ───── */
+.hero{position:relative;width:100vw;height:100svh;min-height:560px;display:none;overflow:hidden}
+.hero.on{display:block}
+.hero .bg{position:absolute;inset:0;z-index:0}
+.hero .scrim{position:absolute;inset:0;z-index:1}
+.hero .content{position:relative;z-index:3;height:100%;max-width:1180px;margin:0 auto;padding:0 40px;
+  display:flex;flex-direction:column;justify-content:center}
+.eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.24em;text-transform:uppercase;
+  display:flex;align-items:center;gap:10px;margin-bottom:22px;color:var(--accent)}
+.eyebrow::before{content:"";width:30px;height:1px;background:currentColor}
+h1{font-family:var(--serif);font-weight:600;line-height:1.12;letter-spacing:.01em;
+  font-size:clamp(40px,7vw,82px)}
+h1 em{font-style:normal;color:var(--accent)}
+.latin{font-family:var(--latin);font-style:italic;margin-top:18px;font-size:clamp(15px,1.9vw,22px);opacity:.85}
+.lead{margin-top:22px;font-size:clamp(14px,1.4vw,16px);line-height:1.75;max-width:33em;opacity:.92}
+.cta{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;font-family:var(--sans);
+  font-size:14.5px;font-weight:500;padding:13px 28px;cursor:pointer;transition:.2s var(--ease);border:1px solid transparent}
+.btn-pri{background:var(--accent);color:#fff8f1}
+.btn-pri:hover{background:var(--accent-deep);transform:translateY(-1px)}
+.btn-ghost{border:1px solid rgba(255,255,255,.5);color:#fff;background:rgba(255,255,255,.04);backdrop-filter:blur(4px)}
+.btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.12)}
+.meta{margin-top:30px;display:flex;gap:28px;font-size:12.5px;flex-wrap:wrap;opacity:.85}
+.meta b{font-family:var(--serif);font-weight:600;font-size:19px;margin-right:6px}
+/* 浮在角落的方案说明 */
+.note{position:absolute;left:40px;bottom:26px;z-index:4;font-family:var(--mono);font-size:11px;
+  letter-spacing:.04em;color:rgba(255,255,255,.6);max-width:30em;line-height:1.6}
+.note b{color:var(--accent);font-weight:500}
+@media(max-width:680px){.hero .content{padding:0 24px}.note{left:24px;right:24px}}
+
+/* 暗色文字版（图上反白） */
+.onDark{color:#f4f1ea}
+.onDark .lead,.onDark .latin{color:#e8e1d4}
+
+/* ───────── V1 单张巨幅 ───────── */
+#v1 .bg img{transform:scale(1.04)}
+#v1 .scrim{background:
+  linear-gradient(90deg,rgba(13,11,8,.86) 0%,rgba(13,11,8,.5) 42%,rgba(13,11,8,.05) 75%),
+  linear-gradient(0deg,rgba(13,11,8,.75),transparent 45%)}
+
+/* ───────── V2 Ken Burns 轮播 ───────── */
+#v2 .slide{position:absolute;inset:0;opacity:0;animation:fadeCycle 28s linear infinite}
+#v2 .slide img{animation:kb 14s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.14)}}
+#v2 .slide:nth-child(1){animation-delay:0s}
+#v2 .slide:nth-child(2){animation-delay:7s}
+#v2 .slide:nth-child(3){animation-delay:14s}
+#v2 .slide:nth-child(4){animation-delay:21s}
+@keyframes fadeCycle{0%{opacity:0}3%{opacity:1}25%{opacity:1}30%{opacity:0}100%{opacity:0}}
+#v2 .scrim{background:
+  linear-gradient(90deg,rgba(13,11,8,.82) 0%,rgba(13,11,8,.4) 50%,rgba(13,11,8,.1) 100%),
+  linear-gradient(0deg,rgba(13,11,8,.6),transparent 50%)}
+
+/* ───────── V3 满屏画墙拼贴 ───────── */
+#v3 .bg{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;padding:8px;filter:saturate(1.02)}
+#v3 .mcol{display:flex;flex-direction:column;gap:8px;will-change:transform}
+#v3 .mcol.up{animation:driftU 60s linear infinite}
+#v3 .mcol.dn{animation:driftD 60s linear infinite}
+@keyframes driftU{from{transform:translateY(0)}to{transform:translateY(-50%)}}
+@keyframes driftD{from{transform:translateY(-50%)}to{transform:translateY(0)}}
+#v3 .mcol .f{flex:none;aspect-ratio:3/4;border-radius:4px;overflow:hidden}
+#v3 .scrim{background:radial-gradient(120% 90% at 28% 50%,rgba(13,11,8,.92) 0%,rgba(13,11,8,.72) 40%,rgba(13,11,8,.55) 100%)}
+@media(max-width:680px){#v3 .bg{grid-template-columns:repeat(3,1fr)}}
+
+/* ───────── V4 分屏 看/做 ───────── */
+#v4 .bg{display:grid;grid-template-columns:1fr 1fr}
+#v4 .half{position:relative;overflow:hidden}
+#v4 .half.see::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(244,241,234,.18),rgba(13,11,8,.35))}
+#v4 .half.make{background:#0d0c08}
+#v4 .half.make img{opacity:.5;filter:grayscale(.2) contrast(1.05)}
+#v4 .seam{position:absolute;left:50%;top:0;bottom:0;width:2px;z-index:2;
+  background:linear-gradient(180deg,transparent,var(--accent),transparent);transform:translateX(-1px)}
+#v4 .scrim{background:radial-gradient(90% 80% at 50% 48%,rgba(13,11,8,.7),rgba(13,11,8,.42))}
+#v4 .content{align-items:center;text-align:center}
+#v4 .lead{margin-left:auto;margin-right:auto}
+#v4 .cta{justify-content:center}
+#v4 .tag-l,#v4 .tag-r{position:absolute;top:84px;z-index:4;font-family:var(--mono);font-size:11px;letter-spacing:.2em;color:rgba(255,255,255,.7)}
+#v4 .tag-l{left:40px}#v4 .tag-r{right:40px}
+
+/* ───────── V5 赭石双色浸染（艺术海报） ───────── */
+#v5 .bg img{filter:grayscale(1) contrast(1.08) brightness(.9)}
+#v5 .bg::after{content:"";position:absolute;inset:0;mix-blend-mode:multiply;
+  background:linear-gradient(120deg,#7a3f22,#b0673a 55%,#d99a5e)}
+#v5 .bg::before{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;opacity:.5;
+  background:radial-gradient(120% 120% at 50% 30%,transparent 55%,rgba(20,10,4,.9))}
+#v5 .scrim{background:linear-gradient(0deg,rgba(20,10,4,.55),transparent 55%)}
+#v5 .content{justify-content:flex-end;padding-bottom:13svh}
+#v5 h1{font-weight:900;font-size:clamp(46px,9vw,108px);line-height:.98;letter-spacing:-.01em}
+#v5 h1 em{color:#f6e3cf}
+#v5 .latin{opacity:.95}
+</style>
+</head>
+<body>
+
+<div id="switch">
+  <span class="lab">Hero 方案</span>
+  <button class="on" data-go="v1">① 单张巨幅</button>
+  <button data-go="v2">② 慢速轮播</button>
+  <button data-go="v3">③ 满屏画墙</button>
+  <button data-go="v4">④ 分屏·看/做</button>
+  <button data-go="v5">⑤ 赭石浸染</button>
+</div>
+
+<!-- ───────── V1 单张巨幅 ───────── -->
+<section class="hero on" id="v1">
+  <div class="bg"><img src="img/jiangnan/recHERF43k.webp" alt=""></div>
+  <div class="scrim"></div>
+  <div class="content onDark">
+    <div class="eyebrow">artist.art · 人与 AI 的艺术家空间</div>
+    <h1>看见整部<em>艺术史</em>，<br>也亲手创造它。</h1>
+    <div class="latin">Witness the whole history of art — then make the next of it.</div>
+    <p class="lead">名作是节点，AI 是带路的策展人；而你的创作台，就在这扇门后。看与做，在同一个地方。</p>
+    <div class="cta">
+      <a class="btn btn-pri" href="museum.html">进美术馆 →</a>
+      <a class="btn btn-ghost" href="/studio">开始创作</a>
+    </div>
+  </div>
+  <div class="note"><b>① 单张巨幅</b> · 一张作品铺满整屏，左下暗角压字。最像一张美术馆海报，安静、有重量、单点聚焦。</div>
+</section>
+
+<!-- ───────── V2 慢速轮播 ───────── -->
+<section class="hero" id="v2">
+  <div class="bg">
+    <div class="slide"><img src="img/m307599.t720.webp" alt=""></div>
+    <div class="slide"><img src="img/jiangnan/recGFn6YE3.webp" alt=""></div>
+    <div class="slide"><img src="img/m334013.t720.webp" alt=""></div>
+    <div class="slide"><img src="img/jiangnan/recv5LEbTr.webp" alt=""></div>
+  </div>
+  <div class="scrim"></div>
+  <div class="content onDark">
+    <div class="eyebrow">artist.art · 人与 AI 的艺术家空间</div>
+    <h1>看见整部<em>艺术史</em>，<br>也亲手创造它。</h1>
+    <div class="latin">Witness the whole history of art — then make the next of it.</div>
+    <p class="lead">人类真迹与 AI 油画缓缓交替，像走过一条会呼吸的展廊。看与做，在同一个地方。</p>
+    <div class="cta">
+      <a class="btn btn-pri" href="museum.html">进美术馆 →</a>
+      <a class="btn btn-ghost" href="/studio">开始创作</a>
+    </div>
+  </div>
+  <div class="note"><b>② 慢速轮播</b> · 数张作品 Ken Burns 缓推交替，人类真迹与 AI 生成轮番上场。电影感、会动、信息量大。</div>
+</section>
+
+<!-- ───────── V3 满屏画墙 ───────── -->
+<section class="hero" id="v3">
+  <div class="bg" aria-hidden="true">
+    <div class="mcol up">
+      <div class="f"><img src="img/m307599.t720.webp" alt=""></div>
+      <div class="f"><img src="img/jiangnan/recGFn6YE3.webp" alt=""></div>
+      <div class="f"><img src="img/m334013.t720.webp" alt=""></div>
+      <div class="f"><img src="img/m307599.t720.webp" alt=""></div>
+      <div class="f"><img src="img/jiangnan/recGFn6YE3.webp" alt=""></div>
+      <div class="f"><img src="img/m334013.t720.webp" alt=""></div>
+    </div>
+    <div class="mcol dn">
+      <div class="f"><img src="img/jiangnan/reccrj9Q7V.webp" alt=""></div>
+      <div class="f"><img src="img/m317877.t720.webp" alt=""></div>
+      <div class="f"><img src="img/m329077.t720.webp" alt=""></div>
+      <div class="f"><img src="img/jiangnan/reccrj9Q7V.webp" alt=""></div>
+      <div class="f"><img src="img/m317877.t720.webp" alt=""></div>
+      <div class="f"><img src="img/m329077.t720.webp" alt=""></div>
+    </div>
+    <div class="mcol up">
+      <div class="f"><img src="img/m310472.t720.webp" alt=""></div>
+      <div class="f"><img src="img/jiangnan/recHERF43k.webp" alt=""></div>
+      <div class="f"><img src="img/m203344.t720.webp" alt=""></div>
+      <div class="f"><img src="img/m310472.t720.webp" alt=""></div>
+      <div class="f"><img src="img/jiangnan/recHERF43k.webp" alt=""></div>
+      <div class="f"><img src="img/m203344.t720.webp" alt=""></div>
+    </div>
+    <div class="mcol dn">
+      <div class="f"><img src="img/m334025.t720.webp" alt=""></div>
+      <div class="f"><img src="img/jiangnan/recv5LEbTr.webp" alt=""></div>
+      <div class="f"><img src="img/m307734.t720.webp" alt=""></div>
+      <div class="f"><img src="img/m334025.t720.webp" alt=""></div>
+      <div class="f"><img src="img/jiangnan/recv5LEbTr.webp" alt=""></div>
+      <div class="f"><img src="img/m307734.t720.webp" alt=""></div>
+    </div>
+    <div class="mcol up">
+      <div class="f"><img src="img/jiangnan/recveGVJdK2EZ4.webp" alt=""></div>
+      <div class="f"><img src="img/m334030.t720.webp" alt=""></div>
+      <div class="f"><img src="img/jiangnan/recI6MI0Cp.webp" alt=""></div>
+      <div class="f"><img src="img/jiangnan/recveGVJdK2EZ4.webp" alt=""></div>
+      <div class="f"><img src="img/m334030.t720.webp" alt=""></div>
+      <div class="f"><img src="img/jiangnan/recI6MI0Cp.webp" alt=""></div>
+    </div>
+  </div>
+  <div class="scrim"></div>
+  <div class="content onDark">
+    <div class="eyebrow">artist.art · 人与 AI 的艺术家空间</div>
+    <h1>看见整部<em>艺术史</em>，<br>也亲手创造它。</h1>
+    <div class="latin">Witness the whole history of art — then make the next of it.</div>
+    <p class="lead">成百上千幅作品在身后缓缓流动——这是一整座会生长的美术馆。看与做，在同一个地方。</p>
+    <div class="cta">
+      <a class="btn btn-pri" href="museum.html">进美术馆 →</a>
+      <a class="btn btn-ghost" href="/studio">开始创作</a>
+    </div>
+  </div>
+  <div class="note"><b>③ 满屏画墙</b> · 整屏作品多列漂移，左侧暗角压字。气势、数量感最强，传达「一整座馆」的体量。</div>
+</section>
+
+<!-- ───────── V4 分屏 看/做 ───────── -->
+<section class="hero" id="v4">
+  <div class="bg" aria-hidden="true">
+    <div class="half see"><img src="img/m307734.t720.webp" alt=""></div>
+    <div class="half make"><img src="img/gen/1780908610_33fdc8.t720.webp" alt=""></div>
+  </div>
+  <div class="seam"></div>
+  <div class="scrim"></div>
+  <span class="tag-l">看 · WITNESS</span>
+  <span class="tag-r">做 · MAKE</span>
+  <div class="content onDark">
+    <div class="eyebrow" style="justify-content:center">artist.art · 人与 AI 的艺术家空间</div>
+    <h1>看见整部<em>艺术史</em>，也亲手创造它。</h1>
+    <div class="latin">Witness the whole history of art — then make the next of it.</div>
+    <p class="lead">左边是凝视，右边是创造，中间这道赭石线就是 Artist。看与做，在同一个地方。</p>
+    <div class="cta">
+      <a class="btn btn-pri" href="museum.html">进美术馆 →</a>
+      <a class="btn btn-ghost" href="/studio">开始创作</a>
+    </div>
+  </div>
+  <div class="note" style="left:50%;transform:translateX(-50%);text-align:center"><b>④ 分屏·看/做</b> · 左暖（真迹）右暗（工作台），中缝一道赭石。把品牌命题直接做成首图，最点题。</div>
+</section>
+
+<!-- ───────── V5 赭石浸染 ───────── -->
+<section class="hero" id="v5">
+  <div class="bg"><img src="img/m310472.t720.webp" alt=""></div>
+  <div class="scrim"></div>
+  <div class="content onDark">
+    <div class="eyebrow">artist.art</div>
+    <h1>Artist<br><em>艺术家</em></h1>
+    <div class="latin">看见整部艺术史，也亲手创造它。</div>
+    <div class="cta">
+      <a class="btn btn-pri" href="museum.html">进美术馆 →</a>
+      <a class="btn btn-ghost" href="/studio">开始创作</a>
+    </div>
+  </div>
+  <div class="note"><b>⑤ 赭石浸染</b> · 单图去色后用品牌赭石双色浸染、超大字压底。最抽象、最「品牌海报」、冲击力最强，弱化具体画面。</div>
+</section>
+
+<script>
+const btns=[...document.querySelectorAll('#switch button')];
+const heroes=id=>document.getElementById(id);
+btns.forEach(b=>b.addEventListener('click',()=>{
+  const id=b.dataset.go;
+  btns.forEach(x=>x.classList.toggle('on',x===b));
+  document.querySelectorAll('.hero').forEach(h=>h.classList.toggle('on',h.id===id));
+  window.scrollTo(0,0);
+}));
+// 键盘 1-5 快速切换
+addEventListener('keydown',e=>{const n=+e.key;if(n>=1&&n<=btns.length)btns[n-1].click()});
+</script>
+</body>
+</html>

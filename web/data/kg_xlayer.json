@@ -1,0 +1,3328 @@
+{
+ "meta": {
+  "n": 118,
+  "r2": {
+   "valence": 0.191,
+   "arousal": 0.187,
+   "dominance": 0.203
+  },
+  "r2_mean": 0.194,
+  "axes": [
+   "构图",
+   "空间",
+   "造型",
+   "光影",
+   "色彩",
+   "笔触",
+   "边缘"
+  ],
+  "dims": {
+   "valence": "愉悦",
+   "arousal": "唤起",
+   "dominance": "支配"
+  },
+  "note": "language7(技法) → VAD(情绪) OLS。R² 偏低是真实结论,未调参美化;残差=技法预测不掉的情绪,流向语义/题材/动机(不可像素直推)。样本偏西方、n=118,结论按强度诚实标注。"
+ },
+ "coef": {
+  "valence": {
+   "构图": 0.529,
+   "光影": -0.414,
+   "空间": 0.241,
+   "造型": -0.214,
+   "色彩": 0.025,
+   "边缘": -0.019,
+   "笔触": -0.017
+  },
+  "arousal": {
+   "边缘": 0.753,
+   "构图": -0.357,
+   "光影": 0.282,
+   "空间": -0.158,
+   "色彩": 0.096,
+   "笔触": 0.044,
+   "造型": 0.016
+  },
+  "dominance": {
+   "构图": 0.417,
+   "造型": 0.28,
+   "笔触": -0.229,
+   "边缘": 0.137,
+   "空间": 0.101,
+   "色彩": -0.061,
+   "光影": 0.01
+  }
+ },
+ "works": [
+  {
+   "slug": "m436176",
+   "artist": "Eugène Delacroix",
+   "title": "Christ Asleep during the Tempest",
+   "anchor": "张力",
+   "wv": "",
+   "labeled": {
+    "valence": 0.3,
+    "arousal": 0.9,
+    "dominance": 0.4
+   },
+   "pred": {
+    "valence": 0.536,
+    "arousal": 0.422,
+    "dominance": 0.609
+   },
+   "resid": 0.573,
+   "ch_subject": "圣经风暴故事象征危机中的信仰考验",
+   "voiceover": "风暴撕扯黑夜时，一点圣光正低语平静。",
+   "subject_tags": [
+    "叙事",
+    "风暴",
+    "圣经",
+    "船只"
+   ]
+  },
+  {
+   "slug": "m360413",
+   "artist": "Goya (Francisco de Goya y Lucientes)",
+   "title": "Plate 7 from \"Los Caprichos\": Even thus he cannot make her out (Ni asi la distingue)",
+   "anchor": "张力",
+   "wv": "",
+   "labeled": {
+    "valence": 0.15,
+    "arousal": 0.85,
+    "dominance": 0.2
+   },
+   "pred": {
+    "valence": 0.48,
+    "arousal": 0.562,
+    "dominance": 0.514
+   },
+   "resid": 0.539,
+   "ch_subject": "战争背景下对平民妇女的暴行，是恐惧、暴力与无助的经典叙事",
+   "voiceover": "⑥画外音:阴影中的吻，究竟是掠夺还是毁灭？",
+   "subject_tags": [
+    "战争",
+    "胁迫",
+    "悲剧",
+    "人性"
+   ]
+  },
+  {
+   "slug": "m435817",
+   "artist": "Hendrick ter Brugghen",
+   "title": "The Crucifixion with the Virgin and Saint John",
+   "anchor": "忧伤",
+   "wv": "",
+   "labeled": {
+    "valence": 0.2,
+    "arousal": 0.8,
+    "dominance": 0.7
+   },
+   "pred": {
+    "valence": 0.536,
+    "arousal": 0.422,
+    "dominance": 0.609
+   },
+   "resid": 0.514,
+   "ch_subject": "十字架和骷髅符号传达受难与死亡，强化悲剧感",
+   "voiceover": "⑥画外音:在血与泪的十字架下，救赎的静默蔓延。",
+   "subject_tags": [
+    "宗教",
+    "十字架",
+    "受难",
+    "叙事"
+   ]
+  },
+  {
+   "slug": "m435962",
+   "artist": "Camille Corot",
+   "title": "Hagar in the Wilderness",
+   "anchor": "孤独",
+   "wv": "",
+   "labeled": {
+    "valence": 0.25,
+    "arousal": 0.45,
+    "dominance": 0.3
+   },
+   "pred": {
+    "valence": 0.595,
+    "arousal": 0.461,
+    "dominance": 0.609
+   },
+   "resid": 0.463,
+   "ch_subject": "母亲弃子/流放荒野是经典的苦难与求生意象",
+   "voiceover": "旷野尽头，她抱头而泣，白鸟掠过——是救赎的预兆，还是告别前的回响。",
+   "subject_tags": [
+    "宗教叙事",
+    "母子",
+    "荒野流放",
+    "神迹"
+   ]
+  },
+  {
+   "slug": "m729644",
+   "artist": "José Guadalupe Posada",
+   "title": "In proof of true love, a watercarrier skeleton arguing with a woman (Posada); two skeleton angels in upper corners (Manilla)",
+   "anchor": "荒诞",
+   "wv": "",
+   "labeled": {
+    "valence": 0.55,
+    "arousal": 0.65,
+    "dominance": 0.6
+   },
+   "pred": {
+    "valence": 0.603,
+    "arousal": 0.216,
+    "dominance": 0.595
+   },
+   "resid": 0.437,
+   "ch_subject": "“骷髅”本身象征死亡，但将其置于日常争吵场景中，颠覆了常规语义，产生了黑色幽默与深刻的讽刺感。",
+   "voiceover": "⑥画外音:“当骨骼也能为爱争辩，人间的誓言便轻如尘埃。”",
+   "subject_tags": [
+    "骷髅争论",
+    "骷髅市集",
+    "讽刺叙事",
+    "墨西哥民间艺术"
+   ]
+  },
+  {
+   "slug": "m437497",
+   "artist": "Girolamo Romanino",
+   "title": "The Flagellation; (reverse) The Madonna of Mercy",
+   "anchor": "忧伤",
+   "wv": "",
+   "labeled": {
+    "valence": 0.2,
+    "arousal": 0.8,
+    "dominance": 0.4
+   },
+   "pred": {
+    "valence": 0.508,
+    "arousal": 0.583,
+    "dominance": 0.619
+   },
+   "resid": 0.436,
+   "ch_subject": "宗教受难题材象征苦难与牺牲，引发同情与反思",
+   "voiceover": "在光影交错中，受难者的沉默承受着无声的呐喊。",
+   "subject_tags": [
+    "基督受难",
+    "鞭笞",
+    "宗教艺术",
+    "叙事性"
+   ]
+  },
+  {
+   "slug": "m437868",
+   "artist": "Juan Bautista Martínez del Mazo",
+   "title": "Don Gaspar de Guzmán (1587–1645), Count-Duke of Olivares",
+   "anchor": "崇高",
+   "wv": "",
+   "labeled": {
+    "valence": 0.7,
+    "arousal": 0.8,
+    "dominance": 0.9
+   },
+   "pred": {
+    "valence": 0.518,
+    "arousal": 0.552,
+    "dominance": 0.595
+   },
+   "resid": 0.433,
+   "ch_subject": "骑马像和战争背景象征统治和军事荣耀",
+   "voiceover": "马背上的君王，目光所及皆是疆土与荣耀。",
+   "subject_tags": [
+    "骑马像",
+    "贵族肖像",
+    "战争叙事",
+    "巴洛克"
+   ]
+  },
+  {
+   "slug": "m437984",
+   "artist": "Vincent van Gogh",
+   "title": "La Berceuse (Woman Rocking a Cradle; Augustine-Alix Pellicot Roulin, 1851–1930)",
+   "anchor": "沉思",
+   "wv": "",
+   "labeled": {
+    "valence": 0.3,
+    "arousal": 0.2,
+    "dominance": 0.5
+   },
+   "pred": {
+    "valence": 0.645,
+    "arousal": 0.449,
+    "dominance": 0.51
+   },
+   "resid": 0.426,
+   "ch_subject": "肖像画常反映个体内心世界，花卉可能象征生命或短暂",
+   "voiceover": "花团锦簇间，她的沉默比言语更响亮。",
+   "subject_tags": [
+    "肖像",
+    "女性",
+    "坐姿人物",
+    "花卉背景"
+   ]
+  },
+  {
+   "slug": "m436570",
+   "artist": "El Greco (Domenikos Theotokopoulos)",
+   "title": "The Adoration of the Shepherds",
+   "anchor": "张力",
+   "wv": "",
+   "labeled": {
+    "valence": 0.3,
+    "arousal": 0.8,
+    "dominance": 0.5
+   },
+   "pred": {
+    "valence": 0.473,
+    "arousal": 0.443,
+    "dominance": 0.548
+   },
+   "resid": 0.4,
+   "ch_subject": "宗教叙事暗示牺牲或神圣事件，增加情感重量",
+   "voiceover": "在光影交错间，天使俯瞰人间悲欢。",
+   "subject_tags": [
+    "宗教叙事",
+    "人物群像",
+    "天使",
+    "戏剧性场景"
+   ]
+  },
+  {
+   "slug": "m435844",
+   "artist": "Caravaggio (Michelangelo Merisi)",
+   "title": "The Musicians",
+   "anchor": "鲜活",
+   "wv": "",
+   "labeled": {
+    "valence": 0.8,
+    "arousal": 0.7,
+    "dominance": 0.6
+   },
+   "pred": {
+    "valence": 0.432,
+    "arousal": 0.546,
+    "dominance": 0.582
+   },
+   "resid": 0.399,
+   "ch_subject": "音乐聚会象征欢乐和社交，情绪正面",
+   "voiceover": "⑥画外音:青春的乐章在光影中悄然奏响。",
+   "subject_tags": [
+    "音乐",
+    "聚会",
+    "古典",
+    "青春"
+   ]
+  },
+  {
+   "slug": "m436453",
+   "artist": "Artemisia Gentileschi",
+   "title": "Esther before Ahasuerus",
+   "anchor": "张力",
+   "wv": "",
+   "labeled": {
+    "valence": 0.3,
+    "arousal": 0.8,
+    "dominance": 0.7
+   },
+   "pred": {
+    "valence": 0.54,
+    "arousal": 0.504,
+    "dominance": 0.629
+   },
+   "resid": 0.388,
+   "ch_subject": "宫廷权力场景暗示冲突和严肃情绪",
+   "voiceover": "在权力的阴影中，无声的较量悄然展开。",
+   "subject_tags": [
+    "宫廷场景",
+    "权力对话",
+    "历史叙事",
+    "人物互动"
+   ]
+  },
+  {
+   "slug": "m437878",
+   "artist": "Johannes Vermeer",
+   "title": "A Maid Asleep",
+   "anchor": "沉思",
+   "wv": "",
+   "labeled": {
+    "valence": 0.3,
+    "arousal": 0.2,
+    "dominance": 0.5
+   },
+   "pred": {
+    "valence": 0.484,
+    "arousal": 0.505,
+    "dominance": 0.648
+   },
+   "resid": 0.386,
+   "ch_subject": "室内场景和静物象征日常生活和片刻宁静",
+   "voiceover": "在午后的静谧中，思绪如瓶中酒，缓缓流淌。",
+   "subject_tags": [
+    "室内叙事",
+    "风俗画",
+    "沉思",
+    "静物"
+   ]
+  },
+  {
+   "slug": "m437842",
+   "artist": "Gaspare Traversi",
+   "title": "Teasing a Sleeping Girl",
+   "anchor": "神秘",
+   "wv": "",
+   "labeled": {
+    "valence": 0.3,
+    "arousal": 0.8,
+    "dominance": 0.5
+   },
+   "pred": {
+    "valence": 0.481,
+    "arousal": 0.472,
+    "dominance": 0.529
+   },
+   "resid": 0.376,
+   "ch_subject": "疑似家庭治疗、驱邪或某种神秘仪式的场景，本身就带有不确定性和超自然暗示",
+   "voiceover": "⑥画外音:当言语止息，肢体成为神谕的刻度。",
+   "subject_tags": [
+    "风俗画",
+    "家庭",
+    "神秘事件",
+    "巴洛克"
+   ]
+  },
+  {
+   "slug": "m36131",
+   "artist": "Gong Xian",
+   "title": "Landscapes with poems",
+   "anchor": "沉思",
+   "wv": "",
+   "labeled": {
+    "valence": 0.3,
+    "arousal": 0.4,
+    "dominance": 0.5
+   },
+   "pred": {
+    "valence": 0.654,
+    "arousal": 0.511,
+    "dominance": 0.559
+   },
+   "resid": 0.376,
+   "ch_subject": "幽深山林与隐蔽茅屋，指向隐逸、避世、与自然独处的古典精神意象。",
+   "voiceover": "墨层千叠，山影无声，只余一屋在荒寒深处静待归人。",
+   "subject_tags": [
+    "山水",
+    "建筑",
+    "积墨",
+    "幽居"
+   ]
+  },
+  {
+   "slug": "m436542",
+   "artist": "Goya (Francisco de Goya y Lucientes)",
+   "title": "Ignacio Garcini y Queralt (1752–1825), Brigadier of Engineers",
+   "anchor": "沉思",
+   "wv": "",
+   "labeled": {
+    "valence": 0.7,
+    "arousal": 0.3,
+    "dominance": 0.8
+   },
+   "pred": {
+    "valence": 0.497,
+    "arousal": 0.446,
+    "dominance": 0.547
+   },
+   "resid": 0.356,
+   "ch_subject": "军装和勋章象征军事荣誉，情绪含义是庄重和责任",
+   "voiceover": "在时光的阴影中，他的目光穿越了战场的硝烟，凝视着永恒。",
+   "subject_tags": [
+    "肖像",
+    "军装",
+    "历史人物",
+    "男性"
+   ]
+  },
+  {
+   "slug": "m203344",
+   "artist": "Chelsea Porcelain Manufactory",
+   "title": "Chinese musicians",
+   "anchor": "鲜活",
+   "wv": "",
+   "labeled": {
+    "valence": 0.8,
+    "arousal": 0.6,
+    "dominance": 0.4
+   },
+   "pred": {
+    "valence": 0.534,
+    "arousal": 0.42,
+    "dominance": 0.545
+   },
+   "resid": 0.352,
+   "ch_subject": "家庭场景象征温馨、欢乐的日常生活",
+   "voiceover": "瓷器中凝固的东方梦境，流转着18世纪的优雅家庭时光。",
+   "subject_tags": [
+    "瓷器",
+    "家庭群像",
+    "东方主义",
+    "叙事场景"
+   ]
+  },
+  {
+   "slug": "m687513",
+   "artist": "Luis de Morales",
+   "title": "The Lamentation",
+   "anchor": "忧伤",
+   "wv": "",
+   "labeled": {
+    "valence": 0.2,
+    "arousal": 0.3,
+    "dominance": 0.5
+   },
+   "pred": {
+    "valence": 0.432,
+    "arousal": 0.546,
+    "dominance": 0.582
+   },
+   "resid": 0.348,
+   "ch_subject": "哀悼基督的宗教场景，传递出深沉的悲伤",
+   "voiceover": "在悲伤的凝视中，灵魂的重量压在每一道目光里。",
+   "subject_tags": [
+    "宗教叙事",
+    "哀悼基督",
+    "文艺复兴",
+    "圣像"
+   ]
+  },
+  {
+   "slug": "m334013",
+   "artist": "Goya (Francisco de Goya y Lucientes)",
+   "title": "Humility versus Pride; a young man imploring an older man with other figures in front of them; folio 75 (recto) from the Madrid Album \"B\"",
+   "anchor": "张力",
+   "wv": "",
+   "labeled": {
+    "valence": 0.3,
+    "arousal": 0.7,
+    "dominance": 0.4
+   },
+   "pred": {
+    "valence": 0.493,
+    "arousal": 0.441,
+    "dominance": 0.53
+   },
+   "resid": 0.348,
+   "ch_subject": "谦逊对抗傲慢的道德寓言，具有社会批判意味",
+   "voiceover": "墨色晕开的沉默里，一个时代的骄傲与卑微正在无声对峙。",
+   "subject_tags": [
+    "谦逊与傲慢",
+    "社会讽刺",
+    "西班牙风俗",
+    "戈雅"
+   ]
+  },
+  {
+   "slug": "m435868",
+   "artist": "Paul Cézanne",
+   "title": "The Card Players",
+   "anchor": "沉思",
+   "wv": "",
+   "labeled": {
+    "valence": 0.4,
+    "arousal": 0.3,
+    "dominance": 0.5
+   },
+   "pred": {
+    "valence": 0.702,
+    "arousal": 0.38,
+    "dominance": 0.642
+   },
+   "resid": 0.343,
+   "ch_subject": "赌博场景隐含日常张力，但整体表现平静互动",
+   "voiceover": "牌桌上的沉默，时间在指尖凝固，仿佛空气都屏息等待下一张牌。",
+   "subject_tags": [
+    "农民生活",
+    "室内场景",
+    "赌博",
+    "日常互动"
+   ]
+  },
+  {
+   "slug": "m437819",
+   "artist": "Jacopo Tintoretto (Jacopo Robusti)",
+   "title": "Doge Alvise Mocenigo (1507–1577) Presented to the Redeemer",
+   "anchor": "崇高",
+   "wv": "",
+   "labeled": {
+    "valence": 0.7,
+    "arousal": 0.5,
+    "dominance": 0.8
+   },
+   "pred": {
+    "valence": 0.521,
+    "arousal": 0.533,
+    "dominance": 0.513
+   },
+   "resid": 0.34,
+   "ch_subject": "宗教题材如天使、圣徒象征神圣与永恒，唤起敬畏",
+   "voiceover": "金色马赛克中，永恒圣光静默铺展，石块拼贴出神圣故事的永恒瞬间。",
+   "subject_tags": [
+    "宗教",
+    "叙事",
+    "镶嵌",
+    "圣像"
+   ]
+  },
+  {
+   "slug": "m436950",
+   "artist": "Edouard Manet",
+   "title": "The Dead Christ with Angels",
+   "anchor": "忧伤",
+   "wv": "",
+   "labeled": {
+    "valence": 0.2,
+    "arousal": 0.5,
+    "dominance": 0.4
+   },
+   "pred": {
+    "valence": 0.482,
+    "arousal": 0.454,
+    "dominance": 0.581
+   },
+   "resid": 0.338,
+   "ch_subject": "宗教受难场景象征牺牲与悲伤",
+   "voiceover": "在暗影的怀抱中，沉默的牺牲者凝固了永恒的哀伤时刻。",
+   "subject_tags": [
+    "宗教",
+    "基督",
+    "受难",
+    "天使"
+   ]
+  },
+  {
+   "slug": "m437879",
+   "artist": "Johannes Vermeer",
+   "title": "Study of a Young Woman",
+   "anchor": "神秘",
+   "wv": "",
+   "labeled": {
+    "valence": 0.65,
+    "arousal": 0.3,
+    "dominance": 0.4
+   },
+   "pred": {
+    "valence": 0.514,
+    "arousal": 0.512,
+    "dominance": 0.623
+   },
+   "resid": 0.336,
+   "ch_subject": "肖像画本身即带有凝视与被凝视的对话性，古典服饰和头纱增添了历史距离感与身份的神秘性。",
+   "voiceover": "光影在她凝固的侧颜上，诉说着一个未曾开口的故事。",
+   "subject_tags": [
+    "肖像",
+    "少女",
+    "古典",
+    "含蓄"
+   ]
+  },
+  {
+   "slug": "m436143",
+   "artist": "Edgar Degas",
+   "title": "Fan Mount: The Ballet",
+   "anchor": "沉思",
+   "wv": "",
+   "labeled": {
+    "valence": 0.4,
+    "arousal": 0.3,
+    "dominance": 0.5
+   },
+   "pred": {
+    "valence": 0.616,
+    "arousal": 0.531,
+    "dominance": 0.605
+   },
+   "resid": 0.333,
+   "ch_subject": "叙事场景暗示历史故事，情绪含蓄",
+   "voiceover": "扇面展开，时光静止，人物在墨色中低语。",
+   "subject_tags": [
+    "人物",
+    "户外",
+    "叙事",
+    "传统"
+   ]
+  },
+  {
+   "slug": "m437422",
+   "artist": "Guido Reni",
+   "title": "Charity",
+   "anchor": "平静",
+   "wv": "",
+   "labeled": {
+    "valence": 0.8,
+    "arousal": 0.3,
+    "dominance": 0.6
+   },
+   "pred": {
+    "valence": 0.534,
+    "arousal": 0.498,
+    "dominance": 0.623
+   },
+   "resid": 0.332,
+   "ch_subject": "圣母子宗教题材传递母爱与神圣感，隐含温暖与宁静符号",
+   "voiceover": "在暗色的怀抱中，光与爱温柔地交织成永恒的安详。",
+   "subject_tags": [
+    "圣母子",
+    "古典人物",
+    "宗教艺术",
+    "母爱"
+   ]
+  },
+  {
+   "slug": "m437394",
+   "artist": "Rembrandt (Rembrandt van Rijn)",
+   "title": "Aristotle with a Bust of Homer",
+   "anchor": "沉思",
+   "wv": "",
+   "labeled": {
+    "valence": 0.5,
+    "arousal": 0.3,
+    "dominance": 0.8
+   },
+   "pred": {
+    "valence": 0.412,
+    "arousal": 0.548,
+    "dominance": 0.599
+   },
+   "resid": 0.331,
+   "ch_subject": "哲学家与荷马半身像象征智慧传承和永恒对话",
+   "voiceover": "在时间的阴影中，智慧低语。",
+   "subject_tags": [
+    "哲学家",
+    "半身像",
+    "沉思",
+    "历史"
+   ]
+  },
+  {
+   "slug": "m435711",
+   "artist": "Léon Bonnat",
+   "title": "An Egyptian Peasant Woman and Her Child",
+   "anchor": "沉思",
+   "wv": "",
+   "labeled": {
+    "valence": 0.7,
+    "arousal": 0.3,
+    "dominance": 0.8
+   },
+   "pred": {
+    "valence": 0.489,
+    "arousal": 0.388,
+    "dominance": 0.56
+   },
+   "resid": 0.331,
+   "ch_subject": "母子主题象征爱与责任，东方服饰增添神秘感",
+   "voiceover": "母爱如影，静静承载着生命的重量。",
+   "subject_tags": [
+    "母子",
+    "肖像",
+    "古典",
+    "东方"
+   ]
+  },
+  {
+   "slug": "m436554",
+   "artist": "Goya (Francisco de Goya y Lucientes)",
+   "title": "Bullfight in a Divided Ring",
+   "anchor": "张力",
+   "wv": "",
+   "labeled": {
+    "valence": 0.4,
+    "arousal": 0.9,
+    "dominance": 0.6
+   },
+   "pred": {
+    "valence": 0.528,
+    "arousal": 0.601,
+    "dominance": 0.571
+   },
+   "resid": 0.327,
+   "ch_subject": "斗牛场景象征冲突、勇气、危险和仪式感",
+   "voiceover": "竞技场中，尘土与热血在光影里凝固成一瞬喧嚣的永恒。",
+   "subject_tags": [
+    "斗牛",
+    "叙事",
+    "风俗",
+    "运动"
+   ]
+  },
+  {
+   "slug": "m436572",
+   "artist": "El Greco (Domenikos Theotokopoulos)",
+   "title": "Christ Healing the Blind",
+   "anchor": "崇高",
+   "wv": "",
+   "labeled": {
+    "valence": 0.6,
+    "arousal": 0.8,
+    "dominance": 0.7
+   },
+   "pred": {
+    "valence": 0.553,
+    "arousal": 0.496,
+    "dominance": 0.596
+   },
+   "resid": 0.325,
+   "ch_subject": "宗教治愈象征希望与神圣",
+   "voiceover": "在光与影的交汇处，盲者重获光明，人心在奇迹前震颤。",
+   "subject_tags": [
+    "宗教叙事",
+    "治愈奇迹",
+    "圣经故事"
+   ]
+  },
+  {
+   "slug": "m436575",
+   "artist": "El Greco (Domenikos Theotokopoulos)",
+   "title": "View of Toledo",
+   "anchor": "神秘",
+   "wv": "",
+   "labeled": {
+    "valence": 0.3,
+    "arousal": 0.7,
+    "dominance": 0.5
+   },
+   "pred": {
+    "valence": 0.522,
+    "arousal": 0.468,
+    "dominance": 0.484
+   },
+   "resid": 0.322,
+   "ch_subject": "城镇与桥梁象征人类活动与过渡，乌云代表自然威胁，暗示未知冲突",
+   "voiceover": "乌云如幕，小镇静默，仿佛时间凝固在风暴来临前的呼吸中。",
+   "subject_tags": [
+    "城镇风景",
+    "山丘地形",
+    "桥梁结构",
+    "戏剧天空"
+   ]
+  },
+  {
+   "slug": "m437423",
+   "artist": "Guido Reni",
+   "title": "The Immaculate Conception",
+   "anchor": "崇高",
+   "wv": "",
+   "labeled": {
+    "valence": 0.7,
+    "arousal": 0.3,
+    "dominance": 0.6
+   },
+   "pred": {
+    "valence": 0.533,
+    "arousal": 0.573,
+    "dominance": 0.636
+   },
+   "resid": 0.322,
+   "ch_subject": "“圣母无染原罪”题材本身承载着救赎、纯洁与神性荣耀的宗教情绪。",
+   "voiceover": "云端之上，是仰望的归处。",
+   "subject_tags": [
+    "圣母",
+    "无染原罪",
+    "巴洛克",
+    "宗教画"
+   ]
+  },
+  {
+   "slug": "m435882",
+   "artist": "Paul Cézanne",
+   "title": "Still Life with Apples and a Pot of Primroses",
+   "anchor": "鲜活",
+   "wv": "",
+   "labeled": {
+    "valence": 0.8,
+    "arousal": 0.6,
+    "dominance": 0.8
+   },
+   "pred": {
+    "valence": 0.595,
+    "arousal": 0.461,
+    "dominance": 0.597
+   },
+   "resid": 0.32,
+   "ch_subject": "静物题材象征日常生活中的宁静与美好",
+   "voiceover": "在静谧的桌面上，水果与花卉以色彩交响，诉说着时光的静好。",
+   "subject_tags": [
+    "静物",
+    "水果",
+    "花卉",
+    "后印象派"
+   ]
+  },
+  {
+   "slug": "m397771",
+   "artist": "Goya (Francisco de Goya y Lucientes)",
+   "title": "Funereal Folly, from \"The Disparates\" (Follies / Irrationalities)",
+   "anchor": "忧伤",
+   "wv": "",
+   "labeled": {
+    "valence": 0.2,
+    "arousal": 0.8,
+    "dominance": 0.5
+   },
+   "pred": {
+    "valence": 0.438,
+    "arousal": 0.59,
+    "dominance": 0.515
+   },
+   "resid": 0.318,
+   "ch_subject": "死亡与哀悼场景引发忧伤情绪",
+   "voiceover": "阴影中，生命如薄纸般破碎，哀悼在寂静中回响。",
+   "subject_tags": [
+    "死亡",
+    "哀悼",
+    "戏剧",
+    "叙事"
+   ]
+  },
+  {
+   "slug": "m437299",
+   "artist": "Camille Pissarro",
+   "title": "Jalais Hill, Pontoise",
+   "anchor": "平静",
+   "wv": "",
+   "labeled": {
+    "valence": 0.8,
+    "arousal": 0.3,
+    "dominance": 0.5
+   },
+   "pred": {
+    "valence": 0.558,
+    "arousal": 0.5,
+    "dominance": 0.495
+   },
+   "resid": 0.314,
+   "ch_subject": "乡村风景象征自然平和与怀旧",
+   "voiceover": "小路蜿蜒，通向宁静的乡村时光。",
+   "subject_tags": [
+    "乡村风景",
+    "山坡",
+    "房屋",
+    "田园"
+   ]
+  },
+  {
+   "slug": "m437398",
+   "artist": "Rembrandt (Rembrandt van Rijn)",
+   "title": "Flora",
+   "anchor": "沉思",
+   "wv": "",
+   "labeled": {
+    "valence": 0.7,
+    "arousal": 0.3,
+    "dominance": 0.6
+   },
+   "pred": {
+    "valence": 0.482,
+    "arousal": 0.524,
+    "dominance": 0.586
+   },
+   "resid": 0.313,
+   "ch_subject": "肖像与水果元素结合，暗示生命、季节变迁，引发怀旧与沉思",
+   "voiceover": "在光与影的轻抚中，她手持秋实，静默如时光的守护者。",
+   "subject_tags": [
+    "肖像",
+    "女性",
+    "古典",
+    "静物"
+   ]
+  },
+  {
+   "slug": "m436529",
+   "artist": "Vincent van Gogh",
+   "title": "L'Arlésienne: Madame Joseph-Michel Ginoux (Marie Julien, 1848–1911)",
+   "anchor": "沉思",
+   "wv": "",
+   "labeled": {
+    "valence": 0.4,
+    "arousal": 0.3,
+    "dominance": 0.3
+   },
+   "pred": {
+    "valence": 0.575,
+    "arousal": 0.511,
+    "dominance": 0.44
+   },
+   "resid": 0.308,
+   "ch_subject": "肖像与书籍暗示个人反思或阅读时刻",
+   "voiceover": "在金黄色的静谧中，她的思绪如书页般轻轻翻动。",
+   "subject_tags": [
+    "肖像",
+    "女性",
+    "室内",
+    "沉思"
+   ]
+  },
+  {
+   "slug": "m436526",
+   "artist": "Vincent van Gogh",
+   "title": "First Steps, after Millet",
+   "anchor": "喜悦",
+   "wv": "",
+   "labeled": {
+    "valence": 0.8,
+    "arousal": 0.8,
+    "dominance": 0.6
+   },
+   "pred": {
+    "valence": 0.571,
+    "arousal": 0.603,
+    "dominance": 0.579
+   },
+   "resid": 0.303,
+   "ch_subject": "花园和家庭象征生命、希望与日常幸福",
+   "voiceover": "春日花园中，生命在色彩中跃动。",
+   "subject_tags": [
+    "花园",
+    "农民",
+    "家庭",
+    "春天"
+   ]
+  },
+  {
+   "slug": "m438816",
+   "artist": "Théodore Rousseau",
+   "title": "The Forest in Winter at Sunset",
+   "anchor": "神秘",
+   "wv": "",
+   "labeled": {
+    "valence": 0.3,
+    "arousal": 0.5,
+    "dominance": 0.8
+   },
+   "pred": {
+    "valence": 0.502,
+    "arousal": 0.602,
+    "dominance": 0.622
+   },
+   "resid": 0.288,
+   "ch_subject": "“幽暗森林”是经典的未知、潜意识与神秘力量的象征。它唤起人类对自然深处原始力量的敬畏与好奇。",
+   "voiceover": "⑥画外音:林深处，光在缝隙呼吸，黑暗有它自己的心跳。",
+   "subject_tags": [
+    "幽暗森林",
+    "冬日森林",
+    "自然风景",
+    "神秘风景"
+   ]
+  },
+  {
+   "slug": "m437061",
+   "artist": "Hans Memling",
+   "title": "Salvator Mundi",
+   "anchor": "崇高",
+   "wv": "",
+   "labeled": {
+    "valence": 0.6,
+    "arousal": 0.3,
+    "dominance": 0.8
+   },
+   "pred": {
+    "valence": 0.572,
+    "arousal": 0.478,
+    "dominance": 0.576
+   },
+   "resid": 0.287,
+   "ch_subject": "宗教符号象征神圣权威",
+   "voiceover": "在永恒的凝视中，世界于掌心悄然旋转。",
+   "subject_tags": [
+    "宗教",
+    "肖像",
+    "文艺复兴",
+    "基督"
+   ]
+  },
+  {
+   "slug": "m436543",
+   "artist": "Goya (Francisco de Goya y Lucientes)",
+   "title": "Josefa de Castilla Portugal y van Asbrock de Garcini (1775–about 1850)",
+   "anchor": "沉思",
+   "wv": "",
+   "labeled": {
+    "valence": 0.6,
+    "arousal": 0.3,
+    "dominance": 0.5
+   },
+   "pred": {
+    "valence": 0.475,
+    "arousal": 0.556,
+    "dominance": 0.497
+   },
+   "resid": 0.285,
+   "ch_subject": "肖像题材结合长发与物件，暗示情感深度或叙事",
+   "voiceover": "在时光的静默中，她的目光如深潭，藏着未说的故事。",
+   "subject_tags": [
+    "女性肖像",
+    "长发",
+    "白色连衣裙",
+    "古典"
+   ]
+  },
+  {
+   "slug": "m436536",
+   "artist": "Vincent van Gogh",
+   "title": "Women Picking Olives",
+   "anchor": "鲜活",
+   "wv": "",
+   "labeled": {
+    "valence": 0.7,
+    "arousal": 0.8,
+    "dominance": 0.6
+   },
+   "pred": {
+    "valence": 0.58,
+    "arousal": 0.549,
+    "dominance": 0.545
+   },
+   "resid": 0.284,
+   "ch_subject": "乡村劳作场景象征自然与人类和谐，传递积极生活气息",
+   "voiceover": "在橄榄树的旋涡中，劳作的身影与天空共舞。",
+   "subject_tags": [
+    "橄榄树",
+    "乡村劳作",
+    "自然风光",
+    "人物活动"
+   ]
+  },
+  {
+   "slug": "m436530",
+   "artist": "Vincent van Gogh",
+   "title": "Oleanders",
+   "anchor": "沉思",
+   "wv": "",
+   "labeled": {
+    "valence": 0.4,
+    "arousal": 0.5,
+    "dominance": 0.3
+   },
+   "pred": {
+    "valence": 0.602,
+    "arousal": 0.481,
+    "dominance": 0.488
+   },
+   "resid": 0.277,
+   "ch_subject": "花象征生命与美，书象征知识与思考，结合传达内在沉思",
+   "voiceover": "在绿意的背景中，紫丁香轻语，书页承载着未完的故事。",
+   "subject_tags": [
+    "静物",
+    "花卉",
+    "丁香",
+    "书"
+   ]
+  },
+  {
+   "slug": "m435853",
+   "artist": "Annibale Carracci",
+   "title": "The Coronation of the Virgin",
+   "anchor": "崇高",
+   "wv": "",
+   "labeled": {
+    "valence": 0.8,
+    "arousal": 0.6,
+    "dominance": 0.85
+   },
+   "pred": {
+    "valence": 0.606,
+    "arousal": 0.446,
+    "dominance": 0.74
+   },
+   "resid": 0.271,
+   "ch_subject": "“圣母加冕”这一主题本身即代表终极的荣耀、神圣与信仰的胜利，是正向且强大的情感符号",
+   "voiceover": "⑥画外音:云端之上，冠冕加身，一束光从尘世尽头升起，映照着荣耀的顶点。",
+   "subject_tags": [
+    "圣母加冕",
+    "神圣家族",
+    "天主教",
+    "天堂场景"
+   ]
+  },
+  {
+   "slug": "m436120",
+   "artist": "Edgar Degas",
+   "title": "The Old Italian Woman",
+   "anchor": "沉思",
+   "wv": "",
+   "labeled": {
+    "valence": 0.4,
+    "arousal": 0.3,
+    "dominance": 0.5
+   },
+   "pred": {
+    "valence": 0.5,
+    "arousal": 0.547,
+    "dominance": 0.513
+   },
+   "resid": 0.267,
+   "ch_subject": "老年女性肖像，象征智慧、生命历程或宗教虔诚，引发怀旧、忧伤或平静感",
+   "voiceover": "时光在她指尖轻抚，如这片刻的静默。",
+   "subject_tags": [
+    "老年女性",
+    "沉思",
+    "古典肖像",
+    "宗教暗示"
+   ]
+  },
+  {
+   "slug": "m436965",
+   "artist": "Edouard Manet",
+   "title": "The Monet Family in Their Garden at Argenteuil",
+   "anchor": "平静",
+   "wv": "",
+   "labeled": {
+    "valence": 0.8,
+    "arousal": 0.3,
+    "dominance": 0.5
+   },
+   "pred": {
+    "valence": 0.617,
+    "arousal": 0.483,
+    "dominance": 0.439
+   },
+   "resid": 0.266,
+   "ch_subject": "家庭花园场景象征温馨日常和自然美好",
+   "voiceover": "阳光斑驳的午后，家人在花园中共度悠然时光。",
+   "subject_tags": [
+    "家庭生活",
+    "花园",
+    "日常",
+    "印象派"
+   ]
+  },
+  {
+   "slug": "m200668",
+   "artist": "Jean Antoine Houdon",
+   "title": "Sabine Houdon (1787–1836)",
+   "anchor": "平静",
+   "wv": "",
+   "labeled": {
+    "valence": 0.7,
+    "arousal": 0.3,
+    "dominance": 0.5
+   },
+   "pred": {
+    "valence": 0.574,
+    "arousal": 0.441,
+    "dominance": 0.68
+   },
+   "resid": 0.261,
+   "ch_subject": "儿童肖像象征纯洁与希望，引发怀旧感",
+   "voiceover": "在时光的静默中，纯真被永恒铭记。",
+   "subject_tags": [
+    "肖像",
+    "儿童",
+    "大理石",
+    "古典"
+   ]
+  },
+  {
+   "slug": "m461216",
+   "artist": "Chinese",
+   "title": "Small covered wine pot or teapot",
+   "anchor": "平静",
+   "wv": "",
+   "labeled": {
+    "valence": 0.7,
+    "arousal": 0.3,
+    "dominance": 0.6
+   },
+   "pred": {
+    "valence": 0.533,
+    "arousal": 0.491,
+    "dominance": 0.54
+   },
+   "resid": 0.261,
+   "ch_subject": "茶壶象征传统文化与宁静",
+   "voiceover": "时光在釉裂中静静流淌，蓝白交织如古典梦境。",
+   "subject_tags": [
+    "静物",
+    "陶瓷",
+    "青花瓷",
+    "茶壶"
+   ]
+  },
+  {
+   "slug": "m436002",
+   "artist": "Gustave Courbet",
+   "title": "Woman with a Parrot",
+   "anchor": "忧伤",
+   "wv": "",
+   "labeled": {
+    "valence": 0.3,
+    "arousal": 0.5,
+    "dominance": 0.4
+   },
+   "pred": {
+    "valence": 0.462,
+    "arousal": 0.46,
+    "dominance": 0.595
+   },
+   "resid": 0.257,
+   "ch_subject": "裸体和受伤暗示脆弱与痛苦，引发共鸣",
+   "voiceover": "在沉寂的暮色中，他伸出手，与一只鹦鹉共度无声的瞬间。",
+   "subject_tags": [
+    "裸体男性",
+    "动物互动",
+    "叙事场景"
+   ]
+  },
+  {
+   "slug": "m438817",
+   "artist": "Edgar Degas",
+   "title": "The Dance Class",
+   "anchor": "鲜活",
+   "wv": "",
+   "labeled": {
+    "valence": 0.8,
+    "arousal": 0.6,
+    "dominance": 0.5
+   },
+   "pred": {
+    "valence": 0.577,
+    "arousal": 0.489,
+    "dominance": 0.559
+   },
+   "resid": 0.256,
+   "ch_subject": "舞蹈练习场景象征艺术追求和日常美好",
+   "voiceover": "⑥画外音: 在镜影与光影交错间，芭蕾舞者的裙摆如晨曦般轻盈舞动。",
+   "subject_tags": [
+    "舞蹈",
+    "芭蕾",
+    "室内",
+    "人物"
+   ]
+  },
+  {
+   "slug": "m436803",
+   "artist": "Joos van Wassenhove",
+   "title": "The Adoration of the Magi",
+   "anchor": "崇高",
+   "wv": "",
+   "labeled": {
+    "valence": 0.7,
+    "arousal": 0.5,
+    "dominance": 0.8
+   },
+   "pred": {
+    "valence": 0.588,
+    "arousal": 0.471,
+    "dominance": 0.574
+   },
+   "resid": 0.254,
+   "ch_subject": "宗教朝拜题材象征信仰与奉献，引发沉思与敬畏",
+   "voiceover": "⑥画外音:在古老的石柱下，信仰与尘世的光芒交汇于这一刻。",
+   "subject_tags": [
+    "宗教叙事",
+    "圣经场景",
+    "朝拜",
+    "人物群像"
+   ]
+  },
+  {
+   "slug": "m437396",
+   "artist": "Rembrandt (Rembrandt van Rijn)",
+   "title": "Hendrickje Stoffels (1626–1663)",
+   "anchor": "沉思",
+   "wv": "",
+   "labeled": {
+    "valence": 0.3,
+    "arousal": 0.2,
+    "dominance": 0.5
+   },
+   "pred": {
+    "valence": 0.44,
+    "arousal": 0.4,
+    "dominance": 0.571
+   },
+   "resid": 0.254,
+   "ch_subject": "肖像画本身暗示个人情感和内心世界，引发共鸣",
+   "voiceover": "⑥画外音:在光影的轻抚下，她的思绪如暗流般静谧涌动。",
+   "subject_tags": [
+    "肖像",
+    "女性",
+    "古典",
+    "沉思"
+   ]
+  },
+  {
+   "slug": "m307599",
+   "artist": "Toltec artist(s)",
+   "title": "Eagle relief",
+   "anchor": "崇高",
+   "wv": "",
+   "labeled": {
+    "valence": 0.55,
+    "arousal": 0.7,
+    "dominance": 0.9
+   },
+   "pred": {
+    "valence": 0.506,
+    "arousal": 0.594,
+    "dominance": 0.675
+   },
+   "resid": 0.253,
+   "ch_subject": "羽蛇神是生命、智慧与统治的象征，其形象本身即引发对神圣、古老力量的敬畏",
+   "voiceover": "⑥画外音:它是泥土，它是神，它是凝固在时间里的一声呼吸。",
+   "subject_tags": [
+    "神话生物",
+    "浮雕",
+    "前哥伦布文明",
+    "象征符号"
+   ]
+  },
+  {
+   "slug": "m436577",
+   "artist": "El Greco (Domenikos Theotokopoulos)",
+   "title": "Saint Andrew",
+   "anchor": "崇高",
+   "wv": "",
+   "labeled": {
+    "valence": 0.4,
+    "arousal": 0.7,
+    "dominance": 0.6
+   },
+   "pred": {
+    "valence": 0.481,
+    "arousal": 0.472,
+    "dominance": 0.529
+   },
+   "resid": 0.252,
+   "ch_subject": "十字架作为宗教符号象征苦难与信仰，增强崇高和忧伤语义",
+   "voiceover": "在风暴般的天空下，他背负着信仰的重担。",
+   "subject_tags": [
+    "宗教人物",
+    "肖像",
+    "象征主义",
+    "苦难"
+   ]
+  },
+  {
+   "slug": "m437980",
+   "artist": "Vincent van Gogh",
+   "title": "Cypresses",
+   "anchor": "鲜活",
+   "wv": "",
+   "labeled": {
+    "valence": 0.6,
+    "arousal": 0.8,
+    "dominance": 0.5
+   },
+   "pred": {
+    "valence": 0.589,
+    "arousal": 0.555,
+    "dominance": 0.55
+   },
+   "resid": 0.25,
+   "ch_subject": "柏树象征永恒，自然风景表达生命力与张力",
+   "voiceover": "柏树如绿色的火焰，在天空的漩涡中舞动，永恒与瞬间在此交融。",
+   "subject_tags": [
+    "风景",
+    "树木",
+    "自然",
+    "天空"
+   ]
+  },
+  {
+   "slug": "m436535",
+   "artist": "Vincent van Gogh",
+   "title": "Wheat Field with Cypresses",
+   "anchor": "张力",
+   "wv": "",
+   "labeled": {
+    "valence": 0.7,
+    "arousal": 0.8,
+    "dominance": 0.6
+   },
+   "pred": {
+    "valence": 0.488,
+    "arousal": 0.684,
+    "dominance": 0.54
+   },
+   "resid": 0.249,
+   "ch_subject": "麦田象征生命、收获与土地；柏树常被视为永恒与死亡的象征，指向天空；远山代表稳固与永恒。组合在一起，构成生命短暂与自然永恒之间的深刻对话。",
+   "voiceover": "风在麦浪里写下诗行，而柏树是大地指向天空的沉默惊叹。",
+   "subject_tags": [
+    "麦田",
+    "橄榄树",
+    "柏树",
+    "阿尔皮勒山"
+   ]
+  },
+  {
+   "slug": "m671456",
+   "artist": "Gustave Caillebotte",
+   "title": "Chrysanthemums in the Garden at Petit-Gennevilliers",
+   "anchor": "鲜活",
+   "wv": "",
+   "labeled": {
+    "valence": 0.8,
+    "arousal": 0.6,
+    "dominance": 0.5
+   },
+   "pred": {
+    "valence": 0.561,
+    "arousal": 0.545,
+    "dominance": 0.507
+   },
+   "resid": 0.245,
+   "ch_subject": "花卉象征自然、生命、美好",
+   "voiceover": "秋日花园中，菊花静默绽放，诉说着季节的绚烂。",
+   "subject_tags": [
+    "花卉",
+    "菊花",
+    "静物画",
+    "自然"
+   ]
+  },
+  {
+   "slug": "m329077",
+   "artist": "佚名",
+   "title": "Head of a ruler",
+   "anchor": "沉思",
+   "wv": "",
+   "labeled": {
+    "valence": 0.4,
+    "arousal": 0.3,
+    "dominance": 0.5
+   },
+   "pred": {
+    "valence": 0.577,
+    "arousal": 0.46,
+    "dominance": 0.541
+   },
+   "resid": 0.242,
+   "ch_subject": "古代肖像、权贵形象暗示仪式性与历史距离感",
+   "voiceover": "⑥画外音:时间剥蚀了双眼，却让凝视穿透了青铜，与每一个驻足者对望。",
+   "subject_tags": [
+    "古代",
+    "肖像",
+    "青铜",
+    "雕塑"
+   ]
+  },
+  {
+   "slug": "m436102",
+   "artist": "Gerard David",
+   "title": "Virgin and Child with Four Angels",
+   "anchor": "平静",
+   "wv": "",
+   "labeled": {
+    "valence": 0.8,
+    "arousal": 0.2,
+    "dominance": 0.6
+   },
+   "pred": {
+    "valence": 0.622,
+    "arousal": 0.349,
+    "dominance": 0.648
+   },
+   "resid": 0.237,
+   "ch_subject": "宗教题材象征慈爱、庇护与永恒",
+   "voiceover": "光影之中，母爱如永恒的乐章，在宁静的时光里轻轻奏响。",
+   "subject_tags": [
+    "圣母子",
+    "宗教画",
+    "叙事",
+    "音乐天使"
+   ]
+  },
+  {
+   "slug": "m437969",
+   "artist": "Francisco de Zurbarán",
+   "title": "Battle between Christians and Muslims at El Sotillo",
+   "anchor": "崇高",
+   "wv": "",
+   "labeled": {
+    "valence": 0.6,
+    "arousal": 0.7,
+    "dominance": 0.7
+   },
+   "pred": {
+    "valence": 0.582,
+    "arousal": 0.476,
+    "dominance": 0.628
+   },
+   "resid": 0.236,
+   "ch_subject": "圣克里斯托弗背负圣婴渡河的宗教奇迹题材本身蕴含牺牲、信仰与神圣干预，直接指向崇高体验",
+   "voiceover": "⑥画外音:负重之躯渡沧海，圣光垂照凡尘间。",
+   "subject_tags": [
+    "圣克里斯托弗",
+    "圣母子",
+    "宗教奇迹",
+    "过河"
+   ]
+  },
+  {
+   "slug": "m816189",
+   "artist": "Musō Soseki",
+   "title": "”Abiding nowhere, the awakened mind arises”",
+   "anchor": "沉思",
+   "wv": "",
+   "labeled": {
+    "valence": 0.5,
+    "arousal": 0.7,
+    "dominance": 0.6
+   },
+   "pred": {
+    "valence": 0.564,
+    "arousal": 0.484,
+    "dominance": 0.53
+   },
+   "resid": 0.236,
+   "ch_subject": "书法文字作为文化符号，激发联想与冥想",
+   "voiceover": "墨迹如思绪流淌，在纸上静默舞动。",
+   "subject_tags": [
+    "书法",
+    "中国艺术",
+    "抽象表现",
+    "文字艺术"
+   ]
+  },
+  {
+   "slug": "m44918",
+   "artist": "Ogata Kōrin",
+   "title": "Rough Waves",
+   "anchor": "张力",
+   "wv": "",
+   "labeled": {
+    "valence": 0.5,
+    "arousal": 0.8,
+    "dominance": 0.6
+   },
+   "pred": {
+    "valence": 0.602,
+    "arousal": 0.59,
+    "dominance": 0.61
+   },
+   "resid": 0.234,
+   "ch_subject": "海浪象征自然力量、变化与不确定性，引发敬畏或不安情绪",
+   "voiceover": "波涛翻涌，如时间的低语，在静谧中诉说力量。",
+   "subject_tags": [
+    "海浪",
+    "水墨",
+    "屏风",
+    "动态"
+   ]
+  },
+  {
+   "slug": "m436155",
+   "artist": "Edgar Degas",
+   "title": "The Rehearsal of the Ballet Onstage",
+   "anchor": "怀旧",
+   "wv": "",
+   "labeled": {
+    "valence": 0.6,
+    "arousal": 0.4,
+    "dominance": 0.3
+   },
+   "pred": {
+    "valence": 0.512,
+    "arousal": 0.533,
+    "dominance": 0.464
+   },
+   "resid": 0.229,
+   "ch_subject": "‘排练’本身隐含着对艺术追求的专注、团队的协作以及幕后故事的想象,带有时间的沉淀感",
+   "voiceover": "⑥画外音:光尘之中,身影聚散,唯有舞台中央的静默,比任何跃动都更响亮。",
+   "subject_tags": [
+    "排练",
+    "芭蕾",
+    "幕后",
+    "群像"
+   ]
+  },
+  {
+   "slug": "m435991",
+   "artist": "Camille Corot",
+   "title": "A Woman Reading",
+   "anchor": "沉思",
+   "wv": "",
+   "labeled": {
+    "valence": 0.7,
+    "arousal": 0.3,
+    "dominance": 0.5
+   },
+   "pred": {
+    "valence": 0.52,
+    "arousal": 0.434,
+    "dominance": 0.534
+   },
+   "resid": 0.227,
+   "ch_subject": "阅读象征学习或沉思，题材传递宁静",
+   "voiceover": "在宁静的午后，她的思绪随书页飘向远方。",
+   "subject_tags": [
+    "女性阅读",
+    "户外沉思",
+    "乡村风景",
+    "叙事场景"
+   ]
+  },
+  {
+   "slug": "m437175",
+   "artist": "Bartolomé Estebán Murillo",
+   "title": "Virgin and Child",
+   "anchor": "平静",
+   "wv": "",
+   "labeled": {
+    "valence": 0.7,
+    "arousal": 0.3,
+    "dominance": 0.5
+   },
+   "pred": {
+    "valence": 0.534,
+    "arousal": 0.437,
+    "dominance": 0.571
+   },
+   "resid": 0.227,
+   "ch_subject": "宗教母爱主题传递神圣与安宁情绪",
+   "voiceover": "⑥画外音:光影轻抚，母爱如诗，在静谧中永恒。",
+   "subject_tags": [
+    "宗教",
+    "母性",
+    "古典",
+    "肖像"
+   ]
+  },
+  {
+   "slug": "m436004",
+   "artist": "Gustave Courbet",
+   "title": "The Woman in the Waves",
+   "anchor": "沉思",
+   "wv": "",
+   "labeled": {
+    "valence": 0.55,
+    "arousal": 0.45,
+    "dominance": 0.4
+   },
+   "pred": {
+    "valence": 0.464,
+    "arousal": 0.493,
+    "dominance": 0.604
+   },
+   "resid": 0.226,
+   "ch_subject": "女性在海中的形象，常与诞生、净化、孤独或自然力相联系，具有多义的神秘感。",
+   "voiceover": "水的拥抱，手臂的庇护，她将喧嚣留在岸上。",
+   "subject_tags": [
+    "女性肖像",
+    "水",
+    "海洋",
+    "古典写实"
+   ]
+  },
+  {
+   "slug": "m816519",
+   "artist": "Panfilo Nuvolone",
+   "title": "Still Life of Grapes and Peaches",
+   "anchor": "鲜活",
+   "wv": "",
+   "labeled": {
+    "valence": 0.7,
+    "arousal": 0.5,
+    "dominance": 0.8
+   },
+   "pred": {
+    "valence": 0.536,
+    "arousal": 0.493,
+    "dominance": 0.646
+   },
+   "resid": 0.225,
+   "ch_subject": "水果象征生命、丰饶与自然之美",
+   "voiceover": "果实静默，色彩如时光般凝固于果盘之上。",
+   "subject_tags": [
+    "水果静物",
+    "古典静物",
+    "丰饶象征",
+    "静物叙事"
+   ]
+  },
+  {
+   "slug": "m436533",
+   "artist": "Vincent van Gogh",
+   "title": "Shoes",
+   "anchor": "孤独",
+   "wv": "",
+   "labeled": {
+    "valence": 0.3,
+    "arousal": 0.6,
+    "dominance": 0.4
+   },
+   "pred": {
+    "valence": 0.471,
+    "arousal": 0.609,
+    "dominance": 0.544
+   },
+   "resid": 0.224,
+   "ch_subject": "一双磨损的旧鞋，是劳作、旅程与人生痕迹的隐喻，带有深沉的叙事性与怀旧感",
+   "voiceover": "⑥画外音:它盛放过一段路，如今独自沉默。",
+   "subject_tags": [
+    "静物",
+    "鞋子",
+    "磨损的物品"
+   ]
+  },
+  {
+   "slug": "m382925",
+   "artist": "Joseph Mallord William Turner",
+   "title": "Juvenile Tricks, part V, plate 22 from \"Liber Studiorum\"",
+   "anchor": "鲜活",
+   "wv": "",
+   "labeled": {
+    "valence": 0.7,
+    "arousal": 0.6,
+    "dominance": 0.5
+   },
+   "pred": {
+    "valence": 0.48,
+    "arousal": 0.562,
+    "dominance": 0.514
+   },
+   "resid": 0.224,
+   "ch_subject": "儿童户外活动象征纯真、欢乐和怀旧情绪",
+   "voiceover": "时光如版画，刻印下童年的喧嚣与宁静。",
+   "subject_tags": [
+    "儿童玩耍",
+    "户外活动",
+    "社会风俗",
+    "叙事画"
+   ]
+  },
+  {
+   "slug": "m334030",
+   "artist": "Goya (Francisco de Goya y Lucientes)",
+   "title": "A radiant female figure beset by dark spirits; page 45 from the \"Images of Spain\" Album (F)",
+   "anchor": "张力",
+   "wv": "",
+   "labeled": {
+    "valence": 0.3,
+    "arousal": 0.7,
+    "dominance": 0.5
+   },
+   "pred": {
+    "valence": 0.49,
+    "arousal": 0.62,
+    "dominance": 0.586
+   },
+   "resid": 0.223,
+   "ch_subject": "‘被窥视与胁迫的纯洁少女’这一题材本身蕴含强烈的道德焦虑、脆弱与威胁感。",
+   "voiceover": "⑥画外音:光从裂缝中倾泻，照见脆弱，也照见窥视者眼中的深渊。",
+   "subject_tags": [
+    "宗教叙事",
+    "道德冲突",
+    "戏剧性",
+    "巴洛克"
+   ]
+  },
+  {
+   "slug": "m824771",
+   "artist": "Elisabeth Louise Vigée Le Brun",
+   "title": "Marie Antoinette in a Park",
+   "anchor": "崇高",
+   "wv": "",
+   "labeled": {
+    "valence": 0.7,
+    "arousal": 0.4,
+    "dominance": 0.6
+   },
+   "pred": {
+    "valence": 0.511,
+    "arousal": 0.495,
+    "dominance": 0.537
+   },
+   "resid": 0.221,
+   "ch_subject": "贵族肖像象征高贵与庄严",
+   "voiceover": "⑥画外音:在时光的蚀刻中，她的优雅永恒定格。",
+   "subject_tags": [
+    "肖像",
+    "贵族女性",
+    "18世纪服饰",
+    "户外"
+   ]
+  },
+  {
+   "slug": "m436574",
+   "artist": "El Greco (Domenikos Theotokopoulos)",
+   "title": "Portrait of an Old Man",
+   "anchor": "沉思",
+   "wv": "",
+   "labeled": {
+    "valence": 0.55,
+    "arousal": 0.35,
+    "dominance": 0.7
+   },
+   "pred": {
+    "valence": 0.476,
+    "arousal": 0.528,
+    "dominance": 0.607
+   },
+   "resid": 0.214,
+   "ch_subject": "描绘一位历经岁月的长者肖像，本身即带有时间、智慧与阅历的厚重感。",
+   "voiceover": "岁月与智慧在他深邃的眼眸中沉淀，无声地诉说着一段被时光包裹的故事。",
+   "subject_tags": [
+    "老年男性",
+    "贵族肖像",
+    "巴洛克",
+    "半身像"
+   ]
+  },
+  {
+   "slug": "m437310",
+   "artist": "Camille Pissarro",
+   "title": "The Boulevard Montmartre on a Winter Morning",
+   "anchor": "怀旧",
+   "wv": "",
+   "labeled": {
+    "valence": 0.6,
+    "arousal": 0.5,
+    "dominance": 0.7
+   },
+   "pred": {
+    "valence": 0.632,
+    "arousal": 0.363,
+    "dominance": 0.541
+   },
+   "resid": 0.212,
+   "ch_subject": "19世纪城市街景暗示历史变迁，引发怀旧",
+   "voiceover": "时光在马车轮下缓缓流淌，城市的呼吸在斑驳光影中定格。",
+   "subject_tags": [
+    "城市街道",
+    "巴黎",
+    "印象派",
+    "马车时代"
+   ]
+  },
+  {
+   "slug": "m435897",
+   "artist": "Petrus Christus",
+   "title": "Head of Christ (Ecce Homo)",
+   "anchor": "忧伤",
+   "wv": "",
+   "labeled": {
+    "valence": 0.3,
+    "arousal": 0.4,
+    "dominance": 0.5
+   },
+   "pred": {
+    "valence": 0.439,
+    "arousal": 0.556,
+    "dominance": 0.478
+   },
+   "resid": 0.21,
+   "ch_subject": "耶稣受难主题象征牺牲、苦难与救赎",
+   "voiceover": "在荆棘的刺痛中，他以沉默承受世界的重量。",
+   "subject_tags": [
+    "耶稣",
+    "受难",
+    "宗教肖像",
+    "悲伤"
+   ]
+  },
+  {
+   "slug": "m436449",
+   "artist": "Paul Gauguin",
+   "title": "The Siesta",
+   "anchor": "平静",
+   "wv": "",
+   "labeled": {
+    "valence": 0.7,
+    "arousal": 0.5,
+    "dominance": 0.3
+   },
+   "pred": {
+    "valence": 0.639,
+    "arousal": 0.386,
+    "dominance": 0.46
+   },
+   "resid": 0.206,
+   "ch_subject": "户外休闲场景象征平和生活，无冲突元素",
+   "voiceover": "阳光洒落，时光在懒散中悄然流淌。",
+   "subject_tags": [
+    "人物群像",
+    "户外休闲",
+    "叙事场景"
+   ]
+  },
+  {
+   "slug": "m53449",
+   "artist": "Utagawa Hiroshige",
+   "title": "Six Jewel Rivers from Various Provinces",
+   "anchor": "平静",
+   "wv": "",
+   "labeled": {
+    "valence": 0.7,
+    "arousal": 0.3,
+    "dominance": 0.6
+   },
+   "pred": {
+    "valence": 0.659,
+    "arousal": 0.498,
+    "dominance": 0.627
+   },
+   "resid": 0.204,
+   "ch_subject": "月夜、江河、行旅暂歇，是东亚古典美学中经典的宁静与思归意象",
+   "voiceover": "⑥画外音:月华洗江水，行舟暂系缆，天地入一枕。",
+   "subject_tags": [
+    "月夜",
+    "江河",
+    "浮世绘",
+    "旅人"
+   ]
+  },
+  {
+   "slug": "m334025",
+   "artist": "Goya (Francisco de Goya y Lucientes)",
+   "title": "A partly naked woman seated by a stream; page 32 from the \"Images of Spain\" Album (F)",
+   "anchor": "沉思",
+   "wv": "",
+   "labeled": {
+    "valence": 0.4,
+    "arousal": 0.3,
+    "dominance": 0.5
+   },
+   "pred": {
+    "valence": 0.483,
+    "arousal": 0.482,
+    "dominance": 0.523
+   },
+   "resid": 0.201,
+   "ch_subject": "裸体女性在自然中象征脆弱与纯真，引发情感共鸣",
+   "voiceover": "⑥画外音:在森林的低语中，她的思绪与光影交织，静默如诗。",
+   "subject_tags": [
+    "裸体",
+    "女性",
+    "森林",
+    "沉思"
+   ]
+  },
+  {
+   "slug": "m438820",
+   "artist": "Gustave Courbet",
+   "title": "Young Ladies of the Village",
+   "anchor": "平静",
+   "wv": "",
+   "labeled": {
+    "valence": 0.75,
+    "arousal": 0.3,
+    "dominance": 0.55
+   },
+   "pred": {
+    "valence": 0.623,
+    "arousal": 0.442,
+    "dominance": 0.597
+   },
+   "resid": 0.196,
+   "ch_subject": "田园牧歌主题本身象征远离尘嚣的理想化宁静",
+   "voiceover": "时光在石灰岩山坡上轻轻滑过，只留下牧羊女裙裾掠过草尖的细响。",
+   "subject_tags": [
+    "牧歌",
+    "乡村生活",
+    "优雅",
+    "交谈"
+   ]
+  },
+  {
+   "slug": "m436135",
+   "artist": "Edgar Degas",
+   "title": "Dancer with a Fan",
+   "anchor": "沉思",
+   "wv": "",
+   "labeled": {
+    "valence": 0.4,
+    "arousal": 0.6,
+    "dominance": 0.7
+   },
+   "pred": {
+    "valence": 0.47,
+    "arousal": 0.523,
+    "dominance": 0.538
+   },
+   "resid": 0.193,
+   "ch_subject": "芭蕾舞者代表艺术与美，阴影暗示情感深度",
+   "voiceover": "舞者静立于光影之间，扇轻摇，心绪如诗般流淌。",
+   "subject_tags": [
+    "芭蕾",
+    "舞者",
+    "女性",
+    "舞蹈"
+   ]
+  },
+  {
+   "slug": "m459028",
+   "artist": "Jacometto (Jacometto Veneziano)",
+   "title": "Portrait of Alvise Contarini(?); (verso) A Tethered Roebuck",
+   "anchor": "沉思",
+   "wv": "",
+   "labeled": {
+    "valence": 0.6,
+    "arousal": 0.3,
+    "dominance": 0.7
+   },
+   "pred": {
+    "valence": 0.523,
+    "arousal": 0.426,
+    "dominance": 0.58
+   },
+   "resid": 0.19,
+   "ch_subject": "肖像画象征个人身份和永恒性，引发对时间与存在的思考",
+   "voiceover": "在无垠的蓝天下，他的侧影如同时光的印记，静默而永恒。",
+   "subject_tags": [
+    "肖像",
+    "男子",
+    "侧面",
+    "文艺复兴"
+   ]
+  },
+  {
+   "slug": "m307734",
+   "artist": "Classic Veracruz artist(s)",
+   "title": "Disk",
+   "anchor": "神秘",
+   "wv": "",
+   "labeled": {
+    "valence": 0.6,
+    "arousal": 0.3,
+    "dominance": 0.5
+   },
+   "pred": {
+    "valence": 0.628,
+    "arousal": 0.437,
+    "dominance": 0.628
+   },
+   "resid": 0.19,
+   "ch_subject": "古代肖像可能代表人物或神祇，象征权威或历史",
+   "voiceover": "青铜沉默，刻录时光的侧影。",
+   "subject_tags": [
+    "人物肖像",
+    "侧面像",
+    "古代艺术",
+    "装饰浮雕"
+   ]
+  },
+  {
+   "slug": "m856282",
+   "artist": "China",
+   "title": "Table screen with landscape",
+   "anchor": "平静",
+   "wv": "",
+   "labeled": {
+    "valence": 0.7,
+    "arousal": 0.5,
+    "dominance": 0.6
+   },
+   "pred": {
+    "valence": 0.679,
+    "arousal": 0.34,
+    "dominance": 0.512
+   },
+   "resid": 0.184,
+   "ch_subject": "自然风景和人物叙事，象征和谐与沉思",
+   "voiceover": "⑥画外音:山水之间，色彩交织，两位行者驻足，时间仿佛凝固在绿意之中。",
+   "subject_tags": [
+    "风景",
+    "叙事",
+    "人物",
+    "山水"
+   ]
+  },
+  {
+   "slug": "m36742",
+   "artist": "Utagawa Hiroshige",
+   "title": "Wild Geese Flying under the Full Moon",
+   "anchor": "空灵",
+   "wv": "",
+   "labeled": {
+    "valence": 0.7,
+    "arousal": 0.5,
+    "dominance": 0.6
+   },
+   "pred": {
+    "valence": 0.52,
+    "arousal": 0.505,
+    "dominance": 0.571
+   },
+   "resid": 0.182,
+   "ch_subject": "鸟和月亮象征自然与诗意，唤起宁静",
+   "voiceover": "飞鸟掠过月影，云间低语诗行。",
+   "subject_tags": [
+    "鸟类",
+    "飞翔",
+    "月亮",
+    "云"
+   ]
+  },
+  {
+   "slug": "m192770",
+   "artist": "Agostino d'Antonio di Duccio",
+   "title": "Saint Bridget of Sweden Receiving the Rule of Her Order",
+   "anchor": "平静",
+   "wv": "",
+   "labeled": {
+    "valence": 0.7,
+    "arousal": 0.3,
+    "dominance": 0.5
+   },
+   "pred": {
+    "valence": 0.585,
+    "arousal": 0.385,
+    "dominance": 0.609
+   },
+   "resid": 0.18,
+   "ch_subject": "题材或符号的情绪含义:握手象征和平，橄榄枝代表胜利与安宁，翼兽增添神秘庄重感",
+   "voiceover": "⑥画外音:在时光的浮雕中，和平之手轻轻相握，橄榄枝的阴影低语着永恒的宁静。",
+   "subject_tags": [
+    "叙事",
+    "古典人物",
+    "和平",
+    "仪式"
+   ]
+  },
+  {
+   "slug": "m206965",
+   "artist": "Ferdinand Berthoud",
+   "title": "Longcase astronomical regulator",
+   "anchor": "崇高",
+   "wv": "",
+   "labeled": {
+    "valence": 0.7,
+    "arousal": 0.3,
+    "dominance": 0.8
+   },
+   "pred": {
+    "valence": 0.661,
+    "arousal": 0.461,
+    "dominance": 0.731
+   },
+   "resid": 0.179,
+   "ch_subject": "古典落地钟作为时间符号，唤起历史敬畏与沉思",
+   "voiceover": "在时光的静默中，金色装饰诉说着永恒的故事。",
+   "subject_tags": [
+    "古典钟表",
+    "室内装饰",
+    "历史文物",
+    "奢华艺术"
+   ]
+  },
+  {
+   "slug": "m310472",
+   "artist": "Classic Veracruz artist(s)",
+   "title": "Palma with figure",
+   "anchor": "神秘",
+   "wv": "",
+   "labeled": {
+    "valence": 0.3,
+    "arousal": 0.55,
+    "dominance": 0.7
+   },
+   "pred": {
+    "valence": 0.47,
+    "arousal": 0.52,
+    "dominance": 0.655
+   },
+   "resid": 0.178,
+   "ch_subject": "卷草纹（生命、繁衍）与骷髅（死亡、永恒）的并置，构成深刻的象征矛盾，引发对生命循环、祭祀或彼岸的联想。",
+   "voiceover": "它自岁月中醒来，以寂静守护着一场无人知晓的对话。",
+   "subject_tags": [
+    "卷草纹",
+    "骷髅/面具",
+    "祭祀",
+    "死亡象征"
+   ]
+  },
+  {
+   "slug": "m438690",
+   "artist": "Carlo Saraceni",
+   "title": "The Dormition of the Virgin",
+   "anchor": "崇高",
+   "wv": "",
+   "labeled": {
+    "valence": 0.6,
+    "arousal": 0.5,
+    "dominance": 0.7
+   },
+   "pred": {
+    "valence": 0.484,
+    "arousal": 0.463,
+    "dominance": 0.575
+   },
+   "resid": 0.174,
+   "ch_subject": "宗教叙事和人物互动暗示神圣事件，增强崇高语义",
+   "voiceover": "在静谧的圣殿中，信徒们环绕圣母，光影交织出永恒的虔诚。",
+   "subject_tags": [
+    "宗教",
+    "叙事",
+    "人物群像",
+    "古典"
+   ]
+  },
+  {
+   "slug": "m383001",
+   "artist": "Joseph Mallord William Turner",
+   "title": "Juvenile Tricks (Liber Studiorum, part V, plate 22)",
+   "anchor": "喜悦",
+   "wv": "",
+   "labeled": {
+    "valence": 0.7,
+    "arousal": 0.5,
+    "dominance": 0.6
+   },
+   "pred": {
+    "valence": 0.548,
+    "arousal": 0.447,
+    "dominance": 0.549
+   },
+   "resid": 0.169,
+   "ch_subject": "儿童游戏象征纯真和乐趣",
+   "voiceover": "树影下，童年的诡计在无声中流转。",
+   "subject_tags": [
+    "儿童游戏",
+    "树林",
+    "恶作剧",
+    "户外活动"
+   ]
+  },
+  {
+   "slug": "m53190",
+   "artist": "Japan",
+   "title": "Guardian Lion-Dogs",
+   "anchor": "沉思",
+   "wv": "",
+   "labeled": {
+    "valence": 0.5,
+    "arousal": 0.3,
+    "dominance": 0.6
+   },
+   "pred": {
+    "valence": 0.568,
+    "arousal": 0.321,
+    "dominance": 0.448
+   },
+   "resid": 0.168,
+   "ch_subject": "作为镇宅瑞兽的狮子，其题材本身即携带平安、权威、古老的文化情绪",
+   "voiceover": "⑥画外音:它们守着门，也守着各自沉默的时间。",
+   "subject_tags": [
+    "传统瑞兽",
+    "守护雕像",
+    "民间工艺",
+    "神话符号"
+   ]
+  },
+  {
+   "slug": "m437756",
+   "artist": "Alfred Stevens",
+   "title": "The Japanese Robe",
+   "anchor": "沉思",
+   "wv": "",
+   "labeled": {
+    "valence": 0.5,
+    "arousal": 0.3,
+    "dominance": 0.5
+   },
+   "pred": {
+    "valence": 0.492,
+    "arousal": 0.463,
+    "dominance": 0.507
+   },
+   "resid": 0.163,
+   "ch_subject": "镜子象征自省，和服暗示优雅和东方影响",
+   "voiceover": "镜中映出的，是她未曾言说的心事。",
+   "subject_tags": [
+    "肖像",
+    "镜子",
+    "和服",
+    "内省"
+   ]
+  },
+  {
+   "slug": "m461495",
+   "artist": "Chinese",
+   "title": "Bird-cage cup",
+   "anchor": "平静",
+   "wv": "",
+   "labeled": {
+    "valence": 0.7,
+    "arousal": 0.3,
+    "dominance": 0.5
+   },
+   "pred": {
+    "valence": 0.645,
+    "arousal": 0.449,
+    "dominance": 0.51
+   },
+   "resid": 0.159,
+   "ch_subject": "传统叙事引发怀旧情绪",
+   "voiceover": "青花晕染间，古人的故事在静默中缓缓展开。",
+   "subject_tags": [
+    "人物叙事",
+    "青花瓷",
+    "传统中国",
+    "庭院"
+   ]
+  },
+  {
+   "slug": "m436534",
+   "artist": "Vincent van Gogh",
+   "title": "Roses",
+   "anchor": "鲜活",
+   "wv": "",
+   "labeled": {
+    "valence": 0.7,
+    "arousal": 0.5,
+    "dominance": 0.5
+   },
+   "pred": {
+    "valence": 0.613,
+    "arousal": 0.401,
+    "dominance": 0.419
+   },
+   "resid": 0.155,
+   "ch_subject": "玫瑰象征美丽和短暂，带来怀旧和沉思情绪",
+   "voiceover": "在绿意的怀抱中，玫瑰低语着时光的温柔。",
+   "subject_tags": [
+    "花卉",
+    "静物",
+    "玫瑰",
+    "花瓶"
+   ]
+  },
+  {
+   "slug": "m460676",
+   "artist": "Chinese",
+   "title": "Small bottle-shaped vase",
+   "anchor": "平静",
+   "wv": "",
+   "labeled": {
+    "valence": 0.6,
+    "arousal": 0.3,
+    "dominance": 0.5
+   },
+   "pred": {
+    "valence": 0.708,
+    "arousal": 0.399,
+    "dominance": 0.544
+   },
+   "resid": 0.153,
+   "ch_subject": "自然叙事场景象征宁静和谐",
+   "voiceover": "蓝白釉彩间，时光轻驻，人与自然在静谧中对话。",
+   "subject_tags": [
+    "人物",
+    "自然",
+    "叙事",
+    "风景"
+   ]
+  },
+  {
+   "slug": "m436142",
+   "artist": "Edgar Degas",
+   "title": "Fan Mount: Dancers",
+   "anchor": "平静",
+   "wv": "",
+   "labeled": {
+    "valence": 0.6,
+    "arousal": 0.3,
+    "dominance": 0.5
+   },
+   "pred": {
+    "valence": 0.47,
+    "arousal": 0.373,
+    "dominance": 0.502
+   },
+   "resid": 0.149,
+   "ch_subject": "赏月象征团圆或沉思，传递平静情绪",
+   "voiceover": "月光洒落，思绪随夜风轻扬。",
+   "subject_tags": [
+    "叙事",
+    "人物",
+    "月亮",
+    "夜景"
+   ]
+  },
+  {
+   "slug": "m436545",
+   "artist": "Goya (Francisco de Goya y Lucientes)",
+   "title": "Manuel Osorio Manrique de Zuñiga (1784–1792)",
+   "anchor": "平静",
+   "wv": "",
+   "labeled": {
+    "valence": 0.6,
+    "arousal": 0.3,
+    "dominance": 0.7
+   },
+   "pred": {
+    "valence": 0.62,
+    "arousal": 0.38,
+    "dominance": 0.578
+   },
+   "resid": 0.147,
+   "ch_subject": "儿童与宠物象征纯真与陪伴，但表情严肃增加深沉",
+   "voiceover": "在灰暗的时光里，一抹红衣点亮了宁静的瞬间，动物们默默见证着童年的秘密。",
+   "subject_tags": [
+    "儿童肖像",
+    "宠物",
+    "古典艺术",
+    "叙事场景"
+   ]
+  },
+  {
+   "slug": "m460666",
+   "artist": "Chinese",
+   "title": "Wine jar (Guan), Cizhou ware",
+   "anchor": "怀旧",
+   "wv": "",
+   "labeled": {
+    "valence": 0.6,
+    "arousal": 0.4,
+    "dominance": 0.5
+   },
+   "pred": {
+    "valence": 0.742,
+    "arousal": 0.374,
+    "dominance": 0.521
+   },
+   "resid": 0.146,
+   "ch_subject": "古代日常场景，象征宁静生活",
+   "voiceover": "一竿一线，静待时光流转。",
+   "subject_tags": [
+    "叙事",
+    "人物",
+    "船舶",
+    "古代"
+   ]
+  },
+  {
+   "slug": "m544320",
+   "artist": "佚名",
+   "title": "Stela of the Steward Mentuwoser",
+   "anchor": "神秘",
+   "wv": "",
+   "labeled": {
+    "valence": 0.5,
+    "arousal": 0.3,
+    "dominance": 0.7
+   },
+   "pred": {
+    "valence": 0.536,
+    "arousal": 0.349,
+    "dominance": 0.57
+   },
+   "resid": 0.144,
+   "ch_subject": "古埃及仪式或葬礼场景暗示神秘与永恒",
+   "voiceover": "石刻的低语，穿越千年诉说永恒的仪式。",
+   "subject_tags": [
+    "古埃及",
+    "浮雕",
+    "人物",
+    "仪式"
+   ]
+  },
+  {
+   "slug": "m435876",
+   "artist": "Paul Cézanne",
+   "title": "Madame Cézanne (Hortense Fiquet, 1850–1922) in a Red Dress",
+   "anchor": "沉思",
+   "wv": "",
+   "labeled": {
+    "valence": 0.5,
+    "arousal": 0.3,
+    "dominance": 0.6
+   },
+   "pred": {
+    "valence": 0.566,
+    "arousal": 0.354,
+    "dominance": 0.484
+   },
+   "resid": 0.144,
+   "ch_subject": "肖像题材象征个人内心世界，引发共鸣",
+   "voiceover": "红裙静坐，窗外光影流转，心事如画般沉淀。",
+   "subject_tags": [
+    "女性肖像",
+    "室内",
+    "坐姿",
+    "日常"
+   ]
+  },
+  {
+   "slug": "m438688",
+   "artist": "Federico Barocci",
+   "title": "Saint Francis",
+   "anchor": "沉思",
+   "wv": "",
+   "labeled": {
+    "valence": 0.3,
+    "arousal": 0.4,
+    "dominance": 0.6
+   },
+   "pred": {
+    "valence": 0.407,
+    "arousal": 0.491,
+    "dominance": 0.567
+   },
+   "resid": 0.144,
+   "ch_subject": "宗教题材和圣痕象征牺牲与虔诚",
+   "voiceover": "在夜的静默中，他的目光穿透黑暗，触及神圣之光。",
+   "subject_tags": [
+    "宗教肖像",
+    "修士",
+    "圣痕",
+    "夜景"
+   ]
+  },
+  {
+   "slug": "m872016",
+   "artist": "Giuseppe Abbati",
+   "title": "A Man Seated and Asleep",
+   "anchor": "沉思",
+   "wv": "",
+   "labeled": {
+    "valence": 0.3,
+    "arousal": 0.5,
+    "dominance": 0.5
+   },
+   "pred": {
+    "valence": 0.395,
+    "arousal": 0.501,
+    "dominance": 0.598
+   },
+   "resid": 0.136,
+   "ch_subject": "肖像画聚焦个体内心状态，暗示叙事性心理活动",
+   "voiceover": "阴影掩去了他的双眼，却掩不住深邃的思绪。",
+   "subject_tags": [
+    "人物肖像",
+    "沉思",
+    "室内",
+    "光线"
+   ]
+  },
+  {
+   "slug": "m436001",
+   "artist": "Gustave Courbet",
+   "title": "Jo, La Belle Irlandaise",
+   "anchor": "沉思",
+   "wv": "",
+   "labeled": {
+    "valence": 0.6,
+    "arousal": 0.3,
+    "dominance": 0.5
+   },
+   "pred": {
+    "valence": 0.504,
+    "arousal": 0.39,
+    "dominance": 0.521
+   },
+   "resid": 0.133,
+   "ch_subject": "梳妆镜象征自我反思、女性美的内省意味",
+   "voiceover": "红发如瀑，在镜中寻找自我的回响。",
+   "subject_tags": [
+    "女性肖像",
+    "红发",
+    "梳妆",
+    "镜子"
+   ]
+  },
+  {
+   "slug": "m460674",
+   "artist": "Chinese",
+   "title": "Water coupe",
+   "anchor": "平静",
+   "wv": "",
+   "labeled": {
+    "valence": 0.7,
+    "arousal": 0.3,
+    "dominance": 0.5
+   },
+   "pred": {
+    "valence": 0.692,
+    "arousal": 0.407,
+    "dominance": 0.578
+   },
+   "resid": 0.133,
+   "ch_subject": "山水风景象征自然和谐",
+   "voiceover": "青花晕染间，山水悠然，心随画静。",
+   "subject_tags": [
+    "山水",
+    "风景",
+    "叙事",
+    "青花瓷"
+   ]
+  },
+  {
+   "slug": "m438821",
+   "artist": "Paul Gauguin",
+   "title": "Ia Orana Maria (Hail Mary)",
+   "anchor": "平静",
+   "wv": "",
+   "labeled": {
+    "valence": 0.7,
+    "arousal": 0.5,
+    "dominance": 0.6
+   },
+   "pred": {
+    "valence": 0.735,
+    "arousal": 0.375,
+    "dominance": 0.599
+   },
+   "resid": 0.13,
+   "ch_subject": "宗教朝拜场景，增添神圣与宁静感",
+   "voiceover": "在塔希提的郁绿中，信仰如微风轻抚，悄然驻留。",
+   "subject_tags": [
+    "热带人物",
+    "塔希提生活",
+    "宗教寓意",
+    "自然融合"
+   ]
+  },
+  {
+   "slug": "m436528",
+   "artist": "Vincent van Gogh",
+   "title": "Irises",
+   "anchor": "鲜活",
+   "wv": "",
+   "labeled": {
+    "valence": 0.7,
+    "arousal": 0.6,
+    "dominance": 0.5
+   },
+   "pred": {
+    "valence": 0.576,
+    "arousal": 0.572,
+    "dominance": 0.492
+   },
+   "resid": 0.127,
+   "ch_subject": "花卉象征生命与美，带来积极情绪",
+   "voiceover": "在静默中，蓝色的灵魂随笔触绽放，诉说着生命的鲜活。",
+   "subject_tags": [
+    "花卉",
+    "静物",
+    "鸢尾花"
+   ]
+  },
+  {
+   "slug": "m317877",
+   "artist": "Northern Highlands artist",
+   "title": "Processional Cross",
+   "anchor": "沉思",
+   "wv": "",
+   "labeled": {
+    "valence": 0.5,
+    "arousal": 0.3,
+    "dominance": 0.5
+   },
+   "pred": {
+    "valence": 0.508,
+    "arousal": 0.371,
+    "dominance": 0.603
+   },
+   "resid": 0.125,
+   "ch_subject": "宗教符号唤起神圣与历史联想",
+   "voiceover": "在时光的锈蚀中，信仰依然挺立。",
+   "subject_tags": [
+    "十字架",
+    "宗教艺术",
+    "金属工艺",
+    "历史文物"
+   ]
+  },
+  {
+   "slug": "m435848",
+   "artist": "Fra Carnevale (Bartolomeo di Giovanni Corradini)",
+   "title": "The Birth of the Virgin",
+   "anchor": "崇高",
+   "wv": "",
+   "labeled": {
+    "valence": 0.7,
+    "arousal": 0.4,
+    "dominance": 0.8
+   },
+   "pred": {
+    "valence": 0.687,
+    "arousal": 0.455,
+    "dominance": 0.694
+   },
+   "resid": 0.12,
+   "ch_subject": "《圣母领报》的宗教题材本身带有神圣、庄严的语义;建筑象征着永恒与秩序",
+   "voiceover": "在石柱与拱廊的永恒秩序中，人间的言语与神迹悄然相逢。",
+   "subject_tags": [
+    "宗教故事",
+    "建筑透视",
+    "群像人物",
+    "文艺复兴"
+   ]
+  },
+  {
+   "slug": "m461496",
+   "artist": "Chinese",
+   "title": "Small vase",
+   "anchor": "平静",
+   "wv": "",
+   "labeled": {
+    "valence": 0.7,
+    "arousal": 0.4,
+    "dominance": 0.6
+   },
+   "pred": {
+    "valence": 0.708,
+    "arousal": 0.328,
+    "dominance": 0.507
+   },
+   "resid": 0.118,
+   "ch_subject": "叙事场景描绘生活气息，但整体传统优雅",
+   "voiceover": "蓝白瓷上，风物静谧，叙事悠长。",
+   "subject_tags": [
+    "青花瓷",
+    "叙事场景",
+    "山水人物",
+    "传统纹饰"
+   ]
+  },
+  {
+   "slug": "m437315",
+   "artist": "Camille Pissarro",
+   "title": "Fan Mount: The Cabbage Gatherers",
+   "anchor": "平静",
+   "wv": "",
+   "labeled": {
+    "valence": 0.6,
+    "arousal": 0.3,
+    "dominance": 0.4
+   },
+   "pred": {
+    "valence": 0.639,
+    "arousal": 0.378,
+    "dominance": 0.466
+   },
+   "resid": 0.109,
+   "ch_subject": "描绘普通乡村妇女的日常劳作，题材本身指向一种质朴、有序、循环的生活状态。",
+   "voiceover": "扇面之外，是风与远方的田野。",
+   "subject_tags": [
+    "乡村生活",
+    "人物",
+    "风景",
+    "风俗"
+   ]
+  },
+  {
+   "slug": "m436947",
+   "artist": "Edouard Manet",
+   "title": "Boating",
+   "anchor": "平静",
+   "wv": "",
+   "labeled": {
+    "valence": 0.7,
+    "arousal": 0.3,
+    "dominance": 0.5
+   },
+   "pred": {
+    "valence": 0.606,
+    "arousal": 0.331,
+    "dominance": 0.461
+   },
+   "resid": 0.106,
+   "ch_subject": "休闲划船场景象征宁静时光",
+   "voiceover": "在蓝绿色的水面上，划桨声轻柔，时光仿佛静止。",
+   "subject_tags": [
+    "人物",
+    "船只",
+    "水面",
+    "休闲"
+   ]
+  },
+  {
+   "slug": "m459027",
+   "artist": "Jacometto (Jacometto Veneziano)",
+   "title": "Portrait of a Woman, Possibly a Nun of San Secondo; (verso) Scene in Grisaille",
+   "anchor": "平静",
+   "wv": "",
+   "labeled": {
+    "valence": 0.6,
+    "arousal": 0.3,
+    "dominance": 0.5
+   },
+   "pred": {
+    "valence": 0.573,
+    "arousal": 0.378,
+    "dominance": 0.563
+   },
+   "resid": 0.104,
+   "ch_subject": "肖像题材，女性形象暗示宁静与纯洁",
+   "voiceover": "她静默如画，在蓝天与远山间，时光悄然流淌。",
+   "subject_tags": [
+    "女性肖像",
+    "文艺复兴",
+    "风景背景"
+   ]
+  },
+  {
+   "slug": "m438779",
+   "artist": "Antoine Le Nain",
+   "title": "A Peasant Family",
+   "anchor": "平静",
+   "wv": "",
+   "labeled": {
+    "valence": 0.6,
+    "arousal": 0.3,
+    "dominance": 0.5
+   },
+   "pred": {
+    "valence": 0.523,
+    "arousal": 0.355,
+    "dominance": 0.543
+   },
+   "resid": 0.104,
+   "ch_subject": "家庭场景，乡村生活，象征日常生活和安宁",
+   "voiceover": "在这个宁静的午后，时光仿佛停留在陶罐与目光交汇的瞬间。",
+   "subject_tags": [
+    "家庭场景",
+    "乡村生活",
+    "人物互动",
+    "室内叙事"
+   ]
+  },
+  {
+   "slug": "m544740",
+   "artist": "佚名",
+   "title": "Yuny and His Wife Renenutet",
+   "anchor": "平静",
+   "wv": "",
+   "labeled": {
+    "valence": 0.6,
+    "arousal": 0.3,
+    "dominance": 0.5
+   },
+   "pred": {
+    "valence": 0.591,
+    "arousal": 0.315,
+    "dominance": 0.601
+   },
+   "resid": 0.103,
+   "ch_subject": "古埃及夫妻象征永恒与和谐",
+   "voiceover": "在永恒的石语中，他们的静默诉说着千年的平和。",
+   "subject_tags": [
+    "古埃及",
+    "夫妻",
+    "雕塑",
+    "肖像"
+   ]
+  },
+  {
+   "slug": "m472562",
+   "artist": "Byzantine",
+   "title": "The Fieschi Morgan Staurotheke",
+   "anchor": "鲜活",
+   "wv": "",
+   "labeled": {
+    "valence": 0.7,
+    "arousal": 0.6,
+    "dominance": 0.5
+   },
+   "pred": {
+    "valence": 0.653,
+    "arousal": 0.525,
+    "dominance": 0.476
+   },
+   "resid": 0.092,
+   "ch_subject": "宗教叙事和肖像符号传达纪念意义和信仰喜悦",
+   "voiceover": "在时光的珐琅上，信仰与肖像交织成永恒的装饰诗篇。",
+   "subject_tags": [
+    "宗教艺术",
+    "肖像",
+    "叙事",
+    "工艺美术"
+   ]
+  },
+  {
+   "slug": "m44634",
+   "artist": "Katsushika Hokusai",
+   "title": "Drunken Asaina",
+   "anchor": "平静",
+   "wv": "",
+   "labeled": {
+    "valence": 0.7,
+    "arousal": 0.3,
+    "dominance": 0.5
+   },
+   "pred": {
+    "valence": 0.695,
+    "arousal": 0.227,
+    "dominance": 0.49
+   },
+   "resid": 0.074,
+   "ch_subject": "古代文人雅集或醉酒场景，暗示闲适生活与诗意",
+   "voiceover": "扇底清风，梦回千载闲情。",
+   "subject_tags": [
+    "人物",
+    "古代",
+    "叙事",
+    "扇面"
+   ]
+  },
+  {
+   "slug": "m437216",
+   "artist": "Netherlandish (Brussels) Painter",
+   "title": "The Fifteen Mysteries and the Virgin of the Rosary",
+   "anchor": "崇高",
+   "wv": "",
+   "labeled": {
+    "valence": 0.7,
+    "arousal": 0.5,
+    "dominance": 0.6
+   },
+   "pred": {
+    "valence": 0.632,
+    "arousal": 0.514,
+    "dominance": 0.608
+   },
+   "resid": 0.07,
+   "ch_subject": "圣经故事和圣母子象征信仰、救赎与庇护，引发沉思",
+   "voiceover": "在金色框架中，信仰的故事层层展开，圣母子的宁静庇护着人间百态。",
+   "subject_tags": [
+    "宗教叙事",
+    "圣母子",
+    "圣经故事",
+    "祭坛画"
+   ]
+  },
+  {
+   "slug": "m45258",
+   "artist": "Tosa Mitsunobu",
+   "title": "Bamboo in the Four Seasons",
+   "anchor": "平静",
+   "wv": "",
+   "labeled": {
+    "valence": 0.7,
+    "arousal": 0.3,
+    "dominance": 0.5
+   },
+   "pred": {
+    "valence": 0.712,
+    "arousal": 0.362,
+    "dominance": 0.519
+   },
+   "resid": 0.066,
+   "ch_subject": "竹子象征坚韧与优雅",
+   "voiceover": "金箔背景上，竹林静立，仿佛时光凝固。",
+   "subject_tags": [
+    "竹子",
+    "风景",
+    "日本艺术",
+    "水墨"
+   ]
+  },
+  {
+   "slug": "m72710",
+   "artist": "Monk Jie",
+   "title": "Landscape",
+   "anchor": "沉思",
+   "wv": "",
+   "labeled": {
+    "valence": 0.7,
+    "arousal": 0.4,
+    "dominance": 0.6
+   },
+   "pred": {
+    "valence": 0.701,
+    "arousal": 0.452,
+    "dominance": 0.637
+   },
+   "resid": 0.064,
+   "ch_subject": "山水、松、亭台是中国文人画核心符号，直接关联隐逸、修身、天人合一的哲学与情感",
+   "voiceover": "山静如太古，溪流尚有声。",
+   "subject_tags": [
+    "山岳",
+    "松树",
+    "溪流",
+    "亭台"
+   ]
+  },
+  {
+   "slug": "m747607",
+   "artist": "Simon Vouet",
+   "title": "Woman Playing a Guitar",
+   "anchor": "沉思",
+   "wv": "",
+   "labeled": {
+    "valence": 0.4,
+    "arousal": 0.5,
+    "dominance": 0.6
+   },
+   "pred": {
+    "valence": 0.453,
+    "arousal": 0.52,
+    "dominance": 0.598
+   },
+   "resid": 0.057,
+   "ch_subject": "音乐象征内在情感表达，增强忧郁感",
+   "voiceover": "她的指尖轻触琴弦，音符如低语般渗入暗夜的寂静。",
+   "subject_tags": [
+    "音乐肖像",
+    "女性人物",
+    "古典艺术",
+    "乐器"
+   ]
+  },
+  {
+   "slug": "m53427",
+   "artist": "Sakai Ōho",
+   "title": "Six Jewel Rivers",
+   "anchor": "怀旧",
+   "wv": "",
+   "labeled": {
+    "valence": 0.7,
+    "arousal": 0.5,
+    "dominance": 0.6
+   },
+   "pred": {
+    "valence": 0.644,
+    "arousal": 0.495,
+    "dominance": 0.602
+   },
+   "resid": 0.056,
+   "ch_subject": "叙事场景暗示历史事件,带来怀旧感",
+   "voiceover": "⑥画外音:河流轻语,马蹄踏过时光的涟漪。",
+   "subject_tags": [
+    "日本传统",
+    "叙事场景",
+    "人物肖像",
+    "风景"
+   ]
+  },
+  {
+   "slug": "m437769",
+   "artist": "Michiel Sweerts",
+   "title": "Clothing the Naked",
+   "anchor": "神秘",
+   "wv": "",
+   "labeled": {
+    "valence": 0.4,
+    "arousal": 0.6,
+    "dominance": 0.5
+   },
+   "pred": {
+    "valence": 0.4,
+    "arousal": 0.58,
+    "dominance": 0.512
+   },
+   "resid": 0.023,
+   "ch_subject": "宗教题材带来神圣、沉思与牺牲感",
+   "voiceover": "在暗影交织中，信仰之光悄然点亮灵魂的对话。",
+   "subject_tags": [
+    "宗教叙事",
+    "圣经人物",
+    "双人肖像"
+   ]
+  }
+ ],
+ "singularities": [
+  {
+   "slug": "m436176",
+   "artist": "Eugène Delacroix",
+   "title": "Christ Asleep during the Tempest",
+   "anchor": "张力",
+   "wv": "",
+   "labeled": {
+    "valence": 0.3,
+    "arousal": 0.9,
+    "dominance": 0.4
+   },
+   "pred": {
+    "valence": 0.536,
+    "arousal": 0.422,
+    "dominance": 0.609
+   },
+   "resid": 0.573,
+   "ch_subject": "圣经风暴故事象征危机中的信仰考验",
+   "voiceover": "风暴撕扯黑夜时，一点圣光正低语平静。",
+   "subject_tags": [
+    "叙事",
+    "风暴",
+    "圣经",
+    "船只"
+   ]
+  },
+  {
+   "slug": "m360413",
+   "artist": "Goya (Francisco de Goya y Lucientes)",
+   "title": "Plate 7 from \"Los Caprichos\": Even thus he cannot make her out (Ni asi la distingue)",
+   "anchor": "张力",
+   "wv": "",
+   "labeled": {
+    "valence": 0.15,
+    "arousal": 0.85,
+    "dominance": 0.2
+   },
+   "pred": {
+    "valence": 0.48,
+    "arousal": 0.562,
+    "dominance": 0.514
+   },
+   "resid": 0.539,
+   "ch_subject": "战争背景下对平民妇女的暴行，是恐惧、暴力与无助的经典叙事",
+   "voiceover": "⑥画外音:阴影中的吻，究竟是掠夺还是毁灭？",
+   "subject_tags": [
+    "战争",
+    "胁迫",
+    "悲剧",
+    "人性"
+   ]
+  },
+  {
+   "slug": "m435817",
+   "artist": "Hendrick ter Brugghen",
+   "title": "The Crucifixion with the Virgin and Saint John",
+   "anchor": "忧伤",
+   "wv": "",
+   "labeled": {
+    "valence": 0.2,
+    "arousal": 0.8,
+    "dominance": 0.7
+   },
+   "pred": {
+    "valence": 0.536,
+    "arousal": 0.422,
+    "dominance": 0.609
+   },
+   "resid": 0.514,
+   "ch_subject": "十字架和骷髅符号传达受难与死亡，强化悲剧感",
+   "voiceover": "⑥画外音:在血与泪的十字架下，救赎的静默蔓延。",
+   "subject_tags": [
+    "宗教",
+    "十字架",
+    "受难",
+    "叙事"
+   ]
+  },
+  {
+   "slug": "m435962",
+   "artist": "Camille Corot",
+   "title": "Hagar in the Wilderness",
+   "anchor": "孤独",
+   "wv": "",
+   "labeled": {
+    "valence": 0.25,
+    "arousal": 0.45,
+    "dominance": 0.3
+   },
+   "pred": {
+    "valence": 0.595,
+    "arousal": 0.461,
+    "dominance": 0.609
+   },
+   "resid": 0.463,
+   "ch_subject": "母亲弃子/流放荒野是经典的苦难与求生意象",
+   "voiceover": "旷野尽头，她抱头而泣，白鸟掠过——是救赎的预兆，还是告别前的回响。",
+   "subject_tags": [
+    "宗教叙事",
+    "母子",
+    "荒野流放",
+    "神迹"
+   ]
+  },
+  {
+   "slug": "m729644",
+   "artist": "José Guadalupe Posada",
+   "title": "In proof of true love, a watercarrier skeleton arguing with a woman (Posada); two skeleton angels in upper corners (Manilla)",
+   "anchor": "荒诞",
+   "wv": "",
+   "labeled": {
+    "valence": 0.55,
+    "arousal": 0.65,
+    "dominance": 0.6
+   },
+   "pred": {
+    "valence": 0.603,
+    "arousal": 0.216,
+    "dominance": 0.595
+   },
+   "resid": 0.437,
+   "ch_subject": "“骷髅”本身象征死亡，但将其置于日常争吵场景中，颠覆了常规语义，产生了黑色幽默与深刻的讽刺感。",
+   "voiceover": "⑥画外音:“当骨骼也能为爱争辩，人间的誓言便轻如尘埃。”",
+   "subject_tags": [
+    "骷髅争论",
+    "骷髅市集",
+    "讽刺叙事",
+    "墨西哥民间艺术"
+   ]
+  },
+  {
+   "slug": "m437497",
+   "artist": "Girolamo Romanino",
+   "title": "The Flagellation; (reverse) The Madonna of Mercy",
+   "anchor": "忧伤",
+   "wv": "",
+   "labeled": {
+    "valence": 0.2,
+    "arousal": 0.8,
+    "dominance": 0.4
+   },
+   "pred": {
+    "valence": 0.508,
+    "arousal": 0.583,
+    "dominance": 0.619
+   },
+   "resid": 0.436,
+   "ch_subject": "宗教受难题材象征苦难与牺牲，引发同情与反思",
+   "voiceover": "在光影交错中，受难者的沉默承受着无声的呐喊。",
+   "subject_tags": [
+    "基督受难",
+    "鞭笞",
+    "宗教艺术",
+    "叙事性"
+   ]
+  },
+  {
+   "slug": "m437868",
+   "artist": "Juan Bautista Martínez del Mazo",
+   "title": "Don Gaspar de Guzmán (1587–1645), Count-Duke of Olivares",
+   "anchor": "崇高",
+   "wv": "",
+   "labeled": {
+    "valence": 0.7,
+    "arousal": 0.8,
+    "dominance": 0.9
+   },
+   "pred": {
+    "valence": 0.518,
+    "arousal": 0.552,
+    "dominance": 0.595
+   },
+   "resid": 0.433,
+   "ch_subject": "骑马像和战争背景象征统治和军事荣耀",
+   "voiceover": "马背上的君王，目光所及皆是疆土与荣耀。",
+   "subject_tags": [
+    "骑马像",
+    "贵族肖像",
+    "战争叙事",
+    "巴洛克"
+   ]
+  },
+  {
+   "slug": "m437984",
+   "artist": "Vincent van Gogh",
+   "title": "La Berceuse (Woman Rocking a Cradle; Augustine-Alix Pellicot Roulin, 1851–1930)",
+   "anchor": "沉思",
+   "wv": "",
+   "labeled": {
+    "valence": 0.3,
+    "arousal": 0.2,
+    "dominance": 0.5
+   },
+   "pred": {
+    "valence": 0.645,
+    "arousal": 0.449,
+    "dominance": 0.51
+   },
+   "resid": 0.426,
+   "ch_subject": "肖像画常反映个体内心世界，花卉可能象征生命或短暂",
+   "voiceover": "花团锦簇间，她的沉默比言语更响亮。",
+   "subject_tags": [
+    "肖像",
+    "女性",
+    "坐姿人物",
+    "花卉背景"
+   ]
+  }
+ ]
+}

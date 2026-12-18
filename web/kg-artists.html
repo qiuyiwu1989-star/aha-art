@@ -1,8 +1,9 @@
 <!doctype html>
 <html lang="zh-CN"><head>
+<script src="/js/imgguard.js"></script>
 <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
 <title>aha · 艺术家 · 全量索引</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600&family=Noto+Sans+SC:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600&family=Noto+Sans+SC:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
 <style>
   :root{--paper:#f4f1ea;--paper-2:#ece7db;--ink:#1d1b18;--ink-soft:#4b463e;--ink-mute:#857d6f;--ink-faint:#a89f8f;--line:#ddd5c6;--accent:#b0673a;--accent-soft:#f0e4d8;--green:#5a7d6f;--serif:"Noto Serif SC",serif;--sans:"Noto Sans SC",system-ui,sans-serif;--mono:"JetBrains Mono",monospace}
   *{box-sizing:border-box;margin:0;padding:0}
@@ -49,15 +50,14 @@
   .ar.flash{box-shadow:0 0 0 3px var(--accent);border-color:var(--accent)}
 </style>
 </head><body>
-<a class="home-fab" href="museum.html" title="返回首页"><i data-ic="home"></i> 首页</a>
+<a class="home-fab" href="home.html" title="返回首页">🏠 首页</a>
 <button id="totop" title="回到顶部地图与搜索" style="display:none;position:fixed;right:16px;bottom:16px;z-index:9999;font-family:var(--mono);font-size:12px;color:#fff;background:var(--accent);border:none;border-radius:999px;padding:9px 15px;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.25)">↑ 地图 / 搜索</button>
 <div class="tip" id="tip"></div>
 <div class="wrap">
-  <div style="max-width:760px;margin:0 auto 22px;background:var(--accent-soft,#f0e4d8);border:1px solid var(--line,#ddd5c6);border-radius:12px;padding:11px 15px;font-size:13px;line-height:1.7;color:var(--ink-soft,#4b463e)"><b style="font-family:var(--mono,monospace);font-size:11px;color:var(--accent,#b0673a);letter-spacing:.04em">📁 研究存档 · 静态快照</b><br>此页为<b>知识图谱艺术家索引</b>的历史版本(数据为 artists_canon 快照,不再实时更新),作为研究过程留存。现役入口请用 <a href="artists.html" style="color:var(--accent,#b0673a);font-weight:600"><i data-ic="compass"></i> 艺术家中枢 artists.html</a>(全部 6,685 位馆藏 + 知识图谱检索)。</div>
-  <div class="kick">aha · 知识图谱 V3 · 艺术家 · 存档</div>
+  <div class="kick">aha · 知识图谱 V3 · 艺术家</div>
   <h1>艺术家 · 全量索引</h1>
   <p class="lead">艺术家 = 风格的<b>实例 / 生成源</b>。已收录 <b id="tot">…</b> 位,<b id="au">…</b> 位<b>已全部逐个考究(✓)</b>并建有完整主页(世界观坐标 / 题材 / 七大构成 / 情绪 / 画外音 / 代表作)。按所属<b>世界观区</b>或时间分组,可点进任一位。</p>
-  <div class="breadcrumb"><a style="color:var(--accent);text-decoration:none" href="museum.html"><i data-ic="home"></i> 首页</a> › <a style="color:var(--accent);text-decoration:none" href="kg-v2.html"><i data-ic="compass"></i> 艺术图谱</a> › <a style="color:var(--accent);text-decoration:none" href="kg-v2.html#g-artist">实例·艺术家</a> › <b style="color:var(--ink-soft)">艺术家索引</b></div>
+  <div class="breadcrumb"><a style="color:var(--accent);text-decoration:none" href="home.html">🏠 首页</a> › <a style="color:var(--accent);text-decoration:none" href="kg-v2.html">🧭 艺术图谱</a> › <a style="color:var(--accent);text-decoration:none" href="kg-v2.html#g-artist">实例·艺术家</a> › <b style="color:var(--ink-soft)">艺术家索引</b></div>
   <div class="bar" style="position:sticky;top:0;z-index:30;background:var(--paper);padding:8px 0 6px;border-bottom:1px solid var(--line)">
     <input class="search" id="q" type="search" placeholder="🔍 搜艺术家名,如「莫奈」「八大」「梵高」…"/>
     <div class="ctrls">
@@ -84,9 +84,9 @@ const WVN={WV1:'摹写之眼',WV2:'礼制图式',WV3:'写意寄情',WV4:'经验�
 const ERAS=[[-1e9,0,'上古'],[1,900,'古典·汉唐'],[901,1300,'中世·宋元'],[1301,1600,'文艺复兴·明'],[1601,1800,'巴洛克·清'],[1801,1900,'19 世纪'],[1901,1980,'现代'],[1981,1e9,'当代']];
 const TICKS=[[-2000,'史前'],[-500,'先秦'],[0,'汉'],[750,'唐'],[1100,'宋'],[1300,'元'],[1500,'明'],[1700,'清'],[1850,'19c'],[1920,'现代'],[2000,'当代']];
 let R=[],region='all',view='wv',au='all',q='',navHidden=false,CENT={},lastGroups=[],PORT={};
-// 📁 研究存档:数据取自静态快照 data/kg_artists_canon_snapshot.json(冻结,不再实时)
+// 🔗 数据直接来自后端活库(Postgres aha · /cat/artists_canon),非静态快照
 Promise.all([
-  fetch('data/kg_artists_canon_snapshot.json').then(r=>r.json()),
+  fetch('/cat/artists_canon').then(r=>r.json()),
   fetch('data/kg_worldview_regions.json').then(r=>r.json()).catch(()=>({regions:[]}))
 ]).then(([C,wv])=>{
   (wv.regions||[]).forEach(r=>CENT[r.id]=[r.cx,r.cy]);
@@ -112,7 +112,7 @@ function gotoCard(id){const el=document.getElementById('acard-'+id);if(!el)retur
 function gotoGroup(v,key){if(view!==v){view=v;document.querySelectorAll('#viewseg button').forEach(b=>b.classList.toggle('on',b.dataset.v===v));render();}
   setTimeout(()=>{const i=lastGroups.findIndex(g=>g.key===key);if(i>=0)document.getElementById('ag'+i).scrollIntoView({behavior:'smooth',block:'start'});},60);}
 function adot(svg,x,y,r,rad){const c=E('circle',{cx:x,cy:y,r:rad||4,fill:WVC[r.wv]||'#999','fill-opacity':r.authored?0.92:0.5,stroke:r.authored?'#fff':WVC[r.wv]||'#999','stroke-width':r.authored?0.7:0.9,style:'cursor:pointer'});
-  c.addEventListener('mouseenter',ev=>{tip.className='tip show';tip.innerHTML=`<b>${r.cn}</b>${r.authored?' <span style="color:var(--green)"><i data-ic="check"></i></span>':''}<br><span style="font-family:var(--mono);font-size:10px;color:${WVC[r.wv]}">${r.wv} ${WVN[r.wv]||''} · ${r.region==='east'?'东':'西'} · ${r.era_disp||fy(r.era)}</span>`;tip.style.left=(ev.clientX+13)+'px';tip.style.top=(ev.clientY-8)+'px';});
+  c.addEventListener('mouseenter',ev=>{tip.className='tip show';tip.innerHTML=`<b>${r.cn}</b>${r.authored?' <span style="color:var(--green)">✓</span>':''}<br><span style="font-family:var(--mono);font-size:10px;color:${WVC[r.wv]}">${r.wv} ${WVN[r.wv]||''} · ${r.region==='east'?'东':'西'} · ${r.era_disp||fy(r.era)}</span>`;tip.style.left=(ev.clientX+13)+'px';tip.style.top=(ev.clientY-8)+'px';});
   c.addEventListener('mousemove',ev=>{tip.style.left=(ev.clientX+13)+'px';tip.style.top=(ev.clientY-8)+'px';});
   c.addEventListener('mouseleave',()=>tip.className='tip');
   c.addEventListener('click',()=>{tip.className='tip';gotoCard(r.id);});svg.appendChild(c);}
@@ -156,7 +156,7 @@ function card(r){
   const ew=r.region==='east'?'#5a7d6f':'#b0673a';
   const eraTxt=r.era_disp||fy(r.era);
   const port=PORT[r.id];
-  const av=port?`<img class="av" loading="lazy" decoding="async" src="${port}" alt="${r.cn}" onerror="this.outerHTML='<div class=&quot;av&quot; style=&quot;background:${ew}&quot;>'+[...'${r.cn}'][0]+'</div>'">`
+  const av=port?`<img class="av" loading="lazy" src="${port}" alt="${r.cn}" onerror="this.outerHTML='<div class=&quot;av&quot; style=&quot;background:${ew}&quot;>'+[...'${r.cn}'][0]+'</div>'">`
               :`<div class="av" style="background:${ew}">${[...r.cn][0]||'?'}</div>`;
   return `<a class="ar" id="acard-${r.id}" style="--gc:${c}" href="kg-artist.html?id=${r.id}">${av}<div class="txt">
     <div class="an">${r.cn}</div>
@@ -183,5 +183,4 @@ function render(){
   window.addEventListener('scroll',upd,{passive:true});
   b.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));upd();})();
 </script>
-<script src="js/aha-icons.js"></script>
 </body></html>

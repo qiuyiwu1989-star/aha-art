@@ -1,0 +1,8411 @@
+{
+ "meta": {
+  "generated_note": "非 canon 艺术家按馆藏量 Top120;auto 预填取自 kept+VLM 真迹(多数稀疏);人文字段待策展",
+  "total_noncanon": 6472,
+  "n": 120
+ },
+ "items": [
+  {
+   "rank": 1,
+   "aid": "nbfox:nicholas-roerich",
+   "cn": "尼古拉斯·洛里奇",
+   "en": "Nicholas Roerich",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 1658,
+   "n_vlm": 99,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/three-personages-2.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "尼古拉斯·洛里奇",
+    "en": "Nicholas Roerich",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 2,
+   "aid": "nbfox:giovanni-battista-piranesi",
+   "cn": "皮拉内西",
+   "en": "Giovanni Battista Piranesi",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 1340,
+   "n_vlm": 0,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/side-view-of-the-temple-of-juno.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "皮拉内西",
+    "en": "Giovanni Battista Piranesi",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 3,
+   "aid": "yh:8a98a68a6a646f06016b11d504cb6a23",
+   "cn": "佚名（意大利）",
+   "en": "Anonymous",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 910,
+   "n_vlm": 109,
+   "n_kept_vlm": 85,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2022/9/22/DT5754_l.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "现当代艺术"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.569,
+     "a": 0.363,
+     "d": 0.582
+    },
+    "wv": {
+     "x": 0.283,
+     "y": 0.556
+    }
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "佚名（意大利）",
+    "en": "Anonymous",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [
+     "现当代艺术"
+    ],
+    "affect": {
+     "v": 0.569,
+     "a": 0.363,
+     "d": 0.582
+    },
+    "wv": {
+     "x": 0.283,
+     "y": 0.556
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 4,
+   "aid": "nbfox:pyotr-konchalovsky",
+   "cn": "彼得·孔查洛夫斯基",
+   "en": "Pyotr Konchalovsky",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 885,
+   "n_vlm": 83,
+   "n_kept_vlm": 3,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/peterhof-marley.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "后印象派",
+    "现实主义"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.7,
+     "a": 0.467,
+     "d": 0.567
+    },
+    "wv": {
+     "x": 0.5,
+     "y": 0.733
+    }
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "彼得·孔查洛夫斯基",
+    "en": "Pyotr Konchalovsky",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [
+     "后印象派",
+     "现实主义"
+    ],
+    "affect": {
+     "v": 0.7,
+     "a": 0.467,
+     "d": 0.567
+    },
+    "wv": {
+     "x": 0.5,
+     "y": 0.733
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 5,
+   "aid": "yh:ff80808154cbc1a10154cbdae2a84211",
+   "cn": "约翰·辛格·萨金特",
+   "en": "John Singer Sargent",
+   "region": "west",
+   "birthplace": "佛罗伦萨",
+   "nationality": null,
+   "born": 1856,
+   "death": 1925,
+   "n_holdings": 761,
+   "n_vlm": 142,
+   "n_kept_vlm": 69,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload/workImage_ori/20160522110520KZQU6ahv.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "现实主义",
+    "后印象派",
+    "印象派"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.625,
+     "a": 0.41,
+     "d": 0.572
+    },
+    "wv": {
+     "x": 0.434,
+     "y": 0.707
+    }
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "约翰·辛格·萨金特",
+    "en": "John Singer Sargent",
+    "born": 1856,
+    "death": 1925,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "佛罗伦萨",
+    "styles": [
+     "现实主义",
+     "后印象派",
+     "印象派"
+    ],
+    "affect": {
+     "v": 0.625,
+     "a": 0.41,
+     "d": 0.572
+    },
+    "wv": {
+     "x": 0.434,
+     "y": 0.707
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 6,
+   "aid": "yh:8a98a68a55e88a82015606ddd8311a7a",
+   "cn": "欧仁·布丹",
+   "en": "Eugene Boudin",
+   "region": "west",
+   "birthplace": "翁弗勒尔",
+   "nationality": null,
+   "born": 1824,
+   "death": 1898,
+   "n_holdings": 627,
+   "n_vlm": 185,
+   "n_kept_vlm": 83,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/beach-scene-12.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "后印象派",
+    "印象派",
+    "现实主义"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.652,
+     "a": 0.386,
+     "d": 0.494
+    },
+    "wv": {
+     "x": 0.439,
+     "y": 0.747
+    }
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "欧仁·布丹",
+    "en": "Eugene Boudin",
+    "born": 1824,
+    "death": 1898,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "翁弗勒尔",
+    "styles": [
+     "后印象派",
+     "印象派",
+     "现实主义"
+    ],
+    "affect": {
+     "v": 0.652,
+     "a": 0.386,
+     "d": 0.494
+    },
+    "wv": {
+     "x": 0.439,
+     "y": 0.747
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 7,
+   "aid": "nbfox:zdzislaw-beksinski",
+   "cn": "兹齐斯瓦夫·贝克辛斯基",
+   "en": "Zdzislaw Beksinski",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 656,
+   "n_vlm": 1,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/untitled-1112.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "兹齐斯瓦夫·贝克辛斯基",
+    "en": "Zdzislaw Beksinski",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 8,
+   "aid": "nbfox:ivan-aivazovsky",
+   "cn": "艾伊瓦佐夫斯基",
+   "en": "Ivan Aivazovsky",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 691,
+   "n_vlm": 10,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/morning-in-riesengebirge.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "艾伊瓦佐夫斯基",
+    "en": "Ivan Aivazovsky",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 9,
+   "aid": "yh:8a98a68a56e527a60156e9890c9110fc",
+   "cn": "居斯塔夫·多雷",
+   "en": "Gustave Dore",
+   "region": "west",
+   "birthplace": "斯特拉斯堡",
+   "nationality": null,
+   "born": 1832,
+   "death": 1883,
+   "n_holdings": 766,
+   "n_vlm": 8,
+   "n_kept_vlm": 8,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload/workImage_ori/20160905/20160905144207KGPiNuev.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "浪漫主义"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.519,
+     "a": 0.519,
+     "d": 0.531
+    },
+    "wv": {
+     "x": 0.475,
+     "y": 0.669
+    }
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "居斯塔夫·多雷",
+    "en": "Gustave Dore",
+    "born": 1832,
+    "death": 1883,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "斯特拉斯堡",
+    "styles": [
+     "浪漫主义"
+    ],
+    "affect": {
+     "v": 0.519,
+     "a": 0.519,
+     "d": 0.531
+    },
+    "wv": {
+     "x": 0.475,
+     "y": 0.669
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 10,
+   "aid": "yh:8a98a68a56db45d10156db789d9c0036",
+   "cn": "鲍里斯·克斯托依列夫",
+   "en": "Boris Kustodiev",
+   "region": "west",
+   "birthplace": "俄罗斯联邦阿斯特拉罕 ",
+   "nationality": null,
+   "born": 1878,
+   "death": 1927,
+   "n_holdings": 646,
+   "n_vlm": 4,
+   "n_kept_vlm": 3,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload/workImage_ori/20160831/20160831104907MummypnK.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "现实主义"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.793,
+     "a": 0.593,
+     "d": 0.69
+    },
+    "wv": {
+     "x": 0.383,
+     "y": 0.707
+    }
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "鲍里斯·克斯托依列夫",
+    "en": "Boris Kustodiev",
+    "born": 1878,
+    "death": 1927,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "俄罗斯联邦阿斯特拉罕 ",
+    "styles": [
+     "现实主义"
+    ],
+    "affect": {
+     "v": 0.793,
+     "a": 0.593,
+     "d": 0.69
+    },
+    "wv": {
+     "x": 0.383,
+     "y": 0.707
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 11,
+   "aid": "nbfox:martiros-sarian",
+   "cn": "马尔季罗斯·萨良",
+   "en": "Martiros Sarian",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 557,
+   "n_vlm": 4,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/mount-ararat-from-the-village-mhchan.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "马尔季罗斯·萨良",
+    "en": "Martiros Sarian",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 12,
+   "aid": "yh:8a98a68a60bed343016107d066cf1647",
+   "cn": "丁雄泉",
+   "en": "Walasse Ting",
+   "region": "east",
+   "birthplace": "无锡",
+   "nationality": null,
+   "born": 1920,
+   "death": 2010,
+   "n_holdings": 536,
+   "n_vlm": 0,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/abstract_expressionism/walasse-ting/girl-with-orange-hair-and-flowers.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "丁雄泉",
+    "en": "Walasse Ting",
+    "born": 1920,
+    "death": 2010,
+    "region": "east",
+    "nationality": null,
+    "birthplace": "无锡",
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 13,
+   "aid": "yh:8a98a68a5b1e7af1015b55aefb3f29b2",
+   "cn": "柴尔德·哈萨姆",
+   "en": "Childe Hassam",
+   "region": "west",
+   "birthplace": "多切斯特",
+   "nationality": null,
+   "born": 1859,
+   "death": 1935,
+   "n_holdings": 543,
+   "n_vlm": 140,
+   "n_kept_vlm": 72,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/pont-royal-paris.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "印象派",
+    "后印象派"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.727,
+     "a": 0.451,
+     "d": 0.535
+    },
+    "wv": {
+     "x": 0.62,
+     "y": 0.78
+    }
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "柴尔德·哈萨姆",
+    "en": "Childe Hassam",
+    "born": 1859,
+    "death": 1935,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "多切斯特",
+    "styles": [
+     "印象派",
+     "后印象派"
+    ],
+    "affect": {
+     "v": 0.727,
+     "a": 0.451,
+     "d": 0.535
+    },
+    "wv": {
+     "x": 0.62,
+     "y": 0.78
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 14,
+   "aid": "yh:8a98a68a564bf51a01564df53ac9000f",
+   "cn": "伊凡·希施金",
+   "en": "Ivan Shishkin",
+   "region": "west",
+   "birthplace": "叶拉布加市",
+   "nationality": null,
+   "born": 1832,
+   "death": 1898,
+   "n_holdings": 540,
+   "n_vlm": 58,
+   "n_kept_vlm": 54,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload/workImage_ori/20160803094412cDtOy6Jp.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "现实主义"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.693,
+     "a": 0.344,
+     "d": 0.527
+    },
+    "wv": {
+     "x": 0.247,
+     "y": 0.727
+    }
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "伊凡·希施金",
+    "en": "Ivan Shishkin",
+    "born": 1832,
+    "death": 1898,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "叶拉布加市",
+    "styles": [
+     "现实主义"
+    ],
+    "affect": {
+     "v": 0.693,
+     "a": 0.344,
+     "d": 0.527
+    },
+    "wv": {
+     "x": 0.247,
+     "y": 0.727
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 15,
+   "aid": "nbfox:m-c-escher",
+   "cn": "M.C.埃舍尔",
+   "en": "M C Escher",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 470,
+   "n_vlm": 2,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/san-cosimo-ravello-january-1932.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "M.C.埃舍尔",
+    "en": "M C Escher",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 16,
+   "aid": "yh:8a98a68a566a847c01569ce6595b3987",
+   "cn": "亨利·马尔坦",
+   "en": "Henri Martin",
+   "region": "west",
+   "birthplace": "图卢兹",
+   "nationality": null,
+   "born": 1960,
+   "death": 1943,
+   "n_holdings": 442,
+   "n_vlm": 69,
+   "n_kept_vlm": 68,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload/workImage_ori/20160819103326EpcPvaAg.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "后印象派",
+    "新印象派"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.709,
+     "a": 0.435,
+     "d": 0.528
+    },
+    "wv": {
+     "x": 0.516,
+     "y": 0.756
+    }
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "亨利·马尔坦",
+    "en": "Henri Martin",
+    "born": 1960,
+    "death": 1943,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "图卢兹",
+    "styles": [
+     "后印象派",
+     "新印象派"
+    ],
+    "affect": {
+     "v": 0.709,
+     "a": 0.435,
+     "d": 0.528
+    },
+    "wv": {
+     "x": 0.516,
+     "y": 0.756
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 17,
+   "aid": "yh:8a98a68a55e2df370155e7fd445c0b78",
+   "cn": "阿尔伯特·比尔施塔特",
+   "en": "Albert Bierstadt",
+   "region": "west",
+   "birthplace": "杜塞尔多夫附近",
+   "nationality": null,
+   "born": 1830,
+   "death": 1902,
+   "n_holdings": 407,
+   "n_vlm": 112,
+   "n_kept_vlm": 90,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload/workImage_ori/201607141503029zt7bsvR.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "浪漫主义"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.624,
+     "a": 0.468,
+     "d": 0.596
+    },
+    "wv": {
+     "x": 0.378,
+     "y": 0.696
+    }
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "阿尔伯特·比尔施塔特",
+    "en": "Albert Bierstadt",
+    "born": 1830,
+    "death": 1902,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "杜塞尔多夫附近",
+    "styles": [
+     "浪漫主义"
+    ],
+    "affect": {
+     "v": 0.624,
+     "a": 0.468,
+     "d": 0.596
+    },
+    "wv": {
+     "x": 0.378,
+     "y": 0.696
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 18,
+   "aid": "nbfox:james-tissot",
+   "cn": "詹姆斯·蒂索",
+   "en": "James Tissot",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 405,
+   "n_vlm": 37,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/statesmen-no-660-caricature-of-count-von-bismarck-schoenausen.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "詹姆斯·蒂索",
+    "en": "James Tissot",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 19,
+   "aid": "yh:8a98a68a5b1e7af1015b55af0b082a71",
+   "cn": "亨利·德·图鲁兹·劳特累克",
+   "en": "Henri De Toulouse Lautrec",
+   "region": "west",
+   "birthplace": "阿尔比",
+   "nationality": null,
+   "born": 1864,
+   "death": 1901,
+   "n_holdings": 339,
+   "n_vlm": 64,
+   "n_kept_vlm": 1,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/at-the-circus-the-animal-trainer.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "后印象派"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.5,
+     "a": 0.6,
+     "d": 0.5
+    },
+    "wv": null
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": false,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "世界观坐标(需kept+VLM)",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "亨利·德·图鲁兹·劳特累克",
+    "en": "Henri De Toulouse Lautrec",
+    "born": 1864,
+    "death": 1901,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "阿尔比",
+    "styles": [
+     "后印象派"
+    ],
+    "affect": {
+     "v": 0.5,
+     "a": 0.6,
+     "d": 0.5
+    },
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 20,
+   "aid": "nbfox:zinaida-serebriakova",
+   "cn": "齐内达·塞莱布里阿库娃",
+   "en": "Zinaida Serebriakova",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 417,
+   "n_vlm": 0,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/nymph-flora.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "齐内达·塞莱布里阿库娃",
+    "en": "Zinaida Serebriakova",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 21,
+   "aid": "yh:8a98a68a61d4e6750161d63968450118",
+   "cn": "吉斯凯·尤科",
+   "en": "Jacek Yerka",
+   "region": "west",
+   "birthplace": "波兰托伦",
+   "nationality": null,
+   "born": 1952,
+   "death": null,
+   "n_holdings": 346,
+   "n_vlm": 2,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/goral-tea.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "吉斯凯·尤科",
+    "en": "Jacek Yerka",
+    "born": 1952,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "波兰托伦",
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 22,
+   "aid": "wikiart:sam-francis",
+   "cn": "山姆·弗朗西斯",
+   "en": "Sam Francis",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 367,
+   "n_vlm": 0,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/abstract_expressionism/sam-francis/chinese-wall-l-l101-sf-87-1969.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "山姆·弗朗西斯",
+    "en": "Sam Francis",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 23,
+   "aid": "yh:8a98a68a56353a2901564a5764210d81",
+   "cn": "亨利·方丹·拉图尔",
+   "en": "Henri Fantin Latour",
+   "region": "west",
+   "birthplace": "格勒诺布尔",
+   "nationality": null,
+   "born": 1836,
+   "death": 1904,
+   "n_holdings": 348,
+   "n_vlm": 107,
+   "n_kept_vlm": 90,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload/workImage_ori/201608021643238fAG0ai5.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "现实主义",
+    "后印象派"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.684,
+     "a": 0.405,
+     "d": 0.554
+    },
+    "wv": {
+     "x": 0.317,
+     "y": 0.695
+    }
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "亨利·方丹·拉图尔",
+    "en": "Henri Fantin Latour",
+    "born": 1836,
+    "death": 1904,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "格勒诺布尔",
+    "styles": [
+     "现实主义",
+     "后印象派"
+    ],
+    "affect": {
+     "v": 0.684,
+     "a": 0.405,
+     "d": 0.554
+    },
+    "wv": {
+     "x": 0.317,
+     "y": 0.695
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 24,
+   "aid": "nbfox:francisco-goya",
+   "cn": "弗朗西斯科·戈雅",
+   "en": "Francisco Goya",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 347,
+   "n_vlm": 23,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/saturn-devouring-his-son.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "弗朗西斯科·戈雅",
+    "en": "Francisco Goya",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 25,
+   "aid": "yh:8a98a68a566a847c0156914cee95284e",
+   "cn": "威廉·梅里特·蔡斯",
+   "en": "William Merritt Chase",
+   "region": "west",
+   "birthplace": "威廉斯堡",
+   "nationality": null,
+   "born": 1849,
+   "death": 1916,
+   "n_holdings": 389,
+   "n_vlm": 91,
+   "n_kept_vlm": 50,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/girl-in-white-aka-portrait-of-irene-dimock.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "后印象派",
+    "印象派",
+    "现实主义"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.669,
+     "a": 0.359,
+     "d": 0.553
+    },
+    "wv": {
+     "x": 0.385,
+     "y": 0.732
+    }
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "威廉·梅里特·蔡斯",
+    "en": "William Merritt Chase",
+    "born": 1849,
+    "death": 1916,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "威廉斯堡",
+    "styles": [
+     "后印象派",
+     "印象派",
+     "现实主义"
+    ],
+    "affect": {
+     "v": 0.669,
+     "a": 0.359,
+     "d": 0.553
+    },
+    "wv": {
+     "x": 0.385,
+     "y": 0.732
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 26,
+   "aid": "yh:8a98a68a569d78f30156a1a857230432",
+   "cn": "莫里斯·普伦德加斯特",
+   "en": "Maurice Prendergast",
+   "region": "west",
+   "birthplace": "圣让，特雷讷夫",
+   "nationality": null,
+   "born": 1859,
+   "death": 1924,
+   "n_holdings": 380,
+   "n_vlm": 58,
+   "n_kept_vlm": 2,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-balloon.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "后印象派"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.75,
+     "a": 0.6,
+     "d": 0.55
+    },
+    "wv": {
+     "x": 0.5,
+     "y": 0.7
+    }
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "莫里斯·普伦德加斯特",
+    "en": "Maurice Prendergast",
+    "born": 1859,
+    "death": 1924,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "圣让，特雷讷夫",
+    "styles": [
+     "后印象派"
+    ],
+    "affect": {
+     "v": 0.75,
+     "a": 0.6,
+     "d": 0.55
+    },
+    "wv": {
+     "x": 0.5,
+     "y": 0.7
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 27,
+   "aid": "nbfox:theophile-steinlen",
+   "cn": "泰奥菲尔·斯坦伦",
+   "en": "Theophile Steinlen",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 232,
+   "n_vlm": 4,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/sa-famille.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "泰奥菲尔·斯坦伦",
+    "en": "Theophile Steinlen",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 28,
+   "aid": "yh:8a98a68a5b1e7af1015b55aefbdf29b9",
+   "cn": "弗朗西斯·培根",
+   "en": "Francis Bacon",
+   "region": "west",
+   "birthplace": "都柏林",
+   "nationality": null,
+   "born": 1909,
+   "death": 1992,
+   "n_holdings": 315,
+   "n_vlm": 1,
+   "n_kept_vlm": 1,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/7/24/cua1e5ld3s4uygpaf6_l.png?imageMogr2/thumbnail/300x",
+   "styles": [
+    "现当代艺术"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.2,
+     "a": 0.9,
+     "d": 0.5
+    },
+    "wv": {
+     "x": 0.9,
+     "y": 0.8
+    }
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "弗朗西斯·培根",
+    "en": "Francis Bacon",
+    "born": 1909,
+    "death": 1992,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "都柏林",
+    "styles": [
+     "现当代艺术"
+    ],
+    "affect": {
+     "v": 0.2,
+     "a": 0.9,
+     "d": 0.5
+    },
+    "wv": {
+     "x": 0.9,
+     "y": 0.8
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 29,
+   "aid": "yh:ff80808154cbc1a10154cbdac4183b04",
+   "cn": "托马斯·伊金斯",
+   "en": "Thomas Eakins",
+   "region": "west",
+   "birthplace": "费城",
+   "nationality": null,
+   "born": 1844,
+   "death": 1916,
+   "n_holdings": 323,
+   "n_vlm": 55,
+   "n_kept_vlm": 52,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload/workImage_ori/20160522113011x6WDXFpg.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "现实主义"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.592,
+     "a": 0.361,
+     "d": 0.566
+    },
+    "wv": {
+     "x": 0.416,
+     "y": 0.689
+    }
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "托马斯·伊金斯",
+    "en": "Thomas Eakins",
+    "born": 1844,
+    "death": 1916,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "费城",
+    "styles": [
+     "现实主义"
+    ],
+    "affect": {
+     "v": 0.592,
+     "a": 0.361,
+     "d": 0.566
+    },
+    "wv": {
+     "x": 0.416,
+     "y": 0.689
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 30,
+   "aid": "nbfox:konstantin-korovin",
+   "cn": "康斯坦丁·科罗温",
+   "en": "Konstantin Korovin",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 320,
+   "n_vlm": 45,
+   "n_kept_vlm": 8,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/pier-in-the-crimea.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "印象派",
+    "新艺术运动"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.694,
+     "a": 0.506,
+     "d": 0.512
+    },
+    "wv": null
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": true,
+    "measured_wv": false,
+    "styles": true
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "世界观坐标(需kept+VLM)",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "康斯坦丁·科罗温",
+    "en": "Konstantin Korovin",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [
+     "印象派",
+     "新艺术运动"
+    ],
+    "affect": {
+     "v": 0.694,
+     "a": 0.506,
+     "d": 0.512
+    },
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 31,
+   "aid": "nbfox:konstantin-makovsky",
+   "cn": "康斯坦丁·马可夫斯基",
+   "en": "Konstantin Makovsky",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 314,
+   "n_vlm": 29,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/on-the-steps.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "康斯坦丁·马可夫斯基",
+    "en": "Konstantin Makovsky",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 32,
+   "aid": "yh:ff80808154cbc1a10154cbd9d9542ca9",
+   "cn": "玛丽·卡萨特",
+   "en": "Mary Cassatt",
+   "region": "west",
+   "birthplace": "匹兹堡",
+   "nationality": null,
+   "born": 1844,
+   "death": 1926,
+   "n_holdings": 286,
+   "n_vlm": 59,
+   "n_kept_vlm": 6,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/motherhood-2.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "印象派"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.675,
+     "a": 0.35,
+     "d": 0.525
+    },
+    "wv": null
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": false,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "世界观坐标(需kept+VLM)",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "玛丽·卡萨特",
+    "en": "Mary Cassatt",
+    "born": 1844,
+    "death": 1926,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "匹兹堡",
+    "styles": [
+     "印象派"
+    ],
+    "affect": {
+     "v": 0.675,
+     "a": 0.35,
+     "d": 0.525
+    },
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 33,
+   "aid": "yh:8a98a68a56b7d2390156c0fb8b3c084b",
+   "cn": "古斯塔夫·罗索瓦",
+   "en": "Gustave Loiseau",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": 1865,
+   "death": 1935,
+   "n_holdings": 303,
+   "n_vlm": 68,
+   "n_kept_vlm": 65,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload/workImage_ori/20160825/201608252018420qM1ycbh.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "后印象派"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.682,
+     "a": 0.436,
+     "d": 0.513
+    },
+    "wv": {
+     "x": 0.515,
+     "y": 0.778
+    }
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "古斯塔夫·罗索瓦",
+    "en": "Gustave Loiseau",
+    "born": 1865,
+    "death": 1935,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [
+     "后印象派"
+    ],
+    "affect": {
+     "v": 0.682,
+     "a": 0.436,
+     "d": 0.513
+    },
+    "wv": {
+     "x": 0.515,
+     "y": 0.778
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 34,
+   "aid": "yh:8a98a68a564bf51a015654324251090d",
+   "cn": "让·莱昂·热罗姆",
+   "en": "Jean Leon Gerome",
+   "region": "west",
+   "birthplace": "弗苏尔",
+   "nationality": null,
+   "born": 1824,
+   "death": 1904,
+   "n_holdings": 287,
+   "n_vlm": 119,
+   "n_kept_vlm": 99,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload/workImage_ori/20160804151110r8nFzsjG.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "新古典主义"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.571,
+     "a": 0.45,
+     "d": 0.579
+    },
+    "wv": {
+     "x": 0.288,
+     "y": 0.645
+    }
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "让·莱昂·热罗姆",
+    "en": "Jean Leon Gerome",
+    "born": 1824,
+    "death": 1904,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "弗苏尔",
+    "styles": [
+     "新古典主义"
+    ],
+    "affect": {
+     "v": 0.571,
+     "a": 0.45,
+     "d": 0.579
+    },
+    "wv": {
+     "x": 0.288,
+     "y": 0.645
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 35,
+   "aid": "yh:8a98a68a60bed34301610da4e4992041",
+   "cn": "摩西·基斯林",
+   "en": "Moise Kisling",
+   "region": "west",
+   "birthplace": "克拉科夫",
+   "nationality": null,
+   "born": 1891,
+   "death": 1953,
+   "n_holdings": 253,
+   "n_vlm": 48,
+   "n_kept_vlm": 2,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/kiki-de-montparnasse.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "后印象派"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.45,
+     "a": 0.5,
+     "d": 0.65
+    },
+    "wv": null
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": false,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "世界观坐标(需kept+VLM)",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "摩西·基斯林",
+    "en": "Moise Kisling",
+    "born": 1891,
+    "death": 1953,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "克拉科夫",
+    "styles": [
+     "后印象派"
+    ],
+    "affect": {
+     "v": 0.45,
+     "a": 0.5,
+     "d": 0.65
+    },
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 36,
+   "aid": "nbfox:felix-vallotton",
+   "cn": "费利克斯·瓦洛通",
+   "en": "Felix Vallotton",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 313,
+   "n_vlm": 13,
+   "n_kept_vlm": 2,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/self-portrait-190.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "超现实主义"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.65,
+     "a": 0.5,
+     "d": 0.55
+    },
+    "wv": {
+     "x": 0.65,
+     "y": 0.55
+    }
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "费利克斯·瓦洛通",
+    "en": "Felix Vallotton",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [
+     "超现实主义"
+    ],
+    "affect": {
+     "v": 0.65,
+     "a": 0.5,
+     "d": 0.55
+    },
+    "wv": {
+     "x": 0.65,
+     "y": 0.55
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 37,
+   "aid": "yh:ff80808154cbc1a10154cbd8969c0fcb",
+   "cn": "贝特·莫里索",
+   "en": "Berthe Morisot",
+   "region": "west",
+   "birthplace": "布尔日",
+   "nationality": null,
+   "born": 1841,
+   "death": 1895,
+   "n_holdings": 258,
+   "n_vlm": 116,
+   "n_kept_vlm": 50,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/thatched-cottage-in-normandy.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "印象派",
+    "后印象派"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.696,
+     "a": 0.357,
+     "d": 0.518
+    },
+    "wv": {
+     "x": 0.492,
+     "y": 0.765
+    }
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "贝特·莫里索",
+    "en": "Berthe Morisot",
+    "born": 1841,
+    "death": 1895,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "布尔日",
+    "styles": [
+     "印象派",
+     "后印象派"
+    ],
+    "affect": {
+     "v": 0.696,
+     "a": 0.357,
+     "d": 0.518
+    },
+    "wv": {
+     "x": 0.492,
+     "y": 0.765
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 38,
+   "aid": "yh:8a98a68a56f8c28e015708dd3358553d",
+   "cn": "安托万·布兰查德",
+   "en": "Antoine Blanchard",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": 1910,
+   "death": 1988,
+   "n_holdings": 284,
+   "n_vlm": 110,
+   "n_kept_vlm": 110,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload/workImage_ori/20160908/2016090818050607JA0nLz.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "现当代艺术"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.708,
+     "a": 0.552,
+     "d": 0.524
+    },
+    "wv": {
+     "x": 0.501,
+     "y": 0.764
+    }
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "安托万·布兰查德",
+    "en": "Antoine Blanchard",
+    "born": 1910,
+    "death": 1988,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [
+     "现当代艺术"
+    ],
+    "affect": {
+     "v": 0.708,
+     "a": 0.552,
+     "d": 0.524
+    },
+    "wv": {
+     "x": 0.501,
+     "y": 0.764
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 39,
+   "aid": "nbfox:charles-m-russell",
+   "cn": "查尔斯·M.拉塞尔",
+   "en": "Charles M Russell",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 285,
+   "n_vlm": 1,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/watching-for-wagons.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "查尔斯·M.拉塞尔",
+    "en": "Charles M Russell",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 40,
+   "aid": "yh:ff80808154cbc1a10154cbda394b2f5e",
+   "cn": "皮埃尔·保罗·鲁本斯",
+   "en": "Pierre Paul Rubens",
+   "region": "west",
+   "birthplace": "威斯特法利亚地区",
+   "nationality": null,
+   "born": 1577,
+   "death": 1640,
+   "n_holdings": 280,
+   "n_vlm": 0,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload1/workImage_ori/2017/9/26/20170926140310GcEmU0q6.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "皮埃尔·保罗·鲁本斯",
+    "en": "Pierre Paul Rubens",
+    "born": 1577,
+    "death": 1640,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "威斯特法利亚地区",
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 41,
+   "aid": "nbfox:giuseppe-barberis",
+   "cn": "朱塞佩·巴尔贝里斯",
+   "en": "Giuseppe Barberis",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 224,
+   "n_vlm": 4,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/palazzo-del-comune.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "朱塞佩·巴尔贝里斯",
+    "en": "Giuseppe Barberis",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 42,
+   "aid": "yh:8a98a68a566a847c015678c515461198",
+   "cn": "乔治·罗姆内",
+   "en": "George Romney",
+   "region": "west",
+   "birthplace": "兰开夏",
+   "nationality": null,
+   "born": 1734,
+   "death": 1802,
+   "n_holdings": 250,
+   "n_vlm": 35,
+   "n_kept_vlm": 27,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload/workImage_ori/20160812141408kQQThCxn.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "洛可可"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.637,
+     "a": 0.337,
+     "d": 0.626
+    },
+    "wv": {
+     "x": 0.239,
+     "y": 0.607
+    }
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "乔治·罗姆内",
+    "en": "George Romney",
+    "born": 1734,
+    "death": 1802,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "兰开夏",
+    "styles": [
+     "洛可可"
+    ],
+    "affect": {
+     "v": 0.637,
+     "a": 0.337,
+     "d": 0.626
+    },
+    "wv": {
+     "x": 0.239,
+     "y": 0.607
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 43,
+   "aid": "yh:8a98a68a62ae540c01633e831c2e6279",
+   "cn": "尼科·皮罗斯马尼",
+   "en": "Niko Pirosmani",
+   "region": "west",
+   "birthplace": "米萨尼",
+   "nationality": null,
+   "born": 1862,
+   "death": 1918,
+   "n_holdings": 249,
+   "n_vlm": 6,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/st-davids-church-part-of-tapestry-in-six-paintings.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "尼科·皮罗斯马尼",
+    "en": "Niko Pirosmani",
+    "born": 1862,
+    "death": 1918,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "米萨尼",
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 44,
+   "aid": "wikiart:konstantin-yuon",
+   "cn": "康斯坦丁·尤翁",
+   "en": "Konstantin Yuon",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 293,
+   "n_vlm": 0,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/symbolism/konstantin-yuon/troitse-sergiyev-monastery-1.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "康斯坦丁·尤翁",
+    "en": "Konstantin Yuon",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 45,
+   "aid": "yh:8a98a68a56e527a60156e529e5280005",
+   "cn": "费尔南多·波特罗",
+   "en": "Fernando Botero",
+   "region": "west",
+   "birthplace": "安古洛",
+   "nationality": null,
+   "born": 1932,
+   "death": null,
+   "n_holdings": 252,
+   "n_vlm": 118,
+   "n_kept_vlm": 112,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload/workImage_ori/20160906/20160906135444IKeORy2D.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "浪漫主义",
+    "后印象派"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.595,
+     "a": 0.457,
+     "d": 0.589
+    },
+    "wv": {
+     "x": 0.7,
+     "y": 0.608
+    }
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "费尔南多·波特罗",
+    "en": "Fernando Botero",
+    "born": 1932,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "安古洛",
+    "styles": [
+     "浪漫主义",
+     "后印象派"
+    ],
+    "affect": {
+     "v": 0.595,
+     "a": 0.457,
+     "d": 0.589
+    },
+    "wv": {
+     "x": 0.7,
+     "y": 0.608
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 46,
+   "aid": "nbfox:konstantin-somov",
+   "cn": "康斯坦丁·索莫夫",
+   "en": "Konstantin Somov",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 268,
+   "n_vlm": 1,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/enchantress.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "康斯坦丁·索莫夫",
+    "en": "Konstantin Somov",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 47,
+   "aid": "yh:8a98a68a5bf2f90f015d0c5401ab2db5",
+   "cn": "阿列克谢·萨伏拉索夫",
+   "en": "Aleksey Savrasov ",
+   "region": "west",
+   "birthplace": "莫斯科",
+   "nationality": null,
+   "born": 1830,
+   "death": 1897,
+   "n_holdings": 245,
+   "n_vlm": 0,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/stumps-2.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "阿列克谢·萨伏拉索夫",
+    "en": "Aleksey Savrasov ",
+    "born": 1830,
+    "death": 1897,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "莫斯科",
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 48,
+   "aid": "yh:8a98a68a566a847c0156967166ca3234",
+   "cn": "乔瓦尼·博尔迪尼",
+   "en": "Giovanni Boldini",
+   "region": "west",
+   "birthplace": "费拉拉",
+   "nationality": null,
+   "born": 1842,
+   "death": 1931,
+   "n_holdings": 244,
+   "n_vlm": 78,
+   "n_kept_vlm": 43,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/1/31/cq66x6n9qvhquthfps_l.png?imageMogr2/thumbnail/300x",
+   "styles": [
+    "现实主义",
+    "后印象派"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.624,
+     "a": 0.464,
+     "d": 0.572
+    },
+    "wv": {
+     "x": 0.503,
+     "y": 0.706
+    }
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "乔瓦尼·博尔迪尼",
+    "en": "Giovanni Boldini",
+    "born": 1842,
+    "death": 1931,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "费拉拉",
+    "styles": [
+     "现实主义",
+     "后印象派"
+    ],
+    "affect": {
+     "v": 0.624,
+     "a": 0.464,
+     "d": 0.572
+    },
+    "wv": {
+     "x": 0.503,
+     "y": 0.706
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 49,
+   "aid": "nbfox:edouard-cortes",
+   "cn": "爱德华·科尔泰斯",
+   "en": "Edouard Cortes",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 237,
+   "n_vlm": 37,
+   "n_kept_vlm": 1,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/champs-lyses-4.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "后印象派"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.6,
+     "a": 0.5,
+     "d": 0.5
+    },
+    "wv": {
+     "x": 0.7,
+     "y": 0.8
+    }
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "爱德华·科尔泰斯",
+    "en": "Edouard Cortes",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [
+     "后印象派"
+    ],
+    "affect": {
+     "v": 0.6,
+     "a": 0.5,
+     "d": 0.5
+    },
+    "wv": {
+     "x": 0.7,
+     "y": 0.8
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 50,
+   "aid": "wikiart:bozoky-maria",
+   "cn": "博若基·玛丽亚",
+   "en": "Bozoky Maria",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 254,
+   "n_vlm": 0,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/expressionism/bozoky-maria/polixenia.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "博若基·玛丽亚",
+    "en": "Bozoky Maria",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 51,
+   "aid": "nbfox:john-henry-twachtman",
+   "cn": "约翰·亨利·特瓦赫特曼",
+   "en": "John Henry Twachtman",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 256,
+   "n_vlm": 32,
+   "n_kept_vlm": 8,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/coastal-view-2.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "印象派",
+    "现实主义"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.662,
+     "a": 0.412,
+     "d": 0.5
+    },
+    "wv": null
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": true,
+    "measured_wv": false,
+    "styles": true
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "世界观坐标(需kept+VLM)",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "约翰·亨利·特瓦赫特曼",
+    "en": "John Henry Twachtman",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [
+     "印象派",
+     "现实主义"
+    ],
+    "affect": {
+     "v": 0.662,
+     "a": 0.412,
+     "d": 0.5
+    },
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 52,
+   "aid": "yh:8a98a68a56a2ca2b0156b5699890182b",
+   "cn": "尼古拉·伊万诺维奇·费申",
+   "en": "Nicolai Ivanovich Fechin",
+   "region": "west",
+   "birthplace": "俄罗斯伏尔加河畔喀山",
+   "nationality": null,
+   "born": 1881,
+   "death": 1955,
+   "n_holdings": 245,
+   "n_vlm": 245,
+   "n_kept_vlm": 160,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload/workImage_ori/20160823/20160823152141WhWi3ah1.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "现实主义"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.593,
+     "a": 0.576,
+     "d": 0.566
+    },
+    "wv": {
+     "x": 0.626,
+     "y": 0.72
+    }
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "尼古拉·伊万诺维奇·费申",
+    "en": "Nicolai Ivanovich Fechin",
+    "born": 1881,
+    "death": 1955,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "俄罗斯伏尔加河畔喀山",
+    "styles": [
+     "现实主义"
+    ],
+    "affect": {
+     "v": 0.593,
+     "a": 0.576,
+     "d": 0.566
+    },
+    "wv": {
+     "x": 0.626,
+     "y": 0.72
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 53,
+   "aid": "nbfox:james-mcneill-whistler",
+   "cn": "詹姆斯·麦克尼尔·惠斯勒",
+   "en": "James Mcneill Whistler",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 206,
+   "n_vlm": 3,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/nocturne-blue-and-gold-st-marks-venice.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "詹姆斯·麦克尼尔·惠斯勒",
+    "en": "James Mcneill Whistler",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 54,
+   "aid": "yh:ff80808154cbc1a10154cbd88c010c6a",
+   "cn": "巴托洛梅·埃斯特班·牟利罗",
+   "en": "Bartolome Esteban Murillo",
+   "region": "west",
+   "birthplace": "塞维利亚",
+   "nationality": null,
+   "born": 1618,
+   "death": 1682,
+   "n_holdings": 234,
+   "n_vlm": 47,
+   "n_kept_vlm": 39,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload/workImage_ori/20160522103704yHJDpRWN.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "巴洛克"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.66,
+     "a": 0.491,
+     "d": 0.649
+    },
+    "wv": {
+     "x": 0.401,
+     "y": 0.627
+    }
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "巴托洛梅·埃斯特班·牟利罗",
+    "en": "Bartolome Esteban Murillo",
+    "born": 1618,
+    "death": 1682,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "塞维利亚",
+    "styles": [
+     "巴洛克"
+    ],
+    "affect": {
+     "v": 0.66,
+     "a": 0.491,
+     "d": 0.649
+    },
+    "wv": {
+     "x": 0.401,
+     "y": 0.627
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 55,
+   "aid": "nbfox:vasily-polenov",
+   "cn": "瓦西里·波列诺夫",
+   "en": "Vasily Polenov",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 244,
+   "n_vlm": 0,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/chronicle-of-our-artistic-circle-drawing-for-the-cover.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "瓦西里·波列诺夫",
+    "en": "Vasily Polenov",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 56,
+   "aid": "yh:8a98a68a5bf2f90f015c1a0da9b91dbe",
+   "cn": "费迪南德·霍德勒",
+   "en": "Ferdinand Hodler",
+   "region": "west",
+   "birthplace": "伯尔尼",
+   "nationality": null,
+   "born": 1853,
+   "death": 1918,
+   "n_holdings": 256,
+   "n_vlm": 0,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/unemployed.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "费迪南德·霍德勒",
+    "en": "Ferdinand Hodler",
+    "born": 1853,
+    "death": 1918,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "伯尔尼",
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 57,
+   "aid": "nbfox:joshua-reynolds",
+   "cn": "约书亚·雷诺兹",
+   "en": "Joshua Reynolds",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 225,
+   "n_vlm": 1,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/three-ladies-adorning-a-term-of-hymen.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "约书亚·雷诺兹",
+    "en": "Joshua Reynolds",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 58,
+   "aid": "nbfox:orest-kiprensky",
+   "cn": "奥列斯特·基普连斯基",
+   "en": "Orest Kiprensky",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 229,
+   "n_vlm": 1,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/dmitry-donskoy-after-the-battle-of-kulikovo-detail.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "奥列斯特·基普连斯基",
+    "en": "Orest Kiprensky",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 59,
+   "aid": "nbfox:currier-and-ives",
+   "cn": "柯里尔与艾夫斯",
+   "en": "Currier And Ives",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 215,
+   "n_vlm": 1,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/first-meeting-of-washington-and-lafayette.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "柯里尔与艾夫斯",
+    "en": "Currier And Ives",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 60,
+   "aid": "yh:8a98a68a64b6c41b016513aeacd14d78",
+   "cn": "伊利亚·马什科夫",
+   "en": "Ilya Mashkov",
+   "region": "west",
+   "birthplace": "哥萨克村庄",
+   "nationality": null,
+   "born": 1881,
+   "death": 1944,
+   "n_holdings": 235,
+   "n_vlm": 15,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/still-life-with-green-jug-and-the-pumpkin.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "伊利亚·马什科夫",
+    "en": "Ilya Mashkov",
+    "born": 1881,
+    "death": 1944,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "哥萨克村庄",
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 61,
+   "aid": "yh:8a98a68a566a847c01569cdfbc08394c",
+   "cn": "古斯塔夫·卡耶博特",
+   "en": "Gustave Caillebotte",
+   "region": "west",
+   "birthplace": "巴黎",
+   "nationality": null,
+   "born": 1848,
+   "death": 1894,
+   "n_holdings": 233,
+   "n_vlm": 54,
+   "n_kept_vlm": 41,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload/workImage_ori/20160819115221t3Cwb0pW.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "后印象派",
+    "印象派"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.678,
+     "a": 0.405,
+     "d": 0.522
+    },
+    "wv": {
+     "x": 0.427,
+     "y": 0.74
+    }
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "古斯塔夫·卡耶博特",
+    "en": "Gustave Caillebotte",
+    "born": 1848,
+    "death": 1894,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "巴黎",
+    "styles": [
+     "后印象派",
+     "印象派"
+    ],
+    "affect": {
+     "v": 0.678,
+     "a": 0.405,
+     "d": 0.522
+    },
+    "wv": {
+     "x": 0.427,
+     "y": 0.74
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 62,
+   "aid": "yh:8a98a68a56dbbc560156e0f3c0001004",
+   "cn": "泰奥·凡·里塞尔贝格",
+   "en": "Theo Van Rysselberghe",
+   "region": "west",
+   "birthplace": "根特",
+   "nationality": null,
+   "born": 1862,
+   "death": 1926,
+   "n_holdings": 210,
+   "n_vlm": 16,
+   "n_kept_vlm": 14,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload/workImage_ori/20160901/20160901135145RkjnaHMr.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "后印象派"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.736,
+     "a": 0.436,
+     "d": 0.539
+    },
+    "wv": {
+     "x": 0.532,
+     "y": 0.721
+    }
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "泰奥·凡·里塞尔贝格",
+    "en": "Theo Van Rysselberghe",
+    "born": 1862,
+    "death": 1926,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "根特",
+    "styles": [
+     "后印象派"
+    ],
+    "affect": {
+     "v": 0.736,
+     "a": 0.436,
+     "d": 0.539
+    },
+    "wv": {
+     "x": 0.532,
+     "y": 0.721
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 63,
+   "aid": "yh:8a98a68a5e4194ff015ec11c37cd6e7b",
+   "cn": "刘迅",
+   "en": "Liu Xun",
+   "region": "east",
+   "birthplace": "江苏南京",
+   "nationality": null,
+   "born": 1923,
+   "death": 2007,
+   "n_holdings": 218,
+   "n_vlm": 0,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload1/workImage_ori/2017/9/28/20170928095107kfUE3uyP.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "刘迅",
+    "en": "Liu Xun",
+    "born": 1923,
+    "death": 2007,
+    "region": "east",
+    "nationality": null,
+    "birthplace": "江苏南京",
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 64,
+   "aid": "nbfox:william-adolphe-bouguereau",
+   "cn": "威廉·阿道夫·布格罗",
+   "en": "William Adolphe Bouguereau",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 209,
+   "n_vlm": 189,
+   "n_kept_vlm": 2,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/william-adolphe-bouguereau/st-peter-after-his-delivery-from-prison-by-the-angel-1848.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "新古典主义"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.5,
+     "a": 0.55,
+     "d": 0.65
+    },
+    "wv": {
+     "x": 0.45,
+     "y": 0.75
+    }
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "威廉·阿道夫·布格罗",
+    "en": "William Adolphe Bouguereau",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [
+     "新古典主义"
+    ],
+    "affect": {
+     "v": 0.5,
+     "a": 0.55,
+     "d": 0.65
+    },
+    "wv": {
+     "x": 0.45,
+     "y": 0.75
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 65,
+   "aid": "nbfox:vasily-vereshchagin",
+   "cn": "瓦西里·韦列夏金",
+   "en": "Vasily Vereshchagin",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 223,
+   "n_vlm": 1,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/russian-camp-in-turkestan.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "瓦西里·韦列夏金",
+    "en": "Vasily Vereshchagin",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 66,
+   "aid": "yh:8a98a68a5bf2f90f015c7639bbc11b7c",
+   "cn": "瓦西里·彼罗夫 ",
+   "en": "Vasily Perov",
+   "region": "west",
+   "birthplace": "俄罗斯托博尔斯克",
+   "nationality": null,
+   "born": 1834,
+   "death": 1882,
+   "n_holdings": 198,
+   "n_vlm": 3,
+   "n_kept_vlm": 1,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2022/9/22/ep1975.280.6.bw.R_l.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": {
+     "v": 0.4,
+     "a": 0.5,
+     "d": 0.7
+    },
+    "wv": {
+     "x": 0.6,
+     "y": 0.7
+    }
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": false
+   },
+   "gaps": [
+    "国籍",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "瓦西里·彼罗夫 ",
+    "en": "Vasily Perov",
+    "born": 1834,
+    "death": 1882,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "俄罗斯托博尔斯克",
+    "styles": [],
+    "affect": {
+     "v": 0.4,
+     "a": 0.5,
+     "d": 0.7
+    },
+    "wv": {
+     "x": 0.6,
+     "y": 0.7
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 67,
+   "aid": "nbfox:jan-matejko",
+   "cn": "扬·马泰伊科",
+   "en": "Jan Matejko",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 234,
+   "n_vlm": 0,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/blind-veit-stoss-with-granddaughter.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "扬·马泰伊科",
+    "en": "Jan Matejko",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 68,
+   "aid": "nbfox:charles-turner",
+   "cn": "查尔斯·特纳",
+   "en": "Charles Turner",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 210,
+   "n_vlm": 2,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/mrs-waters.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "查尔斯·特纳",
+    "en": "Charles Turner",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 69,
+   "aid": "wikiart:joaqu-n-sorolla",
+   "cn": "华金·索罗拉",
+   "en": "Joaqu N Sorolla",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 227,
+   "n_vlm": 2,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/impressionism/joaqu-n-sorolla/to-the-water-1902.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "华金·索罗拉",
+    "en": "Joaqu N Sorolla",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 70,
+   "aid": "nbfox:kuzma-petrov-vodkin",
+   "cn": "库兹马·彼得罗夫-沃德金",
+   "en": "Kuzma Petrov Vodkin",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 225,
+   "n_vlm": 0,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/kiss-4.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "库兹马·彼得罗夫-沃德金",
+    "en": "Kuzma Petrov Vodkin",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 71,
+   "aid": "yh:ff80808154cbc1a10154cbda6eda39c5",
+   "cn": "托马斯·庚斯博罗",
+   "en": "Thomas Gainsborough",
+   "region": "west",
+   "birthplace": "萨德伯里",
+   "nationality": null,
+   "born": 1727,
+   "death": 1788,
+   "n_holdings": 216,
+   "n_vlm": 5,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/conversation-in-a-park.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "托马斯·庚斯博罗",
+    "en": "Thomas Gainsborough",
+    "born": 1727,
+    "death": 1788,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "萨德伯里",
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 72,
+   "aid": "yh:8a98a68a56353a29015648d78f4f0928",
+   "cn": "圭多·雷尼",
+   "en": "Guido Reni",
+   "region": "west",
+   "birthplace": "博洛尼亚",
+   "nationality": null,
+   "born": 1575,
+   "death": 1642,
+   "n_holdings": 205,
+   "n_vlm": 70,
+   "n_kept_vlm": 68,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload/workImage_ori/20160802103717ZnHF60Dp.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "巴洛克"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.57,
+     "a": 0.561,
+     "d": 0.608
+    },
+    "wv": {
+     "x": 0.462,
+     "y": 0.656
+    }
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "圭多·雷尼",
+    "en": "Guido Reni",
+    "born": 1575,
+    "death": 1642,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "博洛尼亚",
+    "styles": [
+     "巴洛克"
+    ],
+    "affect": {
+     "v": 0.57,
+     "a": 0.561,
+     "d": 0.608
+    },
+    "wv": {
+     "x": 0.462,
+     "y": 0.656
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 73,
+   "aid": "yh:ff80808154cbc1a10154cbd9dbf62d09",
+   "cn": "尼古拉·普桑",
+   "en": "Nicolas Poussin",
+   "region": "west",
+   "birthplace": "莱桑德利",
+   "nationality": null,
+   "born": 1594,
+   "death": 1665,
+   "n_holdings": 194,
+   "n_vlm": 108,
+   "n_kept_vlm": 101,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload/workImage_ori/20160908/20160908173221JbFIzfuU.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "巴洛克"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.621,
+     "a": 0.564,
+     "d": 0.606
+    },
+    "wv": {
+     "x": 0.384,
+     "y": 0.531
+    }
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "尼古拉·普桑",
+    "en": "Nicolas Poussin",
+    "born": 1594,
+    "death": 1665,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "莱桑德利",
+    "styles": [
+     "巴洛克"
+    ],
+    "affect": {
+     "v": 0.621,
+     "a": 0.564,
+     "d": 0.606
+    },
+    "wv": {
+     "x": 0.384,
+     "y": 0.531
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 74,
+   "aid": "yh:ff80808154cbc1a10154cbd8909c0e1b",
+   "cn": "保罗·克利",
+   "en": "Paul Klee",
+   "region": "west",
+   "birthplace": "明兴布克斯",
+   "nationality": null,
+   "born": 1879,
+   "death": 1940,
+   "n_holdings": 214,
+   "n_vlm": 0,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/pierrot-lunaire-2.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "保罗·克利",
+    "en": "Paul Klee",
+    "born": 1879,
+    "death": 1940,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "明兴布克斯",
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 75,
+   "aid": "wikiart:igor-grabar",
+   "cn": "伊戈尔·格拉巴里",
+   "en": "Igor Grabar",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 191,
+   "n_vlm": 0,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/impressionism/igor-grabar/carousel-1925.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "伊戈尔·格拉巴里",
+    "en": "Igor Grabar",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 76,
+   "aid": "nbfox:nikolay-bogdanov-belsky",
+   "cn": "尼古拉·博格丹诺夫-别利斯基",
+   "en": "Nikolay Bogdanov Belsky",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 203,
+   "n_vlm": 0,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/still-life-23.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "尼古拉·博格丹诺夫-别利斯基",
+    "en": "Nikolay Bogdanov Belsky",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 77,
+   "aid": "yh:8a98a68a566a847c01567347709a08c9",
+   "cn": "威廉·布格罗",
+   "en": "William Bouguereau",
+   "region": "west",
+   "birthplace": "拉罗舍尔",
+   "nationality": null,
+   "born": 1825,
+   "death": 1905,
+   "n_holdings": 187,
+   "n_vlm": 183,
+   "n_kept_vlm": 160,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload/workImage_ori/20160810194852ghG0wvjG.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "现实主义"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.673,
+     "a": 0.358,
+     "d": 0.537
+    },
+    "wv": {
+     "x": 0.226,
+     "y": 0.647
+    }
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "威廉·布格罗",
+    "en": "William Bouguereau",
+    "born": 1825,
+    "death": 1905,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "拉罗舍尔",
+    "styles": [
+     "现实主义"
+    ],
+    "affect": {
+     "v": 0.673,
+     "a": 0.358,
+     "d": 0.537
+    },
+    "wv": {
+     "x": 0.226,
+     "y": 0.647
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 78,
+   "aid": "yh:8a98a68a5ac62770015acbb9114c0684",
+   "cn": "汤姆·汤姆森",
+   "en": "Tom Thomson",
+   "region": null,
+   "birthplace": null,
+   "nationality": null,
+   "born": 1877,
+   "death": 1917,
+   "n_holdings": 188,
+   "n_vlm": 0,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload1/workImage_ori/2017/5/24/20170524103848ntpjgfjH.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "汤姆·汤姆森",
+    "en": "Tom Thomson",
+    "born": 1877,
+    "death": 1917,
+    "region": null,
+    "nationality": null,
+    "birthplace": null,
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 79,
+   "aid": "nbfox:viktor-vasnetsov",
+   "cn": "维克托·瓦斯涅佐夫",
+   "en": "Viktor Vasnetsov",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 195,
+   "n_vlm": 0,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-frog-tsarevna.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "维克托·瓦斯涅佐夫",
+    "en": "Viktor Vasnetsov",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 80,
+   "aid": "yh:ff80808154cbc1a10154cbdac7e03c60",
+   "cn": "温斯洛·霍默",
+   "en": "Winslow Homer",
+   "region": "west",
+   "birthplace": "普鲁特峡谷",
+   "nationality": null,
+   "born": 1836,
+   "death": 1910,
+   "n_holdings": 190,
+   "n_vlm": 57,
+   "n_kept_vlm": 56,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload/workImage_ori/20160522113725XwNnOezs.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "现实主义"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.579,
+     "a": 0.503,
+     "d": 0.528
+    },
+    "wv": {
+     "x": 0.375,
+     "y": 0.681
+    }
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "温斯洛·霍默",
+    "en": "Winslow Homer",
+    "born": 1836,
+    "death": 1910,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "普鲁特峡谷",
+    "styles": [
+     "现实主义"
+    ],
+    "affect": {
+     "v": 0.579,
+     "a": 0.503,
+     "d": 0.528
+    },
+    "wv": {
+     "x": 0.375,
+     "y": 0.681
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 81,
+   "aid": "yh:8a98a68a566a847c0156911cf38024c9",
+   "cn": "奥托·穆勒",
+   "en": "Otto Mueller",
+   "region": "west",
+   "birthplace": "列堡",
+   "nationality": null,
+   "born": 1874,
+   "death": 1930,
+   "n_holdings": 183,
+   "n_vlm": 29,
+   "n_kept_vlm": 28,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload/workImage_ori/20160817004546quQn851f.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "现当代艺术"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.549,
+     "a": 0.491,
+     "d": 0.526
+    },
+    "wv": {
+     "x": 0.729,
+     "y": 0.654
+    }
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "奥托·穆勒",
+    "en": "Otto Mueller",
+    "born": 1874,
+    "death": 1930,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "列堡",
+    "styles": [
+     "现当代艺术"
+    ],
+    "affect": {
+     "v": 0.549,
+     "a": 0.491,
+     "d": 0.526
+    },
+    "wv": {
+     "x": 0.729,
+     "y": 0.654
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 82,
+   "aid": "yh:8a98a68a566a847c015696619fbe30ee",
+   "cn": "卡洛斯·德斯·海斯",
+   "en": "Carlos De Haes",
+   "region": "west",
+   "birthplace": "布鲁塞尔",
+   "nationality": null,
+   "born": 1826,
+   "death": 1898,
+   "n_holdings": 182,
+   "n_vlm": 180,
+   "n_kept_vlm": 160,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload/workImage_ori/20160818134634Qw8rPwDE.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "现实主义"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.622,
+     "a": 0.398,
+     "d": 0.517
+    },
+    "wv": {
+     "x": 0.423,
+     "y": 0.714
+    }
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "卡洛斯·德斯·海斯",
+    "en": "Carlos De Haes",
+    "born": 1826,
+    "death": 1898,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "布鲁塞尔",
+    "styles": [
+     "现实主义"
+    ],
+    "affect": {
+     "v": 0.622,
+     "a": 0.398,
+     "d": 0.517
+    },
+    "wv": {
+     "x": 0.423,
+     "y": 0.714
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 83,
+   "aid": "nbfox:thomas-lawrence",
+   "cn": "托马斯·劳伦斯",
+   "en": "Thomas Lawrence",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 182,
+   "n_vlm": 1,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/sir-henry-halford.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "托马斯·劳伦斯",
+    "en": "Thomas Lawrence",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 84,
+   "aid": "yh:8a98a68a56f8c28e015708dd33c65545",
+   "cn": "米哈伊尔·弗鲁贝尔",
+   "en": "Mikhail Vrubel",
+   "region": "west",
+   "birthplace": "鄂木斯克",
+   "nationality": null,
+   "born": 1856,
+   "death": 1910,
+   "n_holdings": 189,
+   "n_vlm": 0,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/briar.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "米哈伊尔·弗鲁贝尔",
+    "en": "Mikhail Vrubel",
+    "born": 1856,
+    "death": 1910,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "鄂木斯克",
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 85,
+   "aid": "yh:ff80808154cbc1a10154cbda47e73373",
+   "cn": "乔吉娅·奥基弗",
+   "en": "Georgia O'Keeffe",
+   "region": "west",
+   "birthplace": "威斯康星",
+   "nationality": null,
+   "born": 1887,
+   "death": 1986,
+   "n_holdings": 178,
+   "n_vlm": 129,
+   "n_kept_vlm": 126,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2022/8/27/cmges8wku9cwr1ijbf_l.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "现当代艺术"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.615,
+     "a": 0.413,
+     "d": 0.564
+    },
+    "wv": {
+     "x": 0.709,
+     "y": 0.617
+    }
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "乔吉娅·奥基弗",
+    "en": "Georgia O'Keeffe",
+    "born": 1887,
+    "death": 1986,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "威斯康星",
+    "styles": [
+     "现当代艺术"
+    ],
+    "affect": {
+     "v": 0.615,
+     "a": 0.413,
+     "d": 0.564
+    },
+    "wv": {
+     "x": 0.709,
+     "y": 0.617
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 86,
+   "aid": "nbfox:karl-bryullov",
+   "cn": "卡尔·布留洛夫",
+   "en": "Karl Bryullov",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 193,
+   "n_vlm": 177,
+   "n_kept_vlm": 13,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/karl-bryullov/portrait-of-the-artist-prince-g-g-gagarin-1.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "新古典主义"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.604,
+     "a": 0.477,
+     "d": 0.577
+    },
+    "wv": {
+     "x": 0.525,
+     "y": 0.7
+    }
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "卡尔·布留洛夫",
+    "en": "Karl Bryullov",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [
+     "新古典主义"
+    ],
+    "affect": {
+     "v": 0.604,
+     "a": 0.477,
+     "d": 0.577
+    },
+    "wv": {
+     "x": 0.525,
+     "y": 0.7
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 87,
+   "aid": "yh:8a98a68a60bed34301610da8efc42098",
+   "cn": "艾尔·赫尔",
+   "en": "Al Held",
+   "region": "west",
+   "birthplace": "纽约州纽约布鲁克林区",
+   "nationality": null,
+   "born": 1928,
+   "death": 2005,
+   "n_holdings": 179,
+   "n_vlm": 0,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/abstract_expressionism/al-held/taxi-cab-ii-1959.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "艾尔·赫尔",
+    "en": "Al Held",
+    "born": 1928,
+    "death": 2005,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "纽约州纽约布鲁克林区",
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 88,
+   "aid": "yh:8a98a68a55e88a820155ec5de415070e",
+   "cn": "奥古斯特·马克",
+   "en": "August Macke",
+   "region": "west",
+   "birthplace": "梅斯赫德",
+   "nationality": null,
+   "born": 1887,
+   "death": 1941,
+   "n_holdings": 168,
+   "n_vlm": 39,
+   "n_kept_vlm": 32,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload/workImage_ori/201607151103016qsEngHd.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "现当代艺术"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.669,
+     "a": 0.698,
+     "d": 0.566
+    },
+    "wv": {
+     "x": 0.808,
+     "y": 0.723
+    }
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "奥古斯特·马克",
+    "en": "August Macke",
+    "born": 1887,
+    "death": 1941,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "梅斯赫德",
+    "styles": [
+     "现当代艺术"
+    ],
+    "affect": {
+     "v": 0.669,
+     "a": 0.698,
+     "d": 0.566
+    },
+    "wv": {
+     "x": 0.808,
+     "y": 0.723
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 89,
+   "aid": "yh:8a98a68a5b1e7af1015b5596326a28f2",
+   "cn": "科尔内留·约内斯库",
+   "en": "Corneliu Ionescu",
+   "region": "west",
+   "birthplace": "皮特什蒂",
+   "nationality": null,
+   "born": 1956,
+   "death": null,
+   "n_holdings": 175,
+   "n_vlm": 0,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2022/11/1/20221101162858ghksXLGb.png?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "科尔内留·约内斯库",
+    "en": "Corneliu Ionescu",
+    "born": 1956,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "皮特什蒂",
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 90,
+   "aid": "yh:8a98a68a56db45d10156db789cd60028",
+   "cn": "庞培奥·巴托尼",
+   "en": "Pompeo Batoni",
+   "region": "west",
+   "birthplace": "卢卡",
+   "nationality": null,
+   "born": 1708,
+   "death": 1787,
+   "n_holdings": 175,
+   "n_vlm": 169,
+   "n_kept_vlm": 6,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/pompeo-batoni/manuel-de-roda-y-arrieta-1765.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "新古典主义"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.625,
+     "a": 0.583,
+     "d": 0.758
+    },
+    "wv": {
+     "x": 0.283,
+     "y": 0.617
+    }
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "庞培奥·巴托尼",
+    "en": "Pompeo Batoni",
+    "born": 1708,
+    "death": 1787,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "卢卡",
+    "styles": [
+     "新古典主义"
+    ],
+    "affect": {
+     "v": 0.625,
+     "a": 0.583,
+     "d": 0.758
+    },
+    "wv": {
+     "x": 0.283,
+     "y": 0.617
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 91,
+   "aid": "yh:8a98a68a564bf51a01564e237af0011b",
+   "cn": "雅各布·约尔丹斯",
+   "en": "Jacob Jordaens",
+   "region": "west",
+   "birthplace": "安特卫普",
+   "nationality": null,
+   "born": 1593,
+   "death": 1678,
+   "n_holdings": 175,
+   "n_vlm": 47,
+   "n_kept_vlm": 36,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload/workImage_ori/20160803102229g2sRTNCL.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "巴洛克"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.638,
+     "a": 0.653,
+     "d": 0.627
+    },
+    "wv": {
+     "x": 0.447,
+     "y": 0.637
+    }
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "雅各布·约尔丹斯",
+    "en": "Jacob Jordaens",
+    "born": 1593,
+    "death": 1678,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "安特卫普",
+    "styles": [
+     "巴洛克"
+    ],
+    "affect": {
+     "v": 0.638,
+     "a": 0.653,
+     "d": 0.627
+    },
+    "wv": {
+     "x": 0.447,
+     "y": 0.637
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 92,
+   "aid": "yh:8a98a68a566a847c0156777921030ea7",
+   "cn": "弗朗茨·格萨韦尔·温特哈尔特",
+   "en": "Franz Xaver Winterhalter",
+   "region": "west",
+   "birthplace": "门岑施万德",
+   "nationality": null,
+   "born": 1805,
+   "death": 1873,
+   "n_holdings": 185,
+   "n_vlm": 18,
+   "n_kept_vlm": 15,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload/workImage_ori/20160811150520jyUKeORD.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "浪漫主义",
+    "新古典主义"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.73,
+     "a": 0.363,
+     "d": 0.567
+    },
+    "wv": {
+     "x": 0.293,
+     "y": 0.667
+    }
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "弗朗茨·格萨韦尔·温特哈尔特",
+    "en": "Franz Xaver Winterhalter",
+    "born": 1805,
+    "death": 1873,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "门岑施万德",
+    "styles": [
+     "浪漫主义",
+     "新古典主义"
+    ],
+    "affect": {
+     "v": 0.73,
+     "a": 0.363,
+     "d": 0.567
+    },
+    "wv": {
+     "x": 0.293,
+     "y": 0.667
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 93,
+   "aid": "nbfox:mstislav-dobuzhinsky",
+   "cn": "姆斯季斯拉夫·多布任斯基",
+   "en": "Mstislav Dobuzhinsky",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 174,
+   "n_vlm": 1,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/a-street-in-bruges.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "姆斯季斯拉夫·多布任斯基",
+    "en": "Mstislav Dobuzhinsky",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 94,
+   "aid": "nbfox:edward-burne-jones",
+   "cn": "爱德华·伯恩-琼斯",
+   "en": "Edward Burne Jones",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 185,
+   "n_vlm": 0,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/fair-rosamund-and-queen-eleanor.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "爱德华·伯恩-琼斯",
+    "en": "Edward Burne Jones",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 95,
+   "aid": "wikiart:gerard-van-honthorst",
+   "cn": "杰拉德·范·洪特霍斯特",
+   "en": "Gerard van Honthorst",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 152,
+   "n_vlm": 16,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/baroque/gerard-van-honthorst/the-singing-flautist-1623.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "杰拉德·范·洪特霍斯特",
+    "en": "Gerard van Honthorst",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 96,
+   "aid": "nbfox:wojciech-siudmak",
+   "cn": "沃伊切赫·休德马克",
+   "en": "Wojciech Siudmak",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 168,
+   "n_vlm": 0,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/rebel-2.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "沃伊切赫·休德马克",
+    "en": "Wojciech Siudmak",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 97,
+   "aid": "yh:ff80808154cbc1a10154cbdac5d63baa",
+   "cn": "威廉·霍加斯",
+   "en": "William Hogarth",
+   "region": "west",
+   "birthplace": "伦敦",
+   "nationality": null,
+   "born": 1697,
+   "death": 1764,
+   "n_holdings": 159,
+   "n_vlm": 11,
+   "n_kept_vlm": 6,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2022/12/5/cotpxh7motpooxolwi_l.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "洛可可"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.675,
+     "a": 0.55,
+     "d": 0.625
+    },
+    "wv": {
+     "x": 0.308,
+     "y": 0.6
+    }
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "威廉·霍加斯",
+    "en": "William Hogarth",
+    "born": 1697,
+    "death": 1764,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "伦敦",
+    "styles": [
+     "洛可可"
+    ],
+    "affect": {
+     "v": 0.675,
+     "a": 0.55,
+     "d": 0.625
+    },
+    "wv": {
+     "x": 0.308,
+     "y": 0.6
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 98,
+   "aid": "yh:ff80808154cbc1a10154cbd6e92507cb",
+   "cn": "安东·凡·代克",
+   "en": "Antoon Van Dyck",
+   "region": "west",
+   "birthplace": "安特卫普",
+   "nationality": null,
+   "born": 1605,
+   "death": 1641,
+   "n_holdings": 168,
+   "n_vlm": 0,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload2/workImage_ori/2018/9/28/20180928095025ApYk9SMR.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "安东·凡·代克",
+    "en": "Antoon Van Dyck",
+    "born": 1605,
+    "death": 1641,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "安特卫普",
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 99,
+   "aid": "nbfox:paul-jacoulet",
+   "cn": "保罗·雅库莱",
+   "en": "Paul Jacoulet",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 186,
+   "n_vlm": 81,
+   "n_kept_vlm": 1,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/les-vieux-manuscrits-coree-seoul.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "浮世绘"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.7,
+     "a": 0.6,
+     "d": 0.5
+    },
+    "wv": null
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": true,
+    "measured_wv": false,
+    "styles": true
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "世界观坐标(需kept+VLM)",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "保罗·雅库莱",
+    "en": "Paul Jacoulet",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [
+     "浮世绘"
+    ],
+    "affect": {
+     "v": 0.7,
+     "a": 0.6,
+     "d": 0.5
+    },
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 100,
+   "aid": "yh:8a98a68a56e527a60156e529e5b9000f",
+   "cn": "费拉迪米尔·博罗维卡夫斯基",
+   "en": "Vladimir Borovikovsky",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": 1757,
+   "death": 1825,
+   "n_holdings": 157,
+   "n_vlm": 131,
+   "n_kept_vlm": 32,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/vladimir-borovikovsky/the-nativity-of-christ.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "新古典主义"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.662,
+     "a": 0.369,
+     "d": 0.691
+    },
+    "wv": {
+     "x": 0.275,
+     "y": 0.63
+    }
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "费拉迪米尔·博罗维卡夫斯基",
+    "en": "Vladimir Borovikovsky",
+    "born": 1757,
+    "death": 1825,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [
+     "新古典主义"
+    ],
+    "affect": {
+     "v": 0.662,
+     "a": 0.369,
+     "d": 0.691
+    },
+    "wv": {
+     "x": 0.275,
+     "y": 0.63
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 101,
+   "aid": "yh:8a98a68a55e88a8201560794cad21dac",
+   "cn": "本杰明·韦斯特",
+   "en": "Benjamin West",
+   "region": "west",
+   "birthplace": "斯普林菲尔德",
+   "nationality": null,
+   "born": 1738,
+   "death": 1820,
+   "n_holdings": 135,
+   "n_vlm": 128,
+   "n_kept_vlm": 34,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload/workImage_ori/20160720201250DkEBxOVO.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "新古典主义"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.6,
+     "a": 0.532,
+     "d": 0.628
+    },
+    "wv": {
+     "x": 0.381,
+     "y": 0.615
+    }
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "本杰明·韦斯特",
+    "en": "Benjamin West",
+    "born": 1738,
+    "death": 1820,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "斯普林菲尔德",
+    "styles": [
+     "新古典主义"
+    ],
+    "affect": {
+     "v": 0.6,
+     "a": 0.532,
+     "d": 0.628
+    },
+    "wv": {
+     "x": 0.381,
+     "y": 0.615
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 102,
+   "aid": "yh:8a98a68a566a847c01566dcb5fb00133",
+   "cn": "拉奥尔·杜飞",
+   "en": "Raoul Dufy",
+   "region": "west",
+   "birthplace": "勒阿弗尔",
+   "nationality": null,
+   "born": 1877,
+   "death": 1953,
+   "n_holdings": 174,
+   "n_vlm": 32,
+   "n_kept_vlm": 26,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload/workImage_ori/20160809140916PjbWNApP.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "后印象派",
+    "素朴艺术"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.712,
+     "a": 0.715,
+     "d": 0.573
+    },
+    "wv": {
+     "x": 0.808,
+     "y": 0.708
+    }
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "拉奥尔·杜飞",
+    "en": "Raoul Dufy",
+    "born": 1877,
+    "death": 1953,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "勒阿弗尔",
+    "styles": [
+     "后印象派",
+     "素朴艺术"
+    ],
+    "affect": {
+     "v": 0.712,
+     "a": 0.715,
+     "d": 0.573
+    },
+    "wv": {
+     "x": 0.808,
+     "y": 0.708
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 103,
+   "aid": "nbfox:sir-lawrence-alma-tadema",
+   "cn": "阿尔玛-塔德玛",
+   "en": "Sir Lawrence Alma Tadema",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 197,
+   "n_vlm": 164,
+   "n_kept_vlm": 6,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/neoclassicism/sir-lawrence-alma-tadema/hero-1898.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "新古典主义"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.433,
+     "a": 0.6,
+     "d": 0.617
+    },
+    "wv": null
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": true,
+    "measured_wv": false,
+    "styles": true
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "世界观坐标(需kept+VLM)",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "阿尔玛-塔德玛",
+    "en": "Sir Lawrence Alma Tadema",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [
+     "新古典主义"
+    ],
+    "affect": {
+     "v": 0.433,
+     "a": 0.6,
+     "d": 0.617
+    },
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 104,
+   "aid": "yh:ff80808154cbc1a10154cbdac3243a8c",
+   "cn": "托马斯·科尔",
+   "en": "Thomas Cole",
+   "region": "west",
+   "birthplace": "兰卡郡",
+   "nationality": null,
+   "born": 1801,
+   "death": 1848,
+   "n_holdings": 171,
+   "n_vlm": 61,
+   "n_kept_vlm": 60,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload3/workImage_ori/2023/1/27/cq2knuavnrtsfxkll1_l.png?imageMogr2/thumbnail/300x",
+   "styles": [
+    "浪漫主义"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.627,
+     "a": 0.548,
+     "d": 0.596
+    },
+    "wv": {
+     "x": 0.522,
+     "y": 0.667
+    }
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "托马斯·科尔",
+    "en": "Thomas Cole",
+    "born": 1801,
+    "death": 1848,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "兰卡郡",
+    "styles": [
+     "浪漫主义"
+    ],
+    "affect": {
+     "v": 0.627,
+     "a": 0.548,
+     "d": 0.596
+    },
+    "wv": {
+     "x": 0.522,
+     "y": 0.667
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 105,
+   "aid": "nbfox:alfred-wallis",
+   "cn": "阿尔弗雷德·沃利斯",
+   "en": "Alfred Wallis",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 140,
+   "n_vlm": 1,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/ship-2.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "阿尔弗雷德·沃利斯",
+    "en": "Alfred Wallis",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 106,
+   "aid": "wikiart:josef-kriehuber",
+   "cn": "约瑟夫·克里胡贝尔",
+   "en": "Josef Kriehuber",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 163,
+   "n_vlm": 0,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/realism/josef-kriehuber/aloius-rubana-civil-servant-and-councilor-1841.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "约瑟夫·克里胡贝尔",
+    "en": "Josef Kriehuber",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 107,
+   "aid": "yh:8a98a68a56f8c28e0156fd537afc1705",
+   "cn": "诺曼·洛克威尔",
+   "en": "Norman Rockwell",
+   "region": "west",
+   "birthplace": "美国纽约",
+   "nationality": null,
+   "born": 1894,
+   "death": 1978,
+   "n_holdings": 163,
+   "n_vlm": 127,
+   "n_kept_vlm": 114,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload/workImage_ori/20160905/20160905164036CQ6mJidi.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "现实主义"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.688,
+     "a": 0.494,
+     "d": 0.576
+    },
+    "wv": {
+     "x": 0.34,
+     "y": 0.707
+    }
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "诺曼·洛克威尔",
+    "en": "Norman Rockwell",
+    "born": 1894,
+    "death": 1978,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "美国纽约",
+    "styles": [
+     "现实主义"
+    ],
+    "affect": {
+     "v": 0.688,
+     "a": 0.494,
+     "d": 0.576
+    },
+    "wv": {
+     "x": 0.34,
+     "y": 0.707
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 108,
+   "aid": "yh:8a98a68a5bf2f90f015d0c5401c82db6",
+   "cn": "阿克希普·库因吉",
+   "en": "Arkhip Kuindzhi",
+   "region": "west",
+   "birthplace": "俄罗斯帝国马里波波尔",
+   "nationality": null,
+   "born": 1842,
+   "death": 1910,
+   "n_holdings": 161,
+   "n_vlm": 1,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/pine-3.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "阿克希普·库因吉",
+    "en": "Arkhip Kuindzhi",
+    "born": 1842,
+    "death": 1910,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "俄罗斯帝国马里波波尔",
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 109,
+   "aid": "yh:8a98a68a56db45d10156db78a17e0077",
+   "cn": "藤田嗣治",
+   "en": "Tsuguharu Foujita",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": 1886,
+   "death": 1968,
+   "n_holdings": 165,
+   "n_vlm": 4,
+   "n_kept_vlm": 4,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload/workImage_ori/20160831/20160831143858w5wmUc1G.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "现当代艺术"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.412,
+     "a": 0.438,
+     "d": 0.55
+    },
+    "wv": {
+     "x": 0.662,
+     "y": 0.613
+    }
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "藤田嗣治",
+    "en": "Tsuguharu Foujita",
+    "born": 1886,
+    "death": 1968,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [
+     "现当代艺术"
+    ],
+    "affect": {
+     "v": 0.412,
+     "a": 0.438,
+     "d": 0.55
+    },
+    "wv": {
+     "x": 0.662,
+     "y": 0.613
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 110,
+   "aid": "wikiart:jules-olitski",
+   "cn": "朱尔斯·奥利茨基",
+   "en": "Jules Olitski",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 160,
+   "n_vlm": 0,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/abstract_expressionism/jules-olitski/elegy-2002.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "朱尔斯·奥利茨基",
+    "en": "Jules Olitski",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 111,
+   "aid": "yh:8a98a68a56a2ca2b0156b1463b370edf",
+   "cn": "洛维斯·科林特",
+   "en": "Lovis Corinth",
+   "region": "west",
+   "birthplace": "塔皮奥",
+   "nationality": null,
+   "born": 1858,
+   "death": 1925,
+   "n_holdings": 144,
+   "n_vlm": 49,
+   "n_kept_vlm": 8,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/schlossfreiheit-berlin.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "后印象派"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.494,
+     "a": 0.613,
+     "d": 0.588
+    },
+    "wv": {
+     "x": 0.646,
+     "y": 0.716
+    }
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "洛维斯·科林特",
+    "en": "Lovis Corinth",
+    "born": 1858,
+    "death": 1925,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "塔皮奥",
+    "styles": [
+     "后印象派"
+    ],
+    "affect": {
+     "v": 0.494,
+     "a": 0.613,
+     "d": 0.588
+    },
+    "wv": {
+     "x": 0.646,
+     "y": 0.716
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 112,
+   "aid": "yh:8a98a68a55e88a8201561ff86e0525ca",
+   "cn": "大卫·考克斯",
+   "en": "David Cox",
+   "region": "west",
+   "birthplace": "伯明翰",
+   "nationality": null,
+   "born": 1783,
+   "death": 1859,
+   "n_holdings": 158,
+   "n_vlm": 2,
+   "n_kept_vlm": 1,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload/workImage_ori/20160725143425e8qqa19E.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "浪漫主义"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.6,
+     "a": 0.4,
+     "d": 0.5
+    },
+    "wv": {
+     "x": 0.4,
+     "y": 0.7
+    }
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "大卫·考克斯",
+    "en": "David Cox",
+    "born": 1783,
+    "death": 1859,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "伯明翰",
+    "styles": [
+     "浪漫主义"
+    ],
+    "affect": {
+     "v": 0.6,
+     "a": 0.4,
+     "d": 0.5
+    },
+    "wv": {
+     "x": 0.4,
+     "y": 0.7
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 113,
+   "aid": "yh:8a98a68a5987a29b015987dcf20a00b5",
+   "cn": "维拉德·麦特卡夫",
+   "en": "Willard Metcalf",
+   "region": "west",
+   "birthplace": "马萨诸塞州",
+   "nationality": null,
+   "born": 1858,
+   "death": 1925,
+   "n_holdings": 136,
+   "n_vlm": 50,
+   "n_kept_vlm": 33,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/mountain-lakes-olden-norwas.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "印象派"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.762,
+     "a": 0.421,
+     "d": 0.536
+    },
+    "wv": null
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": false,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "世界观坐标(需kept+VLM)",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "维拉德·麦特卡夫",
+    "en": "Willard Metcalf",
+    "born": 1858,
+    "death": 1925,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "马萨诸塞州",
+    "styles": [
+     "印象派"
+    ],
+    "affect": {
+     "v": 0.762,
+     "a": 0.421,
+     "d": 0.536
+    },
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 114,
+   "aid": "nbfox:jose-maria-velasco",
+   "cn": "何塞·玛丽亚·贝拉斯科",
+   "en": "Jose Maria Velasco",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 164,
+   "n_vlm": 0,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/barranca.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "何塞·玛丽亚·贝拉斯科",
+    "en": "Jose Maria Velasco",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 115,
+   "aid": "wikiart:will-barnet",
+   "cn": "威尔·巴尼特",
+   "en": "Will Barnet",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 156,
+   "n_vlm": 0,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/abstract_expressionism/will-barnet/woman-cat-and-string-1964.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "威尔·巴尼特",
+    "en": "Will Barnet",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 116,
+   "aid": "nbfox:joaquin-sorolla",
+   "cn": "华金·索罗拉",
+   "en": "Joaquin Sorolla",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 109,
+   "n_vlm": 112,
+   "n_kept_vlm": 16,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/afternoon-sun-playa-de-valencia.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "印象派"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.756,
+     "a": 0.537,
+     "d": 0.569
+    },
+    "wv": {
+     "x": 0.6,
+     "y": 0.8
+    }
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "华金·索罗拉",
+    "en": "Joaquin Sorolla",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [
+     "印象派"
+    ],
+    "affect": {
+     "v": 0.756,
+     "a": 0.537,
+     "d": 0.569
+    },
+    "wv": {
+     "x": 0.6,
+     "y": 0.8
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 117,
+   "aid": "wikiart:joan-brull",
+   "cn": "琼·布鲁尔",
+   "en": "Joan Brull",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 155,
+   "n_vlm": 0,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/symbolism/joan-brull/idilli-1899.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "琼·布鲁尔",
+    "en": "Joan Brull",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 118,
+   "aid": "yh:8a98a68a56e527a60156e987ceba10f4",
+   "cn": "科洛曼·莫泽",
+   "en": "Koloman Moser",
+   "region": "west",
+   "birthplace": "维也纳",
+   "nationality": null,
+   "born": 1868,
+   "death": 1918,
+   "n_holdings": 98,
+   "n_vlm": 50,
+   "n_kept_vlm": 49,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/%E6%B2%B9%E7%94%BB%E6%95%B0%E6%8D%AE%E9%9B%86/yh/upload/workImage_ori/20160906/20160906125335k2LzOfpq.jpg?imageMogr2/thumbnail/300x",
+   "styles": [
+    "新艺术运动"
+   ],
+   "measured": {
+    "vad": {
+     "v": 0.567,
+     "a": 0.553,
+     "d": 0.565
+    },
+    "wv": {
+     "x": 0.673,
+     "y": 0.691
+    }
+   },
+   "coverage": {
+    "identity": true,
+    "measured_vad": true,
+    "measured_wv": true,
+    "styles": true
+   },
+   "gaps": [
+    "国籍",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "科洛曼·莫泽",
+    "en": "Koloman Moser",
+    "born": 1868,
+    "death": 1918,
+    "region": "west",
+    "nationality": null,
+    "birthplace": "维也纳",
+    "styles": [
+     "新艺术运动"
+    ],
+    "affect": {
+     "v": 0.567,
+     "a": 0.553,
+     "d": 0.565
+    },
+    "wv": {
+     "x": 0.673,
+     "y": 0.691
+    },
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 119,
+   "aid": "nbfox:canaletto",
+   "cn": "卡纳莱托",
+   "en": "Canaletto",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 149,
+   "n_vlm": 13,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/nbfox/images/the-grand-canal-and-the-church-of-the-salute.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "卡纳莱托",
+    "en": "Canaletto",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  },
+  {
+   "rank": 120,
+   "aid": "wikiart:mikalojus-ciurlionis",
+   "cn": "米卡洛尤斯·丘尔利奥尼斯",
+   "en": "Mikalojus Ciurlionis",
+   "region": "west",
+   "birthplace": null,
+   "nationality": null,
+   "born": null,
+   "death": null,
+   "n_holdings": 160,
+   "n_vlm": 0,
+   "n_kept_vlm": 0,
+   "thumb": "https://aha-1254041526.cos.ap-shanghai.myqcloud.com/artworks/wikiart/symbolism/mikalojus-ciurlionis/fugue-1908.jpg?imageMogr2/thumbnail/300x",
+   "styles": [],
+   "measured": {
+    "vad": null,
+    "wv": null
+   },
+   "coverage": {
+    "identity": false,
+    "measured_vad": false,
+    "measured_wv": false,
+    "styles": false
+   },
+   "gaps": [
+    "生卒年",
+    "国籍",
+    "情绪VAD(需kept+VLM)",
+    "世界观坐标(需kept+VLM)",
+    "风格标注",
+    "生平 bio",
+    "世界观读法",
+    "师承谱系",
+    "画外音/创作观",
+    "一生轨迹"
+   ],
+   "seed": {
+    "cn": "米卡洛尤斯·丘尔利奥尼斯",
+    "en": "Mikalojus Ciurlionis",
+    "born": null,
+    "death": null,
+    "region": "west",
+    "nationality": null,
+    "birthplace": null,
+    "styles": [],
+    "affect": null,
+    "wv": null,
+    "bio": null,
+    "headline": null,
+    "titles": [],
+    "teachers": [],
+    "peers": [],
+    "students": [],
+    "quote": null,
+    "meaning": null,
+    "voice_echo": null,
+    "trajectory": [],
+    "subjects": [],
+    "style_relation": null,
+    "_auto": "affect/wv/styles 取自 kept+VLM 真迹;其余待人工策展"
+   }
+  }
+ ]
+}

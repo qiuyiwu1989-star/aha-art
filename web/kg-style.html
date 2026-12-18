@@ -1,8 +1,9 @@
 <!doctype html>
 <html lang="zh-CN"><head>
+<script src="/js/imgguard.js"></script>
 <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
 <title>aha · 风格层 V3(202 风格 · 多模态导航)</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600&family=Noto+Sans+SC:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600&family=Noto+Sans+SC:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
 <style>
   :root{--paper:#f4f1ea;--paper-2:#ece7db;--ink:#1d1b18;--ink-soft:#4b463e;--ink-mute:#857d6f;--ink-faint:#a89f8f;--line:#ddd5c6;--accent:#b0673a;--accent-soft:#f0e4d8;--green:#5a7d6f;--green-soft:#eef3f0;--warn:#c98a1a;--warn-soft:#fbf0d8;--serif:"Noto Serif SC",serif;--sans:"Noto Sans SC",system-ui,sans-serif;--mono:"JetBrains Mono",monospace}
   *{box-sizing:border-box;margin:0;padding:0}
@@ -57,14 +58,14 @@
   .top-fab{position:fixed;right:14px;bottom:14px;z-index:9999;font-family:var(--mono);font-size:12px;color:var(--ink);background:rgba(255,255,255,.9);border:1px solid rgba(0,0,0,.12);border-radius:999px;padding:8px 12px;box-shadow:0 4px 14px rgba(0,0,0,.2);cursor:pointer}
 </style>
 </head><body>
-<a class="home-fab" href="museum.html" title="返回首页"><i data-ic="home"></i> 首页</a>
+<a class="home-fab" href="home.html" title="返回首页">🏠 首页</a>
 <div class="top-fab" onclick="scrollTo(0,0)">↑ 顶部</div>
 <div class="tip" id="tip"></div>
 <div class="wrap">
   <div class="kick">aha · 知识图谱 V3 · 风格库</div>
   <h1>风格库 · 三种导航,一座种子库</h1>
   <p class="lead"><b>下面是 202 个风格的种子库</b>;上面叠了两种<b>可视化导航</b>——<b>映射</b>(世界观平面)与<b>时间线</b>(东西双带)。点导航里的一颗点 → 库里那张卡<b>滚动高亮</b>;点区/时代标签 → 跳到对应分组。可视化导航 / 时间导航 / 映射导航,三种对照着逛。</p>
-  <div class="breadcrumb"><a style="color:var(--accent);text-decoration:none" href="museum.html"><i data-ic="home"></i> 首页</a> › <a style="color:var(--accent);text-decoration:none" href="kg-v2.html"><i data-ic="compass"></i> 艺术图谱</a> › <a style="color:var(--accent);text-decoration:none" href="kg-v2.html#g-style">涌现·风格</a> › <b style="color:var(--ink-soft)">风格库</b></div>
+  <div class="breadcrumb"><a style="color:var(--accent);text-decoration:none" href="home.html">🏠 首页</a> › <a style="color:var(--accent);text-decoration:none" href="kg-v2.html">🧭 艺术图谱</a> › <a style="color:var(--accent);text-decoration:none" href="kg-v2.html#g-style">涌现·风格</a> › <b style="color:var(--ink-soft)">风格库</b></div>
 
   <div class="bar">
     <input class="search" id="q" type="search" placeholder="🔍 搜风格名,如「印象」「水墨」「立体」「禅」…"/>
@@ -78,7 +79,7 @@
   </div>
 
   <div class="nav">
-    <div class="navtabs" id="navtabs"><button data-n="map" class="on"><i data-ic="map"></i> 映射 · 世界观平面</button><button data-n="time"><i data-ic="timeline"></i> 时间线 · 东西双带</button><button data-n="off">隐藏</button></div>
+    <div class="navtabs" id="navtabs"><button data-n="map" class="on">🗺️ 映射 · 世界观平面</button><button data-n="time">🕰️ 时间线 · 东西双带</button><button data-n="off">隐藏</button></div>
     <div id="navbox"></div>
     <div class="navhint" id="navhint"></div>
   </div>
@@ -93,20 +94,16 @@ const NS='http://www.w3.org/2000/svg';
 const E=(n,a,t)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);if(t!=null)e.textContent=t;return e;};
 const WVC={WV1:'#b0673a',WV2:'#9a7b3a',WV3:'#5a7d6f',WV4:'#5b7596',WV5:'#8a5a7a',WV6:'#4a6a8a'};
 const WVN={WV1:'摹写之眼',WV2:'礼制图式',WV3:'写意寄情',WV4:'经验之光',WV5:'表现外化',WV6:'形式建构'};
-const CANON_ZH={medieval:'中世纪',renaissance:'文艺复兴',mannerism:'风格主义',baroque:'巴洛克',rococo:'洛可可',classicism:'古典主义',neoclassicism:'新古典主义',academicism:'学院派',romanticism:'浪漫主义',realism:'现实主义',pre_raphaelite:'拉斐尔前派',impressionism:'印象派',neo_impressionism:'新印象派',post_impressionism:'后印象派',symbolism:'象征主义',art_nouveau:'新艺术',fauvism:'野兽派',expressionism:'表现主义',cubism:'立体主义',futurism:'未来主义',dada:'达达',surrealism:'超现实主义',abstract_art:'抽象艺术',abstract_expressionism:'抽象表现',pop_art:'波普',art_deco:'装饰艺术',ecole_de_paris:'巴黎画派',naive_art:'素朴艺术',ukiyo_e:'浮世绘',orientalism:'东方主义',contemporary:'现当代',other:'其它'};
 const WVQ={};
 const ERAS=[[-1e9,0,'上古 · 史前–汉以前'],[1,900,'古典 · 汉唐'],[901,1300,'中世 · 宋元'],[1301,1600,'近世 · 文艺复兴/明'],[1601,1800,'近世 · 巴洛克/清'],[1801,1900,'19 世纪'],[1901,1980,'现代'],[1981,1e9,'当代']];
 const TICKS=[[-2000,'史前'],[-500,'先秦'],[0,'汉'],[750,'唐'],[1100,'宋'],[1300,'元'],[1500,'明'],[1700,'清'],[1850,'19c'],[1920,'现代'],[2000,'当代']];
 let NODES=[],view='wv',region='all',conf='all',kw='',navMode='map',CENT={};
 Promise.all([
   fetch('data/kg_style.json').then(r=>r.json()),
-  fetch('data/kg_worldview_regions.json').then(r=>r.json()).catch(()=>({regions:[]})),
-  fetch('data/kg_style_works.json').then(r=>r.json()).catch(()=>({count_node:{},count:{}}))
-]).then(([sty,wv,swork])=>{
+  fetch('data/kg_worldview_regions.json').then(r=>r.json()).catch(()=>({regions:[]}))
+]).then(([sty,wv])=>{
   (wv.regions||[]).forEach(r=>{WVQ[r.id]=r.q;CENT[r.id]=[r.cx,r.cy];});
-  const CN_NODE=swork.count_node||{};
   NODES=sty.nodes.map(n=>({id:n.id,cn:n.cn,wv:n.wv,year:n.year,xi:n.xi||'—',region:n.region,conf:n.conf||'high',
-    canonical:n.canonical,canon_cn:n.canon_cn,canon_group:n.canon_group,nworks:CN_NODE[n.id]||0,
     rx:(n.coord||{}).rep_exp,sp:(n.coord||{}).struct_perc,aka:n.aka||[],desc:((n.lore||{}).essence)||(n.def||'').slice(0,40)}));
   document.getElementById('q').addEventListener('input',e=>{kw=e.target.value.trim();render();});
   document.getElementById('viewseg').addEventListener('click',e=>{if(!e.target.dataset.v)return;view=e.target.dataset.v;seg(e);render();});
@@ -172,7 +169,7 @@ function card(n){
   return `<a class="st ${n.region==='east'?'e':''} ${n.conf==='low'?'low':''}" id="card-${n.id}" href="kg-style-detail.html?id=${n.id}">
     <div class="sn">${hl(n.cn)}${n.aka.length?` <span class="tag reg">+${n.aka.length}</span>`:''}</div>
     ${n.desc?`<div class="sd">${hl(n.desc)}</div>`:''}
-    <div class="meta"><span class="tag wv" style="background:${WVC[n.wv]||'#999'}">${n.wv} ${WVN[n.wv]||''}</span><span class="tag yr">${fy(n.year)}</span><span class="tag reg">${n.region==='east'?'东':'西'}</span>${view!=='xi'?`<span class="tag xi">${hl(n.xi)}</span>`:''}${n.canon_cn?`<span class="tag" style="background:var(--accent-soft);color:var(--accent)" title="归属 ${n.canon_group?n.canon_group+' · ':''}${n.canon_cn}">→${n.canon_group?n.canon_group+'·':''}${n.canon_cn}</span>`:(n.canonical&&n.canonical!=='other'?`<span class="tag" style="background:var(--accent-soft);color:var(--accent)" title="标准码 ${n.canonical} · 详情页可调出该组入库作品">→${CANON_ZH[n.canonical]||n.canonical}</span>`:'')}${n.nworks?`<span class="tag" style="background:var(--green-soft);color:var(--green)" title="本节点精确匹配 ${n.nworks} 件入库真迹"><i data-ic="camera"></i>${n.nworks}</span>`:''}${cf}</div></a>`;
+    <div class="meta"><span class="tag wv" style="background:${WVC[n.wv]||'#999'}">${n.wv} ${WVN[n.wv]||''}</span><span class="tag yr">${fy(n.year)}</span><span class="tag reg">${n.region==='east'?'东':'西'}</span>${view!=='xi'?`<span class="tag xi">${hl(n.xi)}</span>`:''}${cf}</div></a>`;
 }
 let lastGroups=[];
 function groups(items){
@@ -196,5 +193,4 @@ function render(){
   drawNav();
 }
 </script>
-<script src="js/aha-icons.js"></script>
 </body></html>
